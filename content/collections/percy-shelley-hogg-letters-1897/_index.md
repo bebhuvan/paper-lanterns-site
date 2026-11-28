@@ -185,27 +185,27 @@
   {
    "format": "epub",
    "file": "percy-shelley-hogg-letters-1897.epub",
-   "bytes": 115005,
-   "sha256": "b230b0909d190c46c7df3f565e0d51b867e8903da1a9f92b4de7f5029794b01c"
+   "bytes": 115029,
+   "sha256": "5b8975e53cba529047eea14d65c975139f84f4a7def1f339715a999e738bde8a"
   },
   {
    "format": "markdown",
    "file": "percy-shelley-hogg-letters-1897.md",
-   "bytes": 82323,
-   "sha256": "824c8b8bca7ba0d1f01c2072a395b2a345b5d1f3ec64da24f3e65656f849b16f"
+   "bytes": 82326,
+   "sha256": "419f0323637adb414e507eda91704cb55bcbb5c832c9e0c2771a8071b45eab76"
   },
   {
    "format": "tei",
    "file": "percy-shelley-hogg-letters-1897.tei.xml",
-   "bytes": 114239,
-   "sha256": "de46ba0a0028202d57d6295116ac72bc287eba84841b57a3bbef16b969281cc1"
+   "bytes": 114305,
+   "sha256": "e1f1973439b696c01bd0fa9fac122ac1858eaa5be4cc3afedb62e7fca498bb87"
   }
  ],
  "scan_base": "https://archive.org/download/lettersfrompercy00shelrich/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:57:24Z",
-  "source_ast_sha256": "0fed6772074035f9895736c802db0355905985fe40bf6a2a378daeea1676b938",
+  "compiled_at": "2026-11-28T16:30:54Z",
+  "source_ast_sha256": "e063150b73dc958eb47dc8b048fa47c46234f8cc2fc769332f725eb410035a9d",
   "hugo_renderer_version": "1.0.0"
  }
 }

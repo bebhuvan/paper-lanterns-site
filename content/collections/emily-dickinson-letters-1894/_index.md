@@ -293,27 +293,27 @@
   {
    "format": "epub",
    "file": "emily-dickinson-letters-1894.epub",
-   "bytes": 196662,
-   "sha256": "6214e02ad379568ea8cc03eca24fd0edf04286111979a75c6b5c6d5fb1b1c118"
+   "bytes": 196799,
+   "sha256": "83145c474f752fb49a35092dd5b78b23b6f9484f2fbda973527aa849be751163"
   },
   {
    "format": "markdown",
    "file": "emily-dickinson-letters-1894.md",
-   "bytes": 315404,
-   "sha256": "1a3425444140bc039fad91b87dd9cc98d3dfc49ed18d577bf2b382caeef0b16a"
+   "bytes": 315423,
+   "sha256": "dab71f0d50f021aed94668dd5080e2f032f715c98c7d6cf5201406f2260273b7"
   },
   {
    "format": "tei",
    "file": "emily-dickinson-letters-1894.tei.xml",
-   "bytes": 414333,
-   "sha256": "2e921e5db931140245e42e7c133dd956ae3fbad4f863931275d3985c16ab4774"
+   "bytes": 414738,
+   "sha256": "dd7066cfd49a28f7b7ce1a6328b75379a247b2831f061c1bf41774913c323d33"
   }
  ],
  "scan_base": "https://archive.org/download/lettersofemilydi00dick/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:56:22Z",
-  "source_ast_sha256": "ebc60a1d25ec1eb47f122624a869ed479caac2cf977d28ceffc0177bbc6b6ff7",
+  "compiled_at": "2026-11-28T16:30:05Z",
+  "source_ast_sha256": "22eb0f5d8e3052d869ec842d3bae1ec12235aea8e8872694797a107a1babe8d6",
   "hugo_renderer_version": "1.0.0"
  }
 }

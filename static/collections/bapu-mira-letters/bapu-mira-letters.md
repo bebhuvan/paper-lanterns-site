@@ -1495,7 +1495,9 @@ I have been writing since 2-30 a. m., Kusum having got Malaria. There are so man
 
 Well, in spite of the catalogue, God seems to want work from me and keeps me fairly fit. But who knows . . . . . ?
 
-Things are moving steadily. The calf incident[^fn-p0080-1] has occupied my attention a great deal. . It has done much good in that it has set people thinking. ( Here I had to stop for the prayer. )
+Things are moving steadily. The calf incident[^fn-p0080-1] has occupied my attention a great deal. . It has done much good in that it has set people thinking.
+
+( Here I had to stop for the prayer. )
 
 4-15 p. m.
 
@@ -1890,7 +1892,9 @@ Milkless diet is still serving me.
 
 The collections in Burma have been good over 1½ lakhs.
 
-I expect many letters from you tomorrow. I hope to see Rajendra Babu tomorrow. Surendra is making headway with his tannery. He is steadily gaining experience. . . .
+I expect many letters from you tomorrow. I hope to see Rajendra Babu tomorrow.
+
+Surendra is making headway with his tannery. He is steadily gaining experience. . . .
 
 * * *
 
@@ -3649,7 +3653,9 @@ The history of the Ashram goes on though slowly. In order to overtake the arrear
 
 Study of the heavens has come to stay. I have now a few books on it. This study puts me more in tune with the Infinite.
 
-I won’t need to card for spinning. Mahadev has already begun. He always cards more than he spins, and this he does for me. The present stock being so regularly replenished, it is not likely ever to be exhausted. . . . We should learn the poor man’s art of living. I know that I am the greatest hindrance in our march towards that ideal. You and the other survivers will have to rearrange many things that by my identification with them, have been or will be left as they should not be.
+I won’t need to card for spinning. Mahadev has already begun. He always cards more than he spins, and this he does for me. The present stock being so regularly replenished, it is not likely ever to be exhausted.
+
+. . . We should learn the poor man’s art of living. I know that I am the greatest hindrance in our march towards that ideal. You and the other survivers will have to rearrange many things that by my identification with them, have been or will be left as they should not be.
 
 We are all keeping well except that Vallabhbhai’s nose and constipation still worry him as before. Dr. Mehta is now dealing with both the disorders and hopes to produce some relief in a short time.
 
@@ -4528,7 +4534,9 @@ For your health I have shared with you the new knowledge I have gained. You will
 
 Your time-table *reads* crowded. You should have more relaxation than you have given yourself. I do not think you should be rigid with yourself. There should be a feeling not of perpetual fatigue but of freshness. Are you giving yourself ample sleep? There should be no brooding.
 
-For me I have to report an extraordinary result. From 103 I have jumped to 106 lb. Dried milk continues. But there is not a corresponding increase in energy or a decrease in the pain in the elbows. Even the absence of spinning has yet made no difference. Therefore addition of weight may not be an unmixed blessing. I am carefully watching this sudden development. All my reading is suspended. Nothing but correspondence and interviews. Ba has gone to the South taking Velabehn and Bal with her.[^fn-p0237-1] Urmiladevi has also been sent there. There is no doubt that Hindus have never thought about their religion so much as they are now doing.
+For me I have to report an extraordinary result. From 103 I have jumped to 106 lb. Dried milk continues. But there is not a corresponding increase in energy or a decrease in the pain in the elbows. Even the absence of spinning has yet made no difference. Therefore addition of weight may not be an unmixed blessing. I am carefully watching this sudden development.
+
+All my reading is suspended. Nothing but correspondence and interviews. Ba has gone to the South taking Velabehn and Bal with her.[^fn-p0237-1] Urmiladevi has also been sent there. There is no doubt that Hindus have never thought about their religion so much as they are now doing.
 
 I must stop now. It is past 5-30 a. m. I must go to the “library” and then to the walk.
 
@@ -4754,7 +4762,9 @@ You see I have written this with the right hand. I notice that the left too requ
 
 You should, if you can discover the cause of your giddiness. Have you discussed it with the medical officer there ? You ought not to feel giddy at the end of your walk. You should feel refreshed. It is often a good thing to dash cold water on the face and even the head before starting the walk and sip cold water during the walk on the slightest warning of approaching giddiness. Even stopping for a moment to take deep breath avoids it. These are all bits out of my own experience.
 
-I note what you say about your reading. The *Mahabharata* is a good programme. You ought to be a good Hindi scholar when you have finished reading the unabridged Hindi translation without missing the meaning of a single word. That means a great feat. But I know there is nothing that can defeat love. If you are allowed to drop a p. c. to acknowledge this, and if it is delivered on receipt, drop me a p. c.
+I note what you say about your reading. The *Mahabharata* is a good programme. You ought to be a good Hindi scholar when you have finished reading the unabridged Hindi translation without missing the meaning of a single word. That means a great feat. But I know there is nothing that can defeat love.
+
+If you are allowed to drop a p. c. to acknowledge this, and if it is delivered on receipt, drop me a p. c.
 
 Love from us all,
 
@@ -7752,7 +7762,9 @@ I have your very complete and illuminating letter. The report of the interview i
 
 (4) Covered by (1) above.
 
-(5) The occasion may not come, but if it does, co-operation will be permissible and even necessary. (6) Your answer about the arms found on the wayside is most tempting and perfectly logical. It may be followed but I would not rule out the idea of worthy people finding them and storing them in a safe place if they can. If it is impossible to store them and keep them from mischievous people yours is an ideal plan.
+(5) The occasion may not come, but if it does, co-operation will be permissible and even necessary.
+
+(6) Your answer about the arms found on the wayside is most tempting and perfectly logical. It may be followed but I would not rule out the idea of worthy people finding them and storing them in a safe place if they can. If it is impossible to store them and keep them from mischievous people yours is an ideal plan.
 
 Love,
 

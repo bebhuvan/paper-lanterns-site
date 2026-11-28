@@ -305,27 +305,27 @@
   {
    "format": "epub",
    "file": "rammohun-roy-life-letters-1914.epub",
-   "bytes": 365078,
-   "sha256": "45686c297029e202904ed465ce702964418542597b7475c74ce23d82b80a012c"
+   "bytes": 365096,
+   "sha256": "6bf577c9ead87adc749c04a253e2fec3c2bc52b4c6da756471ffaf22b91e200b"
   },
   {
    "format": "markdown",
    "file": "rammohun-roy-life-letters-1914.md",
-   "bytes": 722216,
-   "sha256": "2f30c6882444e38de4295385123319331bbe9800873a74afd17ccd2ae2ab226c"
+   "bytes": 722218,
+   "sha256": "55bcc8b2cf595699790ae56a571cd0ea835a4583f07a97aa9cd575c34a5b8f7c"
   },
   {
    "format": "tei",
    "file": "rammohun-roy-life-letters-1914.tei.xml",
-   "bytes": 806539,
-   "sha256": "9e9f30718154ff2bc601eb4bdf8c8aac6ffef0a154da7140ffc0c7ee5ae250b0"
+   "bytes": 806583,
+   "sha256": "9a73c44be63663f06181a28384ad39c38abce1c2e1f588e3190b9b1c418bcabf"
   }
  ],
  "scan_base": "https://archive.org/download/lifelettersofraj00collrich/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-batch-v1",
-  "compiled_at": "2026-11-28T12:57:48Z",
-  "source_ast_sha256": "efefead54a95057af1347967a0f4076a4e0d36f187d78b22e47445b0f37cca3a",
+  "compiled_at": "2026-11-28T16:31:13Z",
+  "source_ast_sha256": "4064d4c141d57069b1824e2cbc34624b8125764964117014c3c8b1677ec0e95e",
   "hugo_renderer_version": "1.0.0"
  }
 }

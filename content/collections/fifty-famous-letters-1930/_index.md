@@ -262,27 +262,27 @@
   {
    "format": "epub",
    "file": "fifty-famous-letters-1930.epub",
-   "bytes": 143729,
-   "sha256": "0a99f78e53790a6806abd94052757493521c107a39c3798c269a05de2480b808"
+   "bytes": 143761,
+   "sha256": "bd205480ac0188312eb37539cca10e99110b0d2ef7e1bf96628a2fae71a0147c"
   },
   {
    "format": "markdown",
    "file": "fifty-famous-letters-1930.md",
-   "bytes": 207665,
-   "sha256": "6e24fe3eb08b9b8bc66672dbe42195bd8baa31c0d5709f9f8b72c0ff7d7365f9"
+   "bytes": 207667,
+   "sha256": "e1f370ddcc7716861674c25a69acf097bb1d3967c16c21bab6f3b9bde02fc0ad"
   },
   {
    "format": "tei",
    "file": "fifty-famous-letters-1930.tei.xml",
-   "bytes": 255242,
-   "sha256": "917b56bc1996fc7663635aec5d8094cc866050ec0d1aaca8cbb86c92edebabd2"
+   "bytes": 255286,
+   "sha256": "2d4c36759f7f268809d4b8f2eb1f73821f586bc11108bc4e1c41bf950c390e84"
   }
  ],
  "scan_base": "https://archive.org/download/fiftyfamouslette0000curt/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:56:22Z",
-  "source_ast_sha256": "b79495e0aba53cb176ed4bdd7ee07402bf8b965c38158a7bb62c41fd69b34b59",
+  "compiled_at": "2026-11-28T16:31:46Z",
+  "source_ast_sha256": "2520807665a00689a2c155f7c73e829d18c14947e017629fb3c65222339bec7e",
   "hugo_renderer_version": "1.0.0"
  }
 }

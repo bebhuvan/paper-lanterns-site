@@ -270,27 +270,27 @@
   {
    "format": "epub",
    "file": "hammurabi-letters-1900.epub",
-   "bytes": 365306,
-   "sha256": "c91c9ec2933daec51f422227ed4041d098e795cf08c0fa4c53eeb36d7135dfa8"
+   "bytes": 365315,
+   "sha256": "9b648b0a34d0331b401ce39f994bf33bf54a816d35699e919686d12e63dde682"
   },
   {
    "format": "markdown",
    "file": "hammurabi-letters-1900.md",
-   "bytes": 741893,
-   "sha256": "09ecd57cf5a6bcb214113ce8a8b00822e521e55d7cf1aca3ae0c71057aaafbd0"
+   "bytes": 741894,
+   "sha256": "3d572ee8e8c5d327c7cf754f9cdfdc80086bd9cc6478e6fb32cec0f285ca7483"
   },
   {
    "format": "tei",
    "file": "hammurabi-letters-1900.tei.xml",
-   "bytes": 1183825,
-   "sha256": "d5f649572c6596a447a061d39fcd6d9256eeb96cf1daee709e85cf582cf865ee"
+   "bytes": 1183831,
+   "sha256": "f8076ae5af021f1fdc08b7083e7ac8c43ee30b046200e6676e91c634225275e1"
   }
  ],
  "scan_base": "https://archive.org/download/cu31924104781285/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-batch-v1",
-  "compiled_at": "2026-11-28T12:56:45Z",
-  "source_ast_sha256": "3d9d01779796ca6dcfe68148434684c4e12976075e749c37d89809b42c7733a8",
+  "compiled_at": "2026-11-28T16:30:23Z",
+  "source_ast_sha256": "5dd7fc00ec3a840060ae4c37d4c7d01d0ea428daad4fed69c341084293f89af7",
   "hugo_renderer_version": "1.0.0"
  }
 }

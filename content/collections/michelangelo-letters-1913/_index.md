@@ -473,27 +473,27 @@
   {
    "format": "epub",
    "file": "michelangelo-letters-1913.epub",
-   "bytes": 287726,
-   "sha256": "7f2724bb1df0124fba6d2e9810fa2f589d8c72fb786226a7ccea739e3176586b"
+   "bytes": 287747,
+   "sha256": "9e3a913e220e3d8196d7e34896d55044607700f1fc28a9745eabbb0b48679ee8"
   },
   {
    "format": "markdown",
    "file": "michelangelo-letters-1913.md",
-   "bytes": 544898,
-   "sha256": "7cca8b97206f8641728d6eea5a395d4f2ceaee0229b196d65fba0bb3c1924b6c"
+   "bytes": 544900,
+   "sha256": "42a00a4994ee615567395791f9f2ceeffc4bfc491d916de418c44e92c74b6f0e"
   },
   {
    "format": "tei",
    "file": "michelangelo-letters-1913.tei.xml",
-   "bytes": 712256,
-   "sha256": "d4f1614f15e3b4e482b4420cf0bf1423affca724a47d6cd98cfa2aa9e7690ce5"
+   "bytes": 712300,
+   "sha256": "857f462f69ff833b102cd83d9f6fd8d133ad804bbfb30549079af5f4cd529f03"
   }
  ],
  "scan_base": "https://archive.org/download/michelangeloreco00mich_0/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-batch-v1",
-  "compiled_at": "2026-11-28T12:57:15Z",
-  "source_ast_sha256": "6cfcb3e35a51f943695847623a86f6f7e5467043955ef17774d9fae6f2e7c31a",
+  "compiled_at": "2026-11-28T16:30:46Z",
+  "source_ast_sha256": "90c4c98d67f6591ad9dca8193710e6ec3de9c11223b6866bc83eab54d0a3466d",
   "hugo_renderer_version": "1.0.0"
  }
 }

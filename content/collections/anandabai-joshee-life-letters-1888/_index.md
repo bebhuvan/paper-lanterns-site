@@ -213,27 +213,27 @@
   {
    "format": "epub",
    "file": "anandabai-joshee-life-letters-1888.epub",
-   "bytes": 171952,
-   "sha256": "3f3862dcda5cd5a2cfbc00bb43d600247c600482336c2c196d4ea443453a9cb5"
+   "bytes": 171989,
+   "sha256": "8c6e13e038c0d4da9c8047f7902039e1ede5681ccbcea92490b1fbf87db5d8a9"
   },
   {
    "format": "markdown",
    "file": "anandabai-joshee-life-letters-1888.md",
-   "bytes": 236338,
-   "sha256": "9ce3396b564554af3c066b759ea271f014364a4ba89f5830a11de820f9a5678b"
+   "bytes": 236341,
+   "sha256": "d99f3ed08bb73764cbb6aacb2120656f82815021ca1f8a971b63966ebf4b59fe"
   },
   {
    "format": "tei",
    "file": "anandabai-joshee-life-letters-1888.tei.xml",
-   "bytes": 267469,
-   "sha256": "5df64ef19dadd84c8d13625b5728e925b8ca99393d94065020ab9233566bf66b"
+   "bytes": 267535,
+   "sha256": "cbcb861799b5856b82772742aa086065063fe616945dbf2ecb79a49ceed1d858"
   }
  ],
  "scan_base": "https://archive.org/download/lifeofdranandaba00dalluoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:55:13Z",
-  "source_ast_sha256": "dfc22d8c253e4d5f5ea2ca9c42ef1eb7f5304a7d79956a43de621b5b8a0b2432",
+  "compiled_at": "2026-11-28T16:29:27Z",
+  "source_ast_sha256": "455f7236a1231fa583cb0bec8956d7660ab0aba0fa33bc6bc9de19c6e7d87c14",
   "hugo_renderer_version": "1.0.0"
  }
 }

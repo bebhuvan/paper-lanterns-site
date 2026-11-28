@@ -449,7 +449,9 @@ Let me offer them to you as a fresh token of my old and profound admiration.
 
 Courage, then, and patience! Courage for the great sorrows of life, and patience for the small ones. And then when you have laboriously accomplished your daily task, go to sleep in peace. God is awake.
 
-I believe in God, and I believe in humanity. God sets a goal at the end of every path. All we have to do is to advance. Always follow the grave and mysterious monitions of your conscience. I have said in one of my works, and I think it more than ever : *The poet has the care of souls.* In the profound darkness which still envelops so many minds, men like you among the people are the torches which light the work of others. Endeavor to increase unceasingly the quantity and the purity of your light.
+I believe in God, and I believe in humanity. God sets a goal at the end of every path. All we have to do is to advance.
+
+Always follow the grave and mysterious monitions of your conscience. I have said in one of my works, and I think it more than ever : *The poet has the care of souls.* In the profound darkness which still envelops so many minds, men like you among the people are the torches which light the work of others. Endeavor to increase unceasingly the quantity and the purity of your light.
 
 ### Letter 24: Victor Hugo → Charles de Lacretelle
 
@@ -483,7 +485,9 @@ In the mean while, I am the living gap by which these ideas enter to-day, and th
 
 That, I can imagine, is of small importance to you just now, who are living face to face with the ocean, with nature, and with God; but fall back towards us a little; turn your thoughts from great Etretat to little Paris; don't you think that we must be somewhat tired of being governed in literature by M. Roger, and in politics by M. Fulchiron?
 
-I too love you, and most sincerely, for you have a noble heart and a noble mind. Scold Gatayes for me ; he has been of infinite service to me, and now neglects me, ungrateful man !
+I too love you, and most sincerely, for you have a noble heart and a noble mind.
+
+Scold Gatayes for me ; he has been of infinite service to me, and now neglects me, ungrateful man !
 
 ### Letter 26: Victor Hugo → Pierre Vinçard
 
@@ -834,7 +838,9 @@ The history which we are making does not deserve a historian like you. So I cong
 
 *26th October,* 1849.
 
-The ideas which are in your mind are in mine too. I even go further. But is it possible in these days to say everything at once ? When the flame is low, too much oil puts out the lamp. There are things which must not be mentioned, gleams of light which must be veiled, prospects which must be concealed, future realities which would be chimeras for the present age. Man cannot bear nudity in any form, the nudity of the future no more than any other. This luminous nudity would dazzle him. The reason is that he long ago lost, and is only slowly recovering, the feeling for and the love of the ideal. We must all labor to restore him this feeling for and love of the ideal. We must not despair; quite the reverse. We have already lifted a corner of the veil in the Peace Congress. I tried to raise another in the debate on Rome. Little by little light breaks in, and, thanks to the courageous efforts of those who think, our age, at first so incredulous and ironical, begins to get accustomed to the brightness of the future.
+The ideas which are in your mind are in mine too. I even go further. But is it possible in these days to say everything at once ? When the flame is low, too much oil puts out the lamp. There are things which must not be mentioned, gleams of light which must be veiled, prospects which must be concealed, future realities which would be chimeras for the present age. Man cannot bear nudity in any form, the nudity of the future no more than any other. This luminous nudity would dazzle him. The reason is that he long ago lost, and is only slowly recovering, the feeling for and the love of the ideal.
+
+We must all labor to restore him this feeling for and love of the ideal. We must not despair; quite the reverse. We have already lifted a corner of the veil in the Peace Congress. I tried to raise another in the debate on Rome. Little by little light breaks in, and, thanks to the courageous efforts of those who think, our age, at first so incredulous and ironical, begins to get accustomed to the brightness of the future.
 
 You belong to those who decipher this great unknown, which is dark for the weak and radiant for the strong. You belong to those who affirm and hope. I rejoice to feel, like you, full of faith, that is, full of love. The ultra-Catholics of our day have no faith, and the proof of it is that they are full of hatred. Their eyes are blinded, and their hearts are turned to stone. Let us pity them, and let us pray to God that the great destinies of mankind may be accomplished soon enough to make them, in spite of themselves, happy and confident.
 
@@ -846,7 +852,9 @@ You belong to those who decipher this great unknown, which is dark for the weak 
 
 <span class="small-caps">From the Assembly</span>,[^fn-p0063-1] 3*d June*, 1850.
 
-Thanks, dear poet. What a good comforting message you sent me! The contest is keen, the enemy is full of ardor, hatred is bellowing its loudest, but how sweet is your greeting in the midst of the tumult! At this moment, while I am writing to you, I hear the bark of the Right; my thoughts go out to yours through all this uproar, and I seem to feel the gentle influence of your serenity. How blest you are among your flowers and trees, with the conversation of your good father, with the smiles of your charming wife! You have nature, poetry, love, happiness. *We* have the spectacle of rage in the Senate, and disgrace in the laws. How mean and petty is the moment through which we are passing. Happily, the age is great.
+Thanks, dear poet. What a good comforting message you sent me! The contest is keen, the enemy is full of ardor, hatred is bellowing its loudest, but how sweet is your greeting in the midst of the tumult! At this moment, while I am writing to you, I hear the bark of the Right; my thoughts go out to yours through all this uproar, and I seem to feel the gentle influence of your serenity.
+
+How blest you are among your flowers and trees, with the conversation of your good father, with the smiles of your charming wife! You have nature, poetry, love, happiness. *We* have the spectacle of rage in the Senate, and disgrace in the laws. How mean and petty is the moment through which we are passing. Happily, the age is great.
 
 Write us some fine verses, send me some noble letters, and love me.
 
@@ -1054,7 +1062,9 @@ M. Rogier told me that if I published this work now my presence might be a serio
 
 We parted good friends. He offered me some shirts. I certainly need some. I have no clothes nor linen. Take my empty portmanteau and put my things in it, — my new stocking trousers, my trousers that are not new, my old gray ones, my coat, my big frogged surtout, — the hood of which you will find on the carved bench, — and my new shoes. Besides the pair at home, I ordered another of Kuhn, my bootmaker, in the Rue de Valois, three weeks ago. Get them and pay for them (eighteen francs), and put them in the portmanteau.
 
-Padlock the trunk. I will let you know later on how you are to send it to me. Perhaps it will be advisable for you to come here for a few days, to settle a number of matters of importance, which it is impossible to write about. If you agree, we will discuss it in our next letters.
+Padlock the trunk. I will let you know later on how you are to send it to me.
+
+Perhaps it will be advisable for you to come here for a few days, to settle a number of matters of importance, which it is impossible to write about. If you agree, we will discuss it in our next letters.
 
 I must close; the post is going. I seem to have forgotten a great many things. Dearest, I know that you have been full of courage and dignity in these terrible days. Go on as you have begun. You win the respect of all. Let me know about Victor's and Adèle's health. As for Charles, he is made of iron.
 
@@ -1289,7 +1299,9 @@ By the way, I have seen the filth which he calls his Constitution!
 
 <span class="small-caps">Brussels</span>, *Monday, 19th January*, [1852].
 
-This is only a line, which will reach you by the post. Poor Charles will be sad at leaving you; liberty here is not equal to his prison. But it will be a great happiness to me to see him; let this console him. As for Victor, a kiss for him on his two cheeks; and you too, dear little daughter; do not be jealous. But how brave and courageous Victor is! He writes me the calmest, the firmest, the serenest letters imaginable, — with seven months of imprisonment before him! Well done, dear child. You see that I anticipated your thoughts in calling myself “the happy exile” in my last letter. All kinds of attentions are showered on me here. There is no “people” at present in Belgium; only a bourgeoisie. It *hated* us democrats before it knew us. The Jesuit papers, which abound here, had made bogies of us. Now these worthy men look on us with respect. They are furious at my banishment, which I take quite easily. The other day a city magistrate was reading me the paper in the restaurant. All at once he cried out, *Expulsion!* and gave the table a blow with his fist which broke his jug of beer. Just now I was taking my early cup of chocolate, as usual, at the Café des Mille Colonnes. A young man comes up to me and says: “I am a painter, sir, and I have come to ask a favor of you.” “What is it?” “The permission to sketch, from your room, the view of the Grande Place, and to offer you the picture.” And he added: “There are only two names in the world,—Kossuth and Victor Hugo.”
+This is only a line, which will reach you by the post. Poor Charles will be sad at leaving you; liberty here is not equal to his prison. But it will be a great happiness to me to see him; let this console him. As for Victor, a kiss for him on his two cheeks; and you too, dear little daughter; do not be jealous. But how brave and courageous Victor is! He writes me the calmest, the firmest, the serenest letters imaginable, — with seven months of imprisonment before him! Well done, dear child. You see that I anticipated your thoughts in calling myself “the happy exile” in my last letter.
+
+All kinds of attentions are showered on me here. There is no “people” at present in Belgium; only a bourgeoisie. It *hated* us democrats before it knew us. The Jesuit papers, which abound here, had made bogies of us. Now these worthy men look on us with respect. They are furious at my banishment, which I take quite easily. The other day a city magistrate was reading me the paper in the restaurant. All at once he cried out, *Expulsion!* and gave the table a blow with his fist which broke his jug of beer. Just now I was taking my early cup of chocolate, as usual, at the Café des Mille Colonnes. A young man comes up to me and says: “I am a painter, sir, and I have come to ask a favor of you.” “What is it?” “The permission to sketch, from your room, the view of the Grande Place, and to offer you the picture.” And he added: “There are only two names in the world,—Kossuth and Victor Hugo.”
 
 Similar scenes occur every day. I shall be obliged, on account of this, to breakfast at another café. I attract a crowd there, and that bothers me.
 
@@ -1559,7 +1571,9 @@ The worthy man will be a Senator one of these days. He took his departure.
 
 More impromptu notes, dearest. Our dear good Deschanel, who will bring you this, is starting for Paris in an hour. Receive him as one of our best friends, as he is. I saw by a few lines from Paul in the *Indépendance* (thank Paul from me) that you had taken steps, and to some purpose, about the silly rumors spread by the Elysée on the subject of my *solicited return.* I had replied at once here by the following: —
 
-> Several papers announce that M. Victor Hugo has been *authorized* to return to France. It is difficult to account for such a report. M. Hugo formerly procured for M. Bonaparte permission to return to France. He has no need to solicit it from him to-day. Now you know all about my dialogue with the Elysée. I hope that this will silence him.
+> Several papers announce that M. Victor Hugo has been *authorized* to return to France. It is difficult to account for such a report. M. Hugo formerly procured for M. Bonaparte permission to return to France. He has no need to solicit it from him to-day.
+
+Now you know all about my dialogue with the Elysée. I hope that this will silence him.
 
 Dearest mamma, I spent such a nice evening yesterday. Alexandre Dumas has arrived, we dined together, and spoke about you. He told me again how every one loves and respects you, and I told him that every one is quite right.
 
@@ -1763,7 +1777,9 @@ Madier-Montjau and Charras begged me, on behalf of all our fellow-exiles in Belg
 
 I hope that you are fairly comfortable there, and that before long you will be quite so. Charles is developing amid all this; he is going ahead in a thoroughly manly fashion.
 
-If Auguste is with you in Jersey, it will be a great pleasure to me to embrace him. I wrote to Victor to be there by the 5th, and I count on it. We shall then be the old happy group. My book will not appear till Thursday. There have been delays enjoined by prudence which I will explain to you. I am going to give the first five hundred francs which it will bring in to the exiles' fund.
+If Auguste is with you in Jersey, it will be a great pleasure to me to embrace him. I wrote to Victor to be there by the 5th, and I count on it. We shall then be the old happy group.
+
+My book will not appear till Thursday. There have been delays enjoined by prudence which I will explain to you. I am going to give the first five hundred francs which it will bring in to the exiles' fund.
 
 I embrace you, my dearest wife. I embrace my Dédé, whom I have not seen for eight months. Alas, yes, it will be eight months to-morrow. What happiness! To meet again!
 
@@ -1829,7 +1845,9 @@ Are you still in Belgium? Are you still at Nivelles? I write to you at random. M
 
 You are one of the men whom I love the most and the best. You have all the great beliefs in the future and in progress. You are a poet as well as an orator, with enthusiasm for truth in your mind, and a ray of the future in your eyes. Grow greater and greater; cultivate more and more your sympathy, your tenderness, and your firmness. Let us one and all, militant minds and consciences weighed down with this age of struggle and transformation, accept the great law which presses on us without crushing us; let us hold ourselves ready for the future evolutions of events and things; let us belong to the people now and prepare for belonging to humanity in the future.
 
-I write all this as my mind runs on, at random, as it comes to me, somewhat as the ocean flings its waves, its weeds, and its breezes. Come and look at our Jersey sea, if you go to Portugal this spring. I am assured, and I can well believe it, that Jersey is a paradise in April. It is melancholy and gloomy in winter, but the summer makes up for this. Come to us, dear poet, with April, with the dawn, with the spring, with the songs of the birds. I have spent my winter in writing some sombre lines. They will be called *Châtiments.* You can guess the subject. You will read them one of these days. *Napoléon le Petit* being in prose was only half of the work. The wretch was roasted on one side only; I turn him over on the gridiron.
+I write all this as my mind runs on, at random, as it comes to me, somewhat as the ocean flings its waves, its weeds, and its breezes. Come and look at our Jersey sea, if you go to Portugal this spring. I am assured, and I can well believe it, that Jersey is a paradise in April. It is melancholy and gloomy in winter, but the summer makes up for this. Come to us, dear poet, with April, with the dawn, with the spring, with the songs of the birds.
+
+I have spent my winter in writing some sombre lines. They will be called *Châtiments.* You can guess the subject. You will read them one of these days. *Napoléon le Petit* being in prose was only half of the work. The wretch was roasted on one side only; I turn him over on the gridiron.
 
 Oh, my dear comrade in thought and in action, let us not lose heart. Let us persist, let us struggle on, let us redouble our efforts, let us persevere in the war against unrighteousness, hatred, and darkness.
 
@@ -2077,7 +2095,9 @@ I hear that a calamity has befallen you. You have lost a little child. You are s
 
 <span class="small-caps">Guernsey,</span>[^fn-p0147-1] 3 <span class="small-caps">p. m.,</span> [1855].
 
-Here we are on land, dearest, not without some tossing. The sea was rough, the wind boisterous, the rain chilly, the fog thick. Jersey is not so much as a cloud even ; it has disappeared ; there is nothing on the horizon. I seem to be in a state of suspended animation ; when you are all here, life will begin again. The reception was good; there was a crowd on the quay, silent, but sympathetic, apparently so at least; all took off their hats as I passed.
+Here we are on land, dearest, not without some tossing. The sea was rough, the wind boisterous, the rain chilly, the fog thick. Jersey is not so much as a cloud even ; it has disappeared ; there is nothing on the horizon. I seem to be in a state of suspended animation ; when you are all here, life will begin again.
+
+The reception was good; there was a crowd on the quay, silent, but sympathetic, apparently so at least; all took off their hats as I passed.
 
 I have a grand view before me as I write. Even in the rain and fog the approach to Guernsey is splendid. Victor was greatly struck by it. It is a regular old Norman port with hardly anything English about it.
 
@@ -2604,7 +2624,9 @@ Your glory is one of those which shine with mild rays. The contemplation of a li
 
 When shall we be able to converse, and see each other, and tell each other all that we have to say ? Alas ! France seems to be receding from me ; I only wish Guernsey could move nearer to you.
 
-It seems to me that, if you liked, you are prophet enough to make the mountain come to you. I kiss your hand, and I thank it and congratulate it on having written so many beautiful works.
+It seems to me that, if you liked, you are prophet enough to make the mountain come to you.
+
+I kiss your hand, and I thank it and congratulate it on having written so many beautiful works.
 
 ### Letter 140: Victor Hugo → George Sand
 
@@ -2772,7 +2794,9 @@ You do not know how much I admire you. I take every opportunity of telling you s
 
 <span class="small-caps">Hauteville House</span>, 12*th October*, 1863.
 
-I cannot tell you how much your communication touches me. I have devoted my life to progress, and the starting-point of progress in the world is the inviolability of human life. The corollaries of this principle are the end of war and the abolition of the scaffold. The end of war and the abolition of the scaffold mean the suppression of the sword. The sword suppressed, despotism will vanish. It loses both its object and its means of existence.
+I cannot tell you how much your communication touches me. I have devoted my life to progress, and the starting-point of progress in the world is the inviolability of human life. The corollaries of this principle are the end of war and the abolition of the scaffold.
+
+The end of war and the abolition of the scaffold mean the suppression of the sword. The sword suppressed, despotism will vanish. It loses both its object and its means of existence.
 
 You send me, on behalf of your free republic, a copy of your constitution. Your constitution abolishes capital punishment, and you are good enough to credit me with a share in this splendid reform. I thank the Republic of the United States of Colombia with deep emotion. In abolishing capital punishment it sets an admirable example. It takes two steps, the one in the direction of happiness, the other in the direction of glory. The high-road lies open. Let America advance, Europe will follow her.
 
@@ -2788,7 +2812,9 @@ Transmit, dear sir, my acknowledgments to your noble and free fellow-citizens, a
 
 <span class="small-caps">Dear Victor Hugo</span>, — I was sure of your coöperation, you must be sure of my gratitude.
 
-What you say is right, and I should like to have the million of souls which would enable me to dispense with the million of guns; I should like to see the universal agreement which would make war useless. Like you, I await with confidence the regeneration of peoples. But to realize truth without suffering, and to tread the triumphal path of justice without besprinkling it with human blood, is an ideal which has hitherto been sought in vain. It is for you, who are the torch-bearer, to point out a less cruel way ; it is for us to follow you.
+What you say is right, and I should like to have the million of souls which would enable me to dispense with the million of guns; I should like to see the universal agreement which would make war useless. Like you, I await with confidence the regeneration of peoples. But to realize truth without suffering, and to tread the triumphal path of justice without besprinkling it with human blood, is an ideal which has hitherto been sought in vain.
+
+It is for you, who are the torch-bearer, to point out a less cruel way ; it is for us to follow you.
 
 Your friend for life,
 
@@ -2890,7 +2916,9 @@ A town called into being, a canal dug, a port built, is pretty well.
 
 That, at any rate, is a good preface.
 
-I am now reading your book, or rather I am having it read to me, for I do not know English. I am more radical than you, as you are aware. You deal tenderly with parasitism; I would sweep it away. But, apart from this exception, I accept your book. Many of the expedients indicated by you are very ingenious, very elaborate, very efficacious, and are supported by principles. You sketch out, in sincere and powerful language, a juster apportionment of social burdens, a more normal distribution of territory, a more loyal civilization than ours, a better Europe. One day a better humanity will be your ideal. When that day comes you will understand everything; you will fight parasitism instead of regulating it; you will adopt, with all the energy of your upright character, and as an absolute and necessary starting-point of progress, gratuitous and compulsory education. Then you will be quite logical, — that is, on the way to the whole truth. Then your mind will be complete, and your books will be irrefutable.
+I am now reading your book, or rather I am having it read to me, for I do not know English.
+
+I am more radical than you, as you are aware. You deal tenderly with parasitism; I would sweep it away. But, apart from this exception, I accept your book. Many of the expedients indicated by you are very ingenious, very elaborate, very efficacious, and are supported by principles. You sketch out, in sincere and powerful language, a juster apportionment of social burdens, a more normal distribution of territory, a more loyal civilization than ours, a better Europe. One day a better humanity will be your ideal. When that day comes you will understand everything; you will fight parasitism instead of regulating it; you will adopt, with all the energy of your upright character, and as an absolute and necessary starting-point of progress, gratuitous and compulsory education. Then you will be quite logical, — that is, on the way to the whole truth. Then your mind will be complete, and your books will be irrefutable.
 
 In the mean while I content myself with all the excellent, just, true, and cordial things for the people in your book. The people suffers; let us love it. I do not say this to you, the founder of towns; I say it to every one. Let us love each other. One day in a sentence, I forget where, I had written the word *aimer*; the compositor put *aider.* I accepted this misprint. Let us love each other, and let us help each other. Let the rich love and help the poor; let the poor love and help the rich. All have need of all.
 
@@ -3166,7 +3194,9 @@ You will all three come, will you not, and dine with me at Brussels on the 15th 
 
 <span class="small-caps">Chaudfontaine</span>, *3d September*, [1866].
 
-We received your letters safely, dear Julie. Just now my wife can neither read nor write, but we are around her, and we do duty for her eyes. I brought her here because the country is a sort of green curtain. The summer, a furnace everywhere, is a vapor-bath here. One is not roasted ; one is melted. It is a milder process. This steamy warmth and cool shade suit my wife. She has a whole forest for a screen. We shall be in Brussels about the 10th of September, and, if the equinox does not object too strongly, I hope to be in Guernsey by the end of September, if not earlier. It is high time for me to set to work again. We are all well here. As for me, my nightly spasms have been troubling me a little again, but I do not mention them to my family, as it would make them anxious, and there is no cause for anxiety. A little timely friction makes the symptoms disappear. I send you love from all who are mentioned in your letters, plus a pretty little smile from Master George. Victor is at Spa. I kiss you on both your cheeks, dear Julie.
+We received your letters safely, dear Julie. Just now my wife can neither read nor write, but we are around her, and we do duty for her eyes. I brought her here because the country is a sort of green curtain. The summer, a furnace everywhere, is a vapor-bath here. One is not roasted ; one is melted. It is a milder process. This steamy warmth and cool shade suit my wife. She has a whole forest for a screen.
+
+We shall be in Brussels about the 10th of September, and, if the equinox does not object too strongly, I hope to be in Guernsey by the end of September, if not earlier. It is high time for me to set to work again. We are all well here. As for me, my nightly spasms have been troubling me a little again, but I do not mention them to my family, as it would make them anxious, and there is no cause for anxiety. A little timely friction makes the symptoms disappear. I send you love from all who are mentioned in your letters, plus a pretty little smile from Master George. Victor is at Spa. I kiss you on both your cheeks, dear Julie.
 
 ### Letter 178: Tuus ex imo. → Paul de Saint-Victor
 
@@ -3234,7 +3264,9 @@ Such as it is, his work is considerable. The fragments which have been published
 
 The relationship to the Bishop of Ptolemais is a tradition in my family. I never knew more than what my father told me about it. M. Buzy, formerly a notary at Epinal, sent me some documents of his own accord, which are among my papers.
 
-Personally I do not attach any importance to genealogical questions. The man is what he is; his value is what he has done. Beyond this, all that is added to or taken from him is nothing. Hence my absolute contempt for genealogies. The Hugos from whom I am descended are, I believe, a younger and possibly illegitimate branch, which had come down in the world through poverty and misery. A Hugo was a breaker-up of boats on the Moselle. Mme. de Graffigny (Françoise Hugo, wife of the chamberlain of Lorraine) addressed him as “my cousin.” The “wise and witty anonymous writer” is right; there were a shoemaker and a bishop, beggars and prelates, in my family. This is more or less the case with everybody. There are very curious instances of it in the Channel Islands (see *Les travailleurs de la mer*, — Tangrouille).
+Personally I do not attach any importance to genealogical questions. The man is what he is; his value is what he has done. Beyond this, all that is added to or taken from him is nothing. Hence my absolute contempt for genealogies.
+
+The Hugos from whom I am descended are, I believe, a younger and possibly illegitimate branch, which had come down in the world through poverty and misery. A Hugo was a breaker-up of boats on the Moselle. Mme. de Graffigny (Françoise Hugo, wife of the chamberlain of Lorraine) addressed him as “my cousin.” The “wise and witty anonymous writer” is right; there were a shoemaker and a bishop, beggars and prelates, in my family. This is more or less the case with everybody. There are very curious instances of it in the Channel Islands (see *Les travailleurs de la mer*, — Tangrouille).
 
 In other words, I am not a Tangroville, I am a Tangrouille. I have no objection. If I could choose my forbears, I would rather have a hard-working cobbler for an ancestor than a lazy king.
 
@@ -3312,7 +3344,9 @@ I thank you for having informed me of the great and serious step in advance whic
 
 <span class="small-caps">Hauteville House</span>, 24*th November*, 1867.
 
-The Republic of Porto Rico has fought bravely for its liberty. The revolutionary committee acquaints me of this, and I thank it for doing so. Spain turned out of America! that is the great aim; that is the great duty for Americans. Cuba free like St. Domingo. I applaud all these great efforts. The liberty of the world is made up of the liberty of each people.
+The Republic of Porto Rico has fought bravely for its liberty. The revolutionary committee acquaints me of this, and I thank it for doing so. Spain turned out of America! that is the great aim; that is the great duty for Americans. Cuba free like St. Domingo. I applaud all these great efforts.
+
+The liberty of the world is made up of the liberty of each people.
 
 ### Letter 186: Alfred Sirven
 
@@ -3338,7 +3372,9 @@ Later on, I heard about the interior of Sainte-Pélagie from two old friends of 
 
 <span class="small-caps">Hauteville House</span>, *20th December*, [1867].
 
-You are an exquisite poet and a charming friend. Do not be afraid, the variations of the magnetic needle called *fashion* are meaningless; they govern only the Scribe drama and Feuillet literature. Where you are, is taste; where you are, is art. Your exquisite, your beautiful odes in the *Charivari* appeal to *La voix de Guernesey.* Here it is. You will find it in a separate envelope. My echo answers you : —
+You are an exquisite poet and a charming friend. Do not be afraid, the variations of the magnetic needle called *fashion* are meaningless; they govern only the Scribe drama and Feuillet literature. Where you are, is taste; where you are, is art.
+
+Your exquisite, your beautiful odes in the *Charivari* appeal to *La voix de Guernesey.* Here it is. You will find it in a separate envelope. My echo answers you : —
 
 > “ Echo n’est plus un son qui dans l’art retentisse,  
 > C’est une voix qui dit : Droit, Liberté, Justice.”
@@ -3377,7 +3413,9 @@ Give my respects to your wife into the bargain, and be jealous.
 
 <span class="small-caps">Hauteville House</span>, *5th January*, [1868].
 
-Just as I was sending you my angry poetry, you were forwarding me your charming poetry. *La voix de Guernesey* met your sweet idyl of the soldier and the servant girl on the road. My lightning crossed your sunbeam. Power of the poet! Here are the private soldier and the nursemaid transfigured. They will no longer be laughed at. What an elegy you have managed to extract from these hitherto grotesque figures. *Melancholia.* We always have to revert to the great allegorical bat of Albert Dürer. Melancholy is our background. Life is enacted in front; God is behind. Let us hope.
+Just as I was sending you my angry poetry, you were forwarding me your charming poetry. *La voix de Guernesey* met your sweet idyl of the soldier and the servant girl on the road. My lightning crossed your sunbeam.
+
+Power of the poet! Here are the private soldier and the nursemaid transfigured. They will no longer be laughed at. What an elegy you have managed to extract from these hitherto grotesque figures. *Melancholia.* We always have to revert to the great allegorical bat of Albert Dürer. Melancholy is our background. Life is enacted in front; God is behind. Let us hope.
 
 Will you forward the inclosed to M. Paul Verlaine, your friend and mine?
 
@@ -3482,7 +3520,9 @@ After all the losses entailed by exile, the following was my position at the end
 
 which, subtracted from the 48,500, leave me an income of my own of 12,000 francs ; as I have children, I consider myself entitled to a life interest only.
 
-All this is confidential and does not require publicity, for nothing in this little statement can interest the public. But I am anxious to give information to a high-minded and sympathetic man like you ; when opportunity offers, you will remember this letter, and when you see me calumniated, you will know the truth. That is enough for me. In public I prefer silence on such matters. One word more. Your correspondent is right if he meant that I *had* an income of 78,000 francs (and even more) out of the receipts from my plays; this is perfectly true, only my plays are not acted now. All this between ourselves.
+All this is confidential and does not require publicity, for nothing in this little statement can interest the public. But I am anxious to give information to a high-minded and sympathetic man like you ; when opportunity offers, you will remember this letter, and when you see me calumniated, you will know the truth. That is enough for me. In public I prefer silence on such matters.
+
+One word more. Your correspondent is right if he meant that I *had* an income of 78,000 francs (and even more) out of the receipts from my plays; this is perfectly true, only my plays are not acted now. All this between ourselves.
 
 ### Letter 197: François Morand
 
@@ -3589,7 +3629,9 @@ Your eloquent letter has touched me deeply. Yes, you are right in counting upon 
 
 The cause of Crete is that of Greece, and the cause of Greece is that of Europe. These connections escape the notice of kings and are nevertheless the height of logic. Diplomacy is simply the stratagems of princes against the logic of God. But in the end God prevails. God and right are synonymous.
 
-I am but a single voice, stubborn, but lost in the triumphal tumult of reigning iniquity. What matter! listened to or not, I shall go on. You tell me that Crete asks me for what Spain has asked of me. Alas! I can but utter a cry. For Crete I have already done so; I will do it again. I belong to Greece as much as to France. I am ready to give my stanzas for Greece like Tyrtæus, and my blood like Byron. Your sacred country has my deepest love. I think of Athens as one thinks of the sun.
+I am but a single voice, stubborn, but lost in the triumphal tumult of reigning iniquity. What matter! listened to or not, I shall go on. You tell me that Crete asks me for what Spain has asked of me. Alas! I can but utter a cry. For Crete I have already done so; I will do it again.
+
+I belong to Greece as much as to France. I am ready to give my stanzas for Greece like Tyrtæus, and my blood like Byron. Your sacred country has my deepest love. I think of Athens as one thinks of the sun.
 
 ### Letter 202: François Coppée
 
@@ -3682,7 +3724,9 @@ You are a young and noble mind. Your generation, somewhat belated, will end by d
 
 <span class="small-caps">My young and dear Fellow-poet,</span> —
 
-I have received, from you I believe, your fine poem *Les forgerons. Qua* philosopher and democrat, I am unable to accept the standpoint ; but *qua* poet, I applaud, together with the delighted public, all these firm, vigorous, and pathetic lines. Go on with your great successes; you will end, I hope, by turning altogether, like myself, towards the people. The truth lies in that direction.
+I have received, from you I believe, your fine poem *Les forgerons. Qua* philosopher and democrat, I am unable to accept the standpoint ; but *qua* poet, I applaud, together with the delighted public, all these firm, vigorous, and pathetic lines.
+
+Go on with your great successes; you will end, I hope, by turning altogether, like myself, towards the people. The truth lies in that direction.
 
 As for beauty, you know where to find it.
 
@@ -4083,7 +4127,9 @@ The innumerable questions which rise tragically around us are all, at bottom, th
 
 <span class="small-caps">Paris</span>, *June*, 1877.
 
-I read your splendid lines with emotion. It is a reflection of glory that you send me. How should I not love England, which produces men like you! the England of Wilberforce, the England of Milton and of Newton! the England of Shakespeare! France and England are a single nation to me, as truth and liberty are a single light. I believe in the human unity as I believe in the divine unity.
+I read your splendid lines with emotion. It is a reflection of glory that you send me. How should I not love England, which produces men like you! the England of Wilberforce, the England of Milton and of Newton! the England of Shakespeare!
+
+France and England are a single nation to me, as truth and liberty are a single light. I believe in the human unity as I believe in the divine unity.
 
 ### Letter 232: Members of the Free and Unsectarian Congress of Education
 

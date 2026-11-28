@@ -498,27 +498,27 @@
   {
    "format": "epub",
    "file": "old-love-letters-1883.epub",
-   "bytes": 275667,
-   "sha256": "2e3037925c06c62955f299378a9fb381466b14e05c1a5d7c2ed8e512afd1e775"
+   "bytes": 275801,
+   "sha256": "dd75d97fe9816b0d553ab0342879b3ee3c15c17e6c76b8cddee74b79d9b8d387"
   },
   {
    "format": "markdown",
    "file": "old-love-letters-1883.md",
-   "bytes": 442142,
-   "sha256": "e5ecad731f9f00714174b51a154f702e3d6da5a4cea06c462eae8f797f479baa"
+   "bytes": 442157,
+   "sha256": "3ee51e8ba7121da3bc0f867e14fb2cfb60b263adf09fe42c5a9b78960f2419dc"
   },
   {
    "format": "tei",
    "file": "old-love-letters-1883.tei.xml",
-   "bytes": 548446,
-   "sha256": "0b85d569f1f7689bb6b5178542b7eb1cec741b88f8b1e7536bf411724697b2fc"
+   "bytes": 548775,
+   "sha256": "929805858110d8b75e8e6f3e04af9b06220f222272e00af05d7f4042f19c159f"
   }
  ],
  "scan_base": "https://archive.org/download/oldloveletters00rich/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:57:25Z",
-  "source_ast_sha256": "823b1b533cc874fe04b5e390a0648d0540ea5ea2e921b211340fef6bf8b8a9fe",
+  "compiled_at": "2026-11-28T16:36:19Z",
+  "source_ast_sha256": "ee4ed987dccf1a720fd612b4bdb160c35941bad080f1526ffbb16fefe3b32a12",
   "hugo_renderer_version": "1.0.0"
  }
 }

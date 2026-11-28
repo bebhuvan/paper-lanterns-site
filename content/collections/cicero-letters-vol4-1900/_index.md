@@ -209,27 +209,27 @@
   {
    "format": "epub",
    "file": "cicero-letters-vol4-1900.epub",
-   "bytes": 527064,
-   "sha256": "0530b305220f357fdb488b32f5f884bd7daa3c2adf11791e919635899844d7e8"
+   "bytes": 527119,
+   "sha256": "ecc6874bce216298953120b9837e405f41cf0a6c55a8f5597c3447548dfc9df8"
   },
   {
    "format": "markdown",
    "file": "cicero-letters-vol4-1900.md",
-   "bytes": 1081986,
-   "sha256": "f0de948764f5a522cec52aea521469a9a58d6d3932ecd7e1ddef70fa92f384b3"
+   "bytes": 1081992,
+   "sha256": "1f7bd1dc7700f9bebe8bb066dd3b0773076a3dfc775f127c742836ace6a6ad58"
   },
   {
    "format": "tei",
    "file": "cicero-letters-vol4-1900.tei.xml",
-   "bytes": 1373646,
-   "sha256": "3265193a10e0f13d09347f6d7275d632e72ec745fb29e9187fa04bf204f314d6"
+   "bytes": 1373766,
+   "sha256": "7a1cc9e6baefb0d247945a02cc6acff70cd165bc679cd384b4ba0c49e63ae44b"
   }
  ],
  "scan_base": "https://archive.org/download/letterswholeexta04ciceuoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:55:57Z",
-  "source_ast_sha256": "85bd279fc9169e43428476495bf209d1e82913949934f3df940c3bfbeb33c52c",
+  "compiled_at": "2026-11-28T16:29:49Z",
+  "source_ast_sha256": "6c36969373bcd382ed5e8cd19e4083991e4feea55a24fd0930765e73f06fd95a",
   "hugo_renderer_version": "1.0.0"
  }
 }

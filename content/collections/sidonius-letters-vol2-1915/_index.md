@@ -274,27 +274,27 @@
   {
    "format": "epub",
    "file": "sidonius-letters-vol2-1915.epub",
-   "bytes": 260233,
-   "sha256": "ebda7b80e5c51732f30fac86fbc80ee92d12671a68d633c0e78c15b1389c33c7"
+   "bytes": 260283,
+   "sha256": "5598a22a17bd2807086c0345ac2b6a29cf928ca3371798964d3d25a535b22aae"
   },
   {
    "format": "markdown",
    "file": "sidonius-letters-vol2-1915.md",
-   "bytes": 455251,
-   "sha256": "99df13968c995786efbd7dfbcd3909ccd92ca58650872d9948805ea75abd5cf7"
+   "bytes": 455255,
+   "sha256": "14653792c81304298aa0dd54e0b9b41603d798a12161d9a2816b4376aee58f9a"
   },
   {
    "format": "tei",
    "file": "sidonius-letters-vol2-1915.tei.xml",
-   "bytes": 543917,
-   "sha256": "4150163b631330150a1308f1a742fb25cd49e6d955474a263004cd38892a54d9"
+   "bytes": 544005,
+   "sha256": "e070afa16de0f66f5901615b761f40c4ef19dc5361c85dbd743c65ff1bef32d5"
   }
  ],
  "scan_base": "https://archive.org/download/lettersofsidoniu02sido/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:58:12Z",
-  "source_ast_sha256": "1163a3249deec1af4706f2c47ad8c7a44175bc7059f82a5431e0246b73a4b44c",
+  "compiled_at": "2026-11-28T16:31:42Z",
+  "source_ast_sha256": "e465251c5d7ca6ec0967f30595a92003fbabb8c678e3d8ebe99ee6a9d1d7b2f4",
   "hugo_renderer_version": "1.0.0"
  }
 }

@@ -506,27 +506,27 @@
   {
    "format": "epub",
    "file": "nineteenth-century-letters-1919.epub",
-   "bytes": 563459,
-   "sha256": "028d3bcbdf9ddef4d91dc1c0b159a4c07fe6d06062f01629d40ed21973f67383"
+   "bytes": 563563,
+   "sha256": "5f29d6dec8831ed7dc2a4bda4b11280dff4149d220d5fe3f9e161ccd380d0e87"
   },
   {
    "format": "markdown",
    "file": "nineteenth-century-letters-1919.md",
-   "bytes": 1185531,
-   "sha256": "2e1097b5f0a77106da4a30ad4cd4bdffcc2ce6020fce50b331206f92e360494d"
+   "bytes": 1185544,
+   "sha256": "3955764ebbb375967af2b1aeed070b0941cb6f1933bcb2d5a31939d5036d4bab"
   },
   {
    "format": "tei",
    "file": "nineteenth-century-letters-1919.tei.xml",
-   "bytes": 1423082,
-   "sha256": "721de5f2330e41b871bbd664822062fae5b6041a98b00b330e7176cde2b73b82"
+   "bytes": 1423368,
+   "sha256": "8f4314e3fed7590a0c0f9507de1be944125f37118ec9c1760c2e5e02474021e9"
   }
  ],
  "scan_base": "https://archive.org/download/nineteenthcentur00reesrich/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:57:44Z",
-  "source_ast_sha256": "898139cfe9e698d4277cd5ba303a6e8de0e618ff6e88a92304b5c6b9ba032ab5",
+  "compiled_at": "2026-11-28T16:37:30Z",
+  "source_ast_sha256": "6131476ef2f257c5b37b252f3ef706c3d6ddb60bc470489e606117df86b34871",
   "hugo_renderer_version": "1.0.0"
  }
 }

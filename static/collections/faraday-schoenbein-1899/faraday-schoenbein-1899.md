@@ -1656,7 +1656,9 @@ M. <span class="small-caps">Faraday</span>.
 
 <span class="small-caps">My dear Faraday</span>
 
-I have made up my mind to read my report on Ozone myself and illustrate the subject by a series of experiments to be exhibited before the chemical section. Intending to leave Bâle the 12th instant I hope to arrive in town Monday the 16th and I need not say you, how delighted I would be to see you on that or the following day. As I shall pass the shop of Mr. Watkins (Charing cross), pray send me a few lines there to acquaint me whether I can have the pleasure of meeting you at the Royal Institution. In entertaining the pleasing hopes of shaking very soon hands with you and paying my humble respects in person to your Lady I am, my dear Faraday
+I have made up my mind to read my report on Ozone myself and illustrate the subject by a series of experiments to be exhibited before the chemical section. Intending to leave Bâle the 12th instant I hope to arrive in town Monday the 16th and I need not say you, how delighted I would be to see you on that or the following day. As I shall pass the shop of Mr. Watkins (Charing cross), pray send me a few lines there to acquaint me whether I can have the pleasure of meeting you at the Royal Institution.
+
+In entertaining the pleasing hopes of shaking very soon hands with you and paying my humble respects in person to your Lady I am, my dear Faraday
 
 Your's  
     most faithfully
@@ -2558,7 +2560,9 @@ The question of the nature of Ozone seems to have been settled in the laboratory
 
 How such a wonderful change of properties can be effected in oxigen without adding to or taking away any ponderable substance from that body is indeed very difficult to say; I at least know nothing about it, but suspect that something very fundamental is at the bottom of that fact. It is a riddle to be solved by you only.
 
-Just preparing for a journey to Vienna and Munich, I am in a great hurry and you will therefore excuse the emptiness of this letter. I promise you to write a better one after my return, which will not be prolonged beyond four weeks. I intend to go down the Danube, the scenery of which is as yet entirely new to me. Pray transmit leisurely the volume laid by to Mr. Grove, who I think now and then sees you in the Royal Institution.
+Just preparing for a journey to Vienna and Munich, I am in a great hurry and you will therefore excuse the emptiness of this letter. I promise you to write a better one after my return, which will not be prolonged beyond four weeks. I intend to go down the Danube, the scenery of which is as yet entirely new to me.
+
+Pray transmit leisurely the volume laid by to Mr. Grove, who I think now and then sees you in the Royal Institution.
 
 In asking you the favor to present my best compliments to Mrs. Faraday I am
 
@@ -2821,7 +2825,9 @@ Just a few scattered words of kindness, not philosophy, for I have just been try
 
 The July letter was a great delight; both your kindness and your philosophy most acceptable and refreshing. I hope to get your paper translated, but there is a great deal of vis inertia in our way, and I cannot overcome it, as I would wish to do. It is the more difficult for me to criticize it, because I feel a good deal of it myself, and am known to withdraw from the labour and responsibilities of Scientific work, and this makes me very glad that you have got hold of Liebig, for I hope he will aid[^fn-p0261-1] in developing your Ozone views.
 
-Much of your letter of the 4th of July I should like to have sent to the Philosophical Magazine; it was such a fine, free, brief comment on Ozone, in many of its positions, and I think might have helped to call the attention of chemists, where an elaborate memoir might fail; but I did not take the liberty. In fact I should not like to send all you write, for if I were to put in some of your former remarks about the errors of the theories and the nonsense of organic chemistry etc, we should both be extinguished, or at least sent to Coventry. I said we were in the country and I met lately here the Dr. Drew (that I believe is the name) who undertook to obtain Ozone observations for you in England. He spoke, as if his correspondents were discouraged by the uncertainty of their results, and indeed Airy[^fn-p0262-1] also wrote to me, to ask me if I was aware, that test papers which would give, after exposure, a certain degree of indication of ozone, lost much of the power in 2 or 3 hours after, and then gave a less degree. Dr. Drew talked about these points, but I said little and rather referred him to you, to whom he said he was about to send some communications.
+Much of your letter of the 4th of July I should like to have sent to the Philosophical Magazine; it was such a fine, free, brief comment on Ozone, in many of its positions, and I think might have helped to call the attention of chemists, where an elaborate memoir might fail; but I did not take the liberty. In fact I should not like to send all you write, for if I were to put in some of your former remarks about the errors of the theories and the nonsense of organic chemistry etc, we should both be extinguished, or at least sent to Coventry.
+
+I said we were in the country and I met lately here the Dr. Drew (that I believe is the name) who undertook to obtain Ozone observations for you in England. He spoke, as if his correspondents were discouraged by the uncertainty of their results, and indeed Airy[^fn-p0262-1] also wrote to me, to ask me if I was aware, that test papers which would give, after exposure, a certain degree of indication of ozone, lost much of the power in 2 or 3 hours after, and then gave a less degree. Dr. Drew talked about these points, but I said little and rather referred him to you, to whom he said he was about to send some communications.
 
 You give a happy account of your family. You are a happy man to have such a family, and you are happy in the temperament which fits you for the enjoyment of it. May God bless every member of it and yourself with a cheerful and relying spirit and love to each other. Remember us to them all
 
@@ -3634,7 +3640,9 @@ Royal Institution 19 Jan. 1859
 
 <span class="small-caps">My dear friend</span>
 
-I have received your last of the 13th instant.[^fn-p0342-1] You will be weary of my thanks nevertheless I send them. The peroxide of barium I have, has been very good in all former experiments. I hope tomorrow it will prove as good in those, I shall report from your last. I do not at all doubt it. The evening does not come off until the 25th of next month, but I have sent the tickets to Hampstead to Mr. Rumpf — and Miss Schœnbein — also to Miss Hornblower and others whom you know more or less. I have had some of the German papers translated and hope I have get hold of the subject thoroughly, if I can only keep it; but memory is most treacherous and I am obliged to look at every reading to see whether ozone is ⊖ or ⊕. I stick it before my eyes, but that is a clumsy way. You seem to me to be leading a very gay life. Well, I am happy you have health, strength and spirits to do so: — that they may long continue with you is the earnest wish of
+I have received your last of the 13th instant.[^fn-p0342-1] You will be weary of my thanks nevertheless I send them. The peroxide of barium I have, has been very good in all former experiments. I hope tomorrow it will prove as good in those, I shall report from your last. I do not at all doubt it. The evening does not come off until the 25th of next month, but I have sent the tickets to Hampstead to Mr. Rumpf — and Miss Schœnbein — also to Miss Hornblower and others whom you know more or less. I have had some of the German papers translated and hope I have get hold of the subject thoroughly, if I can only keep it; but memory is most treacherous and I am obliged to look at every reading to see whether ozone is ⊖ or ⊕. I stick it before my eyes, but that is a clumsy way.
+
+You seem to me to be leading a very gay life. Well, I am happy you have health, strength and spirits to do so: — that they may long continue with you is the earnest wish of
 
 Ever Yours
 

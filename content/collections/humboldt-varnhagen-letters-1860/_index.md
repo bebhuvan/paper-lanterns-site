@@ -367,27 +367,27 @@
   {
    "format": "epub",
    "file": "humboldt-varnhagen-letters-1860.epub",
-   "bytes": 311904,
-   "sha256": "d3bcacb5a8ec8788db42497bc79c65228d3b91c98946ea296b71098118399518"
+   "bytes": 312035,
+   "sha256": "a71f0b70665534892c3a3e81195253682b10c0f6c3097cf6dfdbe1278c41162a"
   },
   {
    "format": "markdown",
    "file": "humboldt-varnhagen-letters-1860.md",
-   "bytes": 527787,
-   "sha256": "37b205f7b73da20281a98525a7e044c2ebdf7d96546fe172a30e39cf7b30a86d"
+   "bytes": 527800,
+   "sha256": "4b719692f26bc7ec952271f57217f263be19bd60893ad47a824b90e1ef1d5a3f"
   },
   {
    "format": "tei",
    "file": "humboldt-varnhagen-letters-1860.tei.xml",
-   "bytes": 703163,
-   "sha256": "4d3042d1acb0d6c91df74addb3fecc7c8eb7972cffdcd08e43a233d79b51af29"
+   "bytes": 703449,
+   "sha256": "50abdab38db2c895d5f46b5fc26bc18448c75da896f7b3f16b33a063604b2248"
   }
  ],
  "scan_base": "https://archive.org/download/alexandlettersof00humbrich/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:56:57Z",
-  "source_ast_sha256": "4201ea4b772da644236c15e0430896fa7b14b060796be7f82c77a3640644e57c",
+  "compiled_at": "2026-11-28T16:30:35Z",
+  "source_ast_sha256": "2df057d071296563a72a85361c1410346005568d1e6bd0f18cc18936941fe33d",
   "hugo_renderer_version": "1.0.0"
  }
 }

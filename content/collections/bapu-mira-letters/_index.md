@@ -268,27 +268,27 @@
   {
    "format": "epub",
    "file": "bapu-mira-letters.epub",
-   "bytes": 275435,
-   "sha256": "175047219812a7fb82f1ce952e42f01b5f67432e30e08593127fbd12bbbe390a"
+   "bytes": 275492,
+   "sha256": "bce49cf738a4360a9713c86f3d4aa5d05f8e44d4021b9d107216ec07b560badf"
   },
   {
    "format": "markdown",
    "file": "bapu-mira-letters.md",
-   "bytes": 499623,
-   "sha256": "c8d74fc3bd3f9a249a3bc775398648d13b7c1b5f8b1e60a39f8352b85dc91f1b"
+   "bytes": 499629,
+   "sha256": "0f1ebcac3cdcd32b24615fdfda62b9a8b68748866f5d68295de42c258f3a2b3d"
   },
   {
    "format": "tei",
    "file": "bapu-mira-letters.tei.xml",
-   "bytes": 773447,
-   "sha256": "2473ea36d71e714979b3f9407ed48e9f95d5a9c6680e1de62e08c7c255b38081"
+   "bytes": 773577,
+   "sha256": "066a8e1bbe70bb259ee82e7bcfba1313c9a81d5a2a5e77eee2f003a3d0f2e24d"
   }
  ],
  "scan_base": "https://archive.org/download/bapusletterstomi00gand/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-batch-v1",
-  "compiled_at": "2026-11-28T12:55:41Z",
-  "source_ast_sha256": "2b43b5e2eb8c0547faa2108c06138c356822310007d51d6236538e1113a8918e",
+  "compiled_at": "2026-11-28T16:29:44Z",
+  "source_ast_sha256": "7414e50fbb734b3a336283d839d888a668e0f6e88f6943edf8e23fecd9258040",
   "hugo_renderer_version": "1.0.0"
  }
 }

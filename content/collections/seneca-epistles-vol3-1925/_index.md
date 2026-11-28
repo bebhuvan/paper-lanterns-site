@@ -253,27 +253,27 @@
   {
    "format": "epub",
    "file": "seneca-epistles-vol3-1925.epub",
-   "bytes": 233469,
-   "sha256": "70c1b0f99aaa8fe67c391aaa173222c5f025c203fa8a67736cd2a8a623fe0dec"
+   "bytes": 233560,
+   "sha256": "214174d03ca75a7310580a69fec7d2881d884e9efed27efb4755be330647c495"
   },
   {
    "format": "markdown",
    "file": "seneca-epistles-vol3-1925.md",
-   "bytes": 421488,
-   "sha256": "d61e1f88aa3b3acd49b492d4653d708c93af0bcc5e8ccdab75c1de2c98321f9c"
+   "bytes": 421496,
+   "sha256": "668ef0c910d49f9297e17f49d2b965dc6ca24ab26f0b3fe99c12d86377c3fc92"
   },
   {
    "format": "tei",
    "file": "seneca-epistles-vol3-1925.tei.xml",
-   "bytes": 489882,
-   "sha256": "4256f9c3865f96e378defbd02de0a4e72c05c298fc92188489621fc653b85937"
+   "bytes": 490058,
+   "sha256": "fa10c12b826cef861eff9a8b60188aa8ad5f1630f4b827b4f223dab2fc71564d"
   }
  ],
  "scan_base": "https://archive.org/download/adluciliumepistu03seneuoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:58:05Z",
-  "source_ast_sha256": "8cc15bb799eb878718ad420e312530d418e76ef17adf3f2f0286c729137513ff",
+  "compiled_at": "2026-11-28T16:31:33Z",
+  "source_ast_sha256": "f7869cb4ec704ac0c5ceae0f6362bba5c53db9002c6f13f5a7215f9abcf3c6ab",
   "hugo_renderer_version": "1.0.0"
  }
 }

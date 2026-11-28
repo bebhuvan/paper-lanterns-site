@@ -573,7 +573,9 @@ In any case, many apologies for giving you so much trouble over my correspondenc
 
 It would be nice if you had time and felt like writing me *two* letters, and scolding me well.
 
-Your ‘daughter’ ought really to send her sketches to the right address ! If I were to tell how the drawing had been taken for a portrait of one of my directors. . . ![^fn-p0044-1]
+Your ‘daughter’ ought really to send her sketches to the right address !
+
+If I were to tell how the drawing had been taken for a portrait of one of my directors. . . ![^fn-p0044-1]
 
 Won’t you come to Vienna a little earlier this year ? I am not sure how long I may stay or where I may go. It sounds like vanity—but you might spare yourselves the trouble of copying ; printing is so very, very rapid.
 
@@ -755,7 +757,9 @@ P.S.—On reading your letter over, I understand it perfectly, and see that I wa
 
 [<span class="small-caps">Vienna</span>, *December* 12, 1877.]
 
-<span class="small-caps">My very dear Friend</span>,—I had a sheet of paper all ready for you, when there came a letter from Limburger,[^fn-p0056-2] inviting me to play my concerto at Leipzig on January 1. I really don’t know what to do, and have to think it over so carefully that you will have no letter. You can imagine the respect with which your last letter inspired me. It was a triumph of penetration, and read, I may say, like a page in one of Beethoven’s sketch-books, where an idea is originated, developed, and—fill out the parallel for yourself.
+<span class="small-caps">My very dear Friend</span>,—I had a sheet of paper all ready for you, when there came a letter from Limburger,[^fn-p0056-2] inviting me to play my concerto at Leipzig on January 1. I really don’t know what to do, and have to think it over so carefully that you will have no letter.
+
+You can imagine the respect with which your last letter inspired me. It was a triumph of penetration, and read, I may say, like a page in one of Beethoven’s sketch-books, where an idea is originated, developed, and—fill out the parallel for yourself.
 
 But can you really stand a practical joke ? I wanted to make my peace by enclosing the Andante from my third piano quartet, which I still have, remembering that you liked it, and I hardly know whether I am keeping it back from vanity or a sense of delicacy. I will bring it when I come.
 
@@ -1316,7 +1320,9 @@ Joachim is very busy, and we, like you, suffer from overworked copyists. He will
 
 You might, after all, take a sheet of paper instead of a post-card, and tell me whether the University vacations have begun in Holland, or whether there is anything worse at the back of Utrecht Engelmann’s visit to you.
 
-Grieg[^fn-p0098-2] was in Leipzig, too. How did he get on? I read a bad account of him in Rieter’s paper[^fn-p0098-3] just now—which looks hopeful! But I am letting my pen run away with me to-day. Many apologies ; it is too late to alter anything now.—
+Grieg[^fn-p0098-2] was in Leipzig, too. How did he get on? I read a bad account of him in Rieter’s paper[^fn-p0098-3] just now—which looks hopeful!
+
+But I am letting my pen run away with me to-day. Many apologies ; it is too late to alter anything now.—
 
 Yours in haste and sincerely,
 
@@ -1464,7 +1470,9 @@ You are now released with kindest regards, a jubilant *Auf Wiedersehen*, and the
 
 <span class="small-caps">My dear Friend</span>,—Forgive me if I only manage to reply to your questions. I dare not wait until the letter-writing spirit moves me to answer your kind and charming letter as it deserves. Briefly then: our conservatorium is in a terrible state as regards the teaching of composition. You only need to see the teachers, and not—as I often do—the pupils and their work.[^fn-p0108-1]
 
-I should not recommend Frankfurt either, just now; Berlin and Munich, possibly, if it has to be a conservatorium at all—you know I am not partial to them! Nottebohm charges three *gulden* a lesson, so far as I know, and we can hardly expect consideration from him, as that would imply that he needed it from us! I can strongly recommend him as a teacher. I send him everyone who comes my way, and have often had reason to be delighted with his results.
+I should not recommend Frankfurt either, just now; Berlin and Munich, possibly, if it has to be a conservatorium at all—you know I am not partial to them! Nottebohm charges three *gulden* a lesson, so far as I know, and we can hardly expect consideration from him, as that would imply that he needed it from us!
+
+I can strongly recommend him as a teacher. I send him everyone who comes my way, and have often had reason to be delighted with his results.
 
 Be sure you let me know when you are coming to Vienna. I should like to run over from Pörtschach for a week, and would fit it in accordingly. I have engaged my seven beds[^fn-p0109-1] again, and might have been there by now, but for the Festival week[^fn-p0109-2] and the uncertain weather.
 
@@ -1749,9 +1757,11 @@ J. <span class="small-caps">Br.</span>
 
 It was a strange surprise to me to find that glorious triplet part, which originally formed the introduction to the trio as well, exalted to a solitary appearance in the coda.[^fn-p0133-1] If you will believe me, I felt so strongly that that bit ought to be saved up to make its powerful effect at the close, that I conceived the audacious plan of writing to supplicate you, but was restrained by my native modesty. Now I find, to my joy, that my instinct did not deceive me. The five fateful bars before the trio suffice so perfectly, and one revels all the more in the close, which must have come to you at a particularly inspired moment.
 
-But I miss that bar at the end of the trio badly. I like the G sharp and G in the more extended original form much better, and shall go by my manuscript—not by Simrock ! There is one note I cannot, cannot understand. It is in the trio, page 6, first bar of the last line : the sustained E. The voices go in such nice contrary motion without it [*sic*]. I simply can’t understand why that third voice should push itself in. But forgive this possibly very impertinent criticism.
+But I miss that bar at the end of the trio badly. I like the G sharp and G in the more extended original form much better, and shall go by my manuscript—not by Simrock ! There is one note I cannot, cannot understand. It is in the trio, page 6, first bar of the last line : the sustained E. The voices go in such nice contrary motion without it [*sic*].
 
 *[Illustration, p. 107]*
+
+I simply can’t understand why that third voice should push itself in. But forgive this possibly very impertinent criticism.
 
 Finally, let me thank you once more for giving me—*me*—these particular pieces. I cannot tell you how great a joy they are to me.
 
@@ -2373,7 +2383,9 @@ I am at Ischl, and the weather is horrible—appalling ! It rains (or snows) inc
 
 And this is Ischl—on the 15th of May !
 
-All is well with the ‘ milk-white youth ’[^fn-p0185-3]—that is, according to your wishes. I could let you have the songs now, but you are not going to Frankfurt after all, but to Halle. And where next ? not to Berchtesgaden, of course ? That would be too near to me, eh ? What about Bayreuth ? I am meditating it, though I am convinced that we shall have *Parsifal*,[^fn-p0185-4] at any rate, in various places next winter. 51 Salzburgerstrasse.[^fn-p0186-1] Write that down now on a few envelopes, and send one occasionally to yours very sincerely,
+All is well with the ‘ milk-white youth ’[^fn-p0185-3]—that is, according to your wishes. I could let you have the songs now, but you are not going to Frankfurt after all, but to Halle. And where next ? not to Berchtesgaden, of course ? That would be too near to me, eh ? What about Bayreuth ? I am meditating it, though I am convinced that we shall have *Parsifal*,[^fn-p0185-4] at any rate, in various places next winter.
+
+51 Salzburgerstrasse.[^fn-p0186-1] Write that down now on a few envelopes, and send one occasionally to yours very sincerely,
 
 <span class="small-caps">J. Brahms.</span>
 
@@ -4584,7 +4596,9 @@ J. <span class="small-caps">Br.</span>
 
 Had I known sooner of your plan of going to St.,[^fn-p0369-3] I should have been much tempted to go there myself. As it is, I must content myself with urging you to carry it out, which I can do the more happily for knowing how many old friends you will meet there.
 
-I can tell you nothing definite, except that the concerto[^fn-p0369-4] will probably be put into the second day. After that it will find its way to you at home. It has been too shy to go before. Do arrange accordingly, and permit yourselves this recreation and change at Stuttgart.—Kindest messages to your Heinz, and drop a line later on to yours,
+I can tell you nothing definite, except that the concerto[^fn-p0369-4] will probably be put into the second day. After that it will find its way to you at home. It has been too shy to go before.
+
+Do arrange accordingly, and permit yourselves this recreation and change at Stuttgart.—Kindest messages to your Heinz, and drop a line later on to yours,
 
 J. <span class="small-caps">Br.</span>
 

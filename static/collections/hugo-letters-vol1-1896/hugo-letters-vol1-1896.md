@@ -278,7 +278,9 @@ Your brother and friend,                    <span class="small-caps">Victor.</sp
 
 <span class="small-caps">My dear Papa,</span>—
 
-Your absence deprives us of one of the greatest pleasures we have experienced in the happiness of our married life, that of seeing you. Now we are looking forward more than ever to the month that will give us a child, because it will restore our father to us. Eugène also will return, and will certainly come back happy and cured. Our Uncle Francis has been spending a few days here with his wife, and this has prevented our writing to you before. We made the acquaintance of our aunt, who appears happy, and seems to be intelligent and agreeable. Francis also is very happy; he was most kind and affectionate to us, and was very sorry you were no longer in Paris.
+Your absence deprives us of one of the greatest pleasures we have experienced in the happiness of our married life, that of seeing you. Now we are looking forward more than ever to the month that will give us a child, because it will restore our father to us. Eugène also will return, and will certainly come back happy and cured.
+
+Our Uncle Francis has been spending a few days here with his wife, and this has prevented our writing to you before. We made the acquaintance of our aunt, who appears happy, and seems to be intelligent and agreeable. Francis also is very happy; he was most kind and affectionate to us, and was very sorry you were no longer in Paris.
 
 My wife is as well as can be expected in her situation. I was both distressed and delighted to hear that you had been unwell, and that you had recovered. We beg you will congratulate your wife as well on her restoration to health, of which our good Eugène tells us.
 
@@ -296,7 +298,9 @@ Our kind regards to our stepmother.
 
 *24th May,* 1823.
 
-<span class="small-caps">My dear Papa,</span>—I gave your letter to Eugène yesterday; it both touched him and grieved him; his disappointment at not being able to see you again at Blois has been a little softened by the hope I held out to him of seeing you at Paris two months hence; this seemed a long time to him. I must also tell you, dear papa, that I did not find him so well. The patients in M. Esquirol's establishment have the greatest attention paid them, but what is so fatal to Eugène is the solitude and idleness to which he is condemned there. A few words that dropped from him showed me that in his overheated brain he has conceived a horror of this *prison,* as he calls it; he told me in a low tone that *women were being murdered in the cellars, and that he had heard their shrieks.* You see, dear papa, that his stay there is doing him more harm than good.
+<span class="small-caps">My dear Papa,</span>—I gave your letter to Eugène yesterday; it both touched him and grieved him; his disappointment at not being able to see you again at Blois has been a little softened by the hope I held out to him of seeing you at Paris two months hence; this seemed a long time to him. I must also tell you, dear papa, that I did not find him so well.
+
+The patients in M. Esquirol's establishment have the greatest attention paid them, but what is so fatal to Eugène is the solitude and idleness to which he is condemned there. A few words that dropped from him showed me that in his overheated brain he has conceived a horror of this *prison,* as he calls it; he told me in a low tone that *women were being murdered in the cellars, and that he had heard their shrieks.* You see, dear papa, that his stay there is doing him more harm than good.
 
 Again, the terms (which M. Esquirol is to tell you about) are very high, four hundred francs a month. Besides, Dr. Fleury thinks that walking and exercise are absolutely necessary for the patient. I transmit all these details, my dear father, without giving advice. You know better than I what ought to be done, still, I think I may tell you that there are, as I am assured, other establishments of the same kind where patients are just as well treated and do not pay as much.
 
@@ -342,7 +346,9 @@ Your son,                    <span class="small-caps">Victor.</span>
 
 <span class="small-caps">My dear Papa</span>,—
 
-My good little cousin, Adolphe Trébuchet, will give you this letter, in which you will find M. Esquirol's receipt. We have not yet been able to see our poor Eugène at Saint-Maurice; permission is required, and it is somewhat difficult to obtain. Abel, however, has meanwhile got news of him, which is unfortunately far from satisfactory; he is still plunged in the same melancholy; for some time he refused all food, but at last nature triumphed and he consented to eat. The treatment he is undergoing does not, it appears, entail any additional charge as yet; if it should be so, they will let us know. These details break my heart, dear papa, and I need all my joy at the thought of your approaching return not to give way to despair at this moment.
+My good little cousin, Adolphe Trébuchet, will give you this letter, in which you will find M. Esquirol's receipt. We have not yet been able to see our poor Eugène at Saint-Maurice; permission is required, and it is somewhat difficult to obtain. Abel, however, has meanwhile got news of him, which is unfortunately far from satisfactory; he is still plunged in the same melancholy; for some time he refused all food, but at last nature triumphed and he consented to eat. The treatment he is undergoing does not, it appears, entail any additional charge as yet; if it should be so, they will let us know.
+
+These details break my heart, dear papa, and I need all my joy at the thought of your approaching return not to give way to despair at this moment.
 
 M. Foucher and Abel will write to you soon, and I myself will not delay to communicate to you anything fresh in the state of our dear patient.
 
@@ -456,7 +462,9 @@ I will try to give you news of Eugène in my next letter.
 
 *4th October*, 1823.
 
-<span class="small-caps">My dear, kind Papa</span>, —Too long a time has elapsed since I wrote you a good long letter, not to feel the necessity of telling you how deeply moved I am by all the kindness lavished on our Leopold by you and his excellent grandmamma. The first letter I am able to write with my hand, which is nearly well, must be for you, dear papa. I do not know how I am to express all my feelings of gratitude and affection, but this inability is itself a source of happiness to me. May your grandson one day become worthy of you, and repay you, as well as the second mother he has found in your wife, with the tenderest and most devoted filial affection. It will be easy for me to inspire him with these sentiments. We hope that his new diet continues to agree with the poor little lamb. Paul told us of the way in which he is petted by you, as well as by his grandmother and the whole household; Adèle was moved to tears at hearing this, and it made the same impression on me.
+<span class="small-caps">My dear, kind Papa</span>, —Too long a time has elapsed since I wrote you a good long letter, not to feel the necessity of telling you how deeply moved I am by all the kindness lavished on our Leopold by you and his excellent grandmamma. The first letter I am able to write with my hand, which is nearly well, must be for you, dear papa. I do not know how I am to express all my feelings of gratitude and affection, but this inability is itself a source of happiness to me. May your grandson one day become worthy of you, and repay you, as well as the second mother he has found in your wife, with the tenderest and most devoted filial affection. It will be easy for me to inspire him with these sentiments.
+
+We hope that his new diet continues to agree with the poor little lamb. Paul told us of the way in which he is petted by you, as well as by his grandmother and the whole household; Adèle was moved to tears at hearing this, and it made the same impression on me.
 
 My wife, who is not very well, and is dosing herself, wishes very much to be the first to read your memoirs.
 
@@ -546,7 +554,9 @@ I am writing you again to-day a *provisional* letter in the interval between two
 
 M. de Clermont-Tonnerre, with whom I lunched yesterday, begged me to write and tell you that the Duke of Angoulème had spoken to him of you and of your Memoirs, *which he has read with the greatest interest,* and that he regretted you had not been employed in the last Spanish war.
 
-My wife goes on well, but not as well as I could wish; however, we are not anxious about her; but, though I regret it, I cannot help approving the doctor's orders to her not to go out driving. This deprives us of a great pleasure which we were looking forward to for the spring, but which we hope is only postponed for six months. Farewell, dear papa; Adèle and I send you our best love, and the same to your good wife.
+My wife goes on well, but not as well as I could wish; however, we are not anxious about her; but, though I regret it, I cannot help approving the doctor's orders to her not to go out driving. This deprives us of a great pleasure which we were looking forward to for the spring, but which we hope is only postponed for six months.
+
+Farewell, dear papa; Adèle and I send you our best love, and the same to your good wife.
 
 Your devoted and dutiful son,
 
@@ -628,7 +638,9 @@ The Paris newspapers have announced your promotion in the most flattering terms.
 
 I am not surprised to hear that your wife has not received her copy; I gave her parcel, with many others, to Ladvocat to put in the post. You know how careless he is; as I was leaving for the country, I was obliged to depend on him for this, and I have already had several complaints similar to yours. The messenger who is going to post this letter in Paris will take with it a sharp note to Ladvocat, and instructions to repair this omission at once. If I had only one copy of it here I would send it straight to your wife, but I hope Ladvocat will be more careful this time.
 
-I am glad that my Ode pleased you; its success here surpasses all my hopes. It has been reproduced in seven or eight daily papers; I am going to present it to the King. Farewell, my good father. I have only time to close this letter and to send you my best love. My wife and Didine send theirs to your wife.
+I am glad that my Ode pleased you; its success here surpasses all my hopes. It has been reproduced in seven or eight daily papers; I am going to present it to the King.
+
+Farewell, my good father. I have only time to close this letter and to send you my best love. My wife and Didine send theirs to your wife.
 
 We have been rather anxious about Didine the last few days; her teeth are worrying her.
 
@@ -682,7 +694,9 @@ Your dutiful and devoted son,
 
 <span class="small-caps">My Dear Papa</span>, — We have now returned to Paris for good. We did nothing but run about here and there all the month of September, and a few days ago we brought our outing to a close with an excursion to Montfort-l'Amaury, a charming little place about thirty miles from Paris, with ruins, woods, and a friend of yours and mine, Colonel Derivoire, who has served under you. I talked a great deal about you with the worthy man, who loves and respects you, and is very anxious to see you. He hopes to pay a visit to Paris the first time you are here.
 
-As the season advances without bringing you, dear papa, we almost despair of having the pleasure of seeing you here this year. M. Lambert, however, had almost promised all your friends that you would come. It is unfortunately impossible for me to do anything for the professor whose letter you send me. I have much less interest than I am credited with, and I have been obliged lately to use the little I may have with the Bishop of Hermopolis to get a scholarship for one of our Trebuchet cousins. I am not even yet sure of success. You understand that all my efforts must be directed to this object, which is of such great importance to our unfortunate Uncle Trebuchet, and that I could not trouble the Minister about another matter without injuring his prospects. One may fall between two stools.
+As the season advances without bringing you, dear papa, we almost despair of having the pleasure of seeing you here this year. M. Lambert, however, had almost promised all your friends that you would come.
+
+It is unfortunately impossible for me to do anything for the professor whose letter you send me. I have much less interest than I am credited with, and I have been obliged lately to use the little I may have with the Bishop of Hermopolis to get a scholarship for one of our Trebuchet cousins. I am not even yet sure of success. You understand that all my efforts must be directed to this object, which is of such great importance to our unfortunate Uncle Trebuchet, and that I could not trouble the Minister about another matter without injuring his prospects. One may fall between two stools.
 
 Farewell, dear papa.
 
@@ -762,7 +776,9 @@ Mamma tells us that the room at Reims is let for three hundred and fifty francs,
 
 We are greatly distressed at the bad state of Mlle. Justine's health. Remember us to good Mme. Deschamps. M. Deschamps has written me a delightful letter. Pray thank him for it until I can do so myself.
 
-Aunt Asseline must take care of herself a little; I hope to find her quite well when I see her again. Give our kind regards to her and to her husband. Paul ought to have received a letter from me to-day, the first I have written from La Miltière. This is the second. I shall write the third to Charles Nodier.
+Aunt Asseline must take care of herself a little; I hope to find her quite well when I see her again. Give our kind regards to her and to her husband.
+
+Paul ought to have received a letter from me to-day, the first I have written from La Miltière. This is the second. I shall write the third to Charles Nodier.
 
 Farewell, my dear, good father; papa and his excellent wife, my Adèle and her little chubby-cheeked Didine, send their love to you and Mamma Foucher, in which I cordially join. You would hardly believe how you are being talked about in Sologne just now.
 
@@ -902,7 +918,9 @@ Reims! I hardly know what I shall do then. Can I think of aught else but my abse
 
 Give me plenty of details about Blois. I tell you everything I have the time to write about. The rest must wait for our long talks together. Mlle. Duvidal dined with us yesterday, and we drank to my Adèle and her Didine. Mlle. Zoé, who is charming and whom I love because she loves you, made me up a collar, and begged me to tell you she was taking your place (but of course only in this). In the evening I took my things to Nodier's house, and I am going back there now; we start from there. When I come back I will bring you the famous English translation of *Han d'Islande* with Cruikshanks' admirable etchings. They are not pleasing, but they are terrible.
 
-Farewell, Adèle; so I am off on my travels again. What is the good of traveling? Have I not found my happiness? On what planet, in what sphere, should I find an angel like you? Farewell; a thousand caresses to you and my Didine; tell her from me she must not cry at night.
+Farewell, Adèle; so I am off on my travels again. What is the good of traveling? Have I not found my happiness? On what planet, in what sphere, should I find an angel like you?
+
+Farewell; a thousand caresses to you and my Didine; tell her from me she must not cry at night.
 
 Your own
 
@@ -1239,7 +1257,9 @@ Abel will write to you immediately; he is delighted with your letter. If I go to
 
 *July,* 1821.
 
-<span class="small-caps">My dear Colleague,</span> — You may have read of my terrible misfortune in the papers. I have lost my mother. I should have long ago had to reproach myself for not having responded to all your kind marks of friendship had it not been for her illness and death.
+<span class="small-caps">My dear Colleague,</span> — You may have read of my terrible misfortune in the papers. I have lost my mother.
+
+I should have long ago had to reproach myself for not having responded to all your kind marks of friendship had it not been for her illness and death.
 
 You did not know my noble mother, of whom I do not speak, because I could not speak of her as she deserves; but I am sure you will sympathize with my grief, and if your pity for me equals my affection for you, it will be great indeed.
 
@@ -1431,7 +1451,9 @@ Still, I do not believe everything in your kind letter; it was a delight to me t
 
 I forwarded your letter to Guiraud, who had already started for Limoux when I received it. I did not venture to add a letter of my own to such a pleasing missive.
 
-Soumet is going to have his plays acted almost simultaneously at both theatres, so that he will obtain a double triumph; he has made some very fine alterations in his masterpiece, *Saül.* You will see! I promise you you will be as pleased with the beauty of the work as with the glory of the author. I consider *Saül* and *Clytemnestre* the two finest tragedies of the age, and in no way inferior to the masterpieces of our stage. Farewell, my dear, good friend. Soumet was delighted with your note. But he is going to write to you, and will tell you this much better than I can. As for me, I can only tell you how dear you are to me. Give my compliments to Mme. de Rességuier. If only you had started when this letter arrives ! . . .
+Soumet is going to have his plays acted almost simultaneously at both theatres, so that he will obtain a double triumph; he has made some very fine alterations in his masterpiece, *Saül.* You will see! I promise you you will be as pleased with the beauty of the work as with the glory of the author. I consider *Saül* and *Clytemnestre* the two finest tragedies of the age, and in no way inferior to the masterpieces of our stage.
+
+Farewell, my dear, good friend. Soumet was delighted with your note. But he is going to write to you, and will tell you this much better than I can. As for me, I can only tell you how dear you are to me. Give my compliments to Mme. de Rességuier. If only you had started when this letter arrives ! . . .
 
 <span class="small-caps">Victor.</span>
 
@@ -1646,7 +1668,9 @@ My wife begs to be kindly remembered to Mme. de Lamartine. Kindest regards from 
 
 I have just received a letter from you, my dear Monsieur Latouche, which much surprises me. I answer it only because you used to be *my dear Latouche*, and because I hope this reply may produce an apology from you which I cannot help wishing for.
 
-I know no one on the staff of the *Drapeau blanc.* The only Z. I know is the person who abuses me rather pleasantly in the *Journal des Débats.* This is the explanation which I am prepared to concede to our old friend. I regret, for your sake, that you should have deemed it necessary.
+I know no one on the staff of the *Drapeau blanc.* The only Z. I know is the person who abuses me rather pleasantly in the *Journal des Débats.*
+
+This is the explanation which I am prepared to concede to our old friend. I regret, for your sake, that you should have deemed it necessary.
 
 <span class="small-caps">Victor M. Hugo.</span>
 
@@ -1684,7 +1708,9 @@ You are right, it is a great pleasure to be understood, and to be understood by 
 
 Young as you are, you belong to a distinct category, the only privileged one that nature creates; you have the *mens divinior* which raises a man above his fellows. And although I have seen but very little from your pen, I have no difficulty in foretelling your future.
 
-You are really too kind to take an interest in my small works; pray give me an opportunity of interesting myself in one of yours. Do go on working. What are you doing? In what direction are you employing the intellectual power bestowed on you by Providence? I presume that you are not letting it lie fallow. Tell me all about this, and forgive me for writing to you thus. There should be freedom and confidence between us; we are both about the same age, and of the same character. And by the way, why should you not write the book, for instance, of which you give me such a striking sketch? I who, for good or ill, am attracted towards application rather than theory, shall probably never have the time to write it, and besides, you would do it far better than I should.
+You are really too kind to take an interest in my small works; pray give me an opportunity of interesting myself in one of yours. Do go on working. What are you doing? In what direction are you employing the intellectual power bestowed on you by Providence? I presume that you are not letting it lie fallow. Tell me all about this, and forgive me for writing to you thus. There should be freedom and confidence between us; we are both about the same age, and of the same character.
+
+And by the way, why should you not write the book, for instance, of which you give me such a striking sketch? I who, for good or ill, am attracted towards application rather than theory, shall probably never have the time to write it, and besides, you would do it far better than I should.
 
 In conclusion, dear sir, follow your own bent freely. Obey your inspiration. You have all that is required for success,—the intelligence which creates and the imagination which fertilizes the creation.
 
@@ -1890,7 +1916,9 @@ You are indulgent, I know, and will take me as I am, and bear in mind that altho
 
 Are you still taking an interest in the little Gothic house at Angers as you promised us ? Please let me have some details about this in your next letter, if, indeed, you still wish to have anything to say to me, who am still interested in you.
 
-Sainte-Beuve has just published his book, which is first-rate. Boulanger is going to send you his *Saint-Barthélemy,* which is magnificent. You see, Paris does not forget Angers. Farewell! farewell. Paul complains of the rarity of your letters. He is right, they are rarities in more senses than one. Farewell. A thousand kind messages from all of us to all of you.
+Sainte-Beuve has just published his book, which is first-rate. Boulanger is going to send you his *Saint-Barthélemy,* which is magnificent. You see, Paris does not forget Angers.
+
+Farewell! farewell. Paul complains of the rarity of your letters. He is right, they are rarities in more senses than one. Farewell. A thousand kind messages from all of us to all of you.
 
 <span class="small-caps">Victor.</span>
 
@@ -1968,7 +1996,9 @@ Always most sincerely yours,
 
 3*d April,* 1829.
 
-You are coming back to us, then, my dear young poet ! This is delightful news in the midst of my family troubles. I like your letters, but I should like to have you better still. I have seen the poor portrait which you mention; it seems to me that I am flattered and yet not done justice to: it is the popular idea of me, a good-looking dog. Still, you have had your money's worth. I am always trying to get yours out of David, and I scold him for not having *published* it yet for your friends. Do you know that the last *Feuilleton* contains a ballad which is a masterpiece? Congratulate M. V. P. on it from me. It is picturesque, novel, and in excellent style. It is like one of those wonderful old paintings by Albert Dürer or Rembrandt.
+You are coming back to us, then, my dear young poet ! This is delightful news in the midst of my family troubles. I like your letters, but I should like to have you better still.
+
+I have seen the poor portrait which you mention; it seems to me that I am flattered and yet not done justice to: it is the popular idea of me, a good-looking dog. Still, you have had your money's worth. I am always trying to get yours out of David, and I scold him for not having *published* it yet for your friends. Do you know that the last *Feuilleton* contains a ballad which is a masterpiece? Congratulate M. V. P. on it from me. It is picturesque, novel, and in excellent style. It is like one of those wonderful old paintings by Albert Dürer or Rembrandt.
 
 Talking of great painters, do not believe, with a few stupid newspapers, in the front rank of which I unhesitatingly place the *Globe*, that Delacroix is not up to the mark. His *Sardanapalus* is a splendid thing, and so grand that it cannot be grasped by small minds. This fine work, however, like many other grand and powerful works, has not been to the taste of the *bourgeois* of Paris; you know the proverb: *Sifflets des sots sont fanfares de gloire.* I only regret one thing, and that is, that he did not represent the funeral-pile as on fire: this fine scene would have been still finer had the foreground been a mass of flames. As for M. Gérard's *Sainte Thérèse*, it is better than his *Canning*, no doubt, but remember that M. de Ch[ateaubriand] is not much of a judge of painting: his praise is simply his mode of expressing his thanks.
 
@@ -2238,7 +2268,9 @@ Yours ever,
 
 <span class="small-caps">Paris,</span> 7*th August,* 1830.
 
-Thanks, my dear friend, for your kind and friendly letter. That is how we ought always to write to each other, and love each other. Between old friends like us there should be no coquetry, but a good, solid, cordial affection. We received the kindest treatment from your good mother. She offered to take us all in, but it would not have been right for me to accept her hospitality, and so I declined it. We were a whole houseful, three children, two servants, and my wife near her confinement. This was too large a party, and it was only reasonable we should go to the inn. And then, your little town of Montfort-l'Amaury is such a curious place that I am really not sure (this is between ourselves and jokingly) whether I should not have somewhat compromised your good mother in my double character of political and literary Liberal. Are you aware that these good folk are still in their royalist honeymoon of 1815, and that when they have called So-and-So a Liberal they have employed their worst term of abuse, and have exhausted their indignation? Imagine what they would have thought of me, interrupting their embraces and their congratulations on the Polignac decrees by saying to them: Paris has upset the *coups-d'état* maker; Polignac is done for, even the Bourbons have disappeared! and both Minister and dynasty, the one culpable and the other blind, only get their deserts! — it would have been falling among them like a Paris bomb, a tricolor flag, or a red cap. I am not quite sure if I ought not to have been under some apprehension; I was told in a whisper, *not to speak* — to be prudent. It was laughable. You understand now that if I had stayed with your mother she would have been lost forever in the good opinion of the little royalist society of Montfort. At all events, I only compromised the inn. Perhaps it will lose its sign of the *fleur de lys.* We are now back here, my dear friend, satisfied but uneasy; thinking, however, of you, and loving you always, with faith in the future and in you.
+Thanks, my dear friend, for your kind and friendly letter. That is how we ought always to write to each other, and love each other. Between old friends like us there should be no coquetry, but a good, solid, cordial affection. We received the kindest treatment from your good mother. She offered to take us all in, but it would not have been right for me to accept her hospitality, and so I declined it. We were a whole houseful, three children, two servants, and my wife near her confinement. This was too large a party, and it was only reasonable we should go to the inn. And then, your little town of Montfort-l'Amaury is such a curious place that I am really not sure (this is between ourselves and jokingly) whether I should not have somewhat compromised your good mother in my double character of political and literary Liberal. Are you aware that these good folk are still in their royalist honeymoon of 1815, and that when they have called So-and-So a Liberal they have employed their worst term of abuse, and have exhausted their indignation? Imagine what they would have thought of me, interrupting their embraces and their congratulations on the Polignac decrees by saying to them: Paris has upset the *coups-d'état* maker; Polignac is done for, even the Bourbons have disappeared! and both Minister and dynasty, the one culpable and the other blind, only get their deserts! — it would have been falling among them like a Paris bomb, a tricolor flag, or a red cap. I am not quite sure if I ought not to have been under some apprehension; I was told in a whisper, *not to speak* — to be prudent. It was laughable. You understand now that if I had stayed with your mother she would have been lost forever in the good opinion of the little royalist society of Montfort. At all events, I only compromised the inn. Perhaps it will lose its sign of the *fleur de lys.*
+
+We are now back here, my dear friend, satisfied but uneasy; thinking, however, of you, and loving you always, with faith in the future and in you.
 
 <span class="small-caps">Victor.</span>
 
@@ -2540,7 +2572,9 @@ I will have a search made for your knife, but Didine declares she is sure she di
 
 <span class="small-caps">Paris,</span> 30*th October*, 1832.
 
-In spite of your prohibition, mademoiselle, I am writing to you again; you must allow me to add a few words to the style and spelling of my chicks. I am sure I don't know where Antoni[^fn-p0170-1] would look for the *naïf* in art if these letters did not delight him. They delight *me*, I assure you; I give the children a free rein, and the two little rogues write you everything that comes into their heads. I must ask you to forgive them. I must also ask your pardon on my own account for having taken the liberty of sending you a printed composition of mine recently. I have ventured to present you with your libretto[^fn-p0171-1] in three volumes, and on China paper. There are a few new pages in it here and there for which I ask your indulgence, in case you read them.
+In spite of your prohibition, mademoiselle, I am writing to you again; you must allow me to add a few words to the style and spelling of my chicks. I am sure I don't know where Antoni[^fn-p0170-1] would look for the *naïf* in art if these letters did not delight him. They delight *me*, I assure you; I give the children a free rein, and the two little rogues write you everything that comes into their heads. I must ask you to forgive them.
+
+I must also ask your pardon on my own account for having taken the liberty of sending you a printed composition of mine recently. I have ventured to present you with your libretto[^fn-p0171-1] in three volumes, and on China paper. There are a few new pages in it here and there for which I ask your indulgence, in case you read them.
 
 You must really pity me, in the first place, and a great deal, for having left Les Roches, then a little for having been for a week in all the hateful confusion of a move, carried out by the aid of one of those so-called convenient machines which helped so many poor wretches to move in a body to their last home at the time of the cholera. For a whole week I have been in a chaos, nailing and hammering and looking like a scarecrow. It is abominable. Fill up the intervals of all this with the rehearsals which I am obliged to attend, and the portrait[^fn-p0171-2] to be seen in Ingres' studio, which I want so much to see, and I have not yet been to see! Here are a lot of *sees* in the same sentence, but what can you expect? it is the style of an upholsterer's assistant that I am treating you to to-day.
 
@@ -2608,7 +2642,9 @@ Yours most sincerely,
 
 [*December*, 1832.]
 
-From what you have done me the honor of writing to me, it appears that you had nothing whatever to do with the influences which determined the Government to illegally suspend my play. In a case of this kind, the word of one man of honor is sufficient for another. I hasten therefore to assure you that everything relating to you personally in the circumstance, which I have rather hinted at than related, without mentioning any name whatever, disappears of itself in face of your protest. My own loyalty, in fact, imposes on me the duty of leaving no slur on yours. My case is of a general nature, from which nothing should make me swerve, and not a personal one, and I am anxious not to put myself in any way in the wrong throughout.
+From what you have done me the honor of writing to me, it appears that you had nothing whatever to do with the influences which determined the Government to illegally suspend my play. In a case of this kind, the word of one man of honor is sufficient for another. I hasten therefore to assure you that everything relating to you personally in the circumstance, which I have rather hinted at than related, without mentioning any name whatever, disappears of itself in face of your protest.
+
+My own loyalty, in fact, imposes on me the duty of leaving no slur on yours. My case is of a general nature, from which nothing should make me swerve, and not a personal one, and I am anxious not to put myself in any way in the wrong throughout.
 
 I hope that my conduct on this occasion will prove to you that nothing, so far as I am concerned, lessens the reciprocal esteem to which you allude. V. H.
 
@@ -2620,7 +2656,9 @@ I hope that my conduct on this occasion will prove to you that nothing, so far a
 
 *3d December,* [1832].
 
-All that has happened, my dear Taylor, is not your fault, nor that of the *Comédie,* I know. I shall, however, be obliged to bring an action for damages against the *Théâtre Français,* because, unfortunately, this is the only way of effecting a political impeachment of the Ministry. But I still remain your friend. Odilon Barrot will be my counsel; the case will create a great sensation, but I should not like anything to be said which might injure or compromise you personally. I felt I must come to an understanding with you about this. I put myself in your place, and I think it is my duty, as a friend and an honest man, to treat you as I should wish you to treat me if I were in your place and you in mine,—a loyal war to the knife on the Government, but all possible consideration consistent with the necessities of the cause for you, Taylor, whom I like and esteem. So come and breakfast with me to-morrow morning, if you can. I will wait for you till eleven o'clock. You will receive with this note your copy of *Le roi s’amuse* and of *Notre-Dame de Paris.*
+All that has happened, my dear Taylor, is not your fault, nor that of the *Comédie,* I know. I shall, however, be obliged to bring an action for damages against the *Théâtre Français,* because, unfortunately, this is the only way of effecting a political impeachment of the Ministry. But I still remain your friend. Odilon Barrot will be my counsel; the case will create a great sensation, but I should not like anything to be said which might injure or compromise you personally. I felt I must come to an understanding with you about this. I put myself in your place, and I think it is my duty, as a friend and an honest man, to treat you as I should wish you to treat me if I were in your place and you in mine,—a loyal war to the knife on the Government, but all possible consideration consistent with the necessities of the cause for you, Taylor, whom I like and esteem. So come and breakfast with me to-morrow morning, if you can. I will wait for you till eleven o'clock.
+
+You will receive with this note your copy of *Le roi s’amuse* and of *Notre-Dame de Paris.*
 
 Yours sincerely,
 
@@ -2810,7 +2848,9 @@ Yours sincerely,
 
 There is still more to be said against me, my dear Dumas, than you can conjecture or imagine. The author of the article is one of my friends; it was I who helped to get him on the staff of the *Débats.* The article was shown me by M. Bertin the elder at Les Roches six weeks ago. This is the evidence against me. I do not propose to tell you the evidence in my favor; I want you to do for me what I did for you only a day or two ago, that is, to imagine or conjecture it.
 
-Do not forget, however, that you would be the most unjust and ungrateful of men if you thought for a moment that I have not behaved to you like a good and true friend in this matter. I do not write more about it, because on this occasion it is not I who owe you an explanation, but you who owe me thanks.
+Do not forget, however, that you would be the most unjust and ungrateful of men if you thought for a moment that I have not behaved to you like a good and true friend in this matter.
+
+I do not write more about it, because on this occasion it is not I who owe you an explanation, but you who owe me thanks.
 
 But I will tell you all about it, when you come to see me; ten minutes' talk will explain matters better than ten letters.
 
@@ -3032,7 +3072,9 @@ My warmest thanks, *il vuestro hermano,*
 
 Your two letters, my dear friend, were a great pleasure to me. I own I had fallen into the pleasant habit of seeing you often, of exchanging ideas with you, of occasionally meditating on the harmony of your poetry ; your absence caused a great blank in my life. It made the street of Notre-Dame-des-Champs seem almost empty to me. Your two letters, so kind and so charming, have brought us back something of your lively and elevated conversation, of the poetry of your heart and mind.
 
-I cannot tell you with what eager curiosity I followed you on your journey. Every detail in your letters was most interesting to me. I could see the bas-reliefs standing out and the Gothic windows gleaming in the fine churches you have visited, lucky man that you are ! While you are thus rushing from one new sensation to another, one day is like another for us. You know our mode of life; only we have been deprived of our sunsets for some time. The sun sets now at dinner-time, and I am sorry for this. It is the first thing which the approach of winter steals away from me.
+I cannot tell you with what eager curiosity I followed you on your journey. Every detail in your letters was most interesting to me. I could see the bas-reliefs standing out and the Gothic windows gleaming in the fine churches you have visited, lucky man that you are !
+
+While you are thus rushing from one new sensation to another, one day is like another for us. You know our mode of life; only we have been deprived of our sunsets for some time. The sun sets now at dinner-time, and I am sorry for this. It is the first thing which the approach of winter steals away from me.
 
 I wish I could send you some news from here, but you know what a solitary life I lead. I know that Ancelot has just had his play *Olga* performed, and the *Globe* speaks well of it. There has also been a stupid article in the *Globe* by M. C—— R—— on your fine work. On the other hand, the *Provincial* has said some rather pleasant things about you, which I am keeping for your return.
 
@@ -3379,7 +3421,9 @@ Your devoted friend,
 
 I am quite as indignant as you are, my dear friend, with these miserable political jugglers who put Article 14 up their sleeve, and keep the declaration of a state of siege all the time in the false bottom of their conjuring box!
 
-I only hope they will not have the hardihood to blow out the brains of these hot-headed but generous young fellows. If these would-be keepers of the peace were to venture on a political execution, and four men of spirit were to get up a riot to save the victims, I would make a fifth. It is indeed a sad, but at the same time a fine subject for a poem, all this folly steeped in bloodshed. We shall have a Republic some day, and when it does come it will be a good one. But we must not gather in May the fruit which will not be ripe till August. We must know how to wait. The Republic proclaimed by France in Europe will be the crown of our old age. But we must not let our flag be smeared with red by these blackguards. For instance, a Fréderic Soulié, who a year ago was devoted to M. d'Argout's dramatic quasi-censorship, must not be allowed to bawl out in the middle of a *café* that he is going to make bullets. A Fontan must not be permitted to announce in a pot-house that by the end of the month four splendid guillotines will be permanently set up in the four principal squares of Paris. People of this kind throw back the political ideas which, but for them, would make progress. They frighten the honest tradesman, who is made savage by reaction. They make a bugbear of the Republic. Ninety-three is not much of a bait. We ought to talk a little less of Robespierre and a little more of Washington.
+I only hope they will not have the hardihood to blow out the brains of these hot-headed but generous young fellows. If these would-be keepers of the peace were to venture on a political execution, and four men of spirit were to get up a riot to save the victims, I would make a fifth.
+
+It is indeed a sad, but at the same time a fine subject for a poem, all this folly steeped in bloodshed. We shall have a Republic some day, and when it does come it will be a good one. But we must not gather in May the fruit which will not be ripe till August. We must know how to wait. The Republic proclaimed by France in Europe will be the crown of our old age. But we must not let our flag be smeared with red by these blackguards. For instance, a Fréderic Soulié, who a year ago was devoted to M. d'Argout's dramatic quasi-censorship, must not be allowed to bawl out in the middle of a *café* that he is going to make bullets. A Fontan must not be permitted to announce in a pot-house that by the end of the month four splendid guillotines will be permanently set up in the four principal squares of Paris. People of this kind throw back the political ideas which, but for them, would make progress. They frighten the honest tradesman, who is made savage by reaction. They make a bugbear of the Republic. Ninety-three is not much of a bait. We ought to talk a little less of Robespierre and a little more of Washington.
 
 Farewell. We shall meet soon, I hope. I am working hard just now. I approve of all you have done, and only regret that the protest did not appear. At any rate, my friend, keep my signature next to yours.
 
@@ -3797,7 +3841,9 @@ Your own daddy,                    V.
 
 [1838.]
 
-Thank you for your nice little letter, my Didine. It went to my heart. I see with joy that you love your father as much as he loves you, and that you appreciate beautiful things as he does. You are your father's own child. Write to me as often as you can, my little pet. I have no doubt I shall often need this ray of sunshine. You have seen the banks of the Seine; I am going to see the banks of the Rhine, which are still more beautiful. I will take you there some day. Think of me, dear child, and kiss my Charlie, my Toto, and my Dédé for me. You five at home fill my heart.
+Thank you for your nice little letter, my Didine. It went to my heart. I see with joy that you love your father as much as he loves you, and that you appreciate beautiful things as he does. You are your father's own child.
+
+Write to me as often as you can, my little pet. I have no doubt I shall often need this ray of sunshine. You have seen the banks of the Seine; I am going to see the banks of the Rhine, which are still more beautiful. I will take you there some day. Think of me, dear child, and kiss my Charlie, my Toto, and my Dédé for me. You five at home fill my heart.
 
 Your own daddy,
 
@@ -3853,7 +3899,9 @@ I am writing to you, as well as to your mother, my beloved Didine, and I beg you
 
 Did you read what I wrote about the Cathedral at Mayence? While I was going over this beautiful church I was thinking of you, my darling, and of the description I should give you of it of an evening at our fireside in the Place Royale. I inclose the paper on which I made a few notes while I was in the Cathedral. It is only an illegible scrawl, but keep it all your life, for my sake. It is a souvenir I give you.
 
-The post is going, and I have hardly time to finish this sheet. We shall meet soon, dearest Didine. Kiss my dear boys for me. In a week or so I shall see and embrace you all again. What joy that will be, my darling! It seems to me ages since I saw you last. Good-by. Think of your daddy, my beloved little daughter. And write to me.
+The post is going, and I have hardly time to finish this sheet. We shall meet soon, dearest Didine. Kiss my dear boys for me. In a week or so I shall see and embrace you all again. What joy that will be, my darling! It seems to me ages since I saw you last.
+
+Good-by. Think of your daddy, my beloved little daughter. And write to me.
 
 V.
 
@@ -4456,7 +4504,9 @@ P. S.—I do not know if you have received the two first numbers of vol. ii. reg
 
 M. Alexandre Soumet has been here for some time, and has told me a great deal about the interest which the Academy is good enough to take in my efforts, and the flattering sentiments which you, dear sir, in particular entertain towards me. I had recourse to M. Soumet's advice in correcting this new ode, and I am much indebted to his friendly assistance. He read part of his tragedy of *Oreste* to me; the fifth act is really admirable. I hope very much that the business which brought him to Paris may be settled to his satisfaction; and still more, that his tragedy may be well acted, for if I wish him success in money matters, I must be still more concerned for his literary fame: a poet cannot take this amiss.
 
-As for me, dear sir, the next ode I write will be for the Academy; and if, in accordance with my wish, you will consent to read it at one of your meetings, it will to a certain extent be protected by the celebrity of the society of the *Jeux Floraux.* I cannot promise you that the new-comer will be worthy of the welcome you will be good enough to give it, but I promise to use every effort to make it so. I hope, dear sir, that you will continue to treat me with the kindliness of which you have already given me so many tokens, and for which I am deeply grateful. I beg you to excuse this untidy letter, written in great haste, and to believe in the feelings of high esteem and respectful consideration with which I have the honor to be, dear sir, etc.,
+As for me, dear sir, the next ode I write will be for the Academy; and if, in accordance with my wish, you will consent to read it at one of your meetings, it will to a certain extent be protected by the celebrity of the society of the *Jeux Floraux.* I cannot promise you that the new-comer will be worthy of the welcome you will be good enough to give it, but I promise to use every effort to make it so.
+
+I hope, dear sir, that you will continue to treat me with the kindliness of which you have already given me so many tokens, and for which I am deeply grateful. I beg you to excuse this untidy letter, written in great haste, and to believe in the feelings of high esteem and respectful consideration with which I have the honor to be, dear sir, etc.,
 
 V. M. <span class="small-caps">Hugo</span>.
 
@@ -4504,7 +4554,9 @@ I hope soon to have the courage to write to you at greater length. I will then t
 
 I am not less indebted to you for all the tender and delicate expressions of feeling contained in your letter. They touched me most deeply. In my irreparable calamity, a friendship such as yours is a consolation to me, and I am proud of the intimacy existing between us which makes us love and understand each other without having met or spoken to each other. Should you ever (which God forbid!) have a great personal sorrow, I hope you may find a friend like yourself, for the only point in which I can compare with you is my affection for you.
 
-M. de Châteaubriand accepted his diploma in the most graceful way, and told me that he would write and thank the Academy. All lovers of literature congratulate the Academy on this glorious acquisition. If I may say so, I agree with you in thinking that it had been postponed somewhat too long. Farewell, my dear friend ; I have sufficient confidence in your indulgence to send you this illegible letter. I wanted to write to you as soon as I was able to hold a pen. I am still weak, and have only strength enough to love you.
+M. de Châteaubriand accepted his diploma in the most graceful way, and told me that he would write and thank the Academy. All lovers of literature congratulate the Academy on this glorious acquisition. If I may say so, I agree with you in thinking that it had been postponed somewhat too long.
+
+Farewell, my dear friend ; I have sufficient confidence in your indulgence to send you this illegible letter. I wanted to write to you as soon as I was able to hold a pen. I am still weak, and have only strength enough to love you.
 
 I have the honor to be, with the highest esteem and the most complete devotion, your most obedient humble servant and colleague,
 
@@ -4520,7 +4572,9 @@ I have the honor to be, with the highest esteem and the most complete devotion, 
 
 I am anxious to be the first to tell you that I am married, that I have just been united to the sweetest, the most angelic, and the most beloved of women. You have contributed to what you are good enough to call my success, you sympathized with me in my sorrow, and I have no doubt that you will also rejoice with me in my happiness.
 
-I am glad that the collection of poems interested you, and still more, that the opinions which you express so gracefully coincide with mine. I hope that when the second edition of these odes appears, which will be before long, they will be more deserving of your attention, dear sir, and of that of all the enlightened men to whose approbation I aspire. I am aware that M. de Rességuier has been in Paris for four or five days; he came to call on me, and I was stupid enough and unlucky enough to be out at the time. I hope, however, to see him soon, and I shall have much pleasure in giving him your message.
+I am glad that the collection of poems interested you, and still more, that the opinions which you express so gracefully coincide with mine. I hope that when the second edition of these odes appears, which will be before long, they will be more deserving of your attention, dear sir, and of that of all the enlightened men to whose approbation I aspire.
+
+I am aware that M. de Rességuier has been in Paris for four or five days; he came to call on me, and I was stupid enough and unlucky enough to be out at the time. I hope, however, to see him soon, and I shall have much pleasure in giving him your message.
 
 This amiable colleague of ours will doubtless be able to give you details of *Clytemnestre* much better than I can, but I may tell you that this fine play is to be acted at the end of the month, that it will be followed immediately by *Saül* at the second theatre, and that these two splendid works will give our good colleague, Soumet, a great and unique reputation. In making this prophecy I am in no way inspired by friendship.
 
@@ -4603,7 +4657,9 @@ A slight indisposition prevents me from having the honor of going in person to e
 > Moi, qui . . .  
 > De trois lustres à peine ai vu finir le cours,
 
-is not a poetic fiction. If there were time to insert my name in your report printed by order of the Academy, it would greatly increase the gratitude I owe you, and of which I beg you to accept the proof in the form which your encouragement has so greatly endeared to me and which must, for so many reasons, be still more dear to you. I trust you will be kind enough, dear sir, after having taken note of it, to return me my birth certificate to No. 18 Rue des Petits Augustins. I beg you to accept the assurance of the profound respect with which I have the honor to be, dear sir,
+is not a poetic fiction. If there were time to insert my name in your report printed by order of the Academy, it would greatly increase the gratitude I owe you, and of which I beg you to accept the proof in the form which your encouragement has so greatly endeared to me and which must, for so many reasons, be still more dear to you. I trust you will be kind enough, dear sir, after having taken note of it, to return me my birth certificate to No. 18 Rue des Petits Augustins.
+
+I beg you to accept the assurance of the profound respect with which I have the honor to be, dear sir,
 
 Your most obedient, humble servant,
 

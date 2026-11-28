@@ -390,27 +390,27 @@
   {
    "format": "epub",
    "file": "dostoevsky-family-friends-1914.epub",
-   "bytes": 323891,
-   "sha256": "8db7e6986307d364125625874fac34ee12facbe423741af573cc6a2ce83034f2"
+   "bytes": 324018,
+   "sha256": "05fa358c01caeea3b302b0a38420f658470eed7d71526df37ebbd07ce6f52a07"
   },
   {
    "format": "markdown",
    "file": "dostoevsky-family-friends-1914.md",
-   "bytes": 586969,
-   "sha256": "d89727be85dc915712bb4acc119d3dfe390e853d9f4bd10244c00e0aef1eff1c"
+   "bytes": 586985,
+   "sha256": "8e7b4a50d1693830c5b17f23a29b2910a93bdaf5cbe2292b49a7e6fe63650293"
   },
   {
    "format": "tei",
    "file": "dostoevsky-family-friends-1914.tei.xml",
-   "bytes": 688953,
-   "sha256": "501b851a636a95230012ff905bde2906cdbc4a1d45fac0e20b5f22186b4e4d52"
+   "bytes": 689304,
+   "sha256": "7c366d0816ddfb4ee1f2584173232e03de2b44c66168bd0675bb2b80bf4622e3"
   }
  ],
  "scan_base": "https://archive.org/download/lettersoffyodorm00dostrich/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:55:50Z",
-  "source_ast_sha256": "5790d4705c9060051803b6fdfad9e6e19fc28794fe2b83efc026057badd42a43",
+  "compiled_at": "2026-11-28T16:29:41Z",
+  "source_ast_sha256": "e0f5e021995be5fbb57fa580fa4977d4149b0967dbe45a7e07f37db04f146bbb",
   "hugo_renderer_version": "1.0.0"
  }
 }

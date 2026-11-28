@@ -202,27 +202,27 @@
   {
    "format": "epub",
    "file": "vivekananda-letters-1944.epub",
-   "bytes": 438808,
-   "sha256": "b2008d3b1307823e4c4c58241e76c9167e5d0c5f96c43d0c57421ca25f99e708"
+   "bytes": 438842,
+   "sha256": "98a4edf37e7a381eafd909e0cee017cd3f3d412f6617e8ff76a860b8f786d084"
   },
   {
    "format": "markdown",
    "file": "vivekananda-letters-1944.md",
-   "bytes": 921131,
-   "sha256": "6875ac87944f8de749acd1fa239ab8f8037e39ae455e1b003450ecdf09f57b33"
+   "bytes": 921134,
+   "sha256": "fab3c0b3bc5971c64ae3a706af352fa7e469e3cd2bfe2d4025e84f9edf8b5b7d"
   },
   {
    "format": "tei",
    "file": "vivekananda-letters-1944.tei.xml",
-   "bytes": 1159642,
-   "sha256": "16144e93774d188af0ea52d3174e9a8285de892185611db40d46833de238212b"
+   "bytes": 1159708,
+   "sha256": "5a702298a2bb39ba276f7bac51d72de19ea2d1aafe89bf1f9682b123a877425f"
   }
  ],
  "scan_base": "",
  "provenance": {
   "active_run_id": "canonical-hydrogen-batch-v1",
-  "compiled_at": "2026-11-28T12:58:51Z",
-  "source_ast_sha256": "8270c254af10fd09d22b26d42ff9ba954bf12e7327f17c9927a96f9a6cd78f37",
+  "compiled_at": "2026-11-28T16:35:22Z",
+  "source_ast_sha256": "537b2140c21175875c9275b80e794aceebe3a20a4c148762d1c4cf0d24c22af1",
   "hugo_renderer_version": "1.0.0"
  }
 }

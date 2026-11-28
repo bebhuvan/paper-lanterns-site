@@ -249,27 +249,27 @@
   {
    "format": "epub",
    "file": "cicero-letters-vol1-1920.epub",
-   "bytes": 503308,
-   "sha256": "676643195295d4d39a1a40465a9240c06881cce6d080c252c77a53f9285df0c7"
+   "bytes": 503414,
+   "sha256": "78fe14a4ea52f159a8e1578c0e404d0bf9bc7335f8e9f07876b37f654cc9f97c"
   },
   {
    "format": "markdown",
    "file": "cicero-letters-vol1-1920.md",
-   "bytes": 1000659,
-   "sha256": "0ae95e543f8be2a147972592dcfcc7f562632dd05b7ec5f44bce3be1226d2d4b"
+   "bytes": 1000665,
+   "sha256": "f5500323986c6de5a99e0fa6366636e06c88e2a9d6e4160caf9c127ae51127eb"
   },
   {
    "format": "tei",
    "file": "cicero-letters-vol1-1920.tei.xml",
-   "bytes": 1201626,
-   "sha256": "581fe7b70c6ffaa68b65deb0a7b04b4a3d82f28466c97229bbe7d999a58e2c3b"
+   "bytes": 1201756,
+   "sha256": "50caa55209213182c0932bcb8be7dd52216bc53be3612114dddecffdda34a5f6"
   }
  ],
  "scan_base": "https://archive.org/download/lettersofcicero01ciceiala/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:55:42Z",
-  "source_ast_sha256": "a757b9032d52f6b950873c97dc8a4e0545092a7f69924d60192eaeb7b60cbcab",
+  "compiled_at": "2026-11-28T16:29:41Z",
+  "source_ast_sha256": "f7b648d361308b897cc8b27d0510bd4d364486f661310daa35bc7479eba426ed",
   "hugo_renderer_version": "1.0.0"
  }
 }

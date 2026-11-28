@@ -197,27 +197,27 @@
   {
    "format": "epub",
    "file": "eic-letters-received-vol-6-1617b.epub",
-   "bytes": 461242,
-   "sha256": "2491164406c5a9d2b2308311295c81e6cbc2ac1cc4c175f6e8a12e90d5db7015"
+   "bytes": 461342,
+   "sha256": "8b030596a9fb9ba1a7586cfc82018d9648e41cdffb52e670a238449540502ca5"
   },
   {
    "format": "markdown",
    "file": "eic-letters-received-vol-6-1617b.md",
-   "bytes": 868557,
-   "sha256": "2729354a3bcd274de6f20143f5261f9f61796abf6cb3fbe232f89ba4e2c876ae"
+   "bytes": 868575,
+   "sha256": "86ffc5595b80cbff77d71bc079ecc45c4a3e3bd903b6ac9595c9b46fa876d217"
   },
   {
    "format": "tei",
    "file": "eic-letters-received-vol-6-1617b.tei.xml",
-   "bytes": 1070443,
-   "sha256": "778b3ef548062c0c26c94549af40b49df0d814c7fe88c36deacdfa026bf84092"
+   "bytes": 1070839,
+   "sha256": "4e92a4e883d3b0efe150a5032883d2bea615e94c3e08bc4f09de2274ac3873e5"
   }
  ],
  "scan_base": "https://archive.org/download/lettersreceivedb06east/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:56:18Z",
-  "source_ast_sha256": "eb2ec66fded999faefb3babf19edd3cb6e859993056c64cdd430bebf1c64d99d",
+  "compiled_at": "2026-11-28T16:29:59Z",
+  "source_ast_sha256": "1a8a9210f3932507bf6fb43585001f2dee3eaf6ea11192811fe4f816c87645bc",
   "hugo_renderer_version": "1.0.0"
  }
 }

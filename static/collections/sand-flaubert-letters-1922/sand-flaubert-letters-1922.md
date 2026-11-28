@@ -1352,7 +1352,9 @@ G. Sand
 
 Nohant, 18 August, 1867
 
-Where are you, my dear old fellow? If by chance you should be in Paris, during the first few days of September, let us try to see each other. I shall stay there three days and I shall return here. But I do not hope to meet you there. You ought to be in some lovely country, far from Paris and from its dust. I do not know even if my letter will reach you. Never mind, if you can give news of yourself, do so. I am in despair. I have lost suddenly, without even knowing that he was ill, my poor dear, old friend, Rollinat, an angel of goodness, of courage, of devotion. It is a heavy blow for me. If you were here you would give me courage; but my poor children are as overwhelmed as I am. We adored him, all the countryside adored him. Keep well, and think sometimes of your absent friends.  We embrace you affectionately.  The little one is very well, she is charming.
+Where are you, my dear old fellow? If by chance you should be in Paris, during the first few days of September, let us try to see each other. I shall stay there three days and I shall return here. But I do not hope to meet you there. You ought to be in some lovely country, far from Paris and from its dust. I do not know even if my letter will reach you. Never mind, if you can give news of yourself, do so. I am in despair. I have lost suddenly, without even knowing that he was ill, my poor dear, old friend, Rollinat, an angel of goodness, of courage, of devotion. It is a heavy blow for me. If you were here you would give me courage; but my poor children are as overwhelmed as I am. We adored him, all the countryside adored him.
+
+Keep well, and think sometimes of your absent friends.  We embrace you affectionately.  The little one is very well, she is charming.
 
 ### Letter 64: George Sand → Gustave Flaubert
 

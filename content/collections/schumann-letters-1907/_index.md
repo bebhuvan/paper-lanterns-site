@@ -280,27 +280,27 @@
   {
    "format": "epub",
    "file": "schumann-letters-1907.epub",
-   "bytes": 259505,
-   "sha256": "284769acfbc822c0b8babafca6ea6062be75434663165e5eed366837fd349827"
+   "bytes": 259538,
+   "sha256": "d036c070b12c3529a519e16c6ec79e053111d2ee648e5ffc0cf2949c0152b02c"
   },
   {
    "format": "markdown",
    "file": "schumann-letters-1907.md",
-   "bytes": 442556,
-   "sha256": "e8c5730c8be4f7f99e27a867a980698f6c71fd9b4516d5546b45d422228a698d"
+   "bytes": 442560,
+   "sha256": "42e7a25ec7aa78a0c820a66c3b55d676252ba6ac55fc1cebbd4e4af96cf99f35"
   },
   {
    "format": "tei",
    "file": "schumann-letters-1907.tei.xml",
-   "bytes": 575078,
-   "sha256": "369c9deb8f498e777a33aa6eaf43efde076ff63e024dc8cc6cf0ae3e305ccb04"
+   "bytes": 575166,
+   "sha256": "54ca2f27b86703afcd26e4d6d9fda64b9f747a7089af75c2b56bb2efa850b7d7"
   }
  ],
  "scan_base": "https://archive.org/download/lettersofroberts00schu/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:57:58Z",
-  "source_ast_sha256": "345675b8e225f2468f63204b7ab9c6929154cd2e0a4cabf15ad3f80737056847",
+  "compiled_at": "2026-11-28T16:31:22Z",
+  "source_ast_sha256": "bd435c6e7b9f52da719c57d0b524d63e936f56c703355bb221b89d7c4b69fea8",
   "hugo_renderer_version": "1.0.0"
  }
 }

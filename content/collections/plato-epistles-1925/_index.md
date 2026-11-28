@@ -299,27 +299,27 @@
   {
    "format": "epub",
    "file": "plato-epistles-1925.epub",
-   "bytes": 153907,
-   "sha256": "3b5975a1d3075c5cbca96ead5b19d17a24d13da10f9ce10f910894e100a98e1d"
+   "bytes": 153958,
+   "sha256": "e446191e922175271e973afca171a84485eeafbddcf55ceadf22fac3f58030c4"
   },
   {
    "format": "markdown",
    "file": "plato-epistles-1925.md",
-   "bytes": 264246,
-   "sha256": "eaef9303282ac13e94f366db57b043d976c0173ad5c1e68c23826271b637efd9"
+   "bytes": 264249,
+   "sha256": "0d323a15a30443fd820e677418d7e59a7ef8861effbc0ff939798f0056a20b48"
   },
   {
    "format": "tei",
    "file": "plato-epistles-1925.tei.xml",
-   "bytes": 301898,
-   "sha256": "eea24b0caba3d94d8c613e15d623a3b46fe97bce6bcb2f3b2256d0c14bfdc8f7"
+   "bytes": 301962,
+   "sha256": "8cea58a2887067b9fe6aa1ef7b9f98c540a81200213f85e3ace46202d0642527"
   }
  ],
  "scan_base": "https://archive.org/download/thirteenepistles0000plat/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:57:26Z",
-  "source_ast_sha256": "ac0aff971e9f9e12f42af3ca16976b54d10d006d0fb8d206b21aee9ce86b48b5",
+  "compiled_at": "2026-11-28T16:30:59Z",
+  "source_ast_sha256": "813444e740785a4f519f86110cca947d8cb14fb43b1282a55985487c934706a1",
   "hugo_renderer_version": "1.0.0"
  }
 }

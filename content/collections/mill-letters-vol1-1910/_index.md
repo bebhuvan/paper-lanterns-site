@@ -291,27 +291,27 @@
   {
    "format": "epub",
    "file": "mill-letters-vol1-1910.epub",
-   "bytes": 367509,
-   "sha256": "70cdfec51833493624ef6a1f28c58ffb910ed624852b27b7692e9e34472ad222"
+   "bytes": 367572,
+   "sha256": "d11a8de18fa230fd4590f2d7bb89ff2a8f53ad1b28a21a9ed7e8b43327b882e5"
   },
   {
    "format": "markdown",
    "file": "mill-letters-vol1-1910.md",
-   "bytes": 745604,
-   "sha256": "e9c2d0cedd691711a29e943be1deacdfcf5e906f27bc5e72a4921c8cb9af1a12"
+   "bytes": 745612,
+   "sha256": "54213d9222b9dee128d31367260a06e68b6807c60c091cd7a002531a8bb2ec65"
   },
   {
    "format": "tei",
    "file": "mill-letters-vol1-1910.tei.xml",
-   "bytes": 866456,
-   "sha256": "1a7a7f6497554e1d40fe7fb050e1bb7332bbea4b78353d23035820fd4144be54"
+   "bytes": 866619,
+   "sha256": "dc095169e54a40ce8ea04c1ff60fe3a541bd6d861b96df0538595f5420cd329e"
   }
  ],
  "scan_base": "https://archive.org/download/lettersofjsmill01milluoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:57:13Z",
-  "source_ast_sha256": "e0d7b86b6266de9a2e9c42b0d2a4b5e57c398c78ecd2d7d0924663afd8f73492",
+  "compiled_at": "2026-11-28T16:30:49Z",
+  "source_ast_sha256": "8dbdd52dc27e65a21ccf165955ef9738fa11701a70807465dbce6b09e3514fdd",
   "hugo_renderer_version": "1.0.0"
  }
 }

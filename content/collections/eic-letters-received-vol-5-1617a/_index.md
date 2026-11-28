@@ -195,27 +195,27 @@
   {
    "format": "epub",
    "file": "eic-letters-received-vol-5-1617a.epub",
-   "bytes": 483974,
-   "sha256": "b7a11abe6b5d005fcc4655b144e817f380d9481519a2612ab32c116fa0f46c08"
+   "bytes": 484129,
+   "sha256": "d4061beb6752c084fecca7b5e0ca9988b4b32dfcb8608ba58fb1fa966fc716b1"
   },
   {
    "format": "markdown",
    "file": "eic-letters-received-vol-5-1617a.md",
-   "bytes": 937959,
-   "sha256": "a1dee1375a3119b1291797e448828d718f246d944a34399dd579da0ac6078eba"
+   "bytes": 937974,
+   "sha256": "a8fc621e06fadf694bc47c44284cb91b49fd5b5ed1c96576240ffc7d79aaef2f"
   },
   {
    "format": "tei",
    "file": "eic-letters-received-vol-5-1617a.tei.xml",
-   "bytes": 1147576,
-   "sha256": "707807ce69f5ab9df94b14055c5b156dc1d8c0f7cec4c08190dc67846d5e1690"
+   "bytes": 1147922,
+   "sha256": "4b4da0f72eb45ffaed01b634de4baead9c9e53917c5f7cfc35086f28233c6584"
   }
  ],
  "scan_base": "https://archive.org/download/in.ernet.dli.2015.529466/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:56:15Z",
-  "source_ast_sha256": "26349cf22ad3a25d23ee067646f403d274c8bce48acf3c2f64fde7e22de03317",
+  "compiled_at": "2026-11-28T16:29:57Z",
+  "source_ast_sha256": "60cb1e385e29b8925d6483270d70825237d985e7a99960d6e9d01a903a0db9be",
   "hugo_renderer_version": "1.0.0"
  }
 }

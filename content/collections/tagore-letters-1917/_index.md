@@ -112,27 +112,27 @@
   {
    "format": "epub",
    "file": "tagore-letters-1917.epub",
-   "bytes": 43837,
-   "sha256": "ce22408403033d71c829585cac81edb8deada930133398310bfcb91b1add6f85"
+   "bytes": 43845,
+   "sha256": "560bb107962e8416a478600db2c8db85e02e2b8834a5f4a693bb5de928108285"
   },
   {
    "format": "markdown",
    "file": "tagore-letters-1917.md",
-   "bytes": 22592,
-   "sha256": "379caff212d7ad4cd3fcdc4ebfe88bcfeaff7fd7cf3b8ed5ae566317d1380c68"
+   "bytes": 22593,
+   "sha256": "e4c54fecc0f07174854d82f7a38f1a1b62523a11d57c0b09a3d234c70a37189d"
   },
   {
    "format": "tei",
    "file": "tagore-letters-1917.tei.xml",
-   "bytes": 31450,
-   "sha256": "64a5189107b4d3f5c61782e361efc2f254e444d020771f199c00e0246785fd65"
+   "bytes": 31472,
+   "sha256": "b30f97da22de2e3a2da10e8bdabd09967fdf44800cf4a39ced19e39e89ea29e1"
   }
  ],
  "scan_base": "https://archive.org/download/letters00tago/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:58:06Z",
-  "source_ast_sha256": "723060cbbc9d8944791424d23d55c76cf60a79e5ad03ad5f276f287b2b764a8f",
+  "compiled_at": "2026-11-28T16:31:31Z",
+  "source_ast_sha256": "786b6323e4352b353c5c8d1197f101ceef1e7866e1923154e09c1891be6cdbf7",
   "hugo_renderer_version": "1.0.0"
  }
 }

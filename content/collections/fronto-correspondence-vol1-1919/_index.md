@@ -427,27 +427,27 @@
   {
    "format": "epub",
    "file": "fronto-correspondence-vol1-1919.epub",
-   "bytes": 216426,
-   "sha256": "72ba1e82abd7278057b7fc05cd6b28cd2bdf2639afc123d6554801cea7185e59"
+   "bytes": 216466,
+   "sha256": "14609c45a1c3f7e4e59dad318d2f0d09c05f2896642b12041046b7234b356cfa"
   },
   {
    "format": "markdown",
    "file": "fronto-correspondence-vol1-1919.md",
-   "bytes": 346869,
-   "sha256": "38f63c09e25f4d0909b6e63e1a446d58c2ce8f9edc60b1b58f4bf41585d5dcd6"
+   "bytes": 346874,
+   "sha256": "6b148e5b88e38ada7da7f1366c06fe95898024440080b7a868b5f12aab1c0282"
   },
   {
    "format": "tei",
    "file": "fronto-correspondence-vol1-1919.tei.xml",
-   "bytes": 480457,
-   "sha256": "ebaa06ce782e1efa3bacdb72e8943c963e7f903a33b14d01a63262fa7fa230f4"
+   "bytes": 480555,
+   "sha256": "25646141b68105812909f0915481a375a4c497a2158853b67c96cae8d574a973"
   }
  ],
  "scan_base": "https://archive.org/download/correspondenceof01fronuoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:56:33Z",
-  "source_ast_sha256": "dd5cedb1d11b947d4ac7a169e41aa8ccfb1c9cc8b1d5edb4a2a1d57dc8e56d5e",
+  "compiled_at": "2026-11-28T16:30:11Z",
+  "source_ast_sha256": "214fe570c143d52ec660d8924ce02180324ee508ef366142c1b4e21ff29ad24d",
   "hugo_renderer_version": "1.0.0"
  }
 }

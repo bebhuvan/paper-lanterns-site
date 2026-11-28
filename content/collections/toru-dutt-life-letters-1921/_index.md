@@ -307,27 +307,27 @@
   {
    "format": "epub",
    "file": "toru-dutt-life-letters-1921.epub",
-   "bytes": 389629,
-   "sha256": "4b08414a850665be40bbb91099842b0ff2aede8aba67627e77fdc6dfc04a787c"
+   "bytes": 389752,
+   "sha256": "31502d98fb775627bcfb3e953405a4be8ca8a577579c3408f905eeb9d526436b"
   },
   {
    "format": "markdown",
    "file": "toru-dutt-life-letters-1921.md",
-   "bytes": 755199,
-   "sha256": "b2e03f320412bf598398b54779ec04acc8a3829e4ae2cb26deee5e867eaaf917"
+   "bytes": 755214,
+   "sha256": "5e66dbec622a0c7d0827bac5b8b5f44b30bb43a14951efb83980eb17a1b809f8"
   },
   {
    "format": "tei",
    "file": "toru-dutt-life-letters-1921.tei.xml",
-   "bytes": 882124,
-   "sha256": "3d51c007385e37f04ee104c9770aa6280596a60dba795d10e251b4de58080393"
+   "bytes": 882442,
+   "sha256": "171f3e5943bb7cc2165ee6ca07db9ef441adef36e3590e868c2b7269ba267470"
   }
  ],
  "scan_base": "https://archive.org/download/lifelettersoftor00duttuoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:58:30Z",
-  "source_ast_sha256": "ed236e6787e0eba4731feb92106fc60e1897b00020f7ffa820aeef0344eed8cd",
+  "compiled_at": "2026-11-28T16:32:05Z",
+  "source_ast_sha256": "214852498ee59e1fa6e7a26f2946327861fcdf2ad879215e92f8414db080a7ca",
   "hugo_renderer_version": "1.0.0"
  }
 }

@@ -307,27 +307,27 @@
   {
    "format": "epub",
    "file": "tipu-sultan-select-letters-1811.epub",
-   "bytes": 654916,
-   "sha256": "7d8b070504ffc580ef205778ca1458d03d1a6a5bbd6d963c94628d7be6dbb5ca"
+   "bytes": 655145,
+   "sha256": "0c3c7ea45466d0f68c262d9cef5ed26d538568f93356b0f7b78df1dcef965378"
   },
   {
    "format": "markdown",
    "file": "tipu-sultan-select-letters-1811.md",
-   "bytes": 1406904,
-   "sha256": "778e28f60a7e07f7ac91299a12d0dcbb91087db37ed5bc6b3dbd73092c3d38fd"
+   "bytes": 1406928,
+   "sha256": "b92b872bbb7238ab05f51bb360a62d813af6bc9ad20c4b51eafad3861b1470f8"
   },
   {
    "format": "tei",
    "file": "tipu-sultan-select-letters-1811.tei.xml",
-   "bytes": 2050255,
-   "sha256": "5219731fc5fd2556714118c73ab35a05cf4072c523519cc5e05d79ea4b10516e"
+   "bytes": 2050703,
+   "sha256": "e26e1afce25915c4531d26115a66aaeb9ee6793bfa6dd3f9d5e02a41f2108f05"
   }
  ],
  "scan_base": "https://archive.org/download/selectlettersoft00tipu/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-v1",
-  "compiled_at": "2026-11-28T12:58:55Z",
-  "source_ast_sha256": "96c4a292dc54a0b2930f4f97c42caf53ce93d1eaa9f3dbfaaf87b395b3ebe5f1",
+  "compiled_at": "2026-11-28T16:32:18Z",
+  "source_ast_sha256": "8a589f75dc85183b4962fb33ee2756afb725985ffc7cb78b7b82e69157532fb5",
   "hugo_renderer_version": "1.0.0"
  }
 }

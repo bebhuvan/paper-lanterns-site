@@ -514,27 +514,27 @@
   {
    "format": "epub",
    "file": "nietzsche-wagner-1921.epub",
-   "bytes": 332605,
-   "sha256": "64ff3d91267f2d8e1aa6291aedea2d937f5c8c9342d0d669ffa5167d03ecf5f8"
+   "bytes": 332685,
+   "sha256": "6b76f7792119825daccd66db35d0298e5380c28136b679058fccc6e57c46702b"
   },
   {
    "format": "markdown",
    "file": "nietzsche-wagner-1921.md",
-   "bytes": 517198,
-   "sha256": "6a77753d045cd01364bc2fc8592d8b9997fff7b1324ef89174cccf87e1ad7620"
+   "bytes": 517212,
+   "sha256": "1d848eda64338d881fd098c6de7d37ac1122b72f9b17fd9adb8f357bc8cc17c6"
   },
   {
    "format": "tei",
    "file": "nietzsche-wagner-1921.tei.xml",
-   "bytes": 598864,
-   "sha256": "388a96db2e1fa7cf66fec10465956a21132758f6e4a8c250c90ac3d07bd21417"
+   "bytes": 599050,
+   "sha256": "9068d4e5f48be3e3c42c9d20829f6de5b7f1eb9c1bd30e76d96530c9076924e7"
   }
  ],
  "scan_base": "https://archive.org/download/nietzschewagnerc00niet/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:57:15Z",
-  "source_ast_sha256": "85360d0875411a42b5b3434a7939bc26736ec00b7ff237b99f2ff7a081df03f0",
+  "compiled_at": "2026-11-28T16:30:43Z",
+  "source_ast_sha256": "ed077473fa0e197804fd56199fb84cdaea925027d7cea03c6340531a85346810",
   "hugo_renderer_version": "1.0.0"
  }
 }

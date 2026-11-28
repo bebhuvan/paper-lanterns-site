@@ -231,27 +231,27 @@
   {
    "format": "epub",
    "file": "cicero-letters-vol3-1900.epub",
-   "bytes": 473001,
-   "sha256": "9532ba3ccbe3313dca1e49090cd108144f1c62c1f96138b80009ca9d88cc998f"
+   "bytes": 473064,
+   "sha256": "715dff89756c76bdc38b8c32acc844c74adc6760512b5e617f995fef17260477"
   },
   {
    "format": "markdown",
    "file": "cicero-letters-vol3-1900.md",
-   "bytes": 946023,
-   "sha256": "2ec8d6d822941a4950e2f54e3643d795c35d14c8921d154310b0f2b585cac94b"
+   "bytes": 946028,
+   "sha256": "27876f6ae4e8d6a40e585c6ad0055d09696ffc7b6dd52757fe345326e696af2e"
   },
   {
    "format": "tei",
    "file": "cicero-letters-vol3-1900.tei.xml",
-   "bytes": 1215970,
-   "sha256": "f6c45d3da9c0f7116fc630346fb57a0be9dd28b14aa96c325bd61c5577c88460"
+   "bytes": 1216080,
+   "sha256": "3d7c0f433fdb6a775f56034a40a8adb891879e2399f6a52a31796073a474f611"
   }
  ],
  "scan_base": "https://archive.org/download/lettersofcicero03ciceuoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:55:54Z",
-  "source_ast_sha256": "254fa2d13cc5ef68b02cce5bad9cfb0998020e8b587e12f17329bf6b73b1e9bd",
+  "compiled_at": "2026-11-28T16:29:48Z",
+  "source_ast_sha256": "b5bca4de1db85df71653b668376f05e131f075c4ca30b8210fe439cb6d53154d",
   "hugo_renderer_version": "1.0.0"
  }
 }

@@ -351,27 +351,27 @@
   {
    "format": "epub",
    "file": "voltaire-in-his-letters-1919.epub",
-   "bytes": 232739,
-   "sha256": "89e2b2cb76f31ca28c672cd8d0d63aaceb1c41c2de4ec054c803345176a6bf4c"
+   "bytes": 232863,
+   "sha256": "8c01217f205da59df49a33f27ff41da792b9ee9db25043a85b1eaab3d1df1d44"
   },
   {
    "format": "markdown",
    "file": "voltaire-in-his-letters-1919.md",
-   "bytes": 367566,
-   "sha256": "443d04de2941605bb1fa51690bd81279118e9afc80f7ff603dc7807a7ca04b6a"
+   "bytes": 367579,
+   "sha256": "e715a8b5867aa7d4c9d5049778cd51a752585f4e7ae3273a597c8198ae181979"
   },
   {
    "format": "tei",
    "file": "voltaire-in-his-letters-1919.tei.xml",
-   "bytes": 451596,
-   "sha256": "e4c49e1079ff4b06affe098907d1e0ec0a1097c13d2bf89c17b453bb32db124a"
+   "bytes": 451869,
+   "sha256": "cbf5aa883a9269c4e86d854cc16035c75c62843460ec5337383ed45cd442d790"
   }
  ],
  "scan_base": "https://archive.org/download/voltaireinhislet00voltrich/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:58:33Z",
-  "source_ast_sha256": "e7a0b96832af559254bef61017db1c1ef4d8ea61efb27279a6605029848c9d4d",
+  "compiled_at": "2026-11-28T16:32:05Z",
+  "source_ast_sha256": "270b21d5231dc392a6bc4a9664de8c81ac2e8f48694906ebd6192b8c7c37f8dc",
   "hugo_renderer_version": "1.0.0"
  }
 }

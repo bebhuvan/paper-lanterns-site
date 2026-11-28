@@ -315,27 +315,27 @@
   {
    "format": "epub",
    "file": "hugo-letters-vol2-1898.epub",
-   "bytes": 216863,
-   "sha256": "6fadae654c586e65113edce34ccd0784be9d105eb5f8625cc4c51f7bf5b8e8d6"
+   "bytes": 217068,
+   "sha256": "12424d30d1a46131f43dd02ef359b9d2c48bcf617a6415b73e07e082b37405d0"
   },
   {
    "format": "markdown",
    "file": "hugo-letters-vol2-1898.md",
-   "bytes": 381933,
-   "sha256": "8ac967b52e0c1bbfad0b9e6995cfb48206370a8b5e2b3a5b571854157b091f8f"
+   "bytes": 381956,
+   "sha256": "9ca4835882a30fde57d77590107091ca88c5e5bc4bb48345b9dc1037dccf044c"
   },
   {
    "format": "tei",
    "file": "hugo-letters-vol2-1898.tei.xml",
-   "bytes": 537232,
-   "sha256": "e2b559e4ea624dd479335717518979a60b521bd6c65614219a8f9790e962a3c8"
+   "bytes": 537725,
+   "sha256": "b41f36be40e74083250d2453a1cde377133bd46941743c43944a25cc1e6e1169"
   }
  ],
  "scan_base": "https://archive.org/download/lettersofvictorh00hugorich/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:56:54Z",
-  "source_ast_sha256": "38edf9acb1ba35fa0ff5bd6f27586dc88dae6057641d3a03c834f3837a1caad4",
+  "compiled_at": "2026-11-28T16:30:30Z",
+  "source_ast_sha256": "0f79a8a0d0cb593d95e15030fdce2f26c20f747ee66e17af8a5afc530887e4c7",
   "hugo_renderer_version": "1.0.0"
  }
 }

@@ -180,27 +180,27 @@
   {
    "format": "epub",
    "file": "synesius-letters-1926.epub",
-   "bytes": 321585,
-   "sha256": "4fd9d88b17428c62b7aa95381bb623d08c6c278529a0ad6f733520ef04b9de23"
+   "bytes": 321616,
+   "sha256": "14b0dc6c7f3e22f6f438138306a9ddc8a3f5f818359951d13149638f8b3a457a"
   },
   {
    "format": "markdown",
    "file": "synesius-letters-1926.md",
-   "bytes": 623613,
-   "sha256": "4204d71f2e652c31c11026c367743ded0a5868e82bfc792ccb629adab776de1a"
+   "bytes": 623616,
+   "sha256": "badc4edfab96526ae0d61218e2b4fcbad54bc2f736f48a14af8549c893a52d26"
   },
   {
    "format": "tei",
    "file": "synesius-letters-1926.tei.xml",
-   "bytes": 741182,
-   "sha256": "b1e860b0b2fe0ee48830c57945754c9a320e0c137a84ea8785ea5ace34919e35"
+   "bytes": 741232,
+   "sha256": "9d425838625a58be5c28354f775bf575ed899543c04466b0d284943fda5b8a78"
   }
  ],
  "scan_base": "https://archive.org/download/bwb_C0-AUD-889/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:58:21Z",
-  "source_ast_sha256": "97b566258377dc05f09bac3978d529050384ecfb3f0f62a212f8ed803a13b918",
+  "compiled_at": "2026-11-28T16:31:49Z",
+  "source_ast_sha256": "e9744b9658d0074563be2905928dd3a6e11380c0db23dfdfbe271e28e288a4f2",
   "hugo_renderer_version": "1.0.0"
  }
 }

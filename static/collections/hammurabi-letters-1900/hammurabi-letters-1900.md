@@ -3430,7 +3430,9 @@ This letter was written by Samsu-iluna in consequence of a report which he had r
 [ . . . . . . . . . . . . . . ]
 
 [Some lines are missing at the end of the Obverse and  
-at the beginning of the Reverse.] R<span class="small-caps">ev</span>. [ . . . . . . . . . . . . . ]  
+at the beginning of the Reverse.]
+
+R<span class="small-caps">ev</span>. [ . . . . . . . . . . . . . ]  
 [ . . . . ] *an* [ . . . ] *ik* [ . . . . ]  
 [ . . . . ] *ṣa - bi - it a -* [ . . . . ]  
 [ . . . . . k]*i* *i*[*b* . . . . . ]  

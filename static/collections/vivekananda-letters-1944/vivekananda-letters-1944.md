@@ -843,7 +843,9 @@ May the Giver of all good bless you all here and hereafter, will be the constant
 
 . . . Often and often, we see that the very best of men even are troubled and visited with tribulations in this world; it may be inexplicable, but it is also the experience of my life that the heart and core of everything here is good, that whatever may be the surface waves, deep down and underlying everything there is an infinite basis of goodness and love; and so long we do not reach that basis we are troubled but once reached that zone of calmness, let winds howl and tempests rage, the house which is built on a rock of ages cannot shake.
 
-I thoroughly believe that a good, unselfish and holy man like you, whose whole life has been devoted to doing good to others, has already reached this basis of firmness which the Lord Himself has styled as “rest upon Brahma” in the Gita. May the blows you have received draw thee closer to that Being who is the only one to be loved here and hereafter, so that you may realise Him in everything past, present and future, and find everything present or lost in Him and Him alone. Amen.—Yours affectionately, <span class="small-caps">Vivekananda</span>.
+I thoroughly believe that a good, unselfish and holy man like you, whose whole life has been devoted to doing good to others, has already reached this basis of firmness which the Lord Himself has styled as “rest upon Brahma” in the Gita.
+
+May the blows you have received draw thee closer to that Being who is the only one to be loved here and hereafter, so that you may realise Him in everything past, present and future, and find everything present or lost in Him and Him alone. Amen.—Yours affectionately, <span class="small-caps">Vivekananda</span>.
 
 ### Letter 50: Srimati Indumati Mitra
 
@@ -3735,7 +3737,9 @@ May all blessings attend you for ever !—Yours affectionately, <span class="sma
 
 <span class="small-caps">Dear Sasi</span>—. . . Max Müller wants all the sayings of Sri Ramakrishna classified, that is, all on Karma in one place, on Vairâgya in another place, so on Bhakti, Jnana etc., etc. You must undertake to do this forthwith. . . . We must take care to present only the universal aspect of his teachings. . . .
 
-Sarat starts for America to-morrow. The work here is coming to a head. We have already got funds to start a London Centre. Next month I go to Switzerland to pass a month or two there, then I shall return to London. What will be the good of my going home—this London is the hub of the world. The heart of India is here. How can I leave without laying a sure foundation here? Nonesense ! For the present, I shall have Kali here, tell him to be ready. . . . We want great spirit, tremendous energy and boundless enthusiasm, no womanishness will do. Try to go on exactly as I wrote you to, in my last. We want organisation. Organisation is power, and the secret of that is obedience.—Yours affectionately, <span class="small-caps">Vivekananda</span>.
+Sarat starts for America to-morrow. The work here is coming to a head. We have already got funds to start a London Centre. Next month I go to Switzerland to pass a month or two there, then I shall return to London. What will be the good of my going home—this London is the hub of the world. The heart of India is here. How can I leave without laying a sure foundation here? Nonesense ! For the present, I shall have Kali here, tell him to be ready. . . .
+
+We want great spirit, tremendous energy and boundless enthusiasm, no womanishness will do. Try to go on exactly as I wrote you to, in my last. We want organisation. Organisation is power, and the secret of that is obedience.—Yours affectionately, <span class="small-caps">Vivekananda</span>.
 
 ### Letter 193: Swami Ramakrishnananda
 
@@ -4057,7 +4061,9 @@ Believe me, dear Harriet, perfect life is a contradiction in terms. Therefore we
 
 From what I know of you, you have the calm power which bears and forbears to a great degree, and therefore I am safe to prophesy that your married life will be very happy.
 
-All blessings attend you and your *fiancé*. . . . May you be like Uma, chaste and pure throughout life—may your husband be like Shiva, whose life was in Uma !—Your loving brother, <span class="small-caps">Vivekananda</span>.
+All blessings attend you and your *fiancé*. . . .
+
+May you be like Uma, chaste and pure throughout life—may your husband be like Shiva, whose life was in Uma !—Your loving brother, <span class="small-caps">Vivekananda</span>.
 
 ### Letter 211
 

@@ -330,27 +330,27 @@
   {
    "format": "epub",
    "file": "tolstoy-essays-letters-1903.epub",
-   "bytes": 357176,
-   "sha256": "8304e1e5594c212289c03bb2fff94c7d9ec72fe11165d5933876bdd3015535c9"
+   "bytes": 357223,
+   "sha256": "7e5986c4db99582459746bded56cf934bfa5f724f4a2dd31749d348f1d4a2ecd"
   },
   {
    "format": "markdown",
    "file": "tolstoy-essays-letters-1903.md",
-   "bytes": 736532,
-   "sha256": "fbf52f9d627f1a9bd0da17fda77fd187c406bcd4842bb1df4f0fa2b20f5e3754"
+   "bytes": 736538,
+   "sha256": "4fab1ef0a7e4a710cbb17654e1dfed69061b0e327125c558524a58a6077afc02"
   },
   {
    "format": "tei",
    "file": "tolstoy-essays-letters-1903.tei.xml",
-   "bytes": 805318,
-   "sha256": "4a0b3118abb62d144b4f6ceb265dc8b9d5e6ec353932e320b270f8db58c7e282"
+   "bytes": 805450,
+   "sha256": "6a771c09ad95ba5ec28dec14213b43fca77b61c88f2a4a878bf60207e07f106e"
   }
  ],
  "scan_base": "https://archive.org/download/essaysletters03tols/page/",
  "provenance": {
   "active_run_id": "canonical-20261116-132507",
-  "compiled_at": "2026-11-28T12:58:22Z",
-  "source_ast_sha256": "c5f3a00a2031be9494480e071f90c5c7cf69e0c440393e7273907205d5c27d8b",
+  "compiled_at": "2026-11-28T16:31:57Z",
+  "source_ast_sha256": "711ffe3003693ea19ca9202521b5e5b2ffbcc746804690e7e78be6b331d580e4",
   "hugo_renderer_version": "1.0.0"
  }
 }

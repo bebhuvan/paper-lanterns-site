@@ -251,27 +251,27 @@
   {
    "format": "epub",
    "file": "adams-jefferson-correspondence-1925.epub",
-   "bytes": 169473,
-   "sha256": "ce0fb515d42dc677b023da20e37ef8d66a8cdc1af23ce2e09913b4cbc9476a2b"
+   "bytes": 169573,
+   "sha256": "37aa4749b03866b0956b91a2650ed39f88fa5f60929ed7e86fe54ac355cd6c86"
   },
   {
    "format": "markdown",
    "file": "adams-jefferson-correspondence-1925.md",
-   "bytes": 223969,
-   "sha256": "62a01c602c61fd8c542c54295858d0db7bdc5d0e4e1e978762d2af8ebfe5b185"
+   "bytes": 223981,
+   "sha256": "1e4f451635c2b1aa7c097ca5d2c5ad4a6c94673f517f96ebcc59129feaef0f25"
   },
   {
    "format": "tei",
    "file": "adams-jefferson-correspondence-1925.tei.xml",
-   "bytes": 274915,
-   "sha256": "2b2fde827a4013bf3f75b866fa2d2a14a35a2eff260d848aa72cce3b16a86cbe"
+   "bytes": 275092,
+   "sha256": "10770f335f56b2a72223d305a90f346f67687c86e3bf5fd7da3cea67c294c27b"
   }
  ],
  "scan_base": "https://archive.org/download/correspondence1925adam/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:55:17Z",
-  "source_ast_sha256": "008c8d498e2c544dff85607204d0c9ba027d0ca19f76ece191dd034dfa1c223a",
+  "compiled_at": "2026-11-28T16:29:29Z",
+  "source_ast_sha256": "98e9d0df1879d22ad024f60d67710a9e0b91e5f303bf10133e0d67a009a3b8a2",
   "hugo_renderer_version": "1.0.0"
  }
 }

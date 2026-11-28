@@ -198,27 +198,27 @@
   {
    "format": "epub",
    "file": "mary-shelley-letters-1918.epub",
-   "bytes": 167553,
-   "sha256": "99dc1bdb7f2ff3cca4fc6b0836c717277a5deabb138237f0e4e48a4b9e13da37"
+   "bytes": 167632,
+   "sha256": "ac9b44b8c8035c2a963b1507b14b318288921d7c684d1f4d6afd11e6ba87e6b9"
   },
   {
    "format": "markdown",
    "file": "mary-shelley-letters-1918.md",
-   "bytes": 213942,
-   "sha256": "07cb60120edd066cf67f71e7ba58982a4bf0ac23fac26781d348e37ce6f0105e"
+   "bytes": 213951,
+   "sha256": "b9cd893a85cbfbe150784da49e64e22e574bfff19eace8a2187190017595f8c9"
   },
   {
    "format": "tei",
    "file": "mary-shelley-letters-1918.tei.xml",
-   "bytes": 251977,
-   "sha256": "c9484bbc622e70184e0a7ff21b01f195da7eade1786a8cef048868184403ceeb"
+   "bytes": 252159,
+   "sha256": "e0cb87a70b2875c2403ca068eb4bbba09f0af07746a6b346fe9977806827c98b"
   }
  ],
  "scan_base": "https://archive.org/download/lettersofmarywshe00shel/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:56:48Z",
-  "source_ast_sha256": "bdaa6f2aeb81ab13c8061a91fde442d55b3031291844c2c4733092a252f02dd8",
+  "compiled_at": "2026-11-28T16:30:23Z",
+  "source_ast_sha256": "72b56ec1425fc6860d1b4efebace4cc0ff2ae5c95bc751d91b3b84f6087b788f",
   "hugo_renderer_version": "1.0.0"
  }
 }

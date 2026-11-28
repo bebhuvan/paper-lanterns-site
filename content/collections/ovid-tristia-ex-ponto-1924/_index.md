@@ -406,27 +406,27 @@
   {
    "format": "epub",
    "file": "ovid-tristia-ex-ponto-1924.epub",
-   "bytes": 298823,
-   "sha256": "0125c34832ae1677c57acbfe993e24342ff89f8e7f92d346b16e49c34d2e3b32"
+   "bytes": 298893,
+   "sha256": "46425bc3748e60874138acf9dbc8b74bb5989bbdb0a5f539873bf22c824ef67f"
   },
   {
    "format": "markdown",
    "file": "ovid-tristia-ex-ponto-1924.md",
-   "bytes": 551229,
-   "sha256": "d36f0eef25825ed87642f68ee875808c301d6b5b8677e8a15377b48dbe3960a2"
+   "bytes": 551235,
+   "sha256": "f33ab828b89cdcb4f359c870318502d04c3b32799026621ff4456d94dbea08ca"
   },
   {
    "format": "tei",
    "file": "ovid-tristia-ex-ponto-1924.tei.xml",
-   "bytes": 687751,
-   "sha256": "051c8907dd814d8e992a309091594d42c4125baff55a0afb810815c70361e758"
+   "bytes": 687899,
+   "sha256": "00a237b79d4472ead6735e9384775e46208fedf0d620383ddb6418780da7cfa9"
   }
  ],
  "scan_base": "https://archive.org/download/ovid0000arth_j8i0/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:57:23Z",
-  "source_ast_sha256": "e4fad71a57d829625de7a5fb92d479220a0df494b5ee860b6773755a5566e150",
+  "compiled_at": "2026-11-28T16:30:54Z",
+  "source_ast_sha256": "d915300399f2582e06c512476b1ec722d92377a805d37691281d2d5a89809576",
   "hugo_renderer_version": "1.0.0"
  }
 }

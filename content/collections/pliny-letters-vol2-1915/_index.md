@@ -695,27 +695,27 @@
   {
    "format": "epub",
    "file": "pliny-letters-vol2-1915.epub",
-   "bytes": 214841,
-   "sha256": "8b735c33c478c4a372a35afe8f43b314ff37a507c5c929f4b5e17cb6fe0a0248"
+   "bytes": 214950,
+   "sha256": "2144056c427e256195a7c5f84835116d200c4a1507d3abf8e75af221ad057f0d"
   },
   {
    "format": "markdown",
    "file": "pliny-letters-vol2-1915.md",
-   "bytes": 370750,
-   "sha256": "a6413819097fec3a991667ebf0778286cdceb24120d841ba70198e6fd21170fe"
+   "bytes": 370759,
+   "sha256": "f51f62361bbd968626336679f01731d00bd437ed2320467a2ac87158a2d2eadb"
   },
   {
    "format": "tei",
    "file": "pliny-letters-vol2-1915.tei.xml",
-   "bytes": 469109,
-   "sha256": "8edff1a87710907b6e286696c1eeb8276af0b06592eda6230cf98ddc1333ae37"
+   "bytes": 469295,
+   "sha256": "a49afbc0deb1c9b5fdab501a568f75e6ef14b802d8bf899db40049e91875b1e1"
   }
  ],
  "scan_base": "https://archive.org/download/letterswithengli02plinuoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:57:48Z",
-  "source_ast_sha256": "8cf40a75508ce3f06bcc5e334f20158ec48a6005a581bb252f5630d6323449d2",
+  "compiled_at": "2026-11-28T16:31:16Z",
+  "source_ast_sha256": "e13a3c49779586e7fc96d41e6978806b69afddfb905df7657ee38fb06c7a24de",
   "hugo_renderer_version": "1.0.0"
  }
 }

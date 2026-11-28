@@ -449,27 +449,27 @@
   {
    "format": "epub",
    "file": "horace-epistles-1926.epub",
-   "bytes": 202543,
-   "sha256": "ec58c44c6de9c8d49b5fba41208d4523bee11ce0aafa202bcfe9b7f8bee1d6ff"
+   "bytes": 202562,
+   "sha256": "da973edd708bb1edd1cfa363bfdc4c0cc62c64bed2f01c60abcc293535dfe929"
   },
   {
    "format": "markdown",
    "file": "horace-epistles-1926.md",
-   "bytes": 327505,
-   "sha256": "47115a97cce03f90da719c33f3f6d08a405c30cbca9f592cb76f02808127fb9f"
+   "bytes": 327506,
+   "sha256": "940b1c7da0ce6c3f1b3b04b9853e10fd93ff7c5988b19e374658756e888a8336"
   },
   {
    "format": "tei",
    "file": "horace-epistles-1926.tei.xml",
-   "bytes": 439815,
-   "sha256": "d69b38a8b79a91de44f2d454c1aefd24234a23d7333e54d34eb17750a852458e"
+   "bytes": 439837,
+   "sha256": "c5a04d107bd9e92c73fc3943f20a24fff793b7e6ef5252b7e9a13e6b15934cd6"
   }
  ],
  "scan_base": "https://archive.org/download/satiresepistlesa00horauoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:56:35Z",
-  "source_ast_sha256": "fc14e328612a42d96424cbe85ba5babb38a984f62cd141542fc3777063fe6225",
+  "compiled_at": "2026-11-28T16:30:05Z",
+  "source_ast_sha256": "2c8745b477fa96318773b04de4b12b768917716d7e2e4b0f22c7d624bdc84140",
   "hugo_renderer_version": "1.0.0"
  }
 }

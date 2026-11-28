@@ -312,27 +312,27 @@
   {
    "format": "epub",
    "file": "julian-works-vol3-1923.epub",
-   "bytes": 300603,
-   "sha256": "7f43b04a0eac18f473f0555dd28c9891346d09903d582bd48eaa7e165964fb3b"
+   "bytes": 300607,
+   "sha256": "ab243895f68206fe5e3601dd580dec00bdc84fb58d0ddeae7dc7c6bc5033f6b3"
   },
   {
    "format": "markdown",
    "file": "julian-works-vol3-1923.md",
-   "bytes": 547702,
-   "sha256": "1f9448ba85704baa997a21a5555e455286c6e8646f8f93c5bc0b9a3f48b17c6e"
+   "bytes": 547703,
+   "sha256": "439647abcacf9eb29643f4422f30b26c9e44d3eabbe6190f7c52ac75cc21dfb6"
   },
   {
    "format": "tei",
    "file": "julian-works-vol3-1923.tei.xml",
-   "bytes": 701361,
-   "sha256": "c4281d1ea5966fa7c2e0b93da0a123e5550d40cf1aea68eda3be1fdea6a10c95"
+   "bytes": 701383,
+   "sha256": "23ab7f988d9a1000e4876b98a0751f7b029596638e92382df2065b891ecac705"
   }
  ],
  "scan_base": "https://archive.org/download/workswithenglish03juliuoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:56:51Z",
-  "source_ast_sha256": "90387ec3d52e130357954fcad7a59c9ca61bc5926c19d576323654a2b9ed7721",
+  "compiled_at": "2026-11-28T16:30:22Z",
+  "source_ast_sha256": "d5c11d7d404ff0c268ddb0effb4eaa2b56cee69a22959810408016f1cda5a3cc",
   "hugo_renderer_version": "1.0.0"
  }
 }

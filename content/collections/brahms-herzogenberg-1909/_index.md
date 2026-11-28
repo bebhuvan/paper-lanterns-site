@@ -214,27 +214,27 @@
   {
    "format": "epub",
    "file": "brahms-herzogenberg-1909.epub",
-   "bytes": 422404,
-   "sha256": "b86d8b58385b366b6dfbf8e55a240a919a3e07e7fa88ca95845e1405ac91fdbc"
+   "bytes": 422470,
+   "sha256": "63253d3350e6556fa630f6131a6bc91f1f7af625025c506573ac109a8ef2b494"
   },
   {
    "format": "markdown",
    "file": "brahms-herzogenberg-1909.md",
-   "bytes": 782255,
-   "sha256": "c5d91377a94e2334bdc3d438bf5c90921d2bc35d12d0677a9ee8a20a58052486"
+   "bytes": 782262,
+   "sha256": "4f8aaad2d6034e96601e4d1a490d60d953f3a8b11ca8b71e14655a64947c24ef"
   },
   {
    "format": "tei",
    "file": "brahms-herzogenberg-1909.tei.xml",
-   "bytes": 1117832,
-   "sha256": "1ce1b08718a091e720e9ab5d0a80c89f41d1daec50db8beaa95c3373f0dede1e"
+   "bytes": 1117970,
+   "sha256": "aa1b7a22ac869b740cb435aec4cb477f9e44e279265118d1c01bdecdc5cc58d1"
   }
  ],
  "scan_base": "https://archive.org/download/johannesbrahmshe00brah_0/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-batch-v1",
-  "compiled_at": "2026-11-28T12:55:38Z",
-  "source_ast_sha256": "fbb3b382342ccd111035e35e3658da13e67448ceb9faf73ea7cbaf81866e4538",
+  "compiled_at": "2026-11-28T16:29:44Z",
+  "source_ast_sha256": "50acb00dd50d3e45881deeeef7388ce4d0fcfebc2df797d5c18f6c55d5e003e6",
   "hugo_renderer_version": "1.0.0"
  }
 }

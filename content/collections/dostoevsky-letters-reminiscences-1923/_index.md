@@ -224,27 +224,27 @@
   {
    "format": "epub",
    "file": "dostoevsky-letters-reminiscences-1923.epub",
-   "bytes": 216682,
-   "sha256": "128cd85ada0c92fd01c017b2f59a9f8ddf309b9c85f33dc1bfc6dde5b1ec6b46"
+   "bytes": 216704,
+   "sha256": "93ded607e2c44da9b8573623ceea13d5948d79cfb1befd81f7fa5e668271c60e"
   },
   {
    "format": "markdown",
    "file": "dostoevsky-letters-reminiscences-1923.md",
-   "bytes": 363492,
-   "sha256": "86a23fd965a52cc0409fe64fac295b9c06d63f79636cf4bcbd379836baf3e084"
+   "bytes": 363495,
+   "sha256": "a68c5e3061a7fd02f02a759b74ac51a4cc31799e25640b1c99cea80f12aa61fb"
   },
   {
    "format": "tei",
    "file": "dostoevsky-letters-reminiscences-1923.tei.xml",
-   "bytes": 413239,
-   "sha256": "fcf4a0b4d993a94448927e45e237c21cfbea0e555501c07bc2bc6f3e94f6964b"
+   "bytes": 413305,
+   "sha256": "7b68b000e450a8812370efa60efc7b850d5df61830858faee4c715351e411ece"
   }
  ],
  "scan_base": "https://archive.org/download/bwb_P8-ADV-479/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:55:58Z",
-  "source_ast_sha256": "8026cbac33192c5bf8f8536aeb708b5e391efe7ea30931fd0f0fed0f37b82e4e",
+  "compiled_at": "2026-11-28T16:29:39Z",
+  "source_ast_sha256": "7fbad0da1e8ac2f64385b04f386d31799264c2e1f65b7a71c45bf7c9821f81f4",
   "hugo_renderer_version": "1.0.0"
  }
 }

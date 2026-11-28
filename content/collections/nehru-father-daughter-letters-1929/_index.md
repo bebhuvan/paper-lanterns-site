@@ -139,27 +139,27 @@
   {
    "format": "epub",
    "file": "nehru-father-daughter-letters-1929.epub",
-   "bytes": 134150,
-   "sha256": "986e3858c015d301cb4a48b8ee90f4b230824866d084b8257843d7dd7971d7c4"
+   "bytes": 134158,
+   "sha256": "e5f06daeab745230e9b0b0a6cdd1e915f522f6a73bf15d6c7084e33564ed481d"
   },
   {
    "format": "markdown",
    "file": "nehru-father-daughter-letters-1929.md",
-   "bytes": 131520,
-   "sha256": "ceb89be24d04d87d99644b965a979115f5fadda85a3eebf1ed4b5eb4684dc311"
+   "bytes": 131521,
+   "sha256": "19bf1fdd3b5fdbb0b87daf36660b6707500171620f76e034e27739a1efb7b0af"
   },
   {
    "format": "tei",
    "file": "nehru-father-daughter-letters-1929.tei.xml",
-   "bytes": 154023,
-   "sha256": "7f5309f41c568316501ad0d3d6f0a229a887db1cf8ad0ace3f70e19c7e2c16cc"
+   "bytes": 154045,
+   "sha256": "990df525ba9c68485a27303019597ececd5c249d8bc84e08c18278d257f50f75"
   }
  ],
  "scan_base": "https://archive.org/download/in.ernet.dli.2015.220076/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-batch-v1",
-  "compiled_at": "2026-11-28T12:57:03Z",
-  "source_ast_sha256": "c1f8fb98a6d8812a90cae28a14ec419bed8f3dec529f658b289f704f36937c05",
+  "compiled_at": "2026-11-28T16:30:35Z",
+  "source_ast_sha256": "66de753b17200bb868567b8ac1dc716a2dd3417adc22292163be44924a79ca42",
   "hugo_renderer_version": "1.0.0"
  }
 }

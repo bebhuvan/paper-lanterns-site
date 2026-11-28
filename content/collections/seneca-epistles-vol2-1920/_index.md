@@ -208,27 +208,27 @@
   {
    "format": "epub",
    "file": "seneca-epistles-vol2-1920.epub",
-   "bytes": 253649,
-   "sha256": "eba913be4bc1407008477af5eabfa1673016df8c6f0bed776d3f5536a0af1159"
+   "bytes": 253749,
+   "sha256": "92b542b5acfbac3b9a20fc8336c5237fcd33cefbe18f8d22ef9de85f2fa71cf2"
   },
   {
    "format": "markdown",
    "file": "seneca-epistles-vol2-1920.md",
-   "bytes": 464572,
-   "sha256": "71cbd30aff59d822499d54e5addf08b6e07a5911873403aa1377f5476f7b0c5b"
+   "bytes": 464578,
+   "sha256": "9bae9557753351c12645b2bc45b5ea1f1c75f62c34d8ed155912928848086b04"
   },
   {
    "format": "tei",
    "file": "seneca-epistles-vol2-1920.tei.xml",
-   "bytes": 544011,
-   "sha256": "79423b287fac91aedbdf33e03de2907359f84db0acfd7075ec33d73977f3d78a"
+   "bytes": 544143,
+   "sha256": "abecf1d2ffb81fc5211790f4c41e8c683311319fad4f92f77dfecaad8736b337"
   }
  ],
  "scan_base": "https://archive.org/download/adlucilium02sene/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:58:00Z",
-  "source_ast_sha256": "539cbb83074cb6544941d763d5a1687c14b4a11089046c316984e61b56e6d31e",
+  "compiled_at": "2026-11-28T16:31:28Z",
+  "source_ast_sha256": "291631ae0c3f74e39b64d666e7d4707d7d0273887cec4c805a1a20647625ebef",
   "hugo_renderer_version": "1.0.0"
  }
 }

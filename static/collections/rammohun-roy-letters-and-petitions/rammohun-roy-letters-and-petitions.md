@@ -570,7 +570,9 @@ I am informed that for the purpose of visiting France it is necessary to be prov
 
 Such restrictions against foreigners are not observed even among the Nations of Asia ( China excepted ). However, their observance by France may perhaps be justified on the ground that she is surrounded by Governments entirely despotic on three sides and by nations kept down merely by the bayonet or by religious delusion.
 
-In the event of my applying to Prince Talleyrand for a passport I beg to know whether I shall be justified in referring to you in your official capacity as to my character. All that I can say for myself is, that I am a traveller and that my heart is with the French People in their endeavours to support the cause of liberal principles. Sir Francis Burdett, at Mr. Byng’s, liberally and spontaneously offered to give me a letter of introduction to General Lafayette, but this will not, I think, serve my purpose on my first landing in France.
+In the event of my applying to Prince Talleyrand for a passport I beg to know whether I shall be justified in referring to you in your official capacity as to my character. All that I can say for myself is, that I am a traveller and that my heart is with the French People in their endeavours to support the cause of liberal principles.
+
+Sir Francis Burdett, at Mr. Byng’s, liberally and spontaneously offered to give me a letter of introduction to General Lafayette, but this will not, I think, serve my purpose on my first landing in France.
 
 I have the honour to be,  
     Sir,  

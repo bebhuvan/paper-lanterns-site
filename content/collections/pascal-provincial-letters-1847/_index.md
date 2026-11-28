@@ -156,27 +156,27 @@
   {
    "format": "epub",
    "file": "pascal-provincial-letters-1847.epub",
-   "bytes": 427581,
-   "sha256": "99eec77145b5129209916f9a05b10d60bea9d3c3866034ac4f839bcfc85e49f8"
+   "bytes": 427687,
+   "sha256": "d5375b3b0b0cdcee01fea854dc0a40ab4d9e2c3a5af4138e3e01e45a0cd7061d"
   },
   {
    "format": "markdown",
    "file": "pascal-provincial-letters-1847.md",
-   "bytes": 948791,
-   "sha256": "b8cbbee4c449176abb0859b4779c1819cbd523dc9502f7abfcc4e0b16672af24"
+   "bytes": 948803,
+   "sha256": "e9c591014a1b99993af40d7f0239839a5a0b7806ad0f29c82fb58b6748f19111"
   },
   {
    "format": "tei",
    "file": "pascal-provincial-letters-1847.tei.xml",
-   "bytes": 1029160,
-   "sha256": "79f47efbd539a02ac82b3db1bf7349ad6820851d1aa70340db1a250dc9ace3a1"
+   "bytes": 1029395,
+   "sha256": "bfd10bea56d62cc868fe3aa912152fff088ef5136845c4f4f20fb967cf457b54"
   }
  ],
  "scan_base": "https://archive.org/download/provincialletter00pasc_1/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:57:36Z",
-  "source_ast_sha256": "6449d1c772a7fc848d3119c995b9cb18323c2006f29f0c8944693c797db3cf60",
+  "compiled_at": "2026-11-28T16:31:05Z",
+  "source_ast_sha256": "d6fa1924c7f3f8e8ec92c06b0f16d5f7a3f52008531cd04571812ced75710116",
   "hugo_renderer_version": "1.0.0"
  }
 }

@@ -905,9 +905,11 @@ When, in 1759, *On the Mind* was burnt by the public hangman in company with Vol
 
 <span class="small-caps">Cirey</span>, February 25, 1739.
 
-My dear friend—the friend of Truth and the Muses—your *Epistle* is full of bold reasoning in advance of your age, and still more in advance of those craven writers who rhyme for the booksellers and restrict themselves within the compass of a royal censor, who is either jealous of them, or more cowardly than they are themselves. What are they but miserable birds, with their wings close clipped, who, longing to soar, are for ever falling back to earth, breaking their legs! You have a fearless genius, and your work sparkles with imagination. I much prefer your generous faults to the mediocre prettinesses with which we are cloyed. If you will allow me to tell you where I think you can improve yourself in your art, I should say: Beware, lest in attempting the grand, you overshoot the mark and fall into the grandiose: only employ true similes: and be sure always to use exactly the right word.
+My dear friend—the friend of Truth and the Muses—your *Epistle* is full of bold reasoning in advance of your age, and still more in advance of those craven writers who rhyme for the booksellers and restrict themselves within the compass of a royal censor, who is either jealous of them, or more cowardly than they are themselves.
 
 > *[Margin: 5]*
+
+What are they but miserable birds, with their wings close clipped, who, longing to soar, are for ever falling back to earth, breaking their legs! You have a fearless genius, and your work sparkles with imagination. I much prefer your generous faults to the mediocre prettinesses with which we are cloyed. If you will allow me to tell you where I think you can improve yourself in your art, I should say: Beware, lest in attempting the grand, you overshoot the mark and fall into the grandiose: only employ true similes: and be sure always to use exactly the right word.
 
 Shall I give you an infallible little rule for verse? Here it is. When a thought is just and noble, something still remains to be done with it: see if the way you have expressed it in verse would be effective in prose: and if your verse, without the swing of the rhyme, seems to you to have a word too many—if there is the least defect in the construction—if a conjunction is forgotten—if, in brief, the right word is not used, or not used in the right place, you must then conclude that the jewel of your thought is not well set. Be quite sure that lines which have any one of these faults will never be learnt by heart, and never re-read: and the only good verses are those which one re-reads and remembers, in spite of oneself. There are many of this kind in your “Epistle”—lines which no one else in this generation can write at your age—such as were written fifty years ago.
 
@@ -1523,7 +1525,9 @@ The poetical work having arrived on June 18th, addressed to M. Freytag, with the
 
 “*Mme. de Montaigu,*” Lady Mary Wortley Montagu, the famous letter-writer, who introduced inoculation into England from the East in 1717 (see Letter LX, “On Lady Mary Wortley Montagu”).
 
-“*The late Queen.*” This was Queen Caroline of England, wife of George II. “*That Fontenelle would have outlived Mme. d’Aumont.*” Fontenelle—in Voltaire’s own words “poet, philosopher, scholar”—the nephew of the great Corneille, was known as the author of the *Plurality of Worlds* and for his extraordinary length of days. “Fontenelle,” said Voltaire, “was a Norman, he cheated even nature.” He died in 1757, being a hundred years old.]
+“*The late Queen.*” This was Queen Caroline of England, wife of George II.
+
+“*That Fontenelle would have outlived Mme. d’Aumont.*” Fontenelle—in Voltaire’s own words “poet, philosopher, scholar”—the nephew of the great Corneille, was known as the author of the *Plurality of Worlds* and for his extraordinary length of days. “Fontenelle,” said Voltaire, “was a Norman, he cheated even nature.” He died in 1757, being a hundred years old.]
 
 <span class="small-caps">Near Colmar</span>, October 3, 1753.
 
@@ -1541,7 +1545,9 @@ I dare not ask you to give my respects and sympathy to the Duc d'Aumont. Who wou
 
 #### *To Mme. du Deffand*
 
-[The Marquise du Deffand, wit, letter-writer, and *salonière*, was one of “those women of brilliant talents who” under the old régime “violated all the common duties of life and gave very pleasant little suppers.” She had visited Voltaire in the Bastille in 1726, when he was twenty-seven: he visited her when he came to Paris in 1778, when he was eighty-three. After she became blind in 1753 he was her constant and sympathetic correspondent. Only Horace Walpole excelled his devotion as her friend. "*Mme. de Staal*," who had been Mdlle. de Launay, and was still companion to the Duchesse du Maine, with whom Voltaire had first stayed at Sceaux as a brilliant youth of one and twenty (see Letter XLIX, "On the Memoirs of Lord Bolingbroke"). Mme. de Staal recounted, with a satiric pen, the gossip of the Maine court to Mme. du Deffand in Paris: and has left behind her brilliant and bitter Memoirs.
+[The Marquise du Deffand, wit, letter-writer, and *salonière*, was one of “those women of brilliant talents who” under the old régime “violated all the common duties of life and gave very pleasant little suppers.” She had visited Voltaire in the Bastille in 1726, when he was twenty-seven: he visited her when he came to Paris in 1778, when he was eighty-three. After she became blind in 1753 he was her constant and sympathetic correspondent. Only Horace Walpole excelled his devotion as her friend.
+
+"*Mme. de Staal*," who had been Mdlle. de Launay, and was still companion to the Duchesse du Maine, with whom Voltaire had first stayed at Sceaux as a brilliant youth of one and twenty (see Letter XLIX, "On the Memoirs of Lord Bolingbroke"). Mme. de Staal recounted, with a satiric pen, the gossip of the Maine court to Mme. du Deffand in Paris: and has left behind her brilliant and bitter Memoirs.
 
 "*I am in receipt of annuities from two potentates.*" These were the Duke of Würtemberg and the Elector Palatine.
 
@@ -1638,7 +1644,9 @@ If M. de Formont is still with you, pray remember me to him: if he has left, rem
 
 I perceive that, in the long run, there is really nothing worth the trouble of leaving the house for. Illness has great advantages: it spares one society. It is different for you, madam: society is as necessary to you as a violin to Guignon—who is the *King* of the violin.
 
-M. d'Alembert is worthy of you: and much too good for his generation. He has repeatedly honoured me far above my deserts, and he can be sure, if I regard him as the first of our philosophers with wit, it is not out of gratitude. I do not often write to you, madam, although the next best thing to having a letter from you is answering one: but I am overwhelmed with hard work, and divide my time between it and the colic. I have no leisure—I am always either ill or working. That makes life a full one, though not a perfectly happy one: but where is happiness to be found? *I* have not the slightest idea: it is a very nice problem to solve.
+M. d'Alembert is worthy of you: and much too good for his generation. He has repeatedly honoured me far above my deserts, and he can be sure, if I regard him as the first of our philosophers with wit, it is not out of gratitude.
+
+I do not often write to you, madam, although the next best thing to having a letter from you is answering one: but I am overwhelmed with hard work, and divide my time between it and the colic. I have no leisure—I am always either ill or working. That makes life a full one, though not a perfectly happy one: but where is happiness to be found? *I* have not the slightest idea: it is a very nice problem to solve.
 
 ### Letter 54: J. J. Rousseau
 
@@ -1754,7 +1762,9 @@ When two generals engage in battle, though both are equally men of honour, one *
 
 1757.
 
-Sir, although I am almost unknown to you, I think it is my duty to send you a copy of the letter I have just received from the Maréchal de Richelieu: honour, humanity, and justice demand that it should reach your hands. This noble and unsolicited testimony of one of the most honest and generous of my fellow-countrymen makes me conclude that your judges will render you the same justice.
+Sir, although I am almost unknown to you, I think it is my duty to send you a copy of the letter I have just received from the Maréchal de Richelieu: honour, humanity, and justice demand that it should reach your hands.
+
+This noble and unsolicited testimony of one of the most honest and generous of my fellow-countrymen makes me conclude that your judges will render you the same justice.
 
 I am, with respect,
 
@@ -1850,7 +1860,9 @@ The only good books of that particular kind are those which set a picture consta
 
 After *Clarissa* I re-read some chapters of Rabelais, such as the fight of brother Jean des Entommeures, and the meeting of the council of Pierochole: I know them almost by heart: but I re-read them with the greatest pleasure, for they give a most vivid picture of life.
 
-Not that I compare Rabelais with Horace: but if Horace is the first writer of good epistles, Rabelais, at his best, is the first of buffoons. Two men of this kind in a nation are not needed: but one there must be. I am sorry I once decried him. But there are pleasures superior to all this sort of thing: those of seeing the grass grow in the fields, and the abundant harvest ripen. That is man's true life: all the rest is vanity.
+Not that I compare Rabelais with Horace: but if Horace is the first writer of good epistles, Rabelais, at his best, is the first of buffoons. Two men of this kind in a nation are not needed: but one there must be. I am sorry I once decried him.
+
+But there are pleasures superior to all this sort of thing: those of seeing the grass grow in the fields, and the abundant harvest ripen. That is man's true life: all the rest is vanity.
 
 Forgive me, madam, for speaking to you of a pleasure enjoyed through the eyes: you only know the pleasures of the soul. The way you bear your affliction is wholly admirable: you enjoy, anyhow, all the advantages of society. It is true that that often comes to mean merely giving one's opinion on the news of the day; which, in the long run, seems to me exceedingly insipid. Only our tastes and passions make this world supportable. You replace the passions by philosophy, a poor substitute: while I replace them with the tender and respectful attachment I have always felt for you.
 
@@ -1897,7 +1909,9 @@ Feeble as I am, I write to tell you that I shall never console myself for an epi
 
 #### *To M. de Bastide*
 
-[*M. de Bastide* was the author of a book called *The New Spectator.* This letter gives a good example of Voltaire's delicately ironical method, though unfortunately much of the delicacy is inevitably lost in a translation.]
+[*M. de Bastide* was the author of a book called *The New Spectator.*
+
+This letter gives a good example of Voltaire's delicately ironical method, though unfortunately much of the delicacy is inevitably lost in a translation.]
 
 1760.
 
@@ -1921,7 +1935,9 @@ What is the result? Men and beasts waste away, their stock becomes feeble, work 
 
 Patience is another virtue carried to excess, perhaps, in the country. If the tax collectors limited themselves to executing the will of their lord, to be patient would be a duty: but if you question these good folk who supply us with bread, they will tell you that the manner in which the taxes are levied is a hundred times more onerous than the tax itself. Their patience ruins them and their landowners with them.
 
-The evangelical pulpit has reproached kings and the great a hundred times for their harshness to the poor. The fault has been corrected—in excess. The royal antechambers overflow with servants better fed and better clothed than the lords of the parishes whence they come. This excess of charity robs the country of soldiers, and the land of labourers. *Spectator of the World*, do not let the scheme of reforming our virtues shock you: the founders of religious orders have reformed each other. Another reason for encouragement is that it is perhaps easier to discern an excess of good than to pronounce on the nature of evil. Believe me, dear *Spectator*, I cannot urge you too strongly to reform our virtues: men cling too tightly to their vices.
+The evangelical pulpit has reproached kings and the great a hundred times for their harshness to the poor. The fault has been corrected—in excess. The royal antechambers overflow with servants better fed and better clothed than the lords of the parishes whence they come. This excess of charity robs the country of soldiers, and the land of labourers.
+
+*Spectator of the World*, do not let the scheme of reforming our virtues shock you: the founders of religious orders have reformed each other. Another reason for encouragement is that it is perhaps easier to discern an excess of good than to pronounce on the nature of evil. Believe me, dear *Spectator*, I cannot urge you too strongly to reform our virtues: men cling too tightly to their vices.
 
 ### Letter 65: M. le Comte d'Argental
 
@@ -2001,7 +2017,9 @@ You would like to know how this European protest against the judicial murder of 
 
 Nothing more clearly reveals the existence of that imperceptible chain which links all the events of this miserable world.
 
-At the end of March, 1762, a traveller, who had come through Languedoc and arrived in my little retreat two miles from Geneva, told me of the sacrifice of Calas, and assured me that he was innocent. I answered him that the crime was not a probable one, but that it was still more improbable that Calas' judges should, without any motive, break an innocent man on the wheel. I heard the next day that one of the children of this unfortunate man had taken refuge in Switzerland, fairly near my cottage. His flight made me presume the guilt of the family. However, I reflected that the father had been condemned to death for having, by himself, assassinated his son on account of his religion, and that, at the time of his death, this father was sixty-nine years old. I never remember to have read of any old man being possessed by so horrible a fanaticism. I have always observed that this mania is usually confined to young people, with weak, heated, and unstable imaginations, inflamed by superstition. The fanatics of the Cevennes were madmen from twenty to thirty years of age, trained to prophesy since childhood. Almost all the convulsionists I had seen in any large numbers in Paris were young girls and boys. Among the monks the old are less carried away and less liable to the fury of the zealot than those just out of their novitiate. The notorious assassins, goaded by religious frenzy, have all been young people, as have all those who have pretended to be possessed—no one ever saw an old man exorcised. This reasoning made me doubt a crime, which was, moreover, unnatural. I was ignorant of its circumstances.
+At the end of March, 1762, a traveller, who had come through Languedoc and arrived in my little retreat two miles from Geneva, told me of the sacrifice of Calas, and assured me that he was innocent. I answered him that the crime was not a probable one, but that it was still more improbable that Calas' judges should, without any motive, break an innocent man on the wheel.
+
+I heard the next day that one of the children of this unfortunate man had taken refuge in Switzerland, fairly near my cottage. His flight made me presume the guilt of the family. However, I reflected that the father had been condemned to death for having, by himself, assassinated his son on account of his religion, and that, at the time of his death, this father was sixty-nine years old. I never remember to have read of any old man being possessed by so horrible a fanaticism. I have always observed that this mania is usually confined to young people, with weak, heated, and unstable imaginations, inflamed by superstition. The fanatics of the Cevennes were madmen from twenty to thirty years of age, trained to prophesy since childhood. Almost all the convulsionists I had seen in any large numbers in Paris were young girls and boys. Among the monks the old are less carried away and less liable to the fury of the zealot than those just out of their novitiate. The notorious assassins, goaded by religious frenzy, have all been young people, as have all those who have pretended to be possessed—no one ever saw an old man exorcised. This reasoning made me doubt a crime, which was, moreover, unnatural. I was ignorant of its circumstances.
 
 I had young Calas to my house. I expected to find him a religious enthusiast, such as his country has sometimes produced. I found a simple and ingenuous youth, with a gentle and very interesting countenance, who, as he talked to me, made vain efforts to restrain his tears. He told me that he was at Nîmes, apprenticed to a manufacturer, when he heard that his whole family was about to be condemned to death at Toulouse, and that almost all Languedoc believed them guilty. He added that, to escape so fearful a disgrace, he had come to Switzerland to hide himself.
 
@@ -2041,7 +2059,9 @@ Your passions are humanity, a love of truth, and a hatred of calumny. Our friend
 
 I have only done in the fearful cases of the Calas and the Sirvens what all men do: I have followed my bent. A philosopher's is not to pity the unhappy—it is to be of use to them.
 
-I know how furiously fanaticism attacks philosophy, whose two daughters, Truth and Tolerance, fanaticism would fain destroy as it destroyed the Calas: while philosophy only wishes to render innocuous the offspring of fanaticism, Falsehood and Persecution. Those who do not reason try to bring into discredit those who do: they have confused the philosopher with the sophist: and have greatly deceived themselves. The true philosopher can be aroused against the calumny which so often attacks himself: he can overwhelm with everlasting contempt the vile mercenary who twice a month outrages sense, good taste, and morality: he can even expose to ridicule, in passing, those who insult literature in the sanctuary where they should have honoured it: but he knows nothing of cabals, underhand dealings, or petty revenge. Like the sage of Montbar, like the sage of Voré, he knows how to make the land fruitful and those who dwell on it happier. The real philosopher clears uncultivated ground, adds to the number of ploughs and, so, to the number of inhabitants: employs and enriches the poor: encourages marriages and finds a home for the orphan: does not grumble at necessary taxes, and puts the agriculturist in a condition to pay them promptly. He expects nothing from others, and does them all the good he can. He has a horror of hypocrisy, but he pities the superstitious: and, finally, he knows how to be a friend.
+I know how furiously fanaticism attacks philosophy, whose two daughters, Truth and Tolerance, fanaticism would fain destroy as it destroyed the Calas: while philosophy only wishes to render innocuous the offspring of fanaticism, Falsehood and Persecution.
+
+Those who do not reason try to bring into discredit those who do: they have confused the philosopher with the sophist: and have greatly deceived themselves. The true philosopher can be aroused against the calumny which so often attacks himself: he can overwhelm with everlasting contempt the vile mercenary who twice a month outrages sense, good taste, and morality: he can even expose to ridicule, in passing, those who insult literature in the sanctuary where they should have honoured it: but he knows nothing of cabals, underhand dealings, or petty revenge. Like the sage of Montbar, like the sage of Voré, he knows how to make the land fruitful and those who dwell on it happier. The real philosopher clears uncultivated ground, adds to the number of ploughs and, so, to the number of inhabitants: employs and enriches the poor: encourages marriages and finds a home for the orphan: does not grumble at necessary taxes, and puts the agriculturist in a condition to pay them promptly. He expects nothing from others, and does them all the good he can. He has a horror of hypocrisy, but he pities the superstitious: and, finally, he knows how to be a friend.
 
 I perceive that I am painting your portrait: the resemblance would be perfect, were you so fortunate as to live in the country.
 
@@ -2228,7 +2248,9 @@ In my rôle of garrulous old man I will tell you an anecdote. I asked Pope one d
 
 I have confessed, sir, all that was in my heart. I own that I was much in the wrong in not paying attention to the fact that the Count of Leicester was first called Dudley: but if the fancy takes you to enter the House of Lords and change your name, I shall always remember the name of Walpole with the profoundest esteem.
 
-Before despatching this letter, I have found time, sir, to read your *Richard III.* You would be an excellent attorney-general. You weigh all the pros and cons: still, I think I detect that you have a secret liking for the hunchback. You cannot help wishing he had been a pretty fellow, if not a fine fellow. Calmet, the Benedictine, wrote a long dissertation to prove that Christ had a beautiful countenance. I wish I could agree with you that Richard III was neither so ugly nor so wicked as he is said to have been: but I should not have cared to have had anything to do with him. Your *white rose* and your *red rose* were full of fearful thorns for the nation.
+Before despatching this letter, I have found time, sir, to read your *Richard III.* You would be an excellent attorney-general. You weigh all the pros and cons: still, I think I detect that you have a secret liking for the hunchback. You cannot help wishing he had been a pretty fellow, if not a fine fellow.
+
+Calmet, the Benedictine, wrote a long dissertation to prove that Christ had a beautiful countenance. I wish I could agree with you that Richard III was neither so ugly nor so wicked as he is said to have been: but I should not have cared to have had anything to do with him. Your *white rose* and your *red rose* were full of fearful thorns for the nation.
 
 > Those gracious kings are all a pack of rogues.
 
@@ -2350,7 +2372,9 @@ In the midst of all the doubts which we have discussed for four thousand years i
 
 There are some charlatans who admit no doubts. We know nothing of first principles. It is surely very presumptuous to define God, the angels, spirits, and to pretend to know precisely why God made the world, when we do not know why we can move our arms at our pleasure.
 
-Doubt is not a pleasant condition, but certainty is an absurd one. What is most repellent in the *System of Nature* —after the recipe to make eels from flour—is the audacity with which it decides that there is no God, without even having tried to prove the impossibility. There is some eloquence in the book: but much more rant, and no sort of proof. It is a pernicious work, alike for princes and people:
+Doubt is not a pleasant condition, but certainty is an absurd one.
+
+What is most repellent in the *System of Nature* —after the recipe to make eels from flour—is the audacity with which it decides that there is no God, without even having tried to prove the impossibility. There is some eloquence in the book: but much more rant, and no sort of proof. It is a pernicious work, alike for princes and people:
 
 “Si Dieu n’existait pas, il faudrait l’inventer.”
 
@@ -2633,7 +2657,9 @@ I have the honour to be, etc.,
 
 #### *To the Marquis de Florian at Bijou-Ferney*
 
-[*The Marquis de Florian* was the second husband of Voltaire’s niece, Mme. de Fontaine. After her death in 1772 he had married a pretty little Protestant whom he had met at Voltaire’s home: and the couple had taken up their abode at a little house near Ferney. “*Half dead this last fortnight since his accident.*” On February 25th Voltaire had broken a blood-vessel and had been alarmingly ill.
+[*The Marquis de Florian* was the second husband of Voltaire’s niece, Mme. de Fontaine. After her death in 1772 he had married a pretty little Protestant whom he had met at Voltaire’s home: and the couple had taken up their abode at a little house near Ferney.
+
+“*Half dead this last fortnight since his accident.*” On February 25th Voltaire had broken a blood-vessel and had been alarmingly ill.
 
 “*You know there has been much talk of war*” —against England, France having pledged herself to intervene as the ally of America (see Letter LXXXI, “A Dying Testimony”).
 

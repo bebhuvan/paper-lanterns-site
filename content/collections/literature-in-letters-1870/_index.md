@@ -568,27 +568,27 @@
   {
    "format": "epub",
    "file": "literature-in-letters-1870.epub",
-   "bytes": 465977,
-   "sha256": "8650e1ab64fbc0b324c2a570451829ae3333476544af86bdb3dcda8273371f72"
+   "bytes": 466226,
+   "sha256": "e77797c0a02974804fe220426da7da653d76aab5916395c0172d373ee0b6f4c9"
   },
   {
    "format": "markdown",
    "file": "literature-in-letters-1870.md",
-   "bytes": 968052,
-   "sha256": "71095ecd7b3de8406ca08456a397b5eefe80b3aa4b46396dfd2b26a6b09ada97"
+   "bytes": 968075,
+   "sha256": "5a1d90bd60a7de0cd0b1dd0d86af69a52833660e0e644bbcdf99da7e8325aa1f"
   },
   {
    "format": "tei",
    "file": "literature-in-letters-1870.tei.xml",
-   "bytes": 1132451,
-   "sha256": "712396b9177a0b73a191aa7550db4b4a1944f1a6a6660c5f118ec4488227b4da"
+   "bytes": 1132903,
+   "sha256": "1bfa404762c7157973631e284b0708921cbf63116b43f385a20f4ccf4d0af349"
   }
  ],
  "scan_base": "https://archive.org/download/literatureinlett00holcuoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:57:07Z",
-  "source_ast_sha256": "b97ee7dcd63f561dfb8de80b3bc56425c9d0cf95c6b11f9107f0a6d0aa2b00ab",
+  "compiled_at": "2026-11-28T16:30:43Z",
+  "source_ast_sha256": "9fb67613d9118963f4ab22c645c93b2e88910149a94e1f78d64ab88c45c5f322",
   "hugo_renderer_version": "1.0.0"
  }
 }

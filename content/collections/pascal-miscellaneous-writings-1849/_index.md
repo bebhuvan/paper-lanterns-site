@@ -264,27 +264,27 @@
   {
    "format": "epub",
    "file": "pascal-miscellaneous-writings-1849.epub",
-   "bytes": 396180,
-   "sha256": "9a68041196e994109708b3f44d8feb166aae898874b3b891b8f921b21a99499b"
+   "bytes": 396260,
+   "sha256": "78f19bf1ad089ac08ae238bbf6a36a39856196d75fa940f91bc4b8c1e026176e"
   },
   {
    "format": "markdown",
    "file": "pascal-miscellaneous-writings-1849.md",
-   "bytes": 661899,
-   "sha256": "a88d6f8f1a8a948250913a869596ae43140b1a22b2bcbdeb6b1bc34db0dfafa7"
+   "bytes": 661909,
+   "sha256": "af248f806f682943b16e59b48f0be4bbf30ce5040c4c9496cca4572bcc374bc1"
   },
   {
    "format": "tei",
    "file": "pascal-miscellaneous-writings-1849.tei.xml",
-   "bytes": 780975,
-   "sha256": "ebf4ac6b63ea0682bcb350b718a3175889c386234b7eb5abff82e516268a4350"
+   "bytes": 781179,
+   "sha256": "b01a83a178092d52483a564c3047934d0483ee95154f7a3ab7098b8c48adb238"
   }
  ],
  "scan_base": "https://archive.org/download/cu31924029054439/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:57:30Z",
-  "source_ast_sha256": "5c0a2a3235b07c52bc8bb650c318ae8f97ba3789a7df61121d3edec0e2dfbf1f",
+  "compiled_at": "2026-11-28T16:30:57Z",
+  "source_ast_sha256": "532e7d72e125a17508404458b2e189d34387c1517a89096868b28d57264da286",
   "hugo_renderer_version": "1.0.0"
  }
 }

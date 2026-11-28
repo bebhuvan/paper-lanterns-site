@@ -145,27 +145,27 @@
   {
    "format": "epub",
    "file": "broughton-mahratta-1809.epub",
-   "bytes": 343749,
-   "sha256": "05c0a8cce6f87700e9f662173e9d01d0b466b78cdffdd72d6f2af48fa4b666bb"
+   "bytes": 343802,
+   "sha256": "b598234dbafb65cf3cdf46931de33aab92bf6efdcce93c73911c5981c34f612c"
   },
   {
    "format": "markdown",
    "file": "broughton-mahratta-1809.md",
-   "bytes": 565685,
-   "sha256": "d48f433391d4c75d6c662dc0401fe275ed2d5d0aa5a09563f99a03bdfa02e676"
+   "bytes": 565690,
+   "sha256": "d9f15f148b0b863bbf766808ac3c689860ea4a94790d4325b8cf9ab05681f528"
   },
   {
    "format": "tei",
    "file": "broughton-mahratta-1809.tei.xml",
-   "bytes": 633187,
-   "sha256": "6a86c505b69c76905b1e6fb23dc2661a5ca5303b854081692434b46d088f93f9"
+   "bytes": 633297,
+   "sha256": "baf66def95ae252a5a2b3596cbe3fc547b1abd5d2ed385ff11d7e38046791796"
   }
  ],
  "scan_base": "https://archive.org/download/letterswrittenin00brou/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-v1",
-  "compiled_at": "2026-11-28T12:55:18Z",
-  "source_ast_sha256": "f701ba619f628ad37f081c13e014c84141fd4a3120b7420a83442030bfed12a2",
+  "compiled_at": "2026-11-28T16:29:30Z",
+  "source_ast_sha256": "0c8739b9885fcdb74d6d7f68034558591efa74ff4e31a85a5d5c5aff0fbccd5d",
   "hugo_renderer_version": "1.0.0"
  }
 }

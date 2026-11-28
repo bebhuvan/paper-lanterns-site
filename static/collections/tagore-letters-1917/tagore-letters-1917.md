@@ -76,7 +76,9 @@ A fine road runs from Cuttack to Puri. It rises high out of the fields on either
 
 Here and there half dry water courses crossed our path, and near these, strings of mat-covered bullock-carts were drawn up; little thatched sweet-meat shops lined the road-side; and in shelters under the shade of trees pilgrims were busy attending to their meals. At the sight of each newly arriving carriage or cart, beggars swarmed round with a variety of wails in a medley of tongues.
 
-As we drew nearer and nearer to Puri, the concourse of pilgrims grew denser and denser, some scattered in groups along the road, others under the trees or by the side of pools, stretched in repose, or cooking their food. At frequent intervals there came temples, pilgrim rest houses and big artificial tanks.[^fn-p0009-1] Then, to our right hand there spreads a large lake-like sheet of water beyond which the temple of Jagannath towers into view. And, suddenly, as we emerge from a clump of trees, we see before us a broad stretch of sand, edged with a deep blue line—the sea!
+As we drew nearer and nearer to Puri, the concourse of pilgrims grew denser and denser, some scattered in groups along the road, others under the trees or by the side of pools, stretched in repose, or cooking their food. At frequent intervals there came temples, pilgrim rest houses and big artificial tanks.[^fn-p0009-1]
+
+Then, to our right hand there spreads a large lake-like sheet of water beyond which the temple of Jagannath towers into view. And, suddenly, as we emerge from a clump of trees, we see before us a broad stretch of sand, edged with a deep blue line—the sea!
 
 ### Letter 4: Rabindranath Tagore
 

@@ -224,27 +224,27 @@
   {
    "format": "epub",
    "file": "alciphron-letters-1922.epub",
-   "bytes": 158342,
-   "sha256": "7155eb6600cf33ac36a1d744911f6363ecca4243e890d373e5ee103549e30017"
+   "bytes": 158355,
+   "sha256": "8073cd66f3dccf4ca824621f19f0efb9da0a575e725f90ba7b9c58cfeb2082e5"
   },
   {
    "format": "markdown",
    "file": "alciphron-letters-1922.md",
-   "bytes": 220885,
-   "sha256": "5d886952505d9d462ad21daa3b2c68972bbf0ab002ae3f6c65722e9f91864501"
+   "bytes": 220887,
+   "sha256": "426ba9cd3f56460d182ba33d0e481ad3796ff741a78b706d54887da59f8544d2"
   },
   {
    "format": "tei",
    "file": "alciphron-letters-1922.tei.xml",
-   "bytes": 278371,
-   "sha256": "ac79791f8abead7e8458e303f9fd8831bfb6d4aebf377a8ea0ff76d7d151ce33"
+   "bytes": 278415,
+   "sha256": "369c7a24ca6468baed2bec4090a61866476973d06f32a1764335ef0fd19d7b2a"
   }
  ],
  "scan_base": "https://archive.org/download/lettersfromcount00alciuoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:55:21Z",
-  "source_ast_sha256": "e36f0846ad7540f23257e7d1ff1e6f54e873eb36147bb75d0ff10c03e163f58f",
+  "compiled_at": "2026-11-28T16:29:31Z",
+  "source_ast_sha256": "42dde94f7519b03b5654b8850f85cb6b69088858ba90b90bd6bb10312ba06b36",
   "hugo_renderer_version": "1.0.0"
  }
 }

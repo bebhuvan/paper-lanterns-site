@@ -352,27 +352,27 @@
   {
    "format": "epub",
    "file": "fronto-correspondence-vol2-1929.epub",
-   "bytes": 262950,
-   "sha256": "9058925b94dd37b840e787a46c2ce6d4a412b52e43d749204b5f4fef25db3bea"
+   "bytes": 262978,
+   "sha256": "1da3e4a012b9622ce21b336994f80fc1609ccdce4d16c8687dc645f84bfaa21f"
   },
   {
    "format": "markdown",
    "file": "fronto-correspondence-vol2-1929.md",
-   "bytes": 428685,
-   "sha256": "8856aa98222699dcdd987759d120f98820b7c8881d42770b05895715f0c2efbd"
+   "bytes": 428688,
+   "sha256": "3d4fb4853b84d77368421e3bee12fae9dbf3901c86f9dcb3781712ef7f1c68f6"
   },
   {
    "format": "tei",
    "file": "fronto-correspondence-vol2-1929.tei.xml",
-   "bytes": 578330,
-   "sha256": "7c5d276a5cc6782aa3bee872c684950dc7b066096a74aac009b95a546ddfc5d1"
+   "bytes": 578396,
+   "sha256": "e0d85aba21de48927270281dfa42cc9fc54e52ee5f8e9883e8b138660e5f52c3"
   }
  ],
  "scan_base": "https://archive.org/download/frontocorrespond0002crha/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T12:56:30Z",
-  "source_ast_sha256": "c756ef45470ae93279143c732315e1db0b4bcfb7832ce842aca10af8965622a7",
+  "compiled_at": "2026-11-28T16:30:07Z",
+  "source_ast_sha256": "7d28452b7a18d05c002fa6889a138acfe9b0d6a33f1ea0ff71bbc7a9fd6a0543",
   "hugo_renderer_version": "1.0.0"
  }
 }

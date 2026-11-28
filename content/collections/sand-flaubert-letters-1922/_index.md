@@ -184,27 +184,27 @@
   {
    "format": "epub",
    "file": "sand-flaubert-letters-1922.epub",
-   "bytes": 381632,
-   "sha256": "51648ced517e6a3a8eea7d6adb0e230bc3cafe0eea8b5e7266eb29e4387d041d"
+   "bytes": 381638,
+   "sha256": "67f502e6917745c0dc45c02667a19a687e20b4b9e66d2fbc592f7ebd5be24de6"
   },
   {
    "format": "markdown",
    "file": "sand-flaubert-letters-1922.md",
-   "bytes": 728679,
-   "sha256": "49c979162b9e0e8f3b5ef6dce12d7ead431770be8ef993ae822a9742c27e4e9d"
+   "bytes": 728680,
+   "sha256": "ed96c1006940f5b608e414b85f801b8b4a9cbebb048170f5f10480e1752790ac"
   },
   {
    "format": "tei",
    "file": "sand-flaubert-letters-1922.tei.xml",
-   "bytes": 956645,
-   "sha256": "09005f073b5c6e2365003a509f8dac9fab3ff8fab55cb79bab4454e56c05cdf3"
+   "bytes": 956667,
+   "sha256": "f1f3419c63bdcbcfaecac9a84c57c21ccd6dd15a8c5783ea73762499d48a6293"
   }
  ],
  "scan_base": "https://archive.org/download/georgesandgustav00sand/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-batch-v1",
-  "compiled_at": "2026-11-28T12:58:12Z",
-  "source_ast_sha256": "61c3f85a3cd09e4864518812173c1f0e27bbb9c007ab1960323b14e18f43b93a",
+  "compiled_at": "2026-11-28T16:31:35Z",
+  "source_ast_sha256": "259cdb9095f7d1c97a6047645fab256e14a560f80a1f93be48249f37d05f8f36",
   "hugo_renderer_version": "1.0.0"
  }
 }
