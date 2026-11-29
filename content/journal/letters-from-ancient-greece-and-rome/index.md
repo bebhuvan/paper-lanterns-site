@@ -15,6 +15,8 @@ Hello, readers.
 
 [Gemini](https://deepmind.google/technologies/gemini/) just helped me finish extracting text from a massive batch of ancient Greek and Roman letters—22 volumes in all, totaling 2,458 letters—and honestly, it's a little shocking how good these models have become.
 
+This batch of letters was made possible thanks to the generous donation of credits by the awesome and wonderful [Prayag](https://x.com/prayagverma).
+
 Like I mentioned in the [introductory post](/journal/welcome-to-paper-lanterns/), in the first year of Paper Lanterns being around, I had digitized about four collections of letters. Right now, in the last month alone, I've been able to digitize [74 collections of letters](/collections/), totaling 8,603 letters (over 8,700 if you count the individual curated ones). That's ridiculous.
 
 Just as a disclosure: the extraction and assembly are not perfect. There are still issues here and there—low single-digit error rates when it comes to extraction, assembly, segmenting letters, and so on. Considering I'm doing all of this solo, that's an acceptable rate of error for me. As I wrote in the [introductory blog post](/journal/welcome-to-paper-lanterns/), the idea is also to build a community of people around this and hopefully clean these up together over time (you can read more on [how these letters are read](/reading/)). And in the meanwhile, I continue to use these tools to look for errors and keep cleaning things up myself. In the last few days alone, all the existing collections have gone through multiple iterations of reviews and fixes, and I'll continue doing that.
