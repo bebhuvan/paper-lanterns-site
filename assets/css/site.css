@@ -316,33 +316,64 @@ html[data-theme="night"] .salutations a { color: var(--ink-3); }
 /* Two covers per row on phones. */
 .covers { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 16px; }
 .cover-card { display: flex; flex-direction: column; gap: 10px; }
+/* A cover is a small cloth-bound volume (D37): deep era colour on a fine linen weave with a shaded spine, a double
+   gilt rule, cream type set like a title page, and the book's decades hung as glowing paper lanterns. Type is sized
+   in container units, so a cover keeps its proportions from a phone shelf to a share card. */
+.cover-card { container-type: inline-size; }
 .cover {
-  display: flex; flex-direction: column; aspect-ratio: 5 / 7; min-height: 0; overflow: hidden;
-  padding: 9% 9% 7%; background: var(--c-bg); color: var(--c-ink); --c-bg: #ececee; --c-ink: #232327; --c-acc: #3b3b42;
-  box-shadow: inset 0 0 0 1px rgba(18, 18, 20, 0.06);
+  position: relative; display: flex; flex-direction: column; aspect-ratio: 5 / 7; min-height: 0; overflow: hidden;
+  padding: 11% 11% 8.5% 13%; border-radius: 2px 4px 4px 2px;
+  --c-bg: #2d2d31; --c-ink: #f5f0e6; --c-acc: #cbc4b4; --c-glow: #f4d394; --lamp-cover: #f06a46;
+  background-color: var(--c-bg); color: var(--c-ink);
+  background-image:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.34), rgba(255, 255, 255, 0.08) 2%, rgba(0, 0, 0, 0.12) 3.6%, transparent 7%),
+    radial-gradient(90% 55% at 50% 30%, rgba(255, 222, 160, 0.12), transparent 70%),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03), rgba(0, 0, 0, 0.22)),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.014) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.045) 0 1px, transparent 1px 4px);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2), 0 3px 6px -2px rgba(0, 0, 0, 0.25), 0 18px 30px -18px rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-/* Colour follows the era of the letters, so a 17th-century volume reads as one at a glance. */
-.era-early { --c-bg: #f1e6cf; --c-ink: #3a2a10; --c-acc: #7a5419; }
-.era-c17 { --c-bg: #f3dfd8; --c-ink: #3d1711; --c-acc: #8b3224; }
-.era-c18 { --c-bg: #e2e8d6; --c-ink: #1f2a12; --c-acc: #46602b; }
-.era-c19a { --c-bg: #dce4f0; --c-ink: #121d30; --c-acc: #27406a; }
-.era-c19b { --c-bg: #e6dfef; --c-ink: #1f1530; --c-acc: #4f3a77; }
-.era-c20 { --c-bg: #d9e8e5; --c-ink: #0f2523; --c-acc: #1f5a53; }
-.cover .top { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; font-size: 11px; font-style: italic; color: var(--c-acc); }
-.cover .span { font-style: normal; font-variant-numeric: oldstyle-nums; letter-spacing: 0.02em; }
-.lanterns { display: block; width: 100%; height: auto; margin: 6% 0 2%; overflow: visible; }
-.lanterns .string, .lanterns .drop { stroke: var(--c-ink); stroke-width: 0.7; fill: none; }
-.lanterns .bulb { fill: var(--c-bg); stroke: var(--c-ink); stroke-width: 0.7; }
-.lanterns .lit { fill: var(--lamp); }
-.cover .hero { margin-top: auto; font-size: clamp(19px, 2.4vw + 6px, 34px); line-height: 1; letter-spacing: -0.025em; font-style: italic; overflow-wrap: break-word; }
-.cover .hero.title { font-style: normal; font-size: clamp(16px, 1.9vw + 6px, 27px); line-height: 1.05; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
-.cover .hero.pair { display: flex; flex-direction: column; gap: 4px; font-size: clamp(16px, 1.9vw + 5px, 26px); }
-.cover .pair-glyph { display: flex; align-items: center; width: 44px; margin: 2px 0; }
-.cover .pair-glyph .a { width: 6px; height: 6px; border-radius: 50%; background: var(--lamp); flex: none; }
-.cover .pair-glyph .l { flex: 1; height: 1px; background: var(--c-ink); }
-.cover .pair-glyph .b { width: 6px; height: 6px; border-radius: 50%; border: 1px solid var(--c-ink); flex: none; }
-.cover .sub { margin-top: 8px; font-size: clamp(11px, 0.9vw + 4px, 14px); line-height: 1.3; color: var(--c-acc); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.cover .foot { margin-top: 10px; padding-top: 7px; border-top: 1px solid var(--c-acc); display: flex; justify-content: space-between; gap: 8px; font-size: 11px; color: var(--c-acc); font-variant-numeric: oldstyle-nums; }
+/* Two gilt rules, a hair apart, as on a tooled cloth binding. */
+.cover::after {
+  content: ""; position: absolute; inset: 4.5% 4.5% 4.5% 7%; pointer-events: none; opacity: 0.5;
+  border: 1px solid var(--c-acc); box-shadow: inset 0 0 0 3px var(--c-bg), inset 0 0 0 4px var(--c-acc);
+}
+/* Colour still follows the era of the letters, now as deep book-cloth. */
+.cover.era-early { --c-bg: #4a3521; --c-acc: #d8bb86; }
+.cover.era-c17 { --c-bg: #5a2420; --c-acc: #e3b897; }
+.cover.era-c18 { --c-bg: #2f3c29; --c-acc: #cdc392; }
+.cover.era-c19a { --c-bg: #1f2e4b; --c-acc: #b6c5e2; }
+.cover.era-c19b { --c-bg: #3a2c4f; --c-acc: #ccbde2; }
+.cover.era-c20 { --c-bg: #183c39; --c-acc: #a6d0c6; }
+.cover > :not(.cover-lanterns) { position: relative; z-index: 1; flex-shrink: 0; }
+.cover .top { display: flex; flex-direction: column; align-items: center; gap: 0.5cqw; text-align: center; color: var(--c-acc); }
+.cover .top .series { font-size: max(9px, 4.9cqw); line-height: 1.25; font-style: italic; text-wrap: balance; }
+.cover .span { font-size: max(8px, 3.7cqw); letter-spacing: 0.2em; font-variant-numeric: lining-nums; }
+.cover-lanterns { display: block; flex: 1 1 0; min-height: 24px; width: 100%; margin: 3% 0 8%; overflow: visible; }
+.cover-lanterns .string, .cover-lanterns .drop, .cover-lanterns .tassel { stroke: var(--c-acc); stroke-width: 0.55; fill: none; opacity: 0.8; }
+.cover-lanterns .rivet { fill: var(--c-acc); }
+.cover-lanterns .halo { fill: var(--c-glow); filter: blur(5px); }
+.cover-lanterns .body { fill: var(--c-glow); }
+.cover-lanterns .rib { stroke: rgba(80, 40, 10, 0.28); stroke-width: 0.5; fill: none; }
+.cover-lanterns .cap { fill: var(--c-acc); }
+.cover-lanterns .lit .halo, .cover-lanterns .lit .body { fill: var(--lamp-cover); }
+.cover-lanterns .lit .body { fill-opacity: 1; }
+.cover .hero { font-size: 11.5cqw; line-height: 1.04; letter-spacing: -0.015em; font-style: italic; text-align: center; overflow-wrap: break-word; text-wrap: balance; }
+.cover .hero.title { font-style: normal; font-size: 9.2cqw; line-height: 1.08; letter-spacing: -0.01em; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.cover .hero.pair { display: flex; flex-direction: column; gap: 1.5cqw; align-items: center; color: var(--c-ink); font-size: 8.6cqw; }
+/* A lamp between two hairlines: the title page's rule, and the joining mark between two correspondents. */
+.cover .rule, .cover .pair-glyph { display: flex; align-items: center; justify-content: center; gap: 2.4cqw; width: 34%; margin: 4cqw auto 0; }
+.cover .pair-glyph { margin: 0.5cqw auto; }
+.cover .rule::before, .cover .rule::after, .cover .pair-glyph .l { content: ""; flex: 1; height: 1px; background: var(--c-acc); opacity: 0.7; }
+.cover .rule .a, .cover .pair-glyph .a { width: max(4px, 2cqw); height: max(4px, 2cqw); border-radius: 50%; background: var(--lamp-cover); flex: none; }
+.cover .pair-glyph .b { display: none; }
+.cover .sub { margin-top: 4cqw; font-size: max(10px, 5.3cqw); line-height: 1.34; color: var(--c-acc); text-align: center; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.cover.form-pair .sub { -webkit-line-clamp: 2; }
+.cover .foot { margin-top: 5cqw; padding-top: 3.5cqw; border-top: 1px solid color-mix(in srgb, var(--c-acc) 40%, transparent); display: flex; justify-content: space-between; gap: 8px; font-size: max(8px, 3.7cqw); letter-spacing: 0.16em; text-transform: uppercase; color: var(--c-acc); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .cover-card:hover .cover { transform: translateY(-4px); box-shadow: 0 2px 2px rgba(0, 0, 0, 0.2), 0 6px 10px -4px rgba(0, 0, 0, 0.3), 0 28px 40px -20px rgba(0, 0, 0, 0.65); }
+}
 .cover-card .printed { font-size: 14px; color: var(--ink-3); }
 .cover-card .t { font-size: 17px; line-height: 1.25; }
 .cover-card .who { font-size: 15px; line-height: 1.45; color: var(--ink-3); }
@@ -354,7 +385,6 @@ html[data-theme="night"] .salutations a { color: var(--ink-3); }
 @media (min-width: 761px) {
   .covers { margin-top: 72px; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px 32px; }
   .cover-card { gap: 14px; }
-  .cover .foot, .cover .top { font-size: 12px; }
   .cover-card .printed { font-size: 15px; }
   .cover-card .t { font-size: 19px; }
   .cover-card .who, .cover-card .voice { font-size: 16px; }
@@ -1006,7 +1036,7 @@ html.js .site-header:has(.menu[open]) { transform: none; }
 
 /* ---------- Book page (D22) ---------- */
 .book-hero { background: var(--c-bg, var(--wash)); color: var(--c-ink, var(--ink)); }
-/* On a dark page the title band keeps its era's hue but goes dark; the small covers stay light, like printed covers. */
+/* On a dark page the title band keeps its era's hue but goes dark. */
 html[data-theme="night"] .book-hero.era-early { --c-bg: #2a2318; --c-ink: #f1e6cf; --c-acc: #d4b07a; }
 html[data-theme="night"] .book-hero.era-c17 { --c-bg: #2c1c19; --c-ink: #f3dfd8; --c-acc: #e39a8a; }
 html[data-theme="night"] .book-hero.era-c18 { --c-bg: #1f251a; --c-ink: #e2e8d6; --c-acc: #a9c088; }

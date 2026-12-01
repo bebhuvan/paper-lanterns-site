@@ -38,17 +38,11 @@ body.og {
 
 /* A book with no frontispiece shows its typographic cover from the site, set to fill the plate. */
 .og-book .plate .cover-card { display: block; height: 100%; }
+/* Cover type is sized to the cover's width, so on the taller plate it needs only more room for the title and subtitle. */
+.og-book .plate .cover .hero.title { -webkit-line-clamp: 6; }
+.og-book .plate .cover .sub { -webkit-line-clamp: 4; }
 .og-book .plate .cover-card > :not(.cover) { display: none; }
-.og-book .plate .cover { height: 100%; aspect-ratio: auto; box-sizing: border-box; padding: 44px 40px 36px; box-shadow: none; }
-.og-book .plate .cover .top, .og-book .plate .cover .foot { font-size: 17px; }
-.og-book .plate .cover .hero { font-size: 46px; }
-.og-book .plate .cover .hero.title { font-size: 34px; -webkit-line-clamp: 6; }
-.og-book .plate .cover .hero.pair { font-size: 34px; }
-.og-book .plate .cover .pair-glyph { width: 64px; }
-.og-book .plate .cover .sub { margin-top: 12px; font-size: 18px; -webkit-line-clamp: 4; }
-.og-book .plate .cover .foot { margin-top: 16px; padding-top: 10px; }
-/* The plate is taller than a cover: keep every part at its own height rather than letting flex squeeze them together. */
-.og-book .plate .cover > * { flex-shrink: 0; }
+.og-book .plate .cover { height: 100%; aspect-ratio: auto; box-sizing: border-box; padding: 44px 40px 36px 48px; border-radius: 0; box-shadow: none; }
 
 /* Letter: the letter's own first words are the picture. */
 .og-letter .head { position: absolute; left: 80px; top: 64px; right: 80px; display: flex; align-items: center; gap: 14px;

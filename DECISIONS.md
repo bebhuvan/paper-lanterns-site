@@ -553,6 +553,23 @@ how the site is built; say why if you overturn one.
 - **Rejected:** removing the close button (the rail would then always take 300px from the scan view); a range for
   anthologies (it would suggest an order the book does not have).
 
+## D37. Covers as cloth-bound volumes with glowing lanterns (2026-12-01)
+
+- **Decision** (supersedes the look of D20; its three axes stay): each cover is a small cloth-bound book. Deep
+  era colour (umber, madder, moss, navy, plum, teal, graphite when undated) on a fine linen weave, a shaded spine and
+  a double gilt rule; cream type set centred like a title page (series and span above, writer or title as the hero,
+  a lamp between two hairlines, the book's title below, letters and printed year at the foot). The decade string,
+  pinned at both ends, carries paper lanterns that glow softly by how many letters their decade holds; the busiest
+  burns lamp-red. Lanterns shrink when many decades share the string, and the picture gives up height before any
+  text is cut. Cover type is sized in container units, so a cover keeps its proportions at every width and on the
+  share card without separate sizes. Covers no longer reuse the page's `.pair` colour, which had turned two-name
+  covers grey on the night page.
+- **Why:** the owner's review: the covers "suck". Pale tints with thin hairlines read as unfinished, most books
+  showed one or two dots on a wire over half an empty cover, and on the night page two-name covers were nearly
+  invisible. A second pass for refinement replaced hard-edged glow discs, a diagonal mesh and window-sized type.
+- **Rejected:** scan plates again (D19's reasons stand); an envelope or postage-stamp motif (a gimmick that would
+  say the same thing on every cover).
+
 ## Open questions for the owner
 
 1. **Curated letters' authenticity.** The old site's verification report covers 45 letters; 87 are live now. Should
