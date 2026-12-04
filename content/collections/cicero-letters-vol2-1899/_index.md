@@ -197,27 +197,27 @@
   {
    "format": "epub",
    "file": "cicero-letters-vol2-1899.epub",
-   "bytes": 471368,
-   "sha256": "94a796b435d33f51e29555da3f5d10d0152809b48fb83e14ab2da5236ad597b9"
+   "bytes": 471226,
+   "sha256": "040cfcaaddfab817d595bf0524ad548d1111e6b3777360f058ec90f7543c719c"
   },
   {
    "format": "markdown",
    "file": "cicero-letters-vol2-1899.md",
-   "bytes": 931896,
-   "sha256": "194977987bb74799728f294c7cbb62d437eaa972d6f901f02bce1c6e4e537a85"
+   "bytes": 933730,
+   "sha256": "c5c9b9b381e0af752d6b6cd808f338194279d89e25da5619c85b2d89a5b4cfca"
   },
   {
    "format": "tei",
    "file": "cicero-letters-vol2-1899.tei.xml",
-   "bytes": 1134240,
-   "sha256": "9afea01e28598b10cf7b3b63ddbc778feabf3c00fc6569531bc0ccb6dc81adcf"
+   "bytes": 1136071,
+   "sha256": "0a1b97be6a1fffd12c5af58fd746b38b5150e6a6b65bcdec29e8c0f9550c9a6c"
   }
  ],
  "scan_base": "https://archive.org/download/lettersofcicerow02cice/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:29:42Z",
-  "source_ast_sha256": "9eab178150acc3dd4c05cfcaf371179c0f9938a25b76250bd5e3b774bdd8c323",
+  "compiled_at": "2026-12-01T14:36:20Z",
+  "source_ast_sha256": "6af6519838890df2ac92e21f01784d2e1e8f6bf6186870238b2bc8aba52bf571",
   "hugo_renderer_version": "1.0.0"
  }
 }

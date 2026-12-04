@@ -32,5 +32,17 @@
 {{- $n := index $dec (string $d) -}}
 {{- $lanterns = $lanterns | append (dict "x" $x "y" $y "drop" (add 6 (mul 46 (math.Sqrt (div (float $n) $dmax)))) "lit" (eq $n $dmax) "decade" $d "n" $n) -}}
 {{- end -}}
+{{- $is_diary := or (eq $p.Params.collection "historical-diaries") (eq $p.Params.genre "diary") -}}
+{{- $ymax := 1 -}}{{- range $yc }}{{ $yn := int (index . 1) }}{{ if gt $yn $ymax }}{{ $ymax = $yn }}{{ end }}{{ end -}}
+{{- $ny := len $yc -}}
+{{- $year_bars := slice -}}
+{{- range $i, $row := $yc -}}
+{{- $yn := int (index $row 1) -}}
+{{- $gap := math.Min 14.0 (div 168.0 (math.Max $ny 1)) -}}
+{{- $bx := add (sub 100 (div (mul $gap (sub $ny 1)) 2)) (mul $gap $i) -}}
+{{- $bh := add 8 (mul 48 (math.Sqrt (div (float $yn) $ymax))) -}}
+{{- $year_bars = $year_bars | append (dict "x" $bx "h" $bh "lit" (eq $yn $ymax) "year" (index $row 0) "n" $yn) -}}
+{{- end -}}
 {{- return dict "era" $era "form" $form "writers" $writers "translators" $translators "span" $span "years" $years "lanterns" $lanterns
+    "is_diary" $is_diary "year_bars" $year_bars
     "credit" (index $p.Params.authors 0 | default $p.Params.author_or_editor) -}}

@@ -25,10 +25,10 @@
  "language": "en",
  "text_direction": "ltr",
  "counts": {
-  "letters": 87,
+  "letters": 86,
   "notes": 119,
   "pages": 398,
-  "dated_letters": 87
+  "dated_letters": 86
  },
  "provenance_tier": "machine_checked",
  "quality": {
@@ -70,7 +70,7 @@
   "verified": 0,
   "machine_reread": 18
  },
- "page_kinds": "ffffffffffffffffffffffLLLLLLLLnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnnnLLLLLLLLLLLLLLLLLLLLLLLnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLL.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaLLaaLLaaL.iiiiiiiiii",
+ "page_kinds": "ffffffffffffffffffffffLLLLLLLLnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnnnLLLLLLLLLLLLLLLLLLLLLLLnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLL.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaLLaaLLaaa.iiiiiiiiii",
  "page_runs": [
   [
    "f",
@@ -150,11 +150,7 @@
   ],
   [
    "a",
-   2
-  ],
-  [
-   "L",
-   1
+   3
   ],
   [
    ".",
@@ -318,7 +314,7 @@
   ],
   [
    1881,
-   3
+   2
   ],
   [
    1882,
@@ -373,7 +369,7 @@
    "start": "1871-07-08",
    "end": "1881-01-29",
    "source": "Chronological Table, pp. xv-xvi: Petersburg and Staraya Roussa from July 1871; dies 28 January 1881",
-   "count": 16
+   "count": 15
   }
  ],
  "unperiodised_count": 3,
@@ -390,27 +386,27 @@
   {
    "format": "epub",
    "file": "dostoevsky-family-friends-1914.epub",
-   "bytes": 324018,
-   "sha256": "05fa358c01caeea3b302b0a38420f658470eed7d71526df37ebbd07ce6f52a07"
+   "bytes": 323867,
+   "sha256": "66841e5ab52a16b4e6014f234b2c1a1976770a6e66d8da92f949901d789a34db"
   },
   {
    "format": "markdown",
    "file": "dostoevsky-family-friends-1914.md",
-   "bytes": 586985,
-   "sha256": "8e7b4a50d1693830c5b17f23a29b2910a93bdaf5cbe2292b49a7e6fe63650293"
+   "bytes": 589076,
+   "sha256": "e61c5e7d3708e5d0db3b82e0bed37d208049420b8e8939e2e5d51376aa7c007d"
   },
   {
    "format": "tei",
    "file": "dostoevsky-family-friends-1914.tei.xml",
-   "bytes": 689304,
-   "sha256": "7c366d0816ddfb4ee1f2584173232e03de2b44c66168bd0675bb2b80bf4622e3"
+   "bytes": 691081,
+   "sha256": "fe5b0ea2decdb0223d7df79ceaaedeb2ab168486e452759175cf3cdc8b4138e0"
   }
  ],
  "scan_base": "https://archive.org/download/lettersoffyodorm00dostrich/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:29:41Z",
-  "source_ast_sha256": "e0f5e021995be5fbb57fa580fa4977d4149b0967dbe45a7e07f37db04f146bbb",
+  "compiled_at": "2026-12-01T11:07:37Z",
+  "source_ast_sha256": "6e7efa54dd5847a7b16321742a055f4f8bad73d67476602c4d516c73ae01ff84",
   "hugo_renderer_version": "1.0.0"
  }
 }

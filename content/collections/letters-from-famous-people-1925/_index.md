@@ -21,7 +21,7 @@
  "language": "en",
  "text_direction": "ltr",
  "counts": {
-  "letters": 326,
+  "letters": 321,
   "notes": 0,
   "pages": 392,
   "dated_letters": 0
@@ -107,7 +107,7 @@
  ],
  "year_counts": [],
  "periods": [],
- "unperiodised_count": 326,
+ "unperiodised_count": 321,
  "frontispiece": {},
  "title_page": {
   "page": 1,
@@ -117,27 +117,27 @@
   {
    "format": "epub",
    "file": "letters-from-famous-people-1925.epub",
-   "bytes": 300237,
-   "sha256": "fbe60d9afa6a2c343e78dd03318cffea309c912baed059e0d12c276c1e1e8216"
+   "bytes": 300122,
+   "sha256": "308f3a05bbcce4b847d4a69d85dc48889912ee351bd0cec321691067356e38af"
   },
   {
    "format": "markdown",
    "file": "letters-from-famous-people-1925.md",
-   "bytes": 587938,
-   "sha256": "a2c4afefe224ae3421f132907ab99562eab47f58b20007133d64be01d226ea70"
+   "bytes": 588573,
+   "sha256": "826354d2c6a9997d1a452b2d042aea2527d36934ea23059c03c1cbd95ca6acda"
   },
   {
    "format": "tei",
    "file": "letters-from-famous-people-1925.tei.xml",
-   "bytes": 732044,
-   "sha256": "03b254dedbbf06785ee40c029755a06450125a0bca45ffcd3aa36cd0a92cfc07"
+   "bytes": 731719,
+   "sha256": "02863585be74d4eb7239471021b19a22fd8138dda3f025ca148eef74c9a83ecb"
   }
  ],
  "scan_base": "https://archive.org/download/lettersfromfamou0000shar/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:34:27Z",
-  "source_ast_sha256": "b5786fb1b743071aeaafa6ac8d94f3fe804e801b5c5803d19ea6a65db46f25dc",
+  "compiled_at": "2026-12-01T11:08:27Z",
+  "source_ast_sha256": "4f2cae3f71ef21d56ccb2e6a3ed12cf315a79288f9ef6939fa6bfd3bca5dc192",
   "hugo_renderer_version": "1.0.0"
  }
 }

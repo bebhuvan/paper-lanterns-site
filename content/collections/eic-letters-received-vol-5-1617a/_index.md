@@ -29,22 +29,22 @@
  },
  "provenance_tier": "community",
  "quality": {
-  "score": 80.0,
+  "score": 87.5,
   "out_of": 100.0,
   "pillars": [
    {
     "key": "text",
-    "score": 19.5,
+    "score": 20.0,
     "out_of": 30.0
    },
    {
     "key": "structure",
-    "score": 21.0,
+    "score": 25.0,
     "out_of": 25.0
    },
    {
     "key": "notes",
-    "score": 14.5,
+    "score": 17.5,
     "out_of": 20.0
    },
    {
@@ -58,14 +58,14 @@
     "out_of": 10.0
    }
   ],
-  "flagged": 29,
+  "flagged": 25,
   "blockers": 0
  },
  "proof": {
   "total_pages": 423,
   "p1_proofed": 0,
   "verified": 0,
-  "machine_reread": 15
+  "machine_reread": 19
  },
  "page_kinds": "ffffffffffffffffffffffffffffffffffffffffffffffLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnLLLnLLLLLLLLLLLLLLLLLLLLLLnnLLLLnnLLLLLLLLLLLnnnnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnLLLLLLLnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLiiiiiiiiiiiiiiiiiiiiiiiiiii",
  "page_runs": [
@@ -163,7 +163,7 @@
    "label": "Appendix",
    "kind": "appendix",
    "start": 361,
-   "end": 397
+   "end": 396
   },
   {
    "label": "Index",
@@ -195,27 +195,27 @@
   {
    "format": "epub",
    "file": "eic-letters-received-vol-5-1617a.epub",
-   "bytes": 484129,
-   "sha256": "d4061beb6752c084fecca7b5e0ca9988b4b32dfcb8608ba58fb1fa966fc716b1"
+   "bytes": 484060,
+   "sha256": "a7f30abb4cf29b5ffa12d3b44d25ede5dd14795aa97c0d25df40f3b7cb2fc8b3"
   },
   {
    "format": "markdown",
    "file": "eic-letters-received-vol-5-1617a.md",
-   "bytes": 937974,
-   "sha256": "a8fc621e06fadf694bc47c44284cb91b49fd5b5ed1c96576240ffc7d79aaef2f"
+   "bytes": 937961,
+   "sha256": "6e9452ad12e98561adb5bfe4aa1cfe2bcc65a6d648f0381cabd24921ed4de198"
   },
   {
    "format": "tei",
    "file": "eic-letters-received-vol-5-1617a.tei.xml",
-   "bytes": 1147922,
-   "sha256": "4b4da0f72eb45ffaed01b634de4baead9c9e53917c5f7cfc35086f28233c6584"
+   "bytes": 1147871,
+   "sha256": "84b34f56a2ef4c717f94b9f3d6532a93f46752661d661cff9aac9a7f24d4b5f6"
   }
  ],
  "scan_base": "https://archive.org/download/in.ernet.dli.2015.529466/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:29:57Z",
-  "source_ast_sha256": "60cb1e385e29b8925d6483270d70825237d985e7a99960d6e9d01a903a0db9be",
+  "compiled_at": "2026-11-30T14:22:36Z",
+  "source_ast_sha256": "50ad13fa75abc4c7cea4c626ba56b0cfa2cc6906f8b921f1bae5ea4743626a2a",
   "hugo_renderer_version": "1.0.0"
  }
 }

@@ -1,0 +1,1768 @@
+{
+ "title": "The Fugger News-Letters, Second Series",
+ "layout": "book",
+ "genre": "epistolary",
+ "book_id": "fugger-news-letters-second-series-1926",
+ "collection": "world-correspondence",
+ "subtitle": "Being a Further Selection from the Fugger Papers Specially Referring to Queen Elizabeth and Matters Relating to England During the Years 1568–1605",
+ "imprint": "London: John Lane The Bodley Head Ltd., 1926",
+ "authors": [
+  "Victor von Klarwill (ed.)",
+  "L. S. R. Byrne (tr.)"
+ ],
+ "translators": [
+  "L. S. R. Byrne"
+ ],
+ "publisher": "London: John Lane The Bodley Head Ltd.",
+ "default_sender": "",
+ "default_sender_source": "",
+ "about": [
+  "First published in 1926 by John Lane The Bodley Head Ltd. in London and printed by T. and A. Constable Ltd. in Edinburgh (title page, leaf 9; imprint, leaf 10), this Second Series of The Fugger News-Letters gathers 748 previously unpublished sixteenth- and early seventeenth-century manuscript dispatches from the Vienna State Library and allied archives specially concerning Queen Elizabeth and English affairs between June 1568 and December 1604 (Publishers' Note, pp. v–vi, leaves 11–12; Contents, pp. xxvii–xlvi, leaves 33–52; News-Letters 1–748, pp. 1–346, leaves 59–482).",
+  "Commissioned from Austrian scholar Victor von Klarwill (1873–1933) following the 1924 First Series—and originally titled This Queen by the editor from the phrase recurring across the dispatches (Publishers' Note, pp. v–vi, leaves 11–12)—the volume was translated by L. S. R. Byrne (1863–1948), late Modern Language Master at Eton College, with historical notes by Klarwill and Byrne checked for dates and spelling by H. E. Malden (1849–1931), Honorary Fellow of Trinity Hall, Cambridge. Klarwill's Introduction (pp. vii–xxv, leaves 13–31) traces how Count Philip Edward Fugger (1546–1618) assembled the Fugger-Zeitungen at Augsburg from agents across Antwerp, Cologne, Venice, Rome, Constantinople, Middelburg, London, and Madrid before Emperor Ferdinand III acquired the library in 1655 for Vienna, accompanied by archival portraits, engravings, and maps (List of Illustrations, pp. xlvii–l, leaves 53–56) and a chronological Appendix of rulers and governors (pp. 347–348, leaves 483–484).",
+  "This Paper Lanterns digital edition is transcribed with strict diplomatic fidelity from the Fulham Public Libraries continuous-tone copy on Internet Archive (fuggernewsletter0000lsrb, 360 PPI JP2 scans across 494 PDF leaves), preserving exact numbered dispatch headings, italicized place-and-date datelines, post-letter historical annotations, French and Latin quotations, authentic historical orthography, and tabular concordances."
+ ],
+ "people": [
+  {
+   "name": "Victor von Klarwill",
+   "bio": "Austrian historian, bibliophile, and editor of The Fugger News-Letters (First and Second Series), who selected these 748 previously unpublished English-affairs dispatches from the Vienna State Library and wrote the Introduction and core historical annotations (title page, leaf 9; Publishers' Note, pp. v–vi, leaves 11–12; Introduction, leaves 13–31).",
+   "dates": "1873–1933"
+  },
+  {
+   "name": "L. S. R. Byrne",
+   "bio": "Lionel Stanley Rice Byrne, late Modern Language Master at Eton College; English translator of this Second Series and contributor of supplemental historical notes (title page, leaf 9; Publishers' Note, p. vi, leaf 12).",
+   "dates": "1863–1948"
+  },
+  {
+   "name": "H. E. Malden",
+   "bio": "Henry Elliot Malden, M.A., Honorary Fellow of Trinity Hall, Cambridge and historian; checked the volume's historical notes throughout for dates and spelling (Publishers' Note, p. vi, leaf 12).",
+   "dates": "1849–1931",
+   "wikipedia": "https://en.wikipedia.org/wiki/H._E._Malden"
+  },
+  {
+   "name": "Philipp Eduard Fugger",
+   "bio": "Count Philip Edward Fugger of Augsburg, merchant-banker and book collector to whom the Fugger-Zeitungen news-letters of 1568–1605 were systematically despatched and whose library passed to Vienna in 1655 (Introduction, pp. ix–xiii, leaves 15–19).",
+   "dates": "1546–1618",
+   "wikipedia": "https://en.wikipedia.org/wiki/Fugger"
+  },
+  {
+   "name": "Queen Elizabeth I",
+   "bio": "Queen of England and Ireland (reigned 1558–1603) and central subject ('This Queen') of the Second Series dispatches from European and Mediterranean capitals (Frontispiece, leaf 8; Publishers' Note, pp. v–vi, leaves 11–12; Appendix, p. 347, leaf 483).",
+   "dates": "1533–1603",
+   "wikipedia": "https://en.wikipedia.org/wiki/Elizabeth_I"
+  },
+  {
+   "name": "Philip II of Spain",
+   "bio": "King of Spain (reigned 1556–1598) and chief Habsburg antagonist of Elizabethan England across the Low Countries, Ireland, the Atlantic, and the 1588 Armada campaign (List of Illustrations, p. xlvii, leaf 53; Appendix, p. 347, leaf 483).",
+   "dates": "1527–1598",
+   "wikipedia": "https://en.wikipedia.org/wiki/Philip_II_of_Spain"
+  },
+  {
+   "name": "Mary, Queen of Scots",
+   "bio": "Queen of Scotland and Catholic claimant to the English throne, whose captivity, plots, trial, and execution recur throughout the 1568–1587 dispatches (List of Illustrations, p. xlviii, leaf 54; Index, p. 352, leaf 488).",
+   "dates": "1542–1587",
+   "wikipedia": "https://en.wikipedia.org/wiki/Mary,_Queen_of_Scots"
+  },
+  {
+   "name": "Sir Francis Drake",
+   "bio": "English navigator, privateer, and vice-admiral whose raids on Spanish shipping, Cadiz, the Indies, and the Armada dominate the maritime intelligence in the news-letters (Introduction, p. xxv, leaf 31; List of Illustrations, p. xlvii, leaf 53).",
+   "dates": "c. 1540–1596",
+   "wikipedia": "https://en.wikipedia.org/wiki/Francis_Drake"
+  },
+  {
+   "name": "William Cecil, 1st Baron Burghley",
+   "bio": "Elizabeth I's chief minister, Secretary of State, and Lord High Treasurer ('William Cecil, Lord Burleigh'), featured in the archival portraits and diplomatic reports (List of Illustrations, p. xlvii, leaf 53).",
+   "dates": "1520–1598",
+   "wikipedia": "https://en.wikipedia.org/wiki/William_Cecil,_1st_Baron_Burghley"
+  },
+  {
+   "name": "Sir Francis Walsingham",
+   "bio": "Principal Secretary to Queen Elizabeth I and head of her intelligence network, noted in both the diplomatic reports and Vienna portrait plates (List of Illustrations, p. xlvii, leaf 53).",
+   "dates": "c. 1532–1590",
+   "wikipedia": "https://en.wikipedia.org/wiki/Francis_Walsingham"
+  },
+  {
+   "name": "Robert Dudley, 1st Earl of Leicester",
+   "bio": "English statesman, royal favourite, and commander of the English expedition to the United Provinces in 1585–1587 (List of Illustrations, p. l, leaf 56).",
+   "dates": "1532–1588",
+   "wikipedia": "https://en.wikipedia.org/wiki/Robert_Dudley,_1st_Earl_of_Leicester"
+  },
+  {
+   "name": "Francis, Duke of Anjou",
+   "bio": "Duke of Alençon and later Duke of Anjou, youngest son of Henry II of France, suitor to Queen Elizabeth I and contender for sovereignty in the Low Countries (Contents, p. xxix, leaf 35; List of Illustrations, p. xlvii, leaf 53).",
+   "dates": "1555–1584",
+   "wikipedia": "https://en.wikipedia.org/wiki/Francis,_Duke_of_Anjou"
+  },
+  {
+   "name": "William the Silent",
+   "bio": "William I, Prince of Orange, Stadholder of Holland (1572–1584) and leader of the Dutch Revolt against Spanish rule (List of Illustrations, p. xlviii, leaf 54; Appendix, p. 348, leaf 484).",
+   "dates": "1533–1584",
+   "wikipedia": "https://en.wikipedia.org/wiki/William_the_Silent"
+  },
+  {
+   "name": "Alexander Farnese, Duke of Parma",
+   "bio": "Governor of the Spanish Netherlands (1578–1592) and commander of Habsburg forces during the siege of Antwerp and the Armada preparations (Appendix, p. 348, leaf 484).",
+   "dates": "1545–1592",
+   "wikipedia": "https://en.wikipedia.org/wiki/Alexander_Farnese,_Duke_of_Parma"
+  },
+  {
+   "name": "King James VI and I",
+   "bio": "King of Scotland (James VI) and from 1603 King of England and Ireland (James I), whose accession, coronation, and 1604 Anglo-Spanish peace close the volume (List of Illustrations, pp. xlviii, l, leaves 54, 56; News-Letters 651–748, leaves 443–482).",
+   "dates": "1566–1625",
+   "wikipedia": "https://en.wikipedia.org/wiki/James_VI_and_I"
+  }
+ ],
+ "links": [
+  {
+   "label": "Internet Archive — Fulham Public Libraries copy (fuggernewsletter0000lsrb)",
+   "url": "https://archive.org/details/fuggernewsletter0000lsrb"
+  }
+ ],
+ "author_or_editor": "Victor von Klarwill (ed.); L. S. R. Byrne (tr.)",
+ "year": 1926,
+ "archive_id": "fuggernewsletter0000lsrb",
+ "language": "en",
+ "text_direction": "ltr",
+ "counts": {
+  "letters": 749,
+  "diary_entries": 0,
+  "notes": 12,
+  "pages": 494,
+  "dated_letters": 739
+ },
+ "kind_counts": {
+  "letter": 749
+ },
+ "month_counts": [
+  [
+   "1568-06",
+   1
+  ],
+  [
+   "1568-09",
+   1
+  ],
+  [
+   "1569-01",
+   1
+  ],
+  [
+   "1569-02",
+   1
+  ],
+  [
+   "1569-03",
+   1
+  ],
+  [
+   "1569-05",
+   2
+  ],
+  [
+   "1569-08",
+   1
+  ],
+  [
+   "1569-10",
+   1
+  ],
+  [
+   "1569-12",
+   1
+  ],
+  [
+   "1570-07",
+   1
+  ],
+  [
+   "1570-08",
+   1
+  ],
+  [
+   "1570-10",
+   1
+  ],
+  [
+   "1571-02",
+   1
+  ],
+  [
+   "1571-03",
+   1
+  ],
+  [
+   "1571-06",
+   2
+  ],
+  [
+   "1571-10",
+   1
+  ],
+  [
+   "1572-07",
+   1
+  ],
+  [
+   "1572-09",
+   1
+  ],
+  [
+   "1573-01",
+   1
+  ],
+  [
+   "1573-03",
+   1
+  ],
+  [
+   "1573-04",
+   1
+  ],
+  [
+   "1573-06",
+   2
+  ],
+  [
+   "1573-07",
+   1
+  ],
+  [
+   "1578-01",
+   1
+  ],
+  [
+   "1578-02",
+   2
+  ],
+  [
+   "1578-03",
+   3
+  ],
+  [
+   "1578-04",
+   3
+  ],
+  [
+   "1578-05",
+   2
+  ],
+  [
+   "1578-06",
+   2
+  ],
+  [
+   "1578-08",
+   1
+  ],
+  [
+   "1578-09",
+   1
+  ],
+  [
+   "1578-12",
+   1
+  ],
+  [
+   "1579-01",
+   2
+  ],
+  [
+   "1579-02",
+   1
+  ],
+  [
+   "1579-03",
+   1
+  ],
+  [
+   "1579-06",
+   1
+  ],
+  [
+   "1579-07",
+   2
+  ],
+  [
+   "1579-08",
+   4
+  ],
+  [
+   "1579-09",
+   4
+  ],
+  [
+   "1579-10",
+   1
+  ],
+  [
+   "1579-11",
+   2
+  ],
+  [
+   "1579-12",
+   1
+  ],
+  [
+   "1580-02",
+   5
+  ],
+  [
+   "1580-03",
+   5
+  ],
+  [
+   "1580-04",
+   3
+  ],
+  [
+   "1580-05",
+   2
+  ],
+  [
+   "1580-06",
+   1
+  ],
+  [
+   "1580-08",
+   1
+  ],
+  [
+   "1580-10",
+   5
+  ],
+  [
+   "1580-11",
+   1
+  ],
+  [
+   "1580-12",
+   3
+  ],
+  [
+   "1581-01",
+   4
+  ],
+  [
+   "1581-02",
+   2
+  ],
+  [
+   "1581-03",
+   4
+  ],
+  [
+   "1581-04",
+   6
+  ],
+  [
+   "1581-05",
+   1
+  ],
+  [
+   "1581-06",
+   4
+  ],
+  [
+   "1581-07",
+   4
+  ],
+  [
+   "1581-08",
+   4
+  ],
+  [
+   "1581-09",
+   2
+  ],
+  [
+   "1581-10",
+   1
+  ],
+  [
+   "1581-11",
+   1
+  ],
+  [
+   "1581-12",
+   4
+  ],
+  [
+   "1582-01",
+   2
+  ],
+  [
+   "1582-02",
+   2
+  ],
+  [
+   "1582-03",
+   1
+  ],
+  [
+   "1582-04",
+   1
+  ],
+  [
+   "1582-05",
+   1
+  ],
+  [
+   "1582-07",
+   2
+  ],
+  [
+   "1582-08",
+   2
+  ],
+  [
+   "1582-09",
+   3
+  ],
+  [
+   "1582-11",
+   1
+  ],
+  [
+   "1583-02",
+   2
+  ],
+  [
+   "1583-04",
+   1
+  ],
+  [
+   "1583-05",
+   2
+  ],
+  [
+   "1583-07",
+   1
+  ],
+  [
+   "1583-08",
+   1
+  ],
+  [
+   "1583-09",
+   1
+  ],
+  [
+   "1583-10",
+   1
+  ],
+  [
+   "1583-12",
+   2
+  ],
+  [
+   "1584-01",
+   2
+  ],
+  [
+   "1584-02",
+   1
+  ],
+  [
+   "1584-03",
+   2
+  ],
+  [
+   "1584-04",
+   1
+  ],
+  [
+   "1584-05",
+   3
+  ],
+  [
+   "1584-06",
+   2
+  ],
+  [
+   "1584-08",
+   2
+  ],
+  [
+   "1584-09",
+   1
+  ],
+  [
+   "1584-12",
+   2
+  ],
+  [
+   "1585-01",
+   2
+  ],
+  [
+   "1585-02",
+   4
+  ],
+  [
+   "1585-03",
+   4
+  ],
+  [
+   "1585-04",
+   1
+  ],
+  [
+   "1585-05",
+   2
+  ],
+  [
+   "1585-07",
+   2
+  ],
+  [
+   "1585-08",
+   3
+  ],
+  [
+   "1585-09",
+   2
+  ],
+  [
+   "1585-10",
+   2
+  ],
+  [
+   "1585-11",
+   4
+  ],
+  [
+   "1585-12",
+   2
+  ],
+  [
+   "1586-01",
+   2
+  ],
+  [
+   "1586-02",
+   2
+  ],
+  [
+   "1586-03",
+   3
+  ],
+  [
+   "1586-04",
+   3
+  ],
+  [
+   "1586-05",
+   6
+  ],
+  [
+   "1586-06",
+   3
+  ],
+  [
+   "1586-07",
+   9
+  ],
+  [
+   "1586-08",
+   3
+  ],
+  [
+   "1586-09",
+   5
+  ],
+  [
+   "1586-10",
+   5
+  ],
+  [
+   "1586-11",
+   5
+  ],
+  [
+   "1587-01",
+   3
+  ],
+  [
+   "1587-02",
+   6
+  ],
+  [
+   "1587-03",
+   4
+  ],
+  [
+   "1587-04",
+   2
+  ],
+  [
+   "1587-05",
+   3
+  ],
+  [
+   "1587-06",
+   2
+  ],
+  [
+   "1587-07",
+   3
+  ],
+  [
+   "1587-08",
+   3
+  ],
+  [
+   "1587-09",
+   3
+  ],
+  [
+   "1587-10",
+   5
+  ],
+  [
+   "1587-11",
+   5
+  ],
+  [
+   "1587-12",
+   2
+  ],
+  [
+   "1588-01",
+   3
+  ],
+  [
+   "1588-02",
+   1
+  ],
+  [
+   "1588-03",
+   1
+  ],
+  [
+   "1588-04",
+   3
+  ],
+  [
+   "1588-05",
+   3
+  ],
+  [
+   "1588-06",
+   4
+  ],
+  [
+   "1588-07",
+   8
+  ],
+  [
+   "1588-08",
+   11
+  ],
+  [
+   "1588-09",
+   6
+  ],
+  [
+   "1588-10",
+   3
+  ],
+  [
+   "1588-11",
+   7
+  ],
+  [
+   "1588-12",
+   4
+  ],
+  [
+   "1589-01",
+   3
+  ],
+  [
+   "1589-02",
+   2
+  ],
+  [
+   "1589-03",
+   4
+  ],
+  [
+   "1589-04",
+   3
+  ],
+  [
+   "1589-05",
+   3
+  ],
+  [
+   "1589-06",
+   3
+  ],
+  [
+   "1589-07",
+   4
+  ],
+  [
+   "1589-08",
+   2
+  ],
+  [
+   "1589-09",
+   2
+  ],
+  [
+   "1589-11",
+   4
+  ],
+  [
+   "1589-12",
+   2
+  ],
+  [
+   "1590-01",
+   3
+  ],
+  [
+   "1590-02",
+   1
+  ],
+  [
+   "1590-03",
+   5
+  ],
+  [
+   "1590-05",
+   1
+  ],
+  [
+   "1590-07",
+   4
+  ],
+  [
+   "1590-08",
+   4
+  ],
+  [
+   "1590-09",
+   1
+  ],
+  [
+   "1590-10",
+   3
+  ],
+  [
+   "1590-11",
+   2
+  ],
+  [
+   "1590-12",
+   4
+  ],
+  [
+   "1591-01",
+   5
+  ],
+  [
+   "1591-02",
+   4
+  ],
+  [
+   "1591-03",
+   2
+  ],
+  [
+   "1591-04",
+   2
+  ],
+  [
+   "1591-05",
+   5
+  ],
+  [
+   "1591-06",
+   4
+  ],
+  [
+   "1591-07",
+   2
+  ],
+  [
+   "1591-08",
+   2
+  ],
+  [
+   "1591-10",
+   4
+  ],
+  [
+   "1591-11",
+   1
+  ],
+  [
+   "1591-12",
+   3
+  ],
+  [
+   "1592-01",
+   4
+  ],
+  [
+   "1592-02",
+   4
+  ],
+  [
+   "1592-03",
+   1
+  ],
+  [
+   "1592-04",
+   1
+  ],
+  [
+   "1592-05",
+   3
+  ],
+  [
+   "1592-06",
+   1
+  ],
+  [
+   "1592-08",
+   1
+  ],
+  [
+   "1592-09",
+   3
+  ],
+  [
+   "1592-10",
+   7
+  ],
+  [
+   "1592-11",
+   6
+  ],
+  [
+   "1592-12",
+   1
+  ],
+  [
+   "1593-01",
+   1
+  ],
+  [
+   "1593-02",
+   2
+  ],
+  [
+   "1593-03",
+   2
+  ],
+  [
+   "1593-04",
+   1
+  ],
+  [
+   "1593-05",
+   1
+  ],
+  [
+   "1593-06",
+   1
+  ],
+  [
+   "1593-07",
+   2
+  ],
+  [
+   "1593-08",
+   4
+  ],
+  [
+   "1593-09",
+   2
+  ],
+  [
+   "1593-11",
+   3
+  ],
+  [
+   "1594-01",
+   2
+  ],
+  [
+   "1594-02",
+   2
+  ],
+  [
+   "1594-03",
+   4
+  ],
+  [
+   "1594-04",
+   3
+  ],
+  [
+   "1594-05",
+   1
+  ],
+  [
+   "1594-06",
+   1
+  ],
+  [
+   "1594-07",
+   4
+  ],
+  [
+   "1594-09",
+   4
+  ],
+  [
+   "1594-10",
+   4
+  ],
+  [
+   "1594-11",
+   2
+  ],
+  [
+   "1594-12",
+   1
+  ],
+  [
+   "1595-01",
+   1
+  ],
+  [
+   "1595-02",
+   3
+  ],
+  [
+   "1595-03",
+   1
+  ],
+  [
+   "1595-04",
+   2
+  ],
+  [
+   "1595-06",
+   4
+  ],
+  [
+   "1595-07",
+   1
+  ],
+  [
+   "1595-08",
+   4
+  ],
+  [
+   "1595-10",
+   1
+  ],
+  [
+   "1595-11",
+   1
+  ],
+  [
+   "1595-12",
+   1
+  ],
+  [
+   "1596-01",
+   4
+  ],
+  [
+   "1596-02",
+   4
+  ],
+  [
+   "1596-03",
+   6
+  ],
+  [
+   "1596-04",
+   4
+  ],
+  [
+   "1596-05",
+   2
+  ],
+  [
+   "1596-06",
+   3
+  ],
+  [
+   "1596-07",
+   3
+  ],
+  [
+   "1596-08",
+   5
+  ],
+  [
+   "1596-09",
+   3
+  ],
+  [
+   "1596-10",
+   2
+  ],
+  [
+   "1596-11",
+   4
+  ],
+  [
+   "1596-12",
+   5
+  ],
+  [
+   "1597-01",
+   5
+  ],
+  [
+   "1597-02",
+   2
+  ],
+  [
+   "1597-03",
+   3
+  ],
+  [
+   "1597-04",
+   1
+  ],
+  [
+   "1597-05",
+   5
+  ],
+  [
+   "1597-06",
+   3
+  ],
+  [
+   "1597-07",
+   5
+  ],
+  [
+   "1597-08",
+   1
+  ],
+  [
+   "1597-09",
+   2
+  ],
+  [
+   "1597-10",
+   3
+  ],
+  [
+   "1597-12",
+   1
+  ],
+  [
+   "1598-01",
+   1
+  ],
+  [
+   "1598-02",
+   6
+  ],
+  [
+   "1598-03",
+   4
+  ],
+  [
+   "1598-05",
+   6
+  ],
+  [
+   "1598-06",
+   1
+  ],
+  [
+   "1598-07",
+   7
+  ],
+  [
+   "1598-08",
+   3
+  ],
+  [
+   "1598-09",
+   1
+  ],
+  [
+   "1598-10",
+   3
+  ],
+  [
+   "1598-11",
+   3
+  ],
+  [
+   "1599-01",
+   1
+  ],
+  [
+   "1599-02",
+   3
+  ],
+  [
+   "1599-03",
+   1
+  ],
+  [
+   "1599-04",
+   4
+  ],
+  [
+   "1599-05",
+   2
+  ],
+  [
+   "1599-06",
+   4
+  ],
+  [
+   "1599-07",
+   3
+  ],
+  [
+   "1599-08",
+   3
+  ],
+  [
+   "1599-09",
+   2
+  ],
+  [
+   "1599-10",
+   3
+  ],
+  [
+   "1599-11",
+   2
+  ],
+  [
+   "1599-12",
+   3
+  ],
+  [
+   "1600-01",
+   2
+  ],
+  [
+   "1600-02",
+   2
+  ],
+  [
+   "1600-03",
+   3
+  ],
+  [
+   "1600-04",
+   1
+  ],
+  [
+   "1600-05",
+   1
+  ],
+  [
+   "1600-06",
+   2
+  ],
+  [
+   "1600-08",
+   2
+  ],
+  [
+   "1600-09",
+   1
+  ],
+  [
+   "1600-10",
+   3
+  ],
+  [
+   "1600-11",
+   2
+  ],
+  [
+   "1600-12",
+   2
+  ],
+  [
+   "1601-01",
+   1
+  ],
+  [
+   "1601-02",
+   1
+  ],
+  [
+   "1601-03",
+   3
+  ],
+  [
+   "1601-04",
+   4
+  ],
+  [
+   "1601-06",
+   3
+  ],
+  [
+   "1601-07",
+   2
+  ],
+  [
+   "1601-08",
+   1
+  ],
+  [
+   "1601-09",
+   2
+  ],
+  [
+   "1601-12",
+   1
+  ],
+  [
+   "1604-01",
+   4
+  ],
+  [
+   "1604-02",
+   2
+  ],
+  [
+   "1604-03",
+   3
+  ],
+  [
+   "1604-04",
+   3
+  ],
+  [
+   "1604-05",
+   1
+  ],
+  [
+   "1604-07",
+   1
+  ],
+  [
+   "1604-08",
+   2
+  ],
+  [
+   "1604-09",
+   2
+  ],
+  [
+   "1604-10",
+   4
+  ],
+  [
+   "1604-11",
+   2
+  ],
+  [
+   "1604-12",
+   4
+  ]
+ ],
+ "place_counts": [
+  [
+   "Amsterdam",
+   8
+  ],
+  [
+   "Antwerp",
+   285
+  ],
+  [
+   "Bruges",
+   1
+  ],
+  [
+   "Brussels",
+   8
+  ],
+  [
+   "Caen",
+   1
+  ],
+  [
+   "Chimenes",
+   1
+  ],
+  [
+   "Cologne",
+   96
+  ],
+  [
+   "Constantinople",
+   36
+  ],
+  [
+   "Danzig",
+   3
+  ],
+  [
+   "Düsseldorf",
+   1
+  ],
+  [
+   "Emden",
+   1
+  ],
+  [
+   "Frankfort",
+   2
+  ],
+  [
+   "From Groningen Camp",
+   1
+  ],
+  [
+   "Genoa",
+   2
+  ],
+  [
+   "Gran",
+   1
+  ],
+  [
+   "Greenwich",
+   1
+  ],
+  [
+   "Hamburg",
+   9
+  ],
+  [
+   "Lisbon",
+   8
+  ],
+  [
+   "London",
+   30
+  ],
+  [
+   "Lyons",
+   11
+  ],
+  [
+   "Madrid",
+   20
+  ],
+  [
+   "Madrid, Spain",
+   1
+  ],
+  [
+   "Middelburg",
+   35
+  ],
+  [
+   "Paris",
+   15
+  ],
+  [
+   "Prague",
+   11
+  ],
+  [
+   "Rome",
+   61
+  ],
+  [
+   "Seville",
+   5
+  ],
+  [
+   "Staden",
+   2
+  ],
+  [
+   "Strasburg",
+   2
+  ],
+  [
+   "The Hague",
+   1
+  ],
+  [
+   "Venice",
+   75
+  ],
+  [
+   "Vienna",
+   1
+  ],
+  [
+   "Warsaw, Poland",
+   1
+  ]
+ ],
+ "provenance_tier": "community",
+ "quality": {
+  "score": 96.5,
+  "out_of": 100.0,
+  "pillars": [
+   {
+    "key": "text",
+    "score": 26.5,
+    "out_of": 30.0
+   },
+   {
+    "key": "structure",
+    "score": 25.0,
+    "out_of": 25.0
+   },
+   {
+    "key": "notes",
+    "score": 20.0,
+    "out_of": 20.0
+   },
+   {
+    "key": "completeness",
+    "score": 15.0,
+    "out_of": 15.0
+   },
+   {
+    "key": "files",
+    "score": 10.0,
+    "out_of": 10.0
+   }
+  ],
+  "flagged": 4,
+  "blockers": 0
+ },
+ "proof": {
+  "total_pages": 494,
+  "p1_proofed": 0,
+  "verified": 0,
+  "machine_reread": 0
+ },
+ "page_kinds": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffnnLLnnLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLaaiiiiiiiiii",
+ "page_runs": [
+  [
+   "f",
+   56
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   2
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   8
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   38
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   46
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   18
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   36
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   8
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   26
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   54
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   62
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   38
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   14
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   18
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   30
+  ],
+  [
+   "a",
+   2
+  ],
+  [
+   "i",
+   10
+  ]
+ ],
+ "parts": [
+  {
+   "label": "Frontmatter",
+   "kind": "frontmatter",
+   "start": 1,
+   "end": 56
+  },
+  {
+   "label": "THE FUGGER NEWS-LETTERS (SECOND SERIES)",
+   "kind": "epistolary_part",
+   "start": 57,
+   "end": 482
+  },
+  {
+   "label": "APPENDIX",
+   "kind": "appendix",
+   "start": 483,
+   "end": 484
+  },
+  {
+   "label": "INDEX",
+   "kind": "index",
+   "start": 485,
+   "end": 494
+  }
+ ],
+ "year_counts": [
+  [
+   1568,
+   2
+  ],
+  [
+   1569,
+   8
+  ],
+  [
+   1570,
+   3
+  ],
+  [
+   1571,
+   5
+  ],
+  [
+   1572,
+   2
+  ],
+  [
+   1573,
+   6
+  ],
+  [
+   1578,
+   16
+  ],
+  [
+   1579,
+   19
+  ],
+  [
+   1580,
+   26
+  ],
+  [
+   1581,
+   37
+  ],
+  [
+   1582,
+   15
+  ],
+  [
+   1583,
+   11
+  ],
+  [
+   1584,
+   16
+  ],
+  [
+   1585,
+   28
+  ],
+  [
+   1586,
+   46
+  ],
+  [
+   1587,
+   41
+  ],
+  [
+   1588,
+   55
+  ],
+  [
+   1589,
+   33
+  ],
+  [
+   1590,
+   28
+  ],
+  [
+   1591,
+   34
+  ],
+  [
+   1592,
+   32
+  ],
+  [
+   1593,
+   19
+  ],
+  [
+   1594,
+   28
+  ],
+  [
+   1595,
+   19
+  ],
+  [
+   1596,
+   46
+  ],
+  [
+   1597,
+   31
+  ],
+  [
+   1598,
+   35
+  ],
+  [
+   1599,
+   31
+  ],
+  [
+   1600,
+   21
+  ],
+  [
+   1601,
+   18
+  ],
+  [
+   1604,
+   28
+  ]
+ ],
+ "periods": [],
+ "unperiodised_count": 749,
+ "frontispiece": {
+  "page": 8,
+  "leaf": 7,
+  "caption": "QUEEN ELIZABETH"
+ },
+ "title_page": {
+  "page": 6,
+  "leaf": 5
+ },
+ "downloads": [
+  {
+   "format": "epub",
+   "file": "fugger-news-letters-second-series-1926.epub",
+   "bytes": 389168,
+   "sha256": "c9a86f59183104665940d4dee46de322135fc721368807f70d2e27034004f55e"
+  },
+  {
+   "format": "markdown",
+   "file": "fugger-news-letters-second-series-1926.md",
+   "bytes": 780772,
+   "sha256": "4d7e92c36b785d6706aab77d56aa68595184c7e12b5e2a1e74bc3c42a1d4dd1e"
+  },
+  {
+   "format": "tei",
+   "file": "fugger-news-letters-second-series-1926.tei.xml",
+   "bytes": 1105064,
+   "sha256": "e9880033581cdb0689c4f2f625a7d2cc677ffb9c20a0f534a8cd9f5a6ddaea7e"
+  }
+ ],
+ "scan_base": "https://archive.org/download/fuggernewsletter0000lsrb/page/",
+ "provenance": {
+  "active_run_id": "canonical-sonnet55-batch-v1",
+  "compiled_at": "2026-12-04T09:44:09Z",
+  "source_ast_sha256": "88d5f25d769455593e09a4d8e9a935c09b62b1c693a5fdd917eefd94ded5f3d2",
+  "hugo_renderer_version": "1.0.0"
+ }
+}

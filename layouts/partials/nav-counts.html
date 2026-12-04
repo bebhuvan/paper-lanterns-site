@@ -1,5 +1,8 @@
 {{- /* Real figures for the menu sheet. Called with partialCached, so it runs once per build. */ -}}
 {{- $books := partial "books.html" . -}}
+{{- $diary_books := where $books "Params.collection" "historical-diaries" -}}
+{{- $letter_books := where $books "Params.collection" "ne" "historical-diaries" -}}
+{{- $diary_entries := 0 -}}{{- range $diary_books }}{{ $diary_entries = add $diary_entries (int .Params.counts.letters) }}{{ end -}}
 {{- $sec := dict -}}
 {{- range slice "letters" "essays" "lectures" "speeches" -}}
 {{- $sec = merge $sec (dict . (len (site.GetPage (printf "/%s" .)).RegularPages)) -}}
@@ -9,6 +12,9 @@
 {{- return dict
   "letters_all" (len (partial "letters.html" .))
   "books" (len $books)
+  "letter_books" (len $letter_books)
+  "diary_books" (len $diary_books)
+  "diary_entries" $diary_entries
   "curated_letters" (index $sec "letters")
   "essays" (index $sec "essays") "lectures" (index $sec "lectures") "speeches" (index $sec "speeches")
   "people" (len site.Data.people)

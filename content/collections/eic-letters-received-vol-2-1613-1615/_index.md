@@ -22,14 +22,14 @@
  "language": "en",
  "text_direction": "ltr",
  "counts": {
-  "letters": 138,
+  "letters": 137,
   "notes": 8,
   "pages": 410,
   "dated_letters": 121
  },
  "provenance_tier": "community",
  "quality": {
-  "score": 95.5,
+  "score": 92.5,
   "out_of": 100.0,
   "pillars": [
    {
@@ -39,7 +39,7 @@
    },
    {
     "key": "structure",
-    "score": 25.0,
+    "score": 22.0,
     "out_of": 25.0
    },
    {
@@ -58,7 +58,7 @@
     "out_of": 10.0
    }
   ],
-  "flagged": 7,
+  "flagged": 8,
   "blockers": 0
  },
  "proof": {
@@ -67,7 +67,7 @@
   "verified": 0,
   "machine_reread": 1
  },
- "page_kinds": "ffffffffffffffffffffffffffffffLLLLLLLLLLLLLLLLLLLLLLLnLLLnLLLLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnLLLLLLLLLLnnLLLLLLLLLLLLnnnnLLLLLLLLLnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLLLLLLLLnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL.iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+ "page_kinds": "ffffffffffffffffffffffffffffffLLLLLLLLLLLLLLLLLLLLLLLnLLLnLLLLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnnLLLLLLLLLnnLLLLLLLLLLLLnnnnLLLLLLLLLnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLLLLLLLLnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL.iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
  "page_runs": [
   [
    "f",
@@ -103,11 +103,11 @@
   ],
   [
    "n",
-   5
+   6
   ],
   [
    "L",
-   10
+   9
   ],
   [
    "n",
@@ -191,7 +191,7 @@
    "label": "GLOSSARY",
    "kind": "index",
    "start": 373,
-   "end": 375
+   "end": 374
   },
   {
    "label": "INDEX",
@@ -221,7 +221,7 @@
   ]
  ],
  "periods": [],
- "unperiodised_count": 138,
+ "unperiodised_count": 137,
  "frontispiece": {
   "page": 1,
   "leaf": 0,
@@ -235,27 +235,27 @@
   {
    "format": "epub",
    "file": "eic-letters-received-vol-2-1613-1615.epub",
-   "bytes": 414494,
-   "sha256": "32ef26e83841dd8449e3d49b5db0dbda969062632766e0a4a62d122b5ef7cdae"
+   "bytes": 414568,
+   "sha256": "33f66ae72c2b4a8bb40cfffef21effb14edeab90de9ce149a4788908fc3e1eca"
   },
   {
    "format": "markdown",
    "file": "eic-letters-received-vol-2-1613-1615.md",
-   "bytes": 841421,
-   "sha256": "7ee02906727c0ba88c0f6bfafc821b09dd039de1ddfea97167c980f47d1ca4ce"
+   "bytes": 843435,
+   "sha256": "b14456c6151b8a55dc418df1965c9b38ca8bd88716afe39606d551018f1e289a"
   },
   {
    "format": "tei",
    "file": "eic-letters-received-vol-2-1613-1615.tei.xml",
-   "bytes": 977728,
-   "sha256": "3583ff383a8a9746607acd192d33c9247a83f5f620792815108faeb2af24ff07"
+   "bytes": 979566,
+   "sha256": "9fd8851db19e28a0ace2b606566e270108aef8a26fc59b49f10049e10c0a92cb"
   }
  ],
  "scan_base": "https://archive.org/download/lettersreceivedb02east/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:29:52Z",
-  "source_ast_sha256": "479c9d634bc6c576d06ea9f13c18284b5f164a0aa5906396d8eb189ceeabd28d",
+  "compiled_at": "2026-12-01T11:06:38Z",
+  "source_ast_sha256": "256426ac0263c3351c9ee743530ddf887cafba78aee5ec80d47d7b9d3d8ed2a3",
   "hugo_renderer_version": "1.0.0"
  }
 }

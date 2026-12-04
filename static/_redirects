@@ -133,6 +133,20 @@
 /collections/voltaire-in-his-letters-1919/97/ /collections/voltaire-in-his-letters-1919/ 301
 /collections/voltaire-in-his-letters-1919/98/ /collections/voltaire-in-his-letters-1919/ 301
 /collections/voltaire-in-his-letters-1919/99/ /collections/voltaire-in-his-letters-1919/ 301
+
+# Redirects for trailing phantom letter addresses removed by D39 boundary reconciliation:
+/collections/dostoevsky-family-friends-1914/87/ /collections/dostoevsky-family-friends-1914/ 301
+/collections/dostoevsky-letters-reminiscences-1923/31/ /collections/dostoevsky-letters-reminiscences-1923/ 301
+/collections/eic-letters-received-vol-3-1615/77/ /collections/eic-letters-received-vol-3-1615/ 301
+/collections/eic-letters-received-vol-3-1615/78/ /collections/eic-letters-received-vol-3-1615/ 301
+/collections/eic-letters-received-vol-4-1616/87/ /collections/eic-letters-received-vol-4-1616/ 301
+/collections/hugo-letters-vol2-1898/233/ /collections/hugo-letters-vol2-1898/ 301
+/collections/letters-from-famous-people-1925/322/ /collections/letters-from-famous-people-1925/ 301
+/collections/letters-from-famous-people-1925/323/ /collections/letters-from-famous-people-1925/ 301
+/collections/letters-from-famous-people-1925/324/ /collections/letters-from-famous-people-1925/ 301
+/collections/letters-from-famous-people-1925/325/ /collections/letters-from-famous-people-1925/ 301
+/collections/letters-from-famous-people-1925/326/ /collections/letters-from-famous-people-1925/ 301
+/collections/toru-dutt-life-letters-1921/76/ /collections/toru-dutt-life-letters-1921/ 301
 /manifest.json / 301
 /rss.xml / 301
 /search-data.json / 301

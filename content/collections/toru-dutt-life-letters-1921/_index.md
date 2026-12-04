@@ -22,7 +22,7 @@
  "language": "en",
  "text_direction": "ltr",
  "counts": {
-  "letters": 76,
+  "letters": 75,
   "notes": 72,
   "pages": 408,
   "dated_letters": 75
@@ -67,7 +67,7 @@
   "verified": 0,
   "machine_reread": 40
  },
- "page_kinds": "ffffffffffffffffffffffnnnnnnnnnnnnnnnnLLnnnnnnLLnnnnnnnnnLLnLLLLLnnnnnnnnLLLLLLLnnnnLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLnnnnnnnnnnnnnnnnnnnnnnnnnnLnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnLLLLLLLLLaiiiiiiiii",
+ "page_kinds": "ffffffffffffffffffffffnnnnnnnnnnnnnnnnLLnnnnnnLLnnnnnnnnnLLnLLLLLnnnnnnnnLLLLLLLnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLnnnnnnnnnnnnnnnnnnnnnnnnnnLnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnLLLLLLLLLaiiiiiiiii",
  "page_runs": [
   [
    "f",
@@ -119,15 +119,7 @@
   ],
   [
    "L",
-   10
-  ],
-  [
-   "n",
-   2
-  ],
-  [
-   "L",
-   204
+   216
   ],
   [
    "n",
@@ -293,7 +285,7 @@
   ]
  ],
  "periods": [],
- "unperiodised_count": 76,
+ "unperiodised_count": 75,
  "frontispiece": {
   "page": 8,
   "leaf": 7,
@@ -307,27 +299,27 @@
   {
    "format": "epub",
    "file": "toru-dutt-life-letters-1921.epub",
-   "bytes": 389752,
-   "sha256": "31502d98fb775627bcfb3e953405a4be8ca8a577579c3408f905eeb9d526436b"
+   "bytes": 389517,
+   "sha256": "c28f3604400a5193dcd6ccaad548e921f1cd2fb8e033ee3b4955b414631742e1"
   },
   {
    "format": "markdown",
    "file": "toru-dutt-life-letters-1921.md",
-   "bytes": 755214,
-   "sha256": "5e66dbec622a0c7d0827bac5b8b5f44b30bb43a14951efb83980eb17a1b809f8"
+   "bytes": 757356,
+   "sha256": "57bb3d58c6dfbaafc9238ae6be5ad4b75a325f569f83eab2c9759952f0155e1b"
   },
   {
    "format": "tei",
    "file": "toru-dutt-life-letters-1921.tei.xml",
-   "bytes": 882442,
-   "sha256": "171f3e5943bb7cc2165ee6ca07db9ef441adef36e3590e868c2b7269ba267470"
+   "bytes": 884345,
+   "sha256": "208bdf1e6d00e88213fd03039765e7ff89ab36eee281ecb671b3623059a77278"
   }
  ],
  "scan_base": "https://archive.org/download/lifelettersoftor00duttuoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:32:05Z",
-  "source_ast_sha256": "214852498ee59e1fa6e7a26f2946327861fcdf2ad879215e92f8414db080a7ca",
+  "compiled_at": "2026-12-01T11:09:41Z",
+  "source_ast_sha256": "bb7d74f2380482a152ed099eb7c68ff8a44b52eddec5e9789b8641cf44f13533",
   "hugo_renderer_version": "1.0.0"
  }
 }

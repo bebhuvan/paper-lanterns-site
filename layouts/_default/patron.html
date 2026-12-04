@@ -1,0 +1,49 @@
+{{ define "main" }}
+{{ partial "header.html" . }}
+{{- $p := index site.Data .Params.patron_key -}}
+{{- $allBooks := partial "books.html" . -}}
+{{- $full := where $allBooks "Params.book_id" "in" $p.fully_funded -}}
+{{- $co := where $allBooks "Params.book_id" "in" $p.co_funded -}}
+{{- $totalVols := add (len $full) (len $co) -}}
+{{- $totalItems := 0 -}}
+{{- range $full }}{{ $totalItems = add $totalItems (int .Params.counts.letters) }}{{ end -}}
+{{- range $co }}{{ $totalItems = add $totalItems (int .Params.counts.letters) }}{{ end -}}
+<main id="main">
+<section class="wrap page-title patron-head" aria-labelledby="title">
+<div class="patron-grid{{ if not $p.portrait }} no-portrait{{ end }}">
+<div class="patron-copy">
+<p class="kicker">Patron Dedication</p>
+<h1 id="title">{{ .Title }}</h1>
+<div class="patron-prose">{{ .Content }}</div>
+<p class="patron-meta">
+<span><strong>{{ $totalVols }}</strong> published volumes · <strong>{{ lang.FormatNumber 0 $totalItems }}</strong> letters &amp; diary entries</span>
+{{- with $p.x_url }} · <a class="u" href="{{ . }}" rel="noopener noreferrer">{{ $p.handle | default . }} on X</a>{{ end }}
+</p>
+</div>
+{{- with $p.portrait }}
+<figure class="patron-portrait">
+<img src="{{ . | relURL }}" alt="{{ $p.portrait_caption | default $p.name }}" loading="eager">
+{{- with $p.portrait_caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
+{{- end }}
+</div>
+</section>
+{{- if gt (len $full) 0 }}
+<section class="wrap cols-sec shelf" aria-labelledby="shelf-patron-full">
+<div class="sec-head"><h2 id="shelf-patron-full">Fully funded volumes</h2><p>{{ len $full }} volumes digitized end-to-end with Prayag’s donated credits.</p></div>
+<ol class="covers">
+{{ range sort $full "Params.year" }}<li>{{ partial "cover.html" . }}</li>{{ end }}
+</ol>
+</section>
+{{- end }}
+{{- if gt (len $co) 0 }}
+<section class="wrap cols-sec shelf" aria-labelledby="shelf-patron-co">
+<div class="sec-head"><h2 id="shelf-patron-co">Co-funded volumes</h2><p>{{ len $co }} volumes completed in partnership with Prayag’s donated credits.</p></div>
+<ol class="covers">
+{{ range sort $co "Params.year" }}<li>{{ partial "cover.html" . }}</li>{{ end }}
+</ol>
+</section>
+{{- end }}
+</main>
+{{ partial "footer.html" . }}
+{{ end }}

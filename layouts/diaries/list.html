@@ -1,0 +1,19 @@
+{{ define "main" }}
+{{ partial "header.html" . }}
+{{- $allBooks := partial "books.html" . -}}
+{{- $diaries := where $allBooks "Params.collection" "historical-diaries" -}}
+{{- $entries := 0 -}}{{- range $diaries }}{{ $entries = add $entries (int .Params.counts.letters) }}{{ end -}}
+<main id="main">
+<section class="wrap page-title" aria-labelledby="title">
+<h1 id="title">{{ .Title }}</h1>
+<p>{{ .Params.intro }} {{ len $diaries }} {{ cond (eq (len $diaries) 1) "volume" "volumes" }}, {{ lang.FormatNumber 0 $entries }} dated and undated entries. <a class="u" href="{{ "/collections/" | relURL }}">See letter collections</a>.</p>
+</section>
+<section class="wrap cols-sec shelf" aria-labelledby="shelf-historical-diaries">
+<div class="sec-head"><h2 id="shelf-historical-diaries">Historical diaries &amp; journals</h2><p>{{ len $diaries }} {{ cond (eq (len $diaries) 1) "volume" "volumes" }}, in order of publication.</p></div>
+<ol class="covers">
+{{ range sort $diaries "Params.year" }}<li>{{ partial "cover.html" . }}</li>{{ end }}
+</ol>
+</section>
+</main>
+{{ partial "footer.html" . }}
+{{ end }}

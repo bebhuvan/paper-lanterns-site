@@ -21,7 +21,7 @@
  "language": "en",
  "text_direction": "ltr",
  "counts": {
-  "letters": 391,
+  "letters": 392,
   "notes": 208,
   "pages": 406,
   "dated_letters": 372
@@ -66,7 +66,7 @@
   "verified": 0,
   "machine_reread": 27
  },
- "page_kinds": "fffffffffffffffff.LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnLLLLLLLLLLLLLLLLLLnnLLLLLLLLLaaiiiii",
+ "page_kinds": "fffffffffffffffff.LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLaaiiiii",
  "page_runs": [
   [
    "f",
@@ -110,15 +110,7 @@
   ],
   [
    "L",
-   18
-  ],
-  [
-   "n",
-   2
-  ],
-  [
-   "L",
-   9
+   29
   ],
   [
    "a",
@@ -254,7 +246,7 @@
   ]
  ],
  "periods": [],
- "unperiodised_count": 391,
+ "unperiodised_count": 392,
  "frontispiece": {
   "page": 8,
   "leaf": 7,
@@ -268,27 +260,27 @@
   {
    "format": "epub",
    "file": "bapu-mira-letters.epub",
-   "bytes": 275492,
-   "sha256": "bce49cf738a4360a9713c86f3d4aa5d05f8e44d4021b9d107216ec07b560badf"
+   "bytes": 275090,
+   "sha256": "37919611e00644642c0054d8c0b948897a420125f71435cac0cff826f2490f76"
   },
   {
    "format": "markdown",
    "file": "bapu-mira-letters.md",
-   "bytes": 499629,
-   "sha256": "0f1ebcac3cdcd32b24615fdfda62b9a8b68748866f5d68295de42c258f3a2b3d"
+   "bytes": 500093,
+   "sha256": "8a5836d282a26872da1313c77dfca308e23aece8c1991bb00a7609513bb5852d"
   },
   {
    "format": "tei",
    "file": "bapu-mira-letters.tei.xml",
-   "bytes": 773577,
-   "sha256": "066a8e1bbe70bb259ee82e7bcfba1313c9a81d5a2a5e77eee2f003a3d0f2e24d"
+   "bytes": 773889,
+   "sha256": "c693923c229b8677e41ba05b033576d87eab957574d2ea8a2f19e6518111c50e"
   }
  ],
  "scan_base": "https://archive.org/download/bapusletterstomi00gand/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-batch-v1",
-  "compiled_at": "2026-11-28T16:29:44Z",
-  "source_ast_sha256": "7414e50fbb734b3a336283d839d888a668e0f6e88f6943edf8e23fecd9258040",
+  "compiled_at": "2026-12-01T11:09:26Z",
+  "source_ast_sha256": "5521f0e7796c3e8f8c0d407b59518e119ba79060f8477b81d1aefeacdde826fc",
   "hugo_renderer_version": "1.0.0"
  }
 }

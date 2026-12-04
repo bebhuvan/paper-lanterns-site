@@ -22,7 +22,7 @@
  "language": "en",
  "text_direction": "ltr",
  "counts": {
-  "letters": 115,
+  "letters": 114,
   "notes": 20,
   "pages": 212,
   "dated_letters": 107
@@ -277,7 +277,7 @@
   ]
  ],
  "periods": [],
- "unperiodised_count": 115,
+ "unperiodised_count": 114,
  "frontispiece": {
   "page": 4,
   "leaf": 3,
@@ -291,27 +291,27 @@
   {
    "format": "epub",
    "file": "tagore-letters-to-a-friend-1928.epub",
-   "bytes": 196782,
-   "sha256": "da7450a5581b1501c5b963762f69c1ab4ff2d4f2bf8b5d5640e21df147f00066"
+   "bytes": 196814,
+   "sha256": "36428c0d4c3f9964a7b94ace2269e551eeb6ec3d93cf86b8d3e2e9e5d7f29faf"
   },
   {
    "format": "markdown",
    "file": "tagore-letters-to-a-friend-1928.md",
-   "bytes": 321717,
-   "sha256": "6782ab3ee9478158293228775a0cd6bb273bdb3448b3627bf5cdbfe3c852f4be"
+   "bytes": 321917,
+   "sha256": "05262155ca82b9b622c4c93b891786abf9c0fe7e94e1bfc043543ad914d426a9"
   },
   {
    "format": "tei",
    "file": "tagore-letters-to-a-friend-1928.tei.xml",
-   "bytes": 394029,
-   "sha256": "5a5aaa7ffadd8c810aedd5ee4cffa8eeffc53b27c841e7ad85e05ccf1684a49a"
+   "bytes": 394051,
+   "sha256": "5edb39a182768b3298453dabc1ef48b1ae0166c795bff0992935f41258da6450"
   }
  ],
  "scan_base": "https://archive.org/download/letterstofriend00tago/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:31:46Z",
-  "source_ast_sha256": "9807f7dd0cef3bb85f323727c2e4a392842906fdf08ffcdf9081d3639bf2aa24",
+  "compiled_at": "2026-12-01T10:24:50Z",
+  "source_ast_sha256": "421bf1c82bbfa9baad543bbd046698a31418cef0d0e7dffaeb6cf1c31ede7205",
   "hugo_renderer_version": "1.0.0"
  }
 }

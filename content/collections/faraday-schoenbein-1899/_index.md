@@ -245,27 +245,27 @@
   {
    "format": "epub",
    "file": "faraday-schoenbein-1899.epub",
-   "bytes": 416539,
-   "sha256": "033e4e27750ba60de034b4d886482eafce06263067adce214801102716d39416"
+   "bytes": 416468,
+   "sha256": "690196a13c798cff72df92c710117e7f2dc77cf8386c80478f5ee6eac791150f"
   },
   {
    "format": "markdown",
    "file": "faraday-schoenbein-1899.md",
-   "bytes": 746631,
-   "sha256": "2ed18763aced38cae1b88ed2a9299d4fb08fd8770373d2736fafd31893db7621"
+   "bytes": 746755,
+   "sha256": "cbd0e19089cded2c0142a47479b9821508725a23e5a010a51e3b884063fdf23e"
   },
   {
    "format": "tei",
    "file": "faraday-schoenbein-1899.tei.xml",
-   "bytes": 930880,
-   "sha256": "2235de3eb6a632d0acfc43b1e6a309b045203a980ff72d1be1236860900d33d9"
+   "bytes": 931004,
+   "sha256": "57161d87e41944c4061f6e646cabdd5d228ed78a2798af4d03c360ce38b10e08"
   }
  ],
  "scan_base": "https://archive.org/download/lettersoffaraday00fararich/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-batch-v1",
-  "compiled_at": "2026-11-28T16:30:13Z",
-  "source_ast_sha256": "0538458c61705faf55569b241eecd4494b4bf7e288016712600bd8bc8a818e8b",
+  "compiled_at": "2026-12-02T06:51:57Z",
+  "source_ast_sha256": "0d3d3a299452e68b58a817fb6a95b843036b363c7f0f5200045ac22ae8b9a507",
   "hugo_renderer_version": "1.0.0"
  }
 }

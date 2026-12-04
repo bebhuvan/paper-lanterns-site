@@ -2,7 +2,7 @@
 
 - **Author / Editor**: Tipu Sultan, William Kirkpatrick (tr.)
 - **Year**: 1811
-- **Letters**: 436
+- **Letters**: 438
 - **Pages**: 670
 
 ## Front Matter
@@ -35,11 +35,11 @@ With NOTES and OBSERVATIONS, and an
 
 L<span class="small-caps">ondon</span>:  
 Printed by Cox, Son, and Baylis, Great Queen Street,  
-Lincoln's-Inn-Fields.
+Lincoln’s-Inn-Fields.
 
 ### Letter 1: WILLIAM KIRKPATRICK → RICHARD, MARQUIS WELLESLEY
 
-#### TO THE MOST NOBLE<br />RICHARD, MARQUIS WELLESLEY,<br />*KNIGHT OF THE MOST NOBLE ORDER OF THE GARTER;*<br />*ONE OF HIS MAJESTY'S PRINCIPAL SECRETARIES OF STATE;*<br />FORMERLY<br />*GOVERNOR-GENERAL OF THE BRITISH POSSESSIONS,*<br />AND<br />*CAPTAIN-GENERAL OF THE BRITISH FORCES, IN INDIA,*<br />*&c. &c. &c. &c.*
+#### TO THE MOST NOBLE<br />RICHARD, MARQUIS WELLESLEY,<br />*KNIGHT OF THE MOST NOBLE ORDER OF THE GARTER;*<br />*ONE OF HIS MAJESTY’S PRINCIPAL SECRETARIES OF STATE;*<br />FORMERLY<br />*GOVERNOR-GENERAL OF THE BRITISH POSSESSIONS,*<br />AND<br />*CAPTAIN-GENERAL OF THE BRITISH FORCES, IN INDIA,*<br />*&c. &c. &c. &c.*
 
 M<span class="small-caps">Y</span> L<span class="small-caps">ORD</span>:
 
@@ -110,7 +110,7 @@ Notwithstanding the few redundancies of style which have been noticed as pervadi
 
 Although the authenticity of these letters will hardly be disputed, even by the most sceptical, yet the reader may hesitate to believe, that, with the exception, perhaps, of those addressed to the Emperor of Hindostan (the late Shah Allum), and a few others of the more elaborate or finished kind, if any of them may be so considered, they were either dictated by the *Sultan*, or actually proceeded from his pen. Nor, indeed, does this notion admit, at present, of any direct or positive proof. Its probability only can be contended for; and that, I think, sufficiently deducible from the internal evidence afforded by these documents themselves. Their laconic and abrupt style, their commanding and peremptory tone, and the asperity of language which distinguishes so many of them, all abundantly indicate their origin. No *Múnshy*, or secretary, in short, can be reasonably supposed to have drafted such letters; while, as to the labour attending the composition or dictation of so many dispatches, as sometimes appear under the same date, it will scarcely be thought to constitute any objection to the present hypothesis, in the case of one so addicted to writing, and so indefatigable in business, as the *Sultan* was.
 
-To return from this digression, to the account I proposed giving of the plan of the following translation. The notes which I have annexed to it are of two kinds: those merely explanatory of a single word, or phrase, or referring to other letters, or relating to dates, appear at the bottom of the page. When, on the other hand, a particular letter or passage has suggested to me any reflections, to which I wished to draw the reader's attention, I have, instead of encumbering the page with them, placed them under the title of “<span class="small-caps">Observations</span>,” at the end of the letter giving rise to them. Upon this commentary, if I may so call those observations, I have taken occasion to engraft, besides other original matter, a considerable portion of a highly interesting manuscript, purporting to be a Memoir of Tippoo Sultan, written by himself. This curious document was among the numerous papers discovered by Colonel Ogg. The copy with which that gentleman favored me was entitled *Tareekhe Khodádády*, *i. e.* the *Khodádády* Annals, or History of the *Khodádád Sircar*. The work was, from the beginning, in an imperfect state; the narrative being brought down to no later a period than the termination of the Mahrattah war, or the month of February 1787. My copy, however, has been rendered still more incomplete, by an unfortunate accident, which occasioned the destruction of several leaves of it. The original Memoir evidently formed, as far as it went, the ground-work of the more diffuse and elaborate history of Zynûl Aabideen Shoostry, mentioned by Colonel Wilks, and called by its author, in allusion to his master’s name, “ the “ Sultan of History.” I am not enabled to say, whether the copy of the fragment found by Colonel Ogg was in the actual hand-writing of the *Sultan*: but, however this may be, I venture to think, that no just doubt can be entertained of its genuineness. It was discovered in the palace of the *Sultan*, and along with other documents of unquestioned authenticity. The style and matter of it, moreover, abundantly support its claim to credit. It is written throughout in the first person; and while it states some facts which could be known only to the *Sultan*, it every where breathes the same over-weening spirit, which so strongly distinguishes almost every production of his pen. The Persian scholar, however, who may wish to judge on this point for himself, will have it in his power to do so, by inspecting the manuscript in question; which, together with the original of the following letters, will be deposited in the East-India Company’s Library.[^fn-p0026-1]
+To return from this digression, to the account I proposed giving of the plan of the following translation. The notes which I have annexed to it are of two kinds: those merely explanatory of a single word, or phrase, or referring to other letters, or relating to dates, appear at the bottom of the page. When, on the other hand, a particular letter or passage has suggested to me any reflections, to which I wished to draw the reader’s attention, I have, instead of encumbering the page with them, placed them under the title of “<span class="small-caps">Observations</span>,” at the end of the letter giving rise to them. Upon this commentary, if I may so call those observations, I have taken occasion to engraft, besides other original matter, a considerable portion of a highly interesting manuscript, purporting to be a Memoir of Tippoo Sultan, written by himself. This curious document was among the numerous papers discovered by Colonel Ogg. The copy with which that gentleman favored me was entitled *Tareekhe Khodádády*, *i. e.* the *Khodádády* Annals, or History of the *Khodádád Sircar*. The work was, from the beginning, in an imperfect state; the narrative being brought down to no later a period than the termination of the Mahrattah war, or the month of February 1787. My copy, however, has been rendered still more incomplete, by an unfortunate accident, which occasioned the destruction of several leaves of it. The original Memoir evidently formed, as far as it went, the ground-work of the more diffuse and elaborate history of Zynûl Aabideen Shoostry, mentioned by Colonel Wilks, and called by its author, in allusion to his master’s name, “ the “ Sultan of History.” I am not enabled to say, whether the copy of the fragment found by Colonel Ogg was in the actual hand-writing of the *Sultan*: but, however this may be, I venture to think, that no just doubt can be entertained of its genuineness. It was discovered in the palace of the *Sultan*, and along with other documents of unquestioned authenticity. The style and matter of it, moreover, abundantly support its claim to credit. It is written throughout in the first person; and while it states some facts which could be known only to the *Sultan*, it every where breathes the same over-weening spirit, which so strongly distinguishes almost every production of his pen. The Persian scholar, however, who may wish to judge on this point for himself, will have it in his power to do so, by inspecting the manuscript in question; which, together with the original of the following letters, will be deposited in the East-India Company’s Library.[^fn-p0026-1]
 
 Such technical terms (and especially the names of offices and employments) as I could not render into English, with perfect reliance on the fidelity of my interpretation, I have retained in the original, and subjoined, by the way of notes, the best explanation of them in my power to give. I may add here, that whenever I have been in any doubt, with respect to the sense of a particular word or phrase, I have usually noticed it, offering, at the same time, the interpretation that seemed to me to be nearest the truth, and not unfrequently putting the original Persian at the bottom of the page. Where the meaning, on the other hand, owing to some error in the manuscript, or to my insufficiency, has appeared utterly inexplicable, I have thought it best to pass over the unintelligible part altogether, but never without announcing the omission.
 
@@ -173,9 +173,9 @@ There is no doubt, that this Kalendar was founded on the reckoning in common use
 | 11th | ايزدي *Eezidy*, . . . | 29 | *Mágh*, . . . . . . . . . . . . . *Aquarius.* |
 | 12th | بياضي *Byázy*,[^fn-p0035-2] . . | 30 | *Phágun*, . . . . . . . . . . . . *Pisces.* |
 
-Though the foregoing names are not absolutely unmeaning, yet they would not appear to have had any appropriate signification attached to them ; with the exception of the first, called by one of the names of Mahommed, and of the eighth, or *Hydery*, which might possibly have been so denominated in honor of the *Sultan's* father, as *Túlooey* might likewise have been, in allusion to its being the month in which the *Sultan* himself arose, or was born. Whether *Beháry* had any reference to the spring, in which season it always occurred, is uncertain. Of the whole of these months it is, however, to be observed, that the initial letter of each denotes its place in the Kalendar, according to the well-known notation called ابجد or *Ubjud*, which assigns a certain numerical power to every letter in the alphabet.[^fn-p0036-1] There being no single letter to express either 11, or 12, the two first letters of *Eezidy* and *Byázy*, added together, denote the place of each, respectively, in the order of months, *viz.* 1 + 10 = 11. 2 + 10 = 12.
+Though the foregoing names are not absolutely unmeaning, yet they would not appear to have had any appropriate signification attached to them ; with the exception of the first, called by one of the names of Mahommed, and of the eighth, or *Hydery*, which might possibly have been so denominated in honor of the *Sultan’s* father, as *Túlooey* might likewise have been, in allusion to its being the month in which the *Sultan* himself arose, or was born. Whether *Beháry* had any reference to the spring, in which season it always occurred, is uncertain. Of the whole of these months it is, however, to be observed, that the initial letter of each denotes its place in the Kalendar, according to the well-known notation called ابجد or *Ubjud*, which assigns a certain numerical power to every letter in the alphabet.[^fn-p0036-1] There being no single letter to express either 11, or 12, the two first letters of *Eezidy* and *Byázy*, added together, denote the place of each, respectively, in the order of months, *viz.* 1 + 10 = 11. 2 + 10 = 12.
 
-I cannot state positively, whether or not these months invariably consisted of the same number of days ; but, as far as the documents in *my* possession enable me to judge, it would not appear that any fluctuation took place in this respect. It is here, however, proper to notice, that in the Appendix to Colonel Beatson's book, a memorandum of the *Sultan's* appears (respecting the battle of Suddasir), according to which the month of *Rázy* would seem to have consisted of thirty, whereas my table assigns to it only twenty-nine days. I have not the means, at present, of consulting the original document ; but it occurs to me as being possible, that the *Sultan* may have written سلخ *Sulkh*, or, “ the last day,” and that the translator may have supposed the thirtieth to be meant. If this should not be the case, it will not be easy to reconcile the disagreement in question.
+I cannot state positively, whether or not these months invariably consisted of the same number of days ; but, as far as the documents in *my* possession enable me to judge, it would not appear that any fluctuation took place in this respect. It is here, however, proper to notice, that in the Appendix to Colonel Beatson’s book, a memorandum of the *Sultan’s* appears (respecting the battle of Suddasir), according to which the month of *Rázy* would seem to have consisted of thirty, whereas my table assigns to it only twenty-nine days. I have not the means, at present, of consulting the original document ; but it occurs to me as being possible, that the *Sultan* may have written سلخ *Sulkh*, or, “ the last day,” and that the translator may have supposed the thirtieth to be meant. If this should not be the case, it will not be easy to reconcile the disagreement in question.
 
 The names given to the years of the cycle were formed also on the principle of the *Ubjud* notation, with the exception of the two first years, which were denominated احد *Ahd* (one or unity), and احمد *Ahmed* (Mahommed), in honor of God and the Prophet ; and implying that the latter was the *second*, as the Almighty was the *first* object of veneration. The rest of the names, though like those of the months, not entirely destitute of meaning, had no specific import. They merely denoted the order of each year in the cycle, which was found by adding together the numerical powers of the several letters composing the name, the amount being the number of the year. Thus ازل *Uzl* (the name of the year with which the following correspondence commences) is equivalent to 38 (1 + 7 + 30), and denotes that the year, so called, is the thirty-eighth of the cycle (corresponding to A.D. 1784-5.)
 
@@ -214,8 +214,8 @@ The names of the months, according to the second and latest arrangement, became 
 | 2d....... | بهاري | *Beháry* |  |
 | 3d....... | تقي | *Tuky.* |  |
 | 4th...... | ثمري | *Sumry.* |  |
-| 5th...... | جعفري | *Jaafury,* being the third month of the former scheme. |  |
-| 6th...... | حيدري | *Hydery,* being the eighth do. of......do. |  |
+| 5th...... | جعفري | *Jaafury,* | being the third month of the former scheme. |
+| 6th...... | حيدري | *Hydery,* | being the eighth do. of......do. |
 | 7th...... | خسروي | *Khúsrowy.* |  |
 | 8th...... | ديني | *Deeny.* |  |
 | 9th...... | ذاكري | *Zákiry.*[^fn-p0041-1] |  |
@@ -225,7 +225,7 @@ The names of the months, according to the second and latest arrangement, became 
 
 The eleventh and twelfth months are here indicated, as in the former scheme, by the first two letters of their respective names, را (*rd*), being 10+1; and رب *r*(*u*)*b*, 10+2.
 
-Although I could present the reader with a table, exhibiting the names of every year in the cycle, according to both the schemes which have been described, yet it would answer no useful purpose, that will not be equally accomplished by the following abridgement, including only the years of Tippoo Sultan's reign.
+Although I could present the reader with a table, exhibiting the names of every year in the cycle, according to both the schemes which have been described, yet it would answer no useful purpose, that will not be equally accomplished by the following abridgement, including only the years of Tippoo Sultan’s reign.
 
 | Year of the Cycle. | Name according to the First Scheme. | Name according to the Second Scheme. | Corresponding with A.D. |
 | --- | --- | --- | --- |
@@ -1171,8 +1171,8 @@ Letter CCLXX. - - - - - - - - xcii
 ### Notes
 
 [^fn-p0013-1]: (*) Lieutenant-Colonel (then Captain) Ogg held, at the period in question, an official situation under Viscount Wellington, at that time Commandant of Seringapatam.
-[^fn-p0014-1]: (*) Vide Asiatic Register for 1799, and Lieutenant-Colonel Beatson's “View of the Origin “and Conduct of the War with Tippoo Sultan.”
-[^fn-p0014-2]: (†) The substance of the report, here referred to, may be seen at page 179 of Colonel Beatson's publication.
+[^fn-p0014-1]: (*) Vide Asiatic Register for 1799, and Lieutenant-Colonel Beatson’s “View of the Origin “and Conduct of the War with Tippoo Sultan.”
+[^fn-p0014-2]: (†) The substance of the report, here referred to, may be seen at page 179 of Colonel Beatson’s publication.
 [^fn-p0014-3]: (‡) N. B. Edmondstone, Esq.
 [^fn-p0018-1]: (*) The Register comprises altogether about two thousand letters; of which number I have not yet arraigned above half.
 [^fn-p0020-1]: (*) Thus the third person is very commonly put for both the first and second (governing the verb accordingly) in such phrases as the following : اینجانب or مخلص or دوستدار منتظر رسیدن سامي نشسته اند or تشریف اوردن آن مهربان or ایشان *i. e.* “ this side, or person, or friend, (*i. e. I*) is seated in expectation of *their*, or *that friend’s* (*i. e. your*) arrival.” Where, اینجانب &c. standing for the pronoun of the third person, takes the verb accordingly in the third person نشسته اند
@@ -1182,11 +1182,11 @@ Letter CCLXX. - - - - - - - - xcii
 [^fn-p0029-1]: (*) The following is a brief exposition of the plan on which I have *usually* expressed in Roman characters, the different Persian, Arabic, and Hindoostâny sounds, or letters, composing the proper names, &c. which occur in the present work. I say *usually*, because, as already acknowledged, I have, in some cases, purposely deviated from the rule here exhibited, in deference to long established usage ; while, in others, I have done so through inadvertency or oversight. It is hoped, however, that the instances of the latter kind will not be found numerous, no pains having been spared by the reviser to correct such as had escaped the writer. There being no such sound in Persian or Arabic, or (I believe) in Hindoostâny, as that of our *a*, in *hat*, *cat*, &c. I have, in consequence, rarely employed plain or unaccented *a*, confining the use of it to such words as *Ahmed* and *Mahommed* ; which orthography, as being the most familiar to English readers, I have preferred to the more correct one of *Uhmud* and *Muhummud*. *A* with a circumflex (*á*) invariably stands for آ or *alif mumdoodeh*, and is always to be sounded like *a*, in the words *ball*, *call*, &c. It also represents the *alif* long by position, as in تاب *táb*, which differs nothing in sound from the *alif mumdoodeh* in آب *áb*. Double *a*, or *aa*, represents ع medial, as *baad* for بعد ; also ع ending a syllable or word, as in جمعدار *jumaadár*, and جمع *written jumaa*. It likewise expresses ع followed by ا as in شاه عالم which written correctly should be, according to my scheme, *Shah Aalum*. I have, nevertheless, followed the more usual orthography of *Sháh Allum*. I no where use *c* to express ق or ک or the corresponding Hindoostâny letter ; excepting in a few instances, as *Calicut*, *Sircar*, &c. where I have preserved the *c*, in conformity with general practice. With these exceptions, both ق and ک as well as the Hindoostâny or Nâgry letter क corresponding to the latter, are expressed by *k*. *Ch*, which represents the چ of the Persian, and the corresponding sound in the Hindoostâny, is to be constantly sounded as in *church*. I think the sound of our *e*, in *pen*, *hen*, &c. is equally unknown to the Persian and Arabic, as that of our *a*, in *hat*, *cat*, &c. : when, therefore, I employ a single *e*, it is either in
 [^fn-p0035-1]: (1) Hyder Ali died on the 1st of *Mohurrem* of this year.
 [^fn-p0035-2]: (2) Should any disagreement occur between the orthography adopted in these remarks and that used in the body of the work, the former may be regarded as the most correct.
-[^fn-p0036-1]: (2) The nonsense verse (after the first word of which this notation is called) as well as the numerical power assigned severally to the letters composing it, may be seen in Richardson's dictionary, under the word ابجد
+[^fn-p0036-1]: (2) The nonsense verse (after the first word of which this notation is called) as well as the numerical power assigned severally to the letters composing it, may be seen in Richardson’s dictionary, under the word ابجد
 [^fn-p0037-1]: (3) The Persian letter پ (*pé*) being excluded from this scheme, as well as from the *Ubjud*. The Persian letters, گ (*gâf*), چ (*ché*), and ژ (*zhé*), are, in like manner, omitted in both.
 [^fn-p0038-1]: (4) *Higera* signifies *flight*. See the *Sultan’s* letter, referred to in the subsequent page.
 [^fn-p0039-1]: (5) It is usual in India to insert in the seal the year in which it is engraved.
-[^fn-p0041-1]: (6) Whatever allusion there might be to the *Sultan's* birth in the name of the ninth month of the former nomenclature, nothing of the kind is discoverable in the word *Zákiry*.
+[^fn-p0041-1]: (6) Whatever allusion there might be to the *Sultan’s* birth in the name of the ninth month of the former nomenclature, nothing of the kind is discoverable in the word *Zákiry*.
 [^fn-p0042-1]: (7) *Báshir* consisting of the same letters as *Bárish*, has the same numerical power, both words standing for fifty-three.
 [^fn-p0042-2]: (8) *i. e.* “ the State or Government bestowed by God,” which was one of the terms by which the *Sultan* designated his government. The *Ahmedy Sircar* was another. In some places he calls it the *Hydery Sircar*, and in others the *Usud-Ilhye*; the former of which might refer to his father’s name: but it might, also, like that of *Usud-Ilhye*, allude to *Ali*, one of whose appellations was *Hyder*.
 [^fn-p0043-1]: (9) The extra, or supplementary month, always preceded the regular month of the same name, for what reason does not appear. Its natural place one would suppose to have been *after*, and not *before*, the month whose name it took.
@@ -1238,9 +1238,9 @@ But it is not essential to the authenticity of this paper that it should have be
 >
 > “ 8. I have written and delivered these few articles of my own free will : “ keeping the contents whereof in my heart’s remembrance, I will act in each “ article accordingly. If I forget this, and act in any other [or different] manner, “ let me be punished, agreeably to the foregoing writing.”
 
-It will not, perhaps, be wondered at, that one, to whom the idea of corporal punishment, even in his own person, would seem, from the preceding instrument, as well as from Colonel Wilks's report, to have been familiar, before his accession to the *Musnud*, should, after that event, have applied the practice, with similar disregard to the rank or station of offenders, to those then subjected to his authority.
+It will not, perhaps, be wondered at, that one, to whom the idea of corporal punishment, even in his own person, would seem, from the preceding instrument, as well as from Colonel Wilks’s report, to have been familiar, before his accession to the *Musnud*, should, after that event, have applied the practice, with similar disregard to the rank or station of offenders, to those then subjected to his authority.
 
-Before I dismiss this subject it may be proper to notice, that the style of the foregoing document (and especially of the seventh article) is extremely perplexed and indistinct: but, even at a more advanced period of the *Sultan's* life, most of the productions of his pen (as was observed on a former occasion) were characterized by the same involved structure of sentences, frequently creating considerable obscurity in the sense.
+Before I dismiss this subject it may be proper to notice, that the style of the foregoing document (and especially of the seventh article) is extremely perplexed and indistinct: but, even at a more advanced period of the *Sultan’s* life, most of the productions of his pen (as was observed on a former occasion) were characterized by the same involved structure of sentences, frequently creating considerable obscurity in the sense.
 
 * * *
 
@@ -1503,7 +1503,7 @@ Notwithstanding the said fort is situated in your road, yet as you have no heavy
 
 The friendship we bear Râo Râsta makes us willing to remit the proposed mulct on the aforesaid *Zemindár* ; but let the latter make due compensation for the ravages he has committed within our dominions, and let him pay up the arrears of *Paishcush* due to us : we will then send the necessary order to our commanders for raising the siege of *Nergúnd*, which, by the divine favour, is on the point of being reduced.[^fn-p0087-3]
 
-You must not communicate *in writing* to Râo Râsta every proposition you may have to make to him, or transmit to him copies of our dispatches to you. On such occasions you are to send for Râo Râsta's *Mútusuddy*, and make him commit to paper whatever may be proper to be written : by this means you will avoid pledging yourself under your own hand.[^fn-p0088-1]
+You must not communicate *in writing* to Râo Râsta every proposition you may have to make to him, or transmit to him copies of our dispatches to you. On such occasions you are to send for Râo Râsta’s *Mútusuddy*, and make him commit to paper whatever may be proper to be written : by this means you will avoid pledging yourself under your own hand.[^fn-p0088-1]
 
 You judged right, in keeping back the letter which we enclosed for Râo Râsta, and which you must return to us. We now send [instead of that letter] one framed agreeably to your suggestion, which you will deliver to him.
 
@@ -1513,11 +1513,11 @@ We hear that eight or ten thousand of their horse have crossed the *Kishna*, wit
 
 #### OBSERVATIONS.
 
-It is not very clear what *translation* of the envoy's is alluded to in the beginning of the present dispatch (whether a letter to themselves, or of one to the address of Râo Râsta); nor is it worth while to offer any conjectures on this subject.
+It is not very clear what *translation* of the envoy’s is alluded to in the beginning of the present dispatch (whether a letter to themselves, or of one to the address of Râo Râsta); nor is it worth while to offer any conjectures on this subject.
 
 It is rarely that the *Sultan* condescends to bestow the title of *Mehrbân*, or *friend*, upon any of his servants, however high in his confidence; yet he has applied it, no less than three times, in the present letter, to Mahommed Ghyâs. It is probable, that the envoy knew his master too well to exult much in this uncommon mark of favour; but if he was weak enough to do so, he was not suffered to enjoy the dream of honour long.[^fn-p0089-1]
 
-The directions here given to the envoys, respecting the mode in which they were to communicate with Râo Râsta, will prepare the reader for the still further developement of the *Sultan's* crooked and unprincipled politics in his subsequent correspondence, as well with his agents at *Poonah*, as with others of his servants.[^fn-p0089-2]
+The directions here given to the envoys, respecting the mode in which they were to communicate with Râo Râsta, will prepare the reader for the still further developement of the *Sultan’s* crooked and unprincipled politics in his subsequent correspondence, as well with his agents at *Poonah*, as with others of his servants.[^fn-p0089-2]
 
 The Mahrattah government and Tippoo Sultan differed too widely, on the subject of *Nergúnd*, to afford any prospect of amicable agreement between them. Of this both parties were probably equally satisfied; and therefore neither of them is to be supposed to have been very serious in the discussions which took place, relative to the *mode* in which the money, claimed by the Mahrattahs, should be paid. The fact was, that neither the latter expected, nor the *Sultan* intended, any payment at all, as long as the question regarding *Nergúnd* remained at issue.
 
@@ -1713,7 +1713,7 @@ The movements and near approach of the Mahrattah army, which had now advanced in
 
 <span class="small-caps">YOUR</span> encamping at *Misrycótah*, as well as your dispatching of the *Kázy* of *Toorkul* to the Presence, was proper. According to your request, *Purwánehs*[^fn-p0101-1] are enclosed for the *Aumils*[^fn-p0101-2] of the several *Taalúks*, and for the *Kilaadárs*, directing them to furnish you with intelligence of the enemy.
 
-Let loose the plundering cavalry, and other predatory troops, upon the enemy's army, with orders to seize and bring in horses *without number*.[^fn-p0101-3] Take care, also, of your own army, and be always prepared.
+Let loose the plundering cavalry, and other predatory troops, upon the enemy’s army, with orders to seize and bring in horses *without number*.[^fn-p0101-3] Take care, also, of your own army, and be always prepared.
 
 ### Letter 30: KUMRÛDDEEN KHÂN
 
@@ -1827,13 +1827,13 @@ After chastising the enemy in a signal manner, and driving him to the other side
 
 Your sending away your baggage is a proceeding in no respect proper: you must keep it with you. Indeed, where is the great quantity of baggage belonging to you, seeing that you have nothing besides tents, *pawls*, and other such necessary articles?
 
-The cavalry attached to you have been very remiss in skirmishing and marauding, and in having suffered the enemy to flee without making booty of any of their horses, and finally to escape by the pass of *Rámdoorg*, *doorg*, although they might have taken numberless horses. It is well. You must now give the most peremptory orders to the *Risáladárs* of cavalry to go forth on separate parties, and exert themselves properly to make prize of the enemy's horses; the present being a favorable opportunity for getting together a great number of horses. Scouring, likewise, the enemy's country, they must seize on all the grain, &c. they can discover.
+The cavalry attached to you have been very remiss in skirmishing and marauding, and in having suffered the enemy to flee without making booty of any of their horses, and finally to escape by the pass of *Rámdoorg*, *doorg*, although they might have taken numberless horses. It is well. You must now give the most peremptory orders to the *Risáladárs* of cavalry to go forth on separate parties, and exert themselves properly to make prize of the enemy’s horses; the present being a favorable opportunity for getting together a great number of horses. Scouring, likewise, the enemy’s country, they must seize on all the grain, &c. they can discover.
 
 * * *
 
 #### OBSERVATIONS.
 
-The present letter is somewhat at variance with the thirty-second, on the subject of horses captured from the Mahrattahs; since, from the latter, it would appear, as if some success had attended the *Sultan's* army in this respect, whereas he here complains of the enemy's having been suffered to escape, without “any horses” having been taken from them. It is probable, that the first report of the commanders, on this head, did not descend to particulars; and that, when they subsequently stated the specific number of horses actually taken, the *Sultan* might have been disappointed at the result; and, under this impression, have been led to under-rate the little that had been done. The great solicitude which he betrays for procuring horses, would, of course, enhance his disappointment on the occasion.
+The present letter is somewhat at variance with the thirty-second, on the subject of horses captured from the Mahrattahs; since, from the latter, it would appear, as if some success had attended the *Sultan’s* army in this respect, whereas he here complains of the enemy’s having been suffered to escape, without “any horses” having been taken from them. It is probable, that the first report of the commanders, on this head, did not descend to particulars; and that, when they subsequently stated the specific number of horses actually taken, the *Sultan* might have been disappointed at the result; and, under this impression, have been led to under-rate the little that had been done. The great solicitude which he betrays for procuring horses, would, of course, enhance his disappointment on the occasion.
 
 * * *
 
@@ -2420,7 +2420,7 @@ The only remaining observation, suggested by the foregoing letter, relates to th
 
 #### *To* <span class="small-caps">Munzoor Ali Khân</span>;[^fn-p0155-1] *same Date*. (*23d June.*)
 
-HAVING heard, from Râo Bâl Mukn Doss, of the many excellencies and virtues which distinguish your character, the information has been productive of the greatest satisfaction to me. A bag,[^fn-p0155-2] containing an *Urz-dâsht*,[^fn-p0155-3] addressed to the resplendent Presence, and accompained by a *Nuzr*[^fn-p0155-4] of a hundred and twenty-one gold *Mohrs*, is herewith dispatched; and I trust to your friendship and kindness, for presenting the same to his Majesty's blessed notice.
+HAVING heard, from Râo Bâl Mukn Doss, of the many excellencies and virtues which distinguish your character, the information has been productive of the greatest satisfaction to me. A bag,[^fn-p0155-2] containing an *Urz-dâsht*,[^fn-p0155-3] addressed to the resplendent Presence, and accompained by a *Nuzr*[^fn-p0155-4] of a hundred and twenty-one gold *Mohrs*, is herewith dispatched; and I trust to your friendship and kindness, for presenting the same to his Majesty’s blessed notice.
 
 Many Mussulmans are in the habit of carrying about their persons (in pockets and the like) for their convenience [or to answer occasional calls] gold *Mohrs* and *Rupees*. But, inasmuch as the gold and silver coins, stamped with the names of the rulers of the age, contravene the prescriptions of our liturgy, I have, on this account, devised and coined, and caused to be circulated, a new and superior kind of gold *Mohr*; in which the names of God, of the Holy Prophet, and of the august Prince of Sanctity and of Sages,[^fn-p0155-5] are introduced. Of this new coinage is my *Nuzr* to his Majesty composed; and I have likewise sent, in token of friendship, twenty-five of the same sort of gold *Mohrs* for your acceptance.
 
@@ -2605,7 +2605,7 @@ You moreover write, “ that Râo Râsta has desired you to represent to “ us,
 
 #### OBSERVATIONS.
 
-It is observable, that, in the present dispatch, the *Sultan* is far from repeating his orders of the 1st July, for the immediate departure of both his agents from *Poonah* : on the contrary, he seems satisfied with the idea of Noor Mahommed Khân's return singly, and thereby tacitly approves of the continuance of Mahommed Ghyâs at his post. His indignation at the behaviour of Hurry Pundit had probably cooled in the interval ; but it was soon revived, as we shall see, by a fresh affront from the same quarter. It must be allowed, that the answer directed in the foregoing letter to be returned to the expected message, or proposal, from the Mahrattah ministers, was not much calculated to produce any favorable change in the department, either of Hurry Pundit or of his colleagues.
+It is observable, that, in the present dispatch, the *Sultan* is far from repeating his orders of the 1st July, for the immediate departure of both his agents from *Poonah* : on the contrary, he seems satisfied with the idea of Noor Mahommed Khân’s return singly, and thereby tacitly approves of the continuance of Mahommed Ghyâs at his post. His indignation at the behaviour of Hurry Pundit had probably cooled in the interval ; but it was soon revived, as we shall see, by a fresh affront from the same quarter. It must be allowed, that the answer directed in the foregoing letter to be returned to the expected message, or proposal, from the Mahrattah ministers, was not much calculated to produce any favorable change in the department, either of Hurry Pundit or of his colleagues.
 
 * * *
 
@@ -2627,9 +2627,9 @@ We have learnt from our beloved son,[^fn-p0171-1] Meer Kumrûddeen, that a camel
 
 I was in some doubt, respecting the meaning of *Caravan* horses, till Colonel Wilks, the author of the admirable History of *Mysore*, recently published, informed me, that the strings of horses brought for sale by the northern merchants, and others to the south of *India*, were so called. It would not be easy to guess why Bûrhânûddeen made it a rule (as he would appear to have done) never to buy horses from these dealers. But whatever objection that commander might have to such purchases, the *Sultan* appears to have had none; as otherwise it is not probable that the merchants would have resorted to his dominions, or that he should have been desirous that the *Silahdárs* should deal with them.
 
-What is said here of the letter from Râo Râsta, seems to confirm, in some measure, the idea suggested on a former occasion,[^fn-p0172-1] *viz.* that Bûrhânûddeen exercised the chief authority in the army employed at this period on the Mahrattah frontier. His name probably stood foremost in the superscription of Hurry Pundit's letter; which, on that account, or because he was generally considered as commander-in-chief, was, in the first instance, carried and delivered to him.
+What is said here of the letter from Râo Râsta, seems to confirm, in some measure, the idea suggested on a former occasion,[^fn-p0172-1] *viz.* that Bûrhânûddeen exercised the chief authority in the army employed at this period on the Mahrattah frontier. His name probably stood foremost in the superscription of Hurry Pundit’s letter; which, on that account, or because he was generally considered as commander-in-chief, was, in the first instance, carried and delivered to him.
 
-The authority given to Bûrhânûddeen, by the last paragraph of the foregoing letter, seems to exceed the usual measure of the *Sultan's* confidence in his servants, of whatever rank they might be.
+The authority given to Bûrhânûddeen, by the last paragraph of the foregoing letter, seems to exceed the usual measure of the *Sultan’s* confidence in his servants, of whatever rank they might be.
 
 * * *
 
@@ -2985,13 +2985,15 @@ As the *Sultan* would not appear to have received any fresh dispatch from the en
 
 * * *
 
+### Letter 107: Râjah Râm Chundur
+
 #### LETTER CVI.
 
 #### *To* <span class="small-caps">Râjah Râm Chundur</span>; *dated 11th Hâshimy.* (*22d August.*)
 
 <span class="small-caps">We</span> have received your letter, wherein you write, “that Tâj Khân “and Abdûl Ghufoor Khân, the *Kilaadárs*[^fn-p0197-1] of *Kishngeery*, have sent a “requisition to Wunkut Râo, the *Aumil* of the *Báreh-mehál*,[^fn-p0197-2] for five “hundred hired bullocks and five hundred labourers.” We have considered your letter, as well as that of Wunkut Râo, which was enclosed in it. No other bullocks, besides those belonging to the *Sircar*, are wanted, excepting on urgent occasions, when it may be proper to hire additional ones. In fact, the public establishment of bullocks is not large, and our service sometimes demands more than it can provide: in such cases it is allowable to hire bullocks, as otherwise our service might suffer by delay. We have accordingly written, and enclose a letter to the above-named [*Kilaadárs*], which you will forward to them. This will prevent them from making any further demand for hired bullocks.
 
-### Letter 107: Mohyûddeen Ali Khân
+### Letter 108: Mohyûddeen Ali Khân
 
 * * *
 
@@ -3003,7 +3005,7 @@ As the *Sultan* would not appear to have received any fresh dispatch from the en
 
 It has been reported to us, that you sit constantly at home, without ever appearing at the *Kuchurry*. This is not well. You must pass [a proper portion of] your time [daily] in the *Kuchurry*, and there diligently apply to the affairs of the *Sircar*, without suffering any one to come to you at your own house [on public business]. It would appear, that you never look into the [written] instructions which you received from us. If you act in conformity with our orders, it will be well: otherwise, you will assuredly incur the penalty therein specified.[^fn-p0198-2]
 
-### Letter 108: Monsieur Souliac
+### Letter 109: Monsieur Souliac
 
 #### LETTER CVIII.
 
@@ -3027,7 +3029,7 @@ There can be little or no doubt, that a renewal of the war with the English is a
 
 * * *
 
-### Letter 109: KUMRÛDDEEN KHÂN
+### Letter 110: KUMRÛDDEEN KHÂN
 
 #### LETTER CIX.
 
@@ -3039,7 +3041,7 @@ You write respecting a supply of money for the pay of your troops. At present we
 
 Another *Purwáneh* is enclosed for the *Aumil* of *Hurriál*, directing him also to send baskets and boatmen for you to the same *Ghaut*. Join us speedily with your army, and make no delay.
 
-### Letter 110: KUMRÛDDEEN KHÂN
+### Letter 111: KUMRÛDDEEN KHÂN
 
 * * *
 
@@ -3053,7 +3055,7 @@ It is known. We approve of your having made this detachment, and direct that, on
 
 We some time ago dispatched money for the payment of the troops commanded by that light of our eyes. This money is arrived at *Dhárwár*, whither you must send an escort to bring it to you.
 
-### Letter 111: Mahommed Ghyâs / Noor Mahommed Khân
+### Letter 112: Mahommed Ghyâs / Noor Mahommed Khân
 
 #### LETTER CXI.
 
@@ -3061,7 +3063,7 @@ We some time ago dispatched money for the payment of the troops commanded by tha
 
 <span class="small-caps">Three</span> letters have been received from you. You write, “ that the “ minister manifests an inclination to procrastinate, with respect to “ your dismission.” It does not signify. You must remain there as long as he is disposed to detain you, and not precipitate your departure. Whenever he dismisses you, you will proceed to the Presence.
 
-### Letter 112: Mahommed Ghyâs / Noor Mahommed Khân
+### Letter 113: Mahommed Ghyâs / Noor Mahommed Khân
 
 #### LETTER CXII.
 
@@ -3077,7 +3079,7 @@ It has been already seen, that Tippoo Sultan occasionally sent his orders in the
 
 * * *
 
-### Letter 113: Kumrûddeen Khân
+### Letter 114: Kumrûddeen Khân
 
 #### LETTER CXIII.
 
@@ -3085,7 +3087,7 @@ It has been already seen, that Tippoo Sultan occasionally sent his orders in the
 
 <span class="small-caps">Your</span> letter, stating the distress of your troops for money, has been received. Previously to your writing, we had, in contemplation of this distress, dispatched a supply to you, which is, accordingly, now lying at *Dharwár*, to which place you must send a party of horse to escort it to you. Besides this money, we have now sent you from hence a further supply of twenty thousand *pagodas*. When the whole amount shall have reached you, distribute it among your people, and report the same to us
 
-### Letter 114: Meer Mahommed Sâdik
+### Letter 115: Meer Mahommed Sâdik
 
 * * *
 
@@ -3107,7 +3109,7 @@ Meer Mahommed Sâdik was the *Sultan’s* principal *Dewân*, and, in that chara
 
 * * *
 
-### Letter 115: Syed Mahommed
+### Letter 116: Syed Mahommed
 
 #### LETTER CXV.
 
@@ -3123,7 +3125,7 @@ This is not the only letter in which the *Sultan* has exhibited himself in the c
 
 The Syed Mahommed Khân, to whom this letter is addressed, continued to be *Kilaadár* of *Seringapatam*, to the period of the capture of that place by the English ; and was among the few persons of distinction who survived its fall. He stood high in the confidence of the *Sultan*, who speaking, in his Memoirs, of the manner in which he disposed of some of the principal offices of state on his accession to the *Musnud*, says : “ the *Kilaadáry* of *Putn* I consigned to Syed “ Mahommed, a man long distinguished for his fidelity and courage, and one of “ [our] most ancient adherents.” The situation held for so long a period by this person, must necessarily have made him a participator in many, or most, of the cruelties committed within the walls of *Seringapatam*, by order of his master : he has, nevertheless, obtained credit, for having often granted to the English prisoners confined there, at different times, indulgencies by no means authorized by the *Sultan’s* instructions.
 
-### Letter 116: Noor Mahommed Khân / Mahommed Ghyâs
+### Letter 117: Noor Mahommed Khân / Mahommed Ghyâs
 
 #### LETTER CXVI.
 
@@ -3137,11 +3139,11 @@ For the future, it will be proper that you should never take any share in their 
 
 #### OBSERVATIONS.
 
-If I understand the foregoing letter rightly (of which, however, I must confess myself to have some doubts) the *Sultan's* meaning was, that both his own personal interests, and those of Islâmism, would have been better promoted, by a continuance of the feuds and animosities which seem to have arisen between the Musulman and Hindoo inhabitants of *Poonah*, in consequence, apparently, of some female intrigue, than by the interposition of the envoys; which, if it succeeded, would have the effect of terminating the disputes in question. Instead of this, he would have had his agents secretly foment and encourage them, and therefore concludes his dispatch, by broadly desiring them “ to rekindle the fire “ of discord,” in order that his enemies may be consumed therein : that is to say, to measure back the false steps they had taken, and let the quarrel which had sprung up take its natural course. At the same time, he seems to have thought, that the interference of the envoys, besides being impolitic, was indecorous and presumptuous, as encroaching on the rights of an independent state. “ It is a “ domestic difference, (says he) concerning only the inhabitants of their own “ country.”
+If I understand the foregoing letter rightly (of which, however, I must confess myself to have some doubts) the *Sultan’s* meaning was, that both his own personal interests, and those of Islâmism, would have been better promoted, by a continuance of the feuds and animosities which seem to have arisen between the Musulman and Hindoo inhabitants of *Poonah*, in consequence, apparently, of some female intrigue, than by the interposition of the envoys; which, if it succeeded, would have the effect of terminating the disputes in question. Instead of this, he would have had his agents secretly foment and encourage them, and therefore concludes his dispatch, by broadly desiring them “ to rekindle the fire “ of discord,” in order that his enemies may be consumed therein : that is to say, to measure back the false steps they had taken, and let the quarrel which had sprung up take its natural course. At the same time, he seems to have thought, that the interference of the envoys, besides being impolitic, was indecorous and presumptuous, as encroaching on the rights of an independent state. “ It is a “ domestic difference, (says he) concerning only the inhabitants of their own “ country.”
 
 It is uncertain to what particular transaction the *Sultan* alludes, in the passage mentioning the Nazarenes, or English. The violence, however, here imputed to them, is mentioned on other occasions, as well as the present.
 
-### Letter 117: Meer Zynûl Aabideen
+### Letter 118: Meer Zynûl Aabideen
 
 #### LETTER CXVII.
 
@@ -3161,7 +3163,7 @@ The reader will probably be startled at the order contained in the foregoing let
 
 * * *
 
-### Letter 118: Mahommed Ghyâs Khân / Noor Mahommed Khân
+### Letter 119: Mahommed Ghyâs Khân / Noor Mahommed Khân
 
 #### LETTER CXVIII.
 
@@ -3181,7 +3183,7 @@ I am ignorant to what circumstance the *Sultan* alludes, where he charges the Go
 
 * * *
 
-### Letter 119: Mâh Mirzâ Khân
+### Letter 120: Mâh Mirzâ Khân
 
 #### LETTER CXIX.
 
@@ -3213,7 +3215,7 @@ The term *Fringy*, applied in this dispatch to the English, is generally used (b
 
 * * *
 
-### Letter 120: BÛRHÂNÛDDEEN
+### Letter 121: BÛRHÂNÛDDEEN
 
 #### LETTER CXX
 
@@ -3223,7 +3225,7 @@ The term *Fringy*, applied in this dispatch to the English, is generally used (b
 
 * * *
 
-### Letter 121: Mohyûddeen Ali Khân
+### Letter 122: Mohyûddeen Ali Khân
 
 #### LETTER CXXI.
 
@@ -3233,7 +3235,7 @@ The term *Fringy*, applied in this dispatch to the English, is generally used (b
 
 * * *
 
-### Letter 122: Kumrûddeen
+### Letter 123: Kumrûddeen
 
 #### LETTER CXXII.
 
@@ -3245,7 +3247,7 @@ What you write, respecting your desire to proceed unattended [or by yourself][^f
 
 * * *
 
-### Letter 123: BUDEEA ÛZ ZUMÂN
+### Letter 124: BUDEEA ÛZ ZUMÂN
 
 #### LETTER CXXIII.
 
@@ -3253,7 +3255,7 @@ What you write, respecting your desire to proceed unattended [or by yourself][^f
 
 Y<span class="small-caps">OU</span> write, “ that in consequence of the *Cutwâl* being included in “ the pay abstracts of the *Kundachâr*, the *Kilaadâr* of *Hûscotah* “ [conceiving the office to be in his disposal] had placed a very low “ and improper person in the *Cutwâly*, to the great detriment of the “ business of your department.” It is known. The appointment and removal of the *Cutwâl* rests with you : you will, therefore, replace [as you propose] the former *Cutwâl*, and taking the payment of his monthly stipend upon yourself, see that he applies himself with diligence to the business of the *Sircar*. We have written to the aforesaid *Kilaadâr* on the subject of the *Cutwâl*, whose appointment, we have told him, is to depend upon you.
 
-### Letter 124: Ali Râjah Beeby
+### Letter 125: Ali Râjah Beeby
 
 #### LETTER CXXIV.
 
@@ -3269,7 +3271,7 @@ Ali Râjah Beeby was the same person, whom the English, in the west of *India*, 
 
 Ali Râjah Beeby was a Mahommedan ; and on this account, perhaps, was treated by the *Sultan* with somewhat more distinction and lenity, than he was accustomed to show to his other tributaries in *Malabar*. He would not seem, however, to have succeeded in his endeavours to conciliate her good-will, or to inspire her with confidence in him. This fact is deducible from the constant repugnance, which she evinced to complying with his desire of seeing her at *Seringapatam* ; and which will appear, on more than one occasion, in the course of the subsequent correspondence.
 
-### Letter 125: BÛRHANÛDDEEN
+### Letter 126: BÛRHANÛDDEEN
 
 #### LETTER CXXV.
 
@@ -3285,7 +3287,7 @@ This letter is little more than a repetition of Letter CXX, addressed to the sam
 
 * * *
 
-### Letter 126: MAHOMMED GHYÂS / NOOR MAHOMMED KHÂN
+### Letter 127: MAHOMMED GHYÂS / NOOR MAHOMMED KHÂN
 
 #### LETTER CXXVI.
 
@@ -3298,7 +3300,7 @@ On the anniversary of the *Dusharrah*,[^fn-p0222-1] you will distribute among th
 
 * * *
 
-### Letter 127: SYED GHUFFÂR
+### Letter 128: SYED GHUFFÂR
 
 #### LETTER CXXVII.
 
@@ -3312,7 +3314,7 @@ On the anniversary of the *Dusharrah*,[^fn-p0222-1] you will distribute among th
 
 This is the last occasion on which Kâlâ Pundit is mentioned. Of his ultimate fate I know nothing : but it may be safely conjectured, that it was not a mild one.
 
-### Letter 128: Zynûl Aabideen Shoostry
+### Letter 129: Zynûl Aabideen Shoostry
 
 #### LETTER CXXVIII.
 
@@ -3324,11 +3326,11 @@ Let assistance be afforded to Lucherâm, the *Huzáry*.
 
 #### OBSERVATIONS.
 
-The person to whom the foregoing letter is addressed was a brother of Meer Allum, so well known as minister for English affairs at the court of *Hyderabad*. I do not know at what period he engaged in the service of Tippoo Sultan; but I believe, that no intercourse, of any kind, subsisted between the brothers. Zynûl Aabideen, though occasionally employed by the *Sultan* in situations of trust, would appear to have been principally esteemed for his supposed literary qualifications. He it was who composed the *Futhúl Mújáhideen*,[^fn-p0223-2] under the immediate direction of the *Sultan* himself. He was also the author of the *Súltáne Tuwáreekh*, mentioned by Colonel Wilks, in the Preface to his valuable History of Mysore : but this work appears to have been little more than a rhetorical amplification of the *Sultan's* own Memoirs, as far as the latter went. The reproof given to Zynûl Aabideen, in the present dispatch, is mild in the extreme, compared with the invectives which we shall hereafter see bestowed upon him.
+The person to whom the foregoing letter is addressed was a brother of Meer Allum, so well known as minister for English affairs at the court of *Hyderabad*. I do not know at what period he engaged in the service of Tippoo Sultan; but I believe, that no intercourse, of any kind, subsisted between the brothers. Zynûl Aabideen, though occasionally employed by the *Sultan* in situations of trust, would appear to have been principally esteemed for his supposed literary qualifications. He it was who composed the *Futhúl Mújáhideen*,[^fn-p0223-2] under the immediate direction of the *Sultan* himself. He was also the author of the *Súltáne Tuwáreekh*, mentioned by Colonel Wilks, in the Preface to his valuable History of Mysore : but this work appears to have been little more than a rhetorical amplification of the *Sultan’s* own Memoirs, as far as the latter went. The reproof given to Zynûl Aabideen, in the present dispatch, is mild in the extreme, compared with the invectives which we shall hereafter see bestowed upon him.
 
 * * *
 
-### Letter 129: KUMRÛDDEEN
+### Letter 130: KUMRÛDDEEN
 
 #### LETTER CXXIX.
 
@@ -3345,7 +3347,7 @@ It would appear, from this and other letters in the present collection, that des
 
 * * *
 
-### Letter 130: Zynûl Aabideen
+### Letter 131: Zynûl Aabideen
 
 #### LETTER CXXX.
 
@@ -3353,7 +3355,7 @@ It would appear, from this and other letters in the present collection, that des
 
 <span class="small-caps">Your</span> letter, stating the insolvency of the late postmaster[^fn-p0225-3] of *Mânâyâr*,[^fn-p0225-4] &c., has been received. What was necessary to be said, regarding the above-mentioned postmaster, as well as the postmasters of *Runhully*,[^fn-p0225-5] was heretofore written at the greatest length. It is wonderful that you should not have acted conformably [to those directions :] but that, instead of doing so, you should repeatedly address us on the subject, and pursue [in this manner] your own fancies. For the future, you must not write to us on such matters, but conduct yourself agreeably to our former orders.
 
-### Letter 131: ZYNÛL AABIDEEN SHOOSTRY
+### Letter 132: ZYNÛL AABIDEEN SHOOSTRY
 
 #### LETTER CXXXI.
 
@@ -3364,7 +3366,7 @@ It would appear, from this and other letters in the present collection, that des
 
 * * *
 
-### Letter 132: ZYNÛL AABIDEEN SHOOSTRY
+### Letter 133: ZYNÛL AABIDEEN SHOOSTRY
 
 #### LETTER CXXXII.
 
@@ -3380,11 +3382,11 @@ We therefore order, that, uniting your force with that of Meer Zynûl Aabideen, 
 
 #### OBSERVATIONS.
 
-Strong as the censure, conveyed in the preceding letter, undoubtedly is, it will presently be seen, that the full measure of the *Sultan's* anger against this unfortunate commander was not yet dealt out. Vide Letters CXXXVI and CXXXVII.
+Strong as the censure, conveyed in the preceding letter, undoubtedly is, it will presently be seen, that the full measure of the *Sultan’s* anger against this unfortunate commander was not yet dealt out. Vide Letters CXXXVI and CXXXVII.
 
 * * *
 
-### Letter 133: Mahommed Ghyâs / Noor Mahommed Khân
+### Letter 134: Mahommed Ghyâs / Noor Mahommed Khân
 
 #### LETTER CXXXIII.
 
@@ -3398,7 +3400,7 @@ Noor Mahommed Khân being indisposed, it would be highly improper that you shoul
 
 * * *
 
-### Letter 134: Ghûlâm Hyder
+### Letter 135: Ghûlâm Hyder
 
 #### LETTER CXXXIV.
 
@@ -3408,7 +3410,7 @@ Noor Mahommed Khân being indisposed, it would be highly improper that you shoul
 
 * * *
 
-### Letter 135: Bûrhânûddeen
+### Letter 136: Bûrhânûddeen
 
 #### LETTER CXXXV.
 
@@ -3430,7 +3432,7 @@ The indifference, if not contempt, with which the *Sultan* here speaks of the mo
 
 * * *
 
-### Letter 136: Zynûl Aabideen Shoostry
+### Letter 137: Zynûl Aabideen Shoostry
 
 #### LETTER CXXXVI.
 
@@ -3443,7 +3445,7 @@ It appears, from the tenor of all the letters which have successively reached us
 
 * * *
 
-### Letter 137: Zynûl Aabideen Shoostry
+### Letter 138: Zynûl Aabideen Shoostry
 
 #### LETTER CXXXVII.
 
@@ -3454,7 +3456,7 @@ It appears, from the tenor of all the letters which have successively reached us
 
 A hundred *Clashies*[^fn-p0231-3] have been sent to you from the Presence : a thousand bundles of cartridges have likewise been dispatched. Your detachment took with it, in their cartridge-boxes, forty-eight thousand musket-cartridges, besides fifteen thousand spare cartridges, making together sixty-three thousand cartridges. You write, “ that you have “ not remaining more than from fifteen to twenty cartridges in each “ cartouch-box :” at this rate, the expenditure of cartridges has been very great. *We are curious to know, and desire you will inform us, how many of the enemy have been sent to hell, by the expenditure of such a number of cartridges.* We also desire to be informed of the amount of the rebel force. One hundred of your men being wounded, no doubt great numbers of the enemy must have been killed and wounded.
 
-It is truly wonderful, that you, whose pen was employed in describing, in the *Futhúl' Mújáhideen*, the mode of making war in a close and woody country, should, at the moment of your being yourself engaged in conducting a similar warfare, have forgotten the rules there laid down. If you had carried on your operations according to those rules, you would never have sustained the loss you have done.[^fn-p0231-4]
+It is truly wonderful, that you, whose pen was employed in describing, in the *Futhúl’ Mújáhideen*, the mode of making war in a close and woody country, should, at the moment of your being yourself engaged in conducting a similar warfare, have forgotten the rules there laid down. If you had carried on your operations according to those rules, you would never have sustained the loss you have done.[^fn-p0231-4]
 
 With respect to your reiterated representations of the expediency of our repairing, in person, to that quarter, we answer, that (God willing) we shall shortly arrive there with an *inconsiderable* force, with which we trust we shall be enabled utterly to kill and destroy the enemy.
 
@@ -3470,7 +3472,7 @@ But however deficient this order of men may have been in the species of spirit a
 
 * * *
 
-### Letter 138: KUMRÛDDEEN KHÂN
+### Letter 139: KUMRÛDDEEN KHÂN
 
 #### LETTER CXXXVIII.
 
@@ -3484,7 +3486,7 @@ This dispatch was not in my recollection, at the time of my writing my observati
 
 * * *
 
-### Letter 139: ZYNÛL AABIDEEN SHOOSTRY
+### Letter 140: ZYNÛL AABIDEEN SHOOSTRY
 
 #### LETTER CXXXIX.
 
@@ -3492,7 +3494,7 @@ This dispatch was not in my recollection, at the time of my writing my observati
 
 <span class="small-caps">ANNOUNCING</span> to him the intended arrival of the *Sultan*, in person, [at *Zuferâbâd*], after the festival of *Zilhijjeh*; but desiring that the circumstance should not be made public.
 
-### Letter 140: Mahommed Ghyâs / Noor Mahommed Khân
+### Letter 141: Mahommed Ghyâs / Noor Mahommed Khân
 
 #### LETTER CXL.
 
@@ -3510,7 +3512,7 @@ The injunction against expending powder on the field days of the escort, may hav
 
 * * *
 
-### Letter 141: Bûrhânûddeen
+### Letter 142: Bûrhânûddeen
 
 #### LETTER CXLI.
 
@@ -3522,11 +3524,11 @@ The injunction against expending powder on the field days of the escort, may hav
 
 #### OBSERVATIONS.
 
-The concluding sentence of the foregoing abridged dispatch is somewhat ambiguously expressed in the original. It might either have been meant as a rebuke, for the general's not having marched to *Kittoor*, in pursuance of the former orders for that purpose; or it may have signified, that he was to be prepared to execute such future directions as the *Sultan* might send him immediately upon the receipt of the same, (contemplating, probably, the subsequent orders of the subject of *Kittoor*.)[^fn-p0236-1] I incline to prefer the latter interpretation.
+The concluding sentence of the foregoing abridged dispatch is somewhat ambiguously expressed in the original. It might either have been meant as a rebuke, for the general’s not having marched to *Kittoor*, in pursuance of the former orders for that purpose; or it may have signified, that he was to be prepared to execute such future directions as the *Sultan* might send him immediately upon the receipt of the same, (contemplating, probably, the subsequent orders of the subject of *Kittoor*.)[^fn-p0236-1] I incline to prefer the latter interpretation.
 
 * * *
 
-### Letter 142: MÂH MIRZÂ KHÂN
+### Letter 143: MÂH MIRZÂ KHÂN
 
 #### LETTER CXLII.
 
@@ -3540,7 +3542,7 @@ The concluding sentence of the foregoing abridged dispatch is somewhat ambiguous
 
 The *Sultan* would appear to have been put into better humour than usual with the English, by the ready compliance of the government of Fort St. George with the application he had made to it, respecting the *Zemindár* of *Punganoor*. He drops, in the present letter, the disrespectful appellation of *Fringy*, and (grounding his order, as it were,[^fn-p0237-1] on the British governor’s amicable conduct) directs Mâh Mirzâ Khân not to give any disturbance to the English territory. It will be recollected, however, that the same order was issued to this officer, on his first appointment to proceed against *Oalpilly*. (See Letter CXIX.)
 
-### Letter 143: Ehsânûllah Khân
+### Letter 144: Ehsânûllah Khân
 
 #### LETTER CXLIII.
 
@@ -3560,7 +3562,7 @@ With respect to the order for enrolling *women* among the *Usud-Ilhyes*, I concl
 
 * * *
 
-### Letter 144: Râjah Râm Chundur
+### Letter 145: Râjah Râm Chundur
 
 #### LETTER CXLIV.
 
@@ -3570,25 +3572,25 @@ T<span class="small-caps">HAT</span> which is contained in our instructions, res
 
 * * *
 
-### Letter 145: Governor of Pondicherry
+### Letter 146: Governor of Pondicherry
 
 #### LETTER CXLV.
 
 #### *To the* <span class="small-caps">Governor</span> *of* <span class="small-caps">Pondicherry</span>; *dated* 21*st* <span class="small-caps">Zuburjudy</span>.<br />(30*th October*.)
 
-D<span class="small-caps">ESIRING</span> him to send back to *Madras* [*i. e.* to dismiss] the *Brahmen* news-writer residing at *Pondicherry* [on the part either of the *Nabob* of *Arcot*, or the English government]; and signifying the *Sultan's* wish, to purchase [at *Pondicherry*] seven or eight thousand firelocks.
+D<span class="small-caps">ESIRING</span> him to send back to *Madras* [*i. e.* to dismiss] the *Brahmen* news-writer residing at *Pondicherry* [on the part either of the *Nabob* of *Arcot*, or the English government]; and signifying the *Sultan’s* wish, to purchase [at *Pondicherry*] seven or eight thousand firelocks.
 
 * * *
 
 #### OBSERVATIONS.
 
-The objection taken by the *Sultan* to the residence of a news-writer from *Madras* at *Pondicherry*, could proceed only from an anxiety to prevent the English Government from obtaining information, from the latter place, of the correspondence he was at this time carrying on with the French. If such an application, as the one here recorded, had come to the knowledge of the British government at the period it was made, it would certainly have justified, and probably have led to, the gravest suspicions of the *Sultan's* designs. Yet it would not appear, that any doubts were entertained, at the period in question, of his disposition to maintain the peace, which he had not long before concluded with us.
+The objection taken by the *Sultan* to the residence of a news-writer from *Madras* at *Pondicherry*, could proceed only from an anxiety to prevent the English Government from obtaining information, from the latter place, of the correspondence he was at this time carrying on with the French. If such an application, as the one here recorded, had come to the knowledge of the British government at the period it was made, it would certainly have justified, and probably have led to, the gravest suspicions of the *Sultan’s* designs. Yet it would not appear, that any doubts were entertained, at the period in question, of his disposition to maintain the peace, which he had not long before concluded with us.
 
-I have no means of ascertaining, whether the *Sultan's* request to the French governor, respecting the news-writer, was complied with or not. It is not, however, likely that it was ; since the governor could have assigned no plausible reason for a proceeding, so unusual among friendly powers in *India*.
+I have no means of ascertaining, whether the *Sultan’s* request to the French governor, respecting the news-writer, was complied with or not. It is not, however, likely that it was ; since the governor could have assigned no plausible reason for a proceeding, so unusual among friendly powers in *India*.
 
 * * *
 
-### Letter 146: Meer Zynûl Aabideen / Ahmed Baig
+### Letter 147: Meer Zynûl Aabideen / Ahmed Baig
 
 #### LETTER CXLVI.
 
@@ -3602,13 +3604,13 @@ Meer Zynûl Aabideen *Shoostry*, was informed, in Letter CXXXI, that Ahmed Baig 
 
 * * *
 
-### Letter 147: Bûrhânûddeen
+### Letter 148: Bûrhânûddeen
 
 #### LETTER CXLVII.
 
 #### *To* <span class="small-caps">Bûrhânûddeen</span> ; *dated* 29*th* <span class="small-caps">Zuburjudy</span>. (7*th* *November*.)
 
-<span class="small-caps">Your</span> letter, informing us of the arrival of yourself and army near the fort of *Kittoor*, has been received. You must, in the first instance, *send and invite the* Daisye [^fn-p0240-1] *of that place to an interview, and give encouraging assurances to his managing servants*. You will next dispatch some rocket-men for the protection[^fn-p0240-2] of the country. *After the aforesaid* Daisye *shall have arrived at your quarters, let the fort be occupied by a party of the* Sircar's *troops*.
+<span class="small-caps">Your</span> letter, informing us of the arrival of yourself and army near the fort of *Kittoor*, has been received. You must, in the first instance, *send and invite the* Daisye [^fn-p0240-1] *of that place to an interview, and give encouraging assurances to his managing servants*. You will next dispatch some rocket-men for the protection[^fn-p0240-2] of the country. *After the aforesaid* Daisye *shall have arrived at your quarters, let the fort be occupied by a party of the* Sircar’s *troops*.
 
 ##### OBSERVATIONS.
 
@@ -3618,7 +3620,7 @@ I am ignorant of the situation of *Kittoor*, if I rightly read the name, which, 
 
 * * *
 
-### Letter 148: Imaum of Muscat
+### Letter 149: Imaum of Muscat
 
 #### LETTER CXLVIII.
 
@@ -3632,7 +3634,7 @@ The word, which I have rendered *wrecked*, is in the original شکست (*shikust
 
 * * *
 
-### Letter 149: Mahommed Ghyâs / Noor Mahommed Khân
+### Letter 150: Mahommed Ghyâs / Noor Mahommed Khân
 
 #### LETTER CXLIX.
 
@@ -3650,7 +3652,7 @@ Kishn Râo, I believe, commanded the division of the Mahrattah army, which passi
 
 * * *
 
-### Letter 150: Hukeem, Khán of Sháhnoor
+### Letter 151: Hukeem, Khán of Sháhnoor
 
 #### LETTER CL.
 
@@ -3658,11 +3660,11 @@ Kishn Râo, I believe, commanded the division of the Mahrattah army, which passi
 
 <span class="small-caps">Your</span> agreeable letter has been received. You write, “ that you have “ discharged to the amount of eighteen *lacks* of *rupees* [of our claim “ upon you] by bankers’ accepted bills, and request that we will either “ excuse you the remaining eight *lacks* [due to us] or allow the payment “ of it to be postponed to next year.”
 
-It is known. A statement of the sums, of which that friend was, through his own negligence, defrauded by his servants, specifying the amount of each individual's malversations, was submitted to him. Where, then, was the difficulty of making the several plunderers refund their plunder, and of paying the same to us [in discharge of our claims]? We desire you will also raise the remaining eight *lacks* of *rupees*, and transmit the amount, in bankers' bills, by the hands of our bankers, whom we wish you to send back to us immediately.[^fn-p0244-1]
+It is known. A statement of the sums, of which that friend was, through his own negligence, defrauded by his servants, specifying the amount of each individual’s malversations, was submitted to him. Where, then, was the difficulty of making the several plunderers refund their plunder, and of paying the same to us [in discharge of our claims]? We desire you will also raise the remaining eight *lacks* of *rupees*, and transmit the amount, in bankers’ bills, by the hands of our bankers, whom we wish you to send back to us immediately.[^fn-p0244-1]
 
 * * *
 
-### Letter 151: SHÂHNOOR WÂLEH
+### Letter 152: SHÂHNOOR WÂLEH
 
 #### LETTER CLI.
 
@@ -3680,7 +3682,7 @@ The style of Letter CL was tolerably civil: that of the present letter (written 
 
 * * *
 
-### Letter 152: Turbiyut Ali Khân
+### Letter 153: Turbiyut Ali Khân
 
 #### LETTER CLII.
 
@@ -3690,7 +3692,7 @@ The style of Letter CL was tolerably civil: that of the present letter (written 
 
 * * *
 
-### Letter 153: Râjah Râm Chundur
+### Letter 154: Râjah Râm Chundur
 
 #### LETTER CLIII.
 
@@ -3700,19 +3702,19 @@ To the same effect as the preceding letter; with this addition, *viz*. “ that 
 
 * * *
 
-### Letter 154: Meer Kâzim
+### Letter 155: Meer Kâzim
 
 #### LETTER CLIV.
 
 #### *To* <span class="small-caps">Meer Kâzim</span>, <span class="small-caps">*Dârogha*, *or* *Commercial Consul*</span>; *dated* 10*th*<br /><span class="small-caps">Hydery</span>, *at* <span class="small-caps">Muscat</span>. (17*th November*.)
 
-<span class="small-caps">Directing</span> him not to dispose, hastily or immediately, of the black pepper and *sandal* wood [in his charge], but to wait till they had attained a desirable price. [Literally, “ till the selling price of them “ equalled his *heart's desire.*”]
+<span class="small-caps">Directing</span> him not to dispose, hastily or immediately, of the black pepper and *sandal* wood [in his charge], but to wait till they had attained a desirable price. [Literally, “ till the selling price of them “ equalled his *heart’s desire.*”]
 
 N.B. The *Sultan*, not thinking, perhaps, the preceding orders sufficiently explicit, repeated them two days after, in Letter CLVI.
 
 * * *
 
-### Letter 155: Meer Kâzim
+### Letter 156: Meer Kâzim
 
 #### LETTER CLV.
 
@@ -3728,13 +3730,13 @@ N.B. A separate letter to the same person, and of the same date, directs him to 
 
 #### OBSERVATIONS.
 
-The *Sultan's* distrust of the integrity or diligence of his agent is here strongly manifested; as is also his own want of reflection, in attempting to regulate, with such strictness and precision, the business of loading and unloading vessels, which must necessarily have depended, in a great degree, on the state of the weather and other circumstances, which it might not be in the power of the consul to controul.
+The *Sultan’s* distrust of the integrity or diligence of his agent is here strongly manifested; as is also his own want of reflection, in attempting to regulate, with such strictness and precision, the business of loading and unloading vessels, which must necessarily have depended, in a great degree, on the state of the weather and other circumstances, which it might not be in the power of the consul to controul.
 
 The *Sultan’s* anxiety to establish a pearl fishery on the Coast of *Malabar*, as well as to introduce the culture of the silk-worm into his dominions, appears to have been very considerable ; but I believe that he failed entirely in both attempts.
 
 * * *
 
-### Letter 156: Meer Kâzim
+### Letter 157: Meer Kâzim
 
 #### LETTER CLVI.
 
@@ -3744,7 +3746,7 @@ The *Sultan’s* anxiety to establish a pearl fishery on the Coast of *Malabar*,
 
 * * *
 
-### Letter 157: Bûrhânûddeen
+### Letter 158: Bûrhânûddeen
 
 #### LETTER CLVII.
 
@@ -3754,7 +3756,7 @@ The *Sultan’s* anxiety to establish a pearl fishery on the Coast of *Malabar*,
 
 N.B. Two letters, to the same effect as the foregoing one, were written to Syed Humeed and Syed Ghuffâr, both of them belonging to Bûrhânûddeen’s army.
 
-### Letter 158: Bûrhânûddeen
+### Letter 159: Bûrhânûddeen
 
 #### LETTER CLVIII.
 
@@ -3764,7 +3766,7 @@ N.B. Two letters, to the same effect as the foregoing one, were written to Syed 
 
 * * *
 
-### Letter 159: MEER KÂZIM
+### Letter 160: MEER KÂZIM
 
 #### LETTER CLIX.
 
@@ -3775,7 +3777,7 @@ N.B. Two letters, to the same effect as the foregoing one, were written to Syed 
 
 N.B. A letter, to the same effect, was written to the *Dulâl* (or public broker) at *Muscat*.
 
-### Letter 160: Meer Kâzim
+### Letter 161: Meer Kâzim
 
 #### LETTER CLX.
 
@@ -3787,7 +3789,7 @@ You have still [on hand], of former importations, both *Sandal* wood and black p
 
 * * *
 
-### Letter 161: Budrûz Zumân Khân
+### Letter 162: Budrûz Zumân Khân
 
 #### LETTER CLXI.
 
@@ -3807,13 +3809,13 @@ The foregoing letter commences with three or four words, of which I am not able 
 
 With respect to the Kurry-tummah (as I have written it) mentioned in this letter, I am not clear whether it is the proper name of an individual, or an official designation. However this may be, it seems extraordinary that the *Sultan* should be under any uncertainty with regard to his being one of the seditious, or insurgents; a doubt of which would seem to be implied, by the qualifying word, *if*. The meaning, however, might be, that *if* Budrûz Zumân Khân had any reason to believe him to have been *particularly forward or active* in the insurrection, he was, *in that case*, to be hanged.
 
-Budrûz Zumân Khân was one of the principal men at the court of Tippoo Sultan, and seems to have possessed the confidence and esteem of his master in a considerable degree.[^fn-p0251-1] He commanded at *Dhárwár*, when that place was besieged by the united English and Mahrattah forces, in 1791; and though it appears, by the correspondence of that period, that the *Sultan* was not perfectly satisfied with his defence of that place, yet it may be inferred, from subsequent events, that no permanent impression to his disadvantage was produced on the occasion. Budrûz Zumân Khân, and his son, Mirza Bâkir, were among the chiefs of *Mysore* who survived their sovereign; and who, submitting to the British authority, were liberally pensioned by the Company's government.
+Budrûz Zumân Khân was one of the principal men at the court of Tippoo Sultan, and seems to have possessed the confidence and esteem of his master in a considerable degree.[^fn-p0251-1] He commanded at *Dhárwár*, when that place was besieged by the united English and Mahrattah forces, in 1791; and though it appears, by the correspondence of that period, that the *Sultan* was not perfectly satisfied with his defence of that place, yet it may be inferred, from subsequent events, that no permanent impression to his disadvantage was produced on the occasion. Budrûz Zumân Khân, and his son, Mirza Bâkir, were among the chiefs of *Mysore* who survived their sovereign; and who, submitting to the British authority, were liberally pensioned by the Company’s government.
 
 We have, in the present letter, another example of the flagitious policy which the *Sultan* was, at all times, ready to pursue, for the accomplishment of his views. Provided Moona Kool was seized, he did not care by what atrocity that object was effected.
 
 * * *
 
-### Letter 162: Budrûz Zumân Khân
+### Letter 163: Budrûz Zumân Khân
 
 #### LETTER CLXII.
 
@@ -3821,7 +3823,7 @@ We have, in the present letter, another example of the flagitious policy which t
 
 <span class="small-caps">Write</span> a letter to Moona Kool, inviting him to come to you, *and then seize upon his person*.
 
-### Letter 163: Khâjeh Seth / Khâjeh Herâtoon
+### Letter 164: Khâjeh Seth / Khâjeh Herâtoon
 
 #### LETTER CLXIII.
 
@@ -3833,7 +3835,7 @@ We have accordingly written, and herewith enclose, two *Purwânehs* to the above
 
 N.B. Then follow the two *Purwânehs*, referred to in the foregoing letter. In these, the *Sultan* directs an invoice, or list, of the goods imported, to be transmitted to him on the arrival of the ships ; in order that he may signify his pleasure respecting the articles which he may wish to purchase, previously to a free and general sale of the cargoes taking place. It does not appear by the subsequent correspondence, whether or not the merchants, in question, thought proper to open a trade with *Mysore*, on the discouraging condition stipulated by the *Sultan*.
 
-### Letter 164: RÂJAH RÂM CHUNDUR
+### Letter 165: RÂJAH RÂM CHUNDUR
 
 #### LETTER CLXIV.
 
@@ -3847,7 +3849,7 @@ No mention being made of any compensation to the poor inhabitants for the demoli
 
 * * *
 
-### Letter 165: MAHOMMED GHYÂS / NOOR MAHOMMED KHÂN
+### Letter 166: MAHOMMED GHYÂS / NOOR MAHOMMED KHÂN
 
 #### LETTER CLXV.
 
@@ -3861,7 +3863,7 @@ We have already replied to the letter from Râo Râsta, as well as to that from 
 
 * * *
 
-### Letter 166: BUDRÛZ ZUMÂN KHÂN
+### Letter 167: BUDRÛZ ZUMÂN KHÂN
 
 #### LETTER CLXVI.
 
@@ -3871,7 +3873,7 @@ We have already replied to the letter from Râo Râsta, as well as to that from 
 
 * * *
 
-### Letter 167: MAHOMMED GHYÂS / NOOR MAHOMMED KHÂN
+### Letter 168: MAHOMMED GHYÂS / NOOR MAHOMMED KHÂN
 
 #### LETTER CLXVII.
 
@@ -3893,7 +3895,7 @@ It would appear, from the circumstances of Râo Râsta’s determining to commun
 
 * * *
 
-### Letter 168: BUDRÛZ ZUMÂN KHÂN
+### Letter 169: BUDRÛZ ZUMÂN KHÂN
 
 #### LETTER CLXVIII.
 
@@ -3905,7 +3907,7 @@ A *Purwáneh* for Moona Kool is enclosed. Let the same be conveyed to him, and c
 
 * * *
 
-### Letter 169: BÛRHÂNÛDDEEN
+### Letter 170: BÛRHÂNÛDDEEN
 
 #### LETTER CLXIX.
 
@@ -3919,19 +3921,19 @@ It is known and approved. In the town and fort [of *Kittoor*] are many wealthy p
 
 Whosoever among the former managers of the *Daisye* has been removed from office, and incurred the displeasure of the *Daisye*, let *him* be encouraged, and some mark of favor be bestowed upon him ; and, with the exception of the town and fort, let him be appointed to superintend the collections [^fn-p0258-1] of the country : then ascertaining, through his means, the circumstances of the great ones and bankers, you will keep the latter in custody. You must, also, through the same channel, obtain an account of the property [^fn-p0258-2] of the *Daisye*, as well as that of the principal men and other inhabitants of the place, and having discovered where it is, send for and secure the same. You are, moreover, to station a guard from Shaikh Unser’s corps, and another from Syed Ghuffâr’s, in the town and fort, and over the *Tosheh-kháneh* and other store-houses of the *Daisye*, to the end that no part of the effects of the latter, or of the inhabitants, may, in the disorder of the moment, be made away with. Rocket-men must also be stationed in proper places, for the protection of the *Paith* [or outer town.]
 
-Sending then, in the *first* instance, for the managers of the *Daisye*, you must tell them, that you propose making an humble application to us, to reinstate the *Daisye* in the possession of his country : but that, to enable you to do this, it will be necessary that a contribution should be [previously] paid down ; and that if they will, accordingly, agree to raise fifty *lacks* of *rupees*, and give you [due] security for the same, you will represent the case to us ; and obtaining a *Purwáneh* of confirmation in their name [*i. e.* the *Daisye's* name] restore the place to them. You may, at the same time, observe, that such care has been taken of their country, that no injury whatever has been sustained by it. Addressing them, *at first*, in words calculated like these to excite [or humour] their avarice, and to inspire them with confidence, you will bring them, after some altercation, to agree to pay a *Paishcush*; the amount of which being settled, as well as the manner of discharging it [*i. e.* whether in money, goods, or bankers' bills], *you will next*, by their means, send for the concealed bankers,[^fn-p0259-1] and ascertain from these the assets in their hands; a statement of which, specifying the several bankers' names, must be transmitted to us, to the end that the requisite orders for the restoration of the place [to the *Daisye*] may be subsequently dispatched to you.
+Sending then, in the *first* instance, for the managers of the *Daisye*, you must tell them, that you propose making an humble application to us, to reinstate the *Daisye* in the possession of his country : but that, to enable you to do this, it will be necessary that a contribution should be [previously] paid down ; and that if they will, accordingly, agree to raise fifty *lacks* of *rupees*, and give you [due] security for the same, you will represent the case to us ; and obtaining a *Purwáneh* of confirmation in their name [*i. e.* the *Daisye’s* name] restore the place to them. You may, at the same time, observe, that such care has been taken of their country, that no injury whatever has been sustained by it. Addressing them, *at first*, in words calculated like these to excite [or humour] their avarice, and to inspire them with confidence, you will bring them, after some altercation, to agree to pay a *Paishcush*; the amount of which being settled, as well as the manner of discharging it [*i. e.* whether in money, goods, or bankers’ bills], *you will next*, by their means, send for the concealed bankers,[^fn-p0259-1] and ascertain from these the assets in their hands; a statement of which, specifying the several bankers’ names, must be transmitted to us, to the end that the requisite orders for the restoration of the place [to the *Daisye*] may be subsequently dispatched to you.
 
-In the mean while, you must affix both the seal of the *Daisye* and your own on the *Tosheh-kháneh*, and other storehouses of the *Daisye*, as well as on all such places as contain money or goods in deposit : in addition to which, some of the most trusty men of Syed Unser's and Syed Ghuffâr's *Kushoons* must be placed as guards over the whole. In regard to the horses, camels, and elephants, belonging to the *Daisye*, you are to cause an exact account of them to be taken, in conjunction with the latter's managers, and then to have them removed from the *Paith*, and placed in front of, but at some distance from, the *Daisye's* quarters; where they are to be accompanied by their usual attendants, with the exception of horsemen, or other military persons. Here they are, moreover, to be provided with grain and fodder, and otherwise taken proper care of, at our charge. The family of the *Daisye*, as also all his managing servants, are to be permitted to remain in their houses; over which, however, guards are to be placed, to prevent the egress of the persons in question from thence.
+In the mean while, you must affix both the seal of the *Daisye* and your own on the *Tosheh-kháneh*, and other storehouses of the *Daisye*, as well as on all such places as contain money or goods in deposit : in addition to which, some of the most trusty men of Syed Unser’s and Syed Ghuffâr’s *Kushoons* must be placed as guards over the whole. In regard to the horses, camels, and elephants, belonging to the *Daisye*, you are to cause an exact account of them to be taken, in conjunction with the latter’s managers, and then to have them removed from the *Paith*, and placed in front of, but at some distance from, the *Daisye’s* quarters; where they are to be accompanied by their usual attendants, with the exception of horsemen, or other military persons. Here they are, moreover, to be provided with grain and fodder, and otherwise taken proper care of, at our charge. The family of the *Daisye*, as also all his managing servants, are to be permitted to remain in their houses; over which, however, guards are to be placed, to prevent the egress of the persons in question from thence.
 
 Let the two forts and the ditch be examined by yourself in person, conjointly with the *Sipahdárs*, and let a report of their present condition be made to us. Transmit, likewise, a detailed account of the magazines and artillery, and state your opinion with respect to the place [that is, as to its importance or its strength].
 
 You will repeat to the *Daisye* and to his managers, that if they quickly agree to a heavy composition or contribution,[^fn-p0260-1] and put the same in an [immediate] train of payment, their place shall be restored to them.
 
-Enquire of the *Daisye's* servants, and let us know, the extent of *Kittoor*, and what number of forts it contains. Write letters of encouragement to the actual *Aumils*, and continue them in office. Send to the present *Kilaadárs* [or governors of forts], desiring them to wait upon you; and [then] superseding them in their commands by servants of our own, let the forts be garrisoned by *Piádehs* from your army.
+Enquire of the *Daisye’s* servants, and let us know, the extent of *Kittoor*, and what number of forts it contains. Write letters of encouragement to the actual *Aumils*, and continue them in office. Send to the present *Kilaadárs* [or governors of forts], desiring them to wait upon you; and [then] superseding them in their commands by servants of our own, let the forts be garrisoned by *Piádehs* from your army.
 
-Obtain from the *Daisye's* managers lists of all the *Daisye's* servants, menials and others, and then have them mustered. The *Buktshy* of your cavalry must be directed to take a muster of the *Daisye's* cavalry, in the presence of the *Daisye's* manager. This being done, the cavalry in question are to be placed in charge of a particular *Risáladár* [of your army], along with whose own corps they must be encamped. The *Piádehs* [or foot soldiers] must, after being mustered, be consigned to the charge of Syed Humeed, and be encamped on his line.[^fn-p0260-2] They must not have guards openly placed over them, but a strict watch is to be secretly kept on them.
+Obtain from the *Daisye’s* managers lists of all the *Daisye’s* servants, menials and others, and then have them mustered. The *Buktshy* of your cavalry must be directed to take a muster of the *Daisye’s* cavalry, in the presence of the *Daisye’s* manager. This being done, the cavalry in question are to be placed in charge of a particular *Risáladár* [of your army], along with whose own corps they must be encamped. The *Piádehs* [or foot soldiers] must, after being mustered, be consigned to the charge of Syed Humeed, and be encamped on his line.[^fn-p0260-2] They must not have guards openly placed over them, but a strict watch is to be secretly kept on them.
 
-Next send for the commanders of [the *Daisye's*] horse and foot, and hold an encouraging language to them, by intimating your expectation of shortly receiving our orders for restoring the place [to the *Daisye*.]
+Next send for the commanders of [the *Daisye’s*] horse and foot, and hold an encouraging language to them, by intimating your expectation of shortly receiving our orders for restoring the place [to the *Daisye*.]
 
 You will then proceed to tell them, that, in the mean while, they must infuse confidence into their people, and get them to take up their quarters in your camp. This point being gained, and the troops in question encamped with your own, let guards be placed over all the aforesaid commanders, independent of, and separate from those [previously] posted over the *Daisye* and the others. They must not be suffered to go among their brethren [or comrades];[^fn-p0261-1] and you must supply them with such provisions and other necessaries as they may require.
 
@@ -3969,7 +3971,7 @@ The *Sultan* has added to the preceding narrative the following curious and impo
 
 “ It is the custom with you, for the eldest of five brothers to marry, and for the “ wife of such brother to be common to all five: hence there cannot be the slightest “ or remotest doubt of your being all bastards and whoresons. This is *about* the “ seventh time that you have acted treasonably towards the *Sircar*, and plundered “ our armies: I have now [therefore] vowed to the true God, that if you ever “ again conduct yourselves traiterously or wickedly, I will not revile or molest a “ single individual among you, but making *Ahmedies* [^fn-p0267-1] [*i. e. Musulmans*] of the “ whole of you, transplant you all from this country to some other; by which “ means, from being illegitimate, your progeny or descendants may become “ legitimate, and the epithet of whoresons [^fn-p0267-2] may no longer belong to your tribe.”
 
-### Letter 170: SYED HUMEED / SYED GHUFFÂR
+### Letter 171: SYED HUMEED / SYED GHUFFÂR
 
 #### LETTER CLXX.
 
@@ -3981,7 +3983,7 @@ You must place guards, composed of trust-worthy men, at different points, which 
 
 * * *
 
-### Letter 171: URSHUD BAIG KHÂN, FOUJDÂR of CALICUT
+### Letter 172: URSHUD BAIG KHÂN, FOUJDÂR of CALICUT
 
 #### LETTER CLXXI.
 
@@ -3989,7 +3991,7 @@ You must place guards, composed of trust-worthy men, at different points, which 
 
 Y<span class="small-caps">OU</span> must, on some pretence or other, send to Worm-râj, the *Râjah* of *Kurtinad*, to his brother Sabbâbut, and to Unnund Kurp, his manager,[^fn-p0268-2] to come and visit you; upon their doing which you are to secure their persons, and to report the same to us. You must keep this matter secret, and make no delay [in the execution thereof.]
 
-### Letter 172: Meer Kâzim
+### Letter 173: Meer Kâzim
 
 #### LETTER CLXXII.
 
@@ -4005,7 +4007,7 @@ It is uncertain whether the pistachio-nuts, almonds, and raisins, here ordered t
 
 * * *
 
-### Letter 173: Shâh Mahommed / Khyrûllâh
+### Letter 174: Shâh Mahommed / Khyrûllâh
 
 #### LETTER CLXXIII.
 
@@ -4021,7 +4023,7 @@ This letter would seem to convey to the persons addressed, a power of procuring 
 
 * * *
 
-### Letter 174: Râjah Râm Chundur
+### Letter 175: Râjah Râm Chundur
 
 #### LETTER CLXXIV.
 
@@ -4041,7 +4043,7 @@ The stoppages here spoken of, probably referred to some tax, or fees, which the 
 
 Râm Chundur appears, in the present instance, to have been very unjustly reproved ; for, notwithstanding the decisive tone assumed on this occasion by the *Sultan*, it may be safely contended, that the *Rájah* was strictly justified, both by the general scope of his master’s instructions, and the particular nature of the case in question, in what he did. Is he not told, in the very same letter, “ that he will be made “ to refund all disbursements unauthorized by his instructions ?” And does it appear, that he was in possession of any regular, or official notification, of the innovation which he was required to carry into effect ? The *Dewán* was, unquestionably, entitled to be duly apprized of a regulation, to which he was expected to conform.
 
-### Letter 175: Shumsûddeen Khân
+### Letter 176: Shumsûddeen Khân
 
 #### LETTER CLXXV.
 
@@ -4051,7 +4053,7 @@ Râm Chundur appears, in the present instance, to have been very unjustly reprov
 
 * * *
 
-### Letter 176: Budrûz Zumân Khân
+### Letter 177: Budrûz Zumân Khân
 
 #### LETTER CLXXVI.
 
@@ -4061,7 +4063,7 @@ Râm Chundur appears, in the present instance, to have been very unjustly reprov
 
 * * *
 
-### Letter 177: Shâh Noorûllah
+### Letter 178: Shâh Noorûllah
 
 #### LETTER CLXXVII.
 
@@ -4083,13 +4085,15 @@ It has been said, that the embassies proposed to be sent to the court of France,
 
 * * *
 
-### Letter 178: MAHOMMED GHYÂS / NOOR MAHOMMED KHÂN
+### Letter 179: MAHOMMED GHYÂS / NOOR MAHOMMED KHÂN
 
 #### LETTER CLXXVIII.
 
 #### *To* <span class="small-caps">Râjah Râm Chundur</span>; *same Date.* (*15th December.*)
 
 <span class="small-caps">Directing</span> him to pay monthly four *pagodas* and a half to the European *Chailah*[^fn-p0273-1] sent by Syed Mahommed Khân, the *Kilaadár* of *Putn*, and to assign him some employment.
+
+### Letter 180
 
 #### LETTER CLXXIX.
 
@@ -4111,7 +4115,7 @@ The gifts from the two shrines, together with your memorandum of the counterpane
 
 * * *
 
-### Letter 179: Seven Superintendants of the Post, at the Seven capital Cities of the Sultanut (or Kingdom)
+### Letter 181: Seven Superintendants of the Post, at the Seven capital Cities of the Sultanut (or Kingdom)
 
 #### LETTER CLXXX.
 
@@ -4133,7 +4137,7 @@ I am not able to specify, with any certainty, the *seven* capital cities intende
 
 * * *
 
-### Letter 180: Ali Râjah Beeby
+### Letter 182: Ali Râjah Beeby
 
 #### LETTER CLXXXI.
 
@@ -4145,7 +4149,7 @@ Rooe Wurm-râj, who presented himself before us, was honored with a grant of the
 
 * * *
 
-### Letter 181: DEWÂN and BUKTSHY of each of the Seven KUCHURRIES of the Seat of the SULTANUT (or SERINGAPATAM)
+### Letter 183: DEWÂN and BUKTSHY of each of the Seven KUCHURRIES of the Seat of the SULTANUT (or SERINGAPATAM)
 
 #### LETTER CLXXXII.
 
@@ -4165,7 +4169,7 @@ Whether or not this rejoicing was intended to be general throughout the kingdom,
 
 * * *
 
-### Letter 182: EAATIMÂDY KHOJEH FIRÂSUT
+### Letter 184: EAATIMÂDY KHOJEH FIRÂSUT
 
 #### LETTER CLXXXIII.
 
@@ -4183,7 +4187,7 @@ I am obliged to acknowledge, that I do not clearly understand this letter, which
 
 * * *
 
-### Letter 183: Ali Râjah Beeby
+### Letter 185: Ali Râjah Beeby
 
 #### LETTER CLXXXIV.
 
@@ -4201,7 +4205,7 @@ N.B. A letter, in conformity with the tenor of the foregoing dispatch, was writt
 
 * * *
 
-### Letter 184: Shumsûddeen Khân and others
+### Letter 186: Shumsûddeen Khân and others
 
 #### LETTER CLXXXV.
 
@@ -4213,7 +4217,7 @@ N.B. A letter, in conformity with the tenor of the foregoing dispatch, was writt
 
 This letter is somewhat perplexing ; nor am I clear that I understand it rightly. The word پارچه which I have rendered *cloths*, may mean either cloth in the piece, or *clothes* (wearing apparel). Then it is also possible, it may have been intended that the old cloth, or clothes, in question, should be sold, and the produce carried to account : an interpretation which, I think, the original would very well bear out.
 
-### Letter 185: Bûrhânûddeen
+### Letter 187: Bûrhânûddeen
 
 #### LETTER CLXXXVI.
 
@@ -4225,7 +4229,7 @@ This letter is somewhat perplexing ; nor am I clear that I understand it rightly
 
 In Letter CLXIX, Bûrhânûddeen is directed to place garrisons in *Sháhpoor*, *Bulgong*, and *Gokauk*, which are there declared to be dependencies of *Kittoor*. It would now appear, however, that the *Sultan* had discovered, that those places did not belong to *Kittoor*, but to some other chieftain or state, whom he did not wish to offend by seizing on them. The name is left *nearly* blank in the manuscript; the original, probably, not having been legible to the transcriber. I have said *nearly* blank, because it is not, in fact, *entirely* so; the terminating letters, or syllable, of the deficient word being preserved. This is ته which occurs at the end of many *Hindoo* words, and among others that of *Mahrattah*. If the places in question belonged to the Mahrattahs, it may seem strange, that he should not have known this when he sent the first orders for their seizure. Of the desire he might *yet* have to abstain from any directly *aggressive* proceedings against that people, and to confine himself, for the present, to mere defensive measures, some explanation has already been offered; and more will hereafter be furnished by the *Sultan* himself.
 
-### Letter 186: Budrûz Zumân Khân
+### Letter 188: Budrûz Zumân Khân
 
 #### LETTER CLXXXVII.
 
@@ -4235,7 +4239,7 @@ In Letter CLXIX, Bûrhânûddeen is directed to place garrisons in *Sháhpoor*, 
 
 * * *
 
-### Letter 187: Bûrhânûddeen
+### Letter 189: Bûrhânûddeen
 
 #### LETTER CLXXXVIII.
 
@@ -4251,7 +4255,7 @@ The Asiatic armies are not accustomed to encamp in line, as is the practice of t
 
 * * *
 
-### Letter 188: MAHOMMED GHYÂS / NOOR MAHOMMED KHÂN
+### Letter 190: MAHOMMED GHYÂS / NOOR MAHOMMED KHÂN
 
 #### LETTER CLXXXIX.
 
@@ -4261,9 +4265,9 @@ The Asiatic armies are not accustomed to encamp in line, as is the practice of t
 
 ##### OBSERVATIONS.
 
-In translating the passage of the foregoing letter, which notices Mirzâ Uhsun's appointment, I have supplied the pronoun possessive, *their*, on the supposition that the dispatches of the envoys were particularly meant. But the sense may be, that Mirzâ Uhsun was appointed to read and answer *Persian* letters generally, and not those of the envoys alone. What is said of his being employed *to write* the answers, is not to be understood as necessarily meaning any thing more than his transcribing them fairly, or writing them from the *Sultan’s* dictation.
+In translating the passage of the foregoing letter, which notices Mirzâ Uhsun’s appointment, I have supplied the pronoun possessive, *their*, on the supposition that the dispatches of the envoys were particularly meant. But the sense may be, that Mirzâ Uhsun was appointed to read and answer *Persian* letters generally, and not those of the envoys alone. What is said of his being employed *to write* the answers, is not to be understood as necessarily meaning any thing more than his transcribing them fairly, or writing them from the *Sultan’s* dictation.
 
-### Letter 189: Mohyûddeen Ali Khân / Urshudûllah Khân, Dewân and Buktshy of Kurpah
+### Letter 191: Mohyûddeen Ali Khân / Urshudûllah Khân, Dewân and Buktshy of Kurpah
 
 #### LETTER CXC.
 
@@ -4279,7 +4283,7 @@ I cannot positively state, whether or not *Merkerrah* of *Koorg* continued to be
 
 * * *
 
-### Letter 190: Ghûlâm Ali Khân
+### Letter 192: Ghûlâm Ali Khân
 
 #### LETTER CXCI.
 
@@ -4297,7 +4301,7 @@ It is proper I should acknowledge, that I have found this letter extremely perpl
 
 With respect to the allusion made to the conferences or negotiations of the English ambassador at the *Porte*, it is no less involved in obscurity, than the passage relating to Othman Khân. The context would seem to imply, that the representation, by whomsoever addressed to the *Grand Seignor*, regarding the situation of affairs in *India*, had given an unfavorable turn for the English to the negotiation in question: but Ghûlâm Ali Khân, if still living,[^fn-p0285-1] can alone furnish a satisfactory explanation of the matter.
 
-### Letter 191: Meer Kâsim Ali Khân, Post-master at Fyze Hisár (Gooty)
+### Letter 193: Meer Kâsim Ali Khân, Post-master at Fyze Hisár (Gooty)
 
 #### LETTER CXCII.
 
@@ -4307,7 +4311,7 @@ With respect to the allusion made to the conferences or negotiations of the Engl
 
 * * *
 
-### Letter 192: Bûrhânûddeen
+### Letter 194: Bûrhânûddeen
 
 #### LETTER CXCIII.
 
@@ -4317,7 +4321,7 @@ With respect to the allusion made to the conferences or negotiations of the Engl
 
 * * *
 
-### Letter 193: Budrûz Zumân Khân
+### Letter 195: Budrûz Zumân Khân
 
 #### LETTER CXCIV.
 
@@ -4329,7 +4333,7 @@ N.B. The letter to Urshud Baig Khân, referred to in the preceding dispatch, fol
 
 * * *
 
-### Letter 194: Mohyûddeen Ali Khân
+### Letter 196: Mohyûddeen Ali Khân
 
 #### LETTER CXCV.
 
@@ -4339,7 +4343,7 @@ N.B. The letter to Urshud Baig Khân, referred to in the preceding dispatch, fol
 
 * * *
 
-### Letter 195: RUNMUST KHÂN
+### Letter 197: RUNMUST KHÂN
 
 #### LETTER CXCVI.
 
@@ -4363,7 +4367,7 @@ The foregoing letter contains the only authentic record of the *Sultan’s* rece
 
 * * *
 
-### Letter 196: MEER AHMED ALI; TAALÚKDÁR of NURSIPOOR
+### Letter 198: MEER AHMED ALI; TAALÚKDÁR of NURSIPOOR
 
 #### LETTER CXCVII.
 
@@ -4373,7 +4377,7 @@ The foregoing letter contains the only authentic record of the *Sultan’s* rece
 
 * * *
 
-### Letter 197: SHUMSÛDDEEN
+### Letter 199: SHUMSÛDDEEN
 
 #### LETTER CXCVIII.
 
@@ -4383,7 +4387,7 @@ The foregoing letter contains the only authentic record of the *Sultan’s* rece
 
 * * *
 
-### Letter 198: Ghûlâm Ali Khân
+### Letter 200: Ghûlâm Ali Khân
 
 #### LETTER CXCIX.
 
@@ -4393,7 +4397,7 @@ The foregoing letter contains the only authentic record of the *Sultan’s* rece
 
 * * *
 
-### Letter 199: Meer Kâzim; Dârogha at Muscat
+### Letter 201: Meer Kâzim; Dârogha at Muscat
 
 #### LETTER CC.
 
@@ -4442,7 +4446,7 @@ Entertain a hundred *Clashies*[^fn-p0294-2] in our service, at the monthly wages
 
 * * *
 
-### Letter 200: Runmust Khân
+### Letter 202: Runmust Khân
 
 #### LETTER CCI.
 
@@ -4454,7 +4458,7 @@ With respect to our relinquishing the districts belonging to that friend, and se
 
 * * *
 
-### Letter 201: Meer Moaainûddeen
+### Letter 203: Meer Moaainûddeen
 
 #### LETTER CCII.
 
@@ -4476,7 +4480,7 @@ I cannot, at this moment, ascertain who Moaainûddeen was : but the circumstance
 
 * * *
 
-### Letter 202: actual and future Aumils of the port of Calicut
+### Letter 204: actual and future Aumils of the port of Calicut
 
 #### LETTER CCIII.
 
@@ -4486,7 +4490,7 @@ I cannot, at this moment, ascertain who Moaainûddeen was : but the circumstance
 
 * * *
 
-### Letter 203: actual and future AUMILS of our Ports [in general]
+### Letter 205: actual and future AUMILS of our Ports [in general]
 
 #### LETTER CCIV.
 
@@ -4496,7 +4500,7 @@ I cannot, at this moment, ascertain who Moaainûddeen was : but the circumstance
 
 * * *
 
-### Letter 204: AUMILS actual and future of the Port of KÚRIÁL (MANGA- LORE)
+### Letter 206: AUMILS actual and future of the Port of KÚRIÁL (MANGA- LORE)
 
 #### LETTER CCV.
 
@@ -4506,7 +4510,7 @@ I cannot, at this moment, ascertain who Moaainûddeen was : but the circumstance
 
 * * *
 
-### Letter 205: Mâo Saith, Dullál at Muscat
+### Letter 207: Mâo Saith, Dullál at Muscat
 
 #### LETTER CCVI.
 
@@ -4526,11 +4530,11 @@ Agreeably to your request, we have directed Meer Kâzim to settle with you for t
 
 We collect, from the foregoing letter, that Tippoo Sultan had already so far accomplished his commercial views at *Muscat*, as to be considered the most favoured of the numerous traders with that port. The concessions by which he obtained that distinction (for it was hardly any thing more) are not any where distinctly stated; but it is probable, that it had been granted on a previous understanding between the *Imaum* and the *Sultan’s* agent, Ghous Mahommed Khân, that the *Imaum’s* vessels were to be admitted into the ports of *Mysore*, on the footing specified in the ensuing letter.
 
-Of the particular immunities here granted to Mâo Saith, the remission of four-tenths of the customary duties (whether on imports alone, or on exports also, does not appear) would, no doubt, have been a very considerable indulgence, if the trade had been suffered to be quite free, and if Tippoo himself had not participated very largely in it. The *Sultan*, however, not only exported rice to *Muscat* in his own vessels, and imported the commodities of that country into *Mysore*, but he also obliged the *Muscat* merchant to purchase all the government rice on hand, at a price fixed probably by himself, before he allowed him to buy elsewhere. In addition to these restraints, there is reason to believe, that the most profitable branches of the commerce of his dominions, namely *sandal* wood, beetel-nut, pepper and *cardamums*, were entirely monopolized by the *Sultan*. Under these circumstances, it may be questioned, whether the encouragement ostensibly given to the *Muscat* traders, was, on the whole, much calculated to promote the commercial intercourse of the two countries. Of the actual extent of that intercourse, at any given period of the *Sultan's* reign, I possess, at present, no accurate means of judging; though it is probable, that ample materials for this purpose were obtained, by the gentlemen who received charge of the different sea-ports of *Canara* and *Malabar*, at the period of their falling under the authority of the English.
+Of the particular immunities here granted to Mâo Saith, the remission of four-tenths of the customary duties (whether on imports alone, or on exports also, does not appear) would, no doubt, have been a very considerable indulgence, if the trade had been suffered to be quite free, and if Tippoo himself had not participated very largely in it. The *Sultan*, however, not only exported rice to *Muscat* in his own vessels, and imported the commodities of that country into *Mysore*, but he also obliged the *Muscat* merchant to purchase all the government rice on hand, at a price fixed probably by himself, before he allowed him to buy elsewhere. In addition to these restraints, there is reason to believe, that the most profitable branches of the commerce of his dominions, namely *sandal* wood, beetel-nut, pepper and *cardamums*, were entirely monopolized by the *Sultan*. Under these circumstances, it may be questioned, whether the encouragement ostensibly given to the *Muscat* traders, was, on the whole, much calculated to promote the commercial intercourse of the two countries. Of the actual extent of that intercourse, at any given period of the *Sultan’s* reign, I possess, at present, no accurate means of judging; though it is probable, that ample materials for this purpose were obtained, by the gentlemen who received charge of the different sea-ports of *Canara* and *Malabar*, at the period of their falling under the authority of the English.
 
 * * *
 
-### Letter 206: Imaum of Muscat
+### Letter 208: Imaum of Muscat
 
 #### LETTER CCVII.
 
@@ -4550,7 +4554,7 @@ The remission of duties granted in favour of Mâo Saith was four-tenths. The rem
 
 * * *
 
-### Letter 207: Budrûz Zumân Khân
+### Letter 209: Budrûz Zumân Khân
 
 #### LETTER CCVIII.
 
@@ -4572,7 +4576,7 @@ There is no trace, in any of the documents in my possession, of the manner in wh
 
 * * *
 
-### Letter 208: MEER MOAALA KHÂN
+### Letter 210: MEER MOAALA KHÂN
 
 #### LETTER CCIX.
 
@@ -4592,7 +4596,7 @@ Not distinctly knowing who Meer Moaala Khân was, and being but imperfectly acqu
 
 * * *
 
-### Letter 209: MAHOMMED USHRUF
+### Letter 211: MAHOMMED USHRUF
 
 #### LETTER CCX.
 
@@ -4602,7 +4606,7 @@ Not distinctly knowing who Meer Moaala Khân was, and being but imperfectly acqu
 
 * * *
 
-### Letter 210: RÂJAH of PEGU
+### Letter 212: RÂJAH of PEGU
 
 #### LETTER CCXI.
 
@@ -4615,9 +4619,9 @@ The writer sets out with observing, “ that a long period had elapsed, “ sinc
 
 He then announces “ that he has sent, in token of friendship, by the “ hands of two of his servants, Mâhommed Kâsim and Mahommed Ibrâheem, “ Ibrâheem, a present for the *Rájah*, consisting of two horses and a “ *Mehtáby* dress.”[^fn-p0306-1]
 
-He states, “ his view in sending those persons, to be the opening of a “ commercial intercourse between the two states [of *Mysore* and *Pegu*], “ whereby an exchange of the commodities of each may be established, “ to the mutual convenience and advantage of both : he therefore “ invites the *Rájah* to communicate to the agents in question, as also “ from time to time, by letter, to himself, what articles he may wish to “ be supplied with, from his [the *Sultan's*] country, in order that the “ same may be forwarded to him.”
+He states, “ his view in sending those persons, to be the opening of a “ commercial intercourse between the two states [of *Mysore* and *Pegu*], “ whereby an exchange of the commodities of each may be established, “ to the mutual convenience and advantage of both : he therefore “ invites the *Rájah* to communicate to the agents in question, as also “ from time to time, by letter, to himself, what articles he may wish to “ be supplied with, from his [the *Sultan’s*] country, in order that the “ same may be forwarded to him.”
 
-He next observes, “ that having heard, that rubies of high value, fine “ colour, and of a superior kind [perhaps *size*], are to be had in *Pegu*, “ he had, in consequence, directed his agents to purchase, through the “ medium [or by means] of the *Rájah's* ministers,[^fn-p0306-2] a certain number of “ stones, weighing each from ten to thirty *fanams* weight.”
+He next observes, “ that having heard, that rubies of high value, fine “ colour, and of a superior kind [perhaps *size*], are to be had in *Pegu*, “ he had, in consequence, directed his agents to purchase, through the “ medium [or by means] of the *Rájah’s* ministers,[^fn-p0306-2] a certain number of “ stones, weighing each from ten to thirty *fanams* weight.”
 
 Then follows a request, “ that the *Rájah* will accordingly order his “ ministers to assist [his agents], in purchasing the rubies required, at “ *as cheap a price as possible.*
 
@@ -4627,7 +4631,7 @@ Then follows a request, “ that the *Rájah* will accordingly order his “ min
 
 Whether a second mission was dispatched to *Pegu*, or the persons first intended to be sent were superseded by others, I am unable to determine : but a letter appears, under date 25th of *Byázy* (31st March 1786) addressed, not to Mahommed Kâsim and Mahommed Ibrâheem, but to Shumsûddeen and Kûtbûddeen ; in which they are told, “ that their departure for *Pegu* only waits for the equipment “ of the ships, which they are accordingly desired to expedite.” It nevertheless appears, that the ships in question were not ready for sailing, so late as the beginning of the following June.
 
-### Letter 211: EHSÂNÛLLAH KHÂN
+### Letter 213: EHSÂNÛLLAH KHÂN
 
 #### LETTER CCXII.
 
@@ -4641,7 +4645,7 @@ The character of this order cannot be determined, on account of our ignorance of
 
 * * *
 
-### Letter 212: SHÂH NOORÛLLAH
+### Letter 214: SHÂH NOORÛLLAH
 
 #### LETTER CCXIII.
 
@@ -4651,7 +4655,7 @@ Two copies of the *Futhúl’ Mújahideen* [^fn-p0307-2] have been sent to you u
 
 * * *
 
-### Letter 213: Ghûlâm Ali Khân
+### Letter 215: Ghûlâm Ali Khân
 
 #### LETTER CCXIV.
 
@@ -4669,29 +4673,29 @@ Two copies of the *Futhúl’ Mújahideen* [^fn-p0307-2] have been sent to you u
 | The *Jowkdár*, Mahommed Imaum, belonging to the *Suzáwul Jyshe*.[^fn-p0308-3] ............................................ | 100 |
 | The *Risála* of Fukeer Mahommed, belonging to the *Jyshe*, ...... | 250 |
 | [*Carried forward* | 421 |
-| Men. |  |
-| [*Brought forward* 421 |  |
+|  | Men. |
+| [*Brought forward* | 421 |
 | <span class="small-caps">Servants</span>, &c. *viz.* |  |
-| Kumâl Chailah 1 |  |
-| Sweepers. 2 |  |
-| *Hurkárehs*. 10 |  |
-| *Mushaalchies* [or torch-bearers]. 6 |  |
-| *Bullahs*, or *Yullahs*,[^fn-p0309-1]. 4 |  |
-| *Múnshy*. 1 |  |
-| 24 |  |
-| *Dobáshies* 2 |  |
-| *Mútusuddy* 1 |  |
-| 3 |  |
-| Under the command of Behrâm. 21 |  |
-| *Golundázes* [^fn-p0309-2]. 31 |  |
-| Mahommed Ali, French and English interpreter [^fn-p0309-3]. 1 |  |
-| Total 501 |  |
+| Kumâl Chailah | 1 |
+| Sweepers. | 2 |
+| *Hurkárehs*. | 10 |
+| *Mushaalchies* [or torch-bearers]. | 6 |
+| *Bullahs*, or *Yullahs*,[^fn-p0309-1]. | 4 |
+| *Múnshy*. | 1 |
+|  | 24 |
+| *Dobáshies* | 2 |
+| *Mútusuddy* | 1 |
+|  | 3 |
+| Under the command of Behrâm. | 21 |
+| *Golundázes* [^fn-p0309-2]. | 31 |
+| Mahommed Ali, French and English interpreter [^fn-p0309-3]. | 1 |
+| Total | 501 |
 
 ##### OBSERVATIONS.
 
 The only remark which I have to offer on this letter is, that it would appear from it, that the people, sent upon this distant embassy, must have proceeded on it with great reluctance, since it was necessary, in order to prevent their desertion, to keep them, till their embarkation, in custody of a military guard, of equal strength with themselves.
 
-### Letter 214: Ghûlâm Ali Khân
+### Letter 216: Ghûlâm Ali Khân
 
 #### LETTER CCXV.
 
@@ -4701,7 +4705,7 @@ The only remark which I have to offer on this letter is, that it would appear fr
 
 * * *
 
-### Letter 215: Ghûlâm Ali Khân
+### Letter 217: Ghûlâm Ali Khân
 
 #### LETTER CCXVI.
 
@@ -4721,7 +4725,7 @@ Agreeably to the desire of that person of magnificent degree,[^fn-p0311-1] we ha
 
 When it is considered, that Ghûlâm Ali Khân was among the most distinguished men at the court of Tippoo Sultan; that he was now proceeding on a service, to which his master attached much importance; that his appointment to such a high trust (for he was, I believe, at the head of the commission) would, at least, seem to imply, that entire confidence was placed in his zeal, talents, and fidelity; and, finally, when the frivolous nature of the offence imputed to him is adverted to, it is difficult to say, whether the *Sultan* has manifested most want of temper or of wisdom, in the harsh and degrading language here addressed to that person. Of his excessive irascibility and asperity of manner, other proofs have already appeared, and more will hereafter occur : but, on none of the occasions alluded to, did he, perhaps, so little consult, either his true dignity, or, apparently, his true interests, as in the present instance, since in proportion as he sunk the consequence of his minister, he diminished his own; while, by thus outraging the feelings of that minister, he incurred the risk of damping his ardor, paralyzing his energies, and even shaking his loyalty. It must, however, at the same time, be owned, that Ghûlâm Ali Khân was not likely to be so sensible of the indignity offered to him, or so apt to resent it, as the view here taken of the subject supposes; and it is only reasonable to conclude, that the *Sultan* knew this sufficiently well.
 
-### Letter 216: BÛRHÂNÛDDEEN
+### Letter 218: BÛRHÂNÛDDEEN
 
 #### LETTER CCXVII.
 
@@ -4733,7 +4737,7 @@ Directing, further, that such of the managers [or servants] of the *Daisye*, as 
 
 * * *
 
-### Letter 217: SYED PEER
+### Letter 219: SYED PEER
 
 #### LETTER CCXVIII.
 
@@ -4741,7 +4745,7 @@ Directing, further, that such of the managers [or servants] of the *Daisye*, as 
 
 <span class="small-caps">YOU</span> write “ that about three hundred recruits have been entertained “ for the *Jyshe* and *Ehshám* [corps], and the abstracts of them regularly “ made out and delivered to the *Mútusuddies* of the *Dewány*,[^fn-p0312-1] notwithstanding which Râjah Râm Chundur brings forward excuses.”[^fn-p0312-2] It is known. *You have* [it would seem] *laid your instructions by in the niche of forgetfulness*,[^fn-p0312-3] *or you could not engage in such an improper and senseless altercation.* What the aforesaid *Râjah* represents is perfectly right. If you would look into your instructions, there would be no necessity for your writing to us on the subject.
 
-### Letter 218: SHÂH NOORÛLLAH
+### Letter 220: SHÂH NOORÛLLAH
 
 #### LETTER CCXIX.
 
@@ -4755,7 +4759,7 @@ N.B. In a letter of the following day (or 30th *Yoosûfy*), the *Sultan* repeats
 
 * * *
 
-### Letter 219: BÛRHANÛDDEEN
+### Letter 221: BÛRHANÛDDEEN
 
 #### LETTER CCXX.
 
@@ -4765,7 +4769,7 @@ N.B. In a letter of the following day (or 30th *Yoosûfy*), the *Sultan* repeats
 
 * * *
 
-### Letter 220: Turbiyut Ali Khân
+### Letter 222: Turbiyut Ali Khân
 
 #### LETTER CCXXI.
 
@@ -4781,7 +4785,7 @@ Your account of a certain person, who is extremely well versed in the affairs of
 
 * * *
 
-### Letter 221: Râjah Râm Chundur
+### Letter 223: Râjah Râm Chundur
 
 #### LETTER CCXXII.
 
@@ -4791,7 +4795,7 @@ Your account of a certain person, who is extremely well versed in the affairs of
 
 * * *
 
-### Letter 222: Râjah Râm Chundur / Turbiyut Ali Khân
+### Letter 224: Râjah Râm Chundur / Turbiyut Ali Khân
 
 #### LETTER CCXXIII.
 
@@ -4801,7 +4805,7 @@ Your account of a certain person, who is extremely well versed in the affairs of
 
 * * *
 
-### Letter 223: Budrûz Zumân Khân
+### Letter 225: Budrûz Zumân Khân
 
 #### LETTER CCXXIV.
 
@@ -4819,7 +4823,7 @@ It appears from this, and some other passages, that the *Sultan*, as if pluming 
 
 * * *
 
-### Letter 224: Bûrhânûddeen
+### Letter 226: Bûrhânûddeen
 
 #### LETTER CCXXV.
 
@@ -4837,7 +4841,7 @@ The orders contained in this letter, respecting the position to be occupied by B
 
 * * *
 
-### Letter 225: Bûrhânûddeen
+### Letter 227: Bûrhânûddeen
 
 #### LETTER CCXXVI.
 
@@ -4855,7 +4859,7 @@ It seems rather extraordinary, that the *Sultan* should have had occasion to tea
 
 * * *
 
-### Letter 226: CHISHTY YÂR KHÂN
+### Letter 228: CHISHTY YÂR KHÂN
 
 #### LETTER CCXXVII.
 
@@ -4865,7 +4869,7 @@ It seems rather extraordinary, that the *Sultan* should have had occasion to tea
 
 * * *
 
-### Letter 227: Shânoor Waleh
+### Letter 229: Shânoor Waleh
 
 #### LETTER CCXXVIII.
 
@@ -4879,7 +4883,7 @@ This letter is rather more civil, in point of style, as well as more accommodati
 
 * * *
 
-### Letter 228: Nuwâzish Ali Khân
+### Letter 230: Nuwâzish Ali Khân
 
 #### LETTER CCXXIX.
 
@@ -4895,7 +4899,7 @@ I am uncertain whether the Shûjaaûd Dowlah, mentioned in the superscription of
 
 * * *
 
-### Letter 229: BUDRÛZ ZUMÂN KHÂN
+### Letter 231: BUDRÛZ ZUMÂN KHÂN
 
 #### LETTER CCXXX.
 
@@ -4911,7 +4915,7 @@ This letter is inserted, for the purpose of showing, both that no person, of wha
 
 * * *
 
-### Letter 230: URSHUDÛLLAH KHÂN
+### Letter 232: URSHUDÛLLAH KHÂN
 
 #### LETTER CCXXXI.
 
@@ -4923,7 +4927,7 @@ Mentioning, moreover, that, in future, he is not to take upon himself to remove 
 
 * * *
 
-### Letter 231: LÛTF ALI KHÂN / SHÂH NOORÛLLAH KHÂN
+### Letter 233: LÛTF ALI KHÂN / SHÂH NOORÛLLAH KHÂN
 
 #### LETTER CCXXXII.
 
@@ -4943,7 +4947,7 @@ The embassy was finally composed of four persons, as appears by the next letter.
 
 * * *
 
-### Letter 232: Ghûlâm Ali Khân / Lûtf Ali Khân / Shâh Noorûllah Khân / Mahommed Huneef
+### Letter 234: Ghûlâm Ali Khân / Lûtf Ali Khân / Shâh Noorûllah Khân / Mahommed Huneef
 
 #### LETTER CCXXXIII.
 
@@ -4961,11 +4965,11 @@ You must not make any further delay, after the arrival of the party of *Usud Ilh
 
 ##### OBSERVATIONS.
 
-The *Sultan's* project of acquiring possession of *Bussorah* was, probably, as extravagant as any he ever entertained. By what means he could hope to attain such an object, it would be difficult to conceive: but it is probable, that the instructions to the embassy, and its journal, which, no doubt, are still extant, would throw some light on the subject. It has been said, that the ambassadors were empowered to offer *Mangalore* in exchange for it: but I think it unlikely that a prince of the *Sultan's* characteristic jealousy and distrust, should have consented to such an arrangement: and the letter before us certainly discountenances the notion; since, besides its not containing the most distant allusion to an exchange, it distinctly speaks of his wish “to farm” the port in question.
+The *Sultan’s* project of acquiring possession of *Bussorah* was, probably, as extravagant as any he ever entertained. By what means he could hope to attain such an object, it would be difficult to conceive: but it is probable, that the instructions to the embassy, and its journal, which, no doubt, are still extant, would throw some light on the subject. It has been said, that the ambassadors were empowered to offer *Mangalore* in exchange for it: but I think it unlikely that a prince of the *Sultan’s* characteristic jealousy and distrust, should have consented to such an arrangement: and the letter before us certainly discountenances the notion; since, besides its not containing the most distant allusion to an exchange, it distinctly speaks of his wish “to farm” the port in question.
 
-There is reason to believe, that the *Sultan's* project of constructing a canal from the *Euphrates* to *Nujuf*, if ever seriously entertained by him, was ultimately relinquished; since Mirzâ Abû Tâlib, who visited this sanctuary in 1803, does not mention such a work, though he has recorded a similar one, executed at the expence of the late *Nabob*, Asophûd Dowlah.
+There is reason to believe, that the *Sultan’s* project of constructing a canal from the *Euphrates* to *Nujuf*, if ever seriously entertained by him, was ultimately relinquished; since Mirzâ Abû Tâlib, who visited this sanctuary in 1803, does not mention such a work, though he has recorded a similar one, executed at the expence of the late *Nabob*, Asophûd Dowlah.
 
-### Letter 233: Budrûz Zumân Khân
+### Letter 235: Budrûz Zumân Khân
 
 #### LETTER CCXXXIV.
 
@@ -4979,7 +4983,7 @@ You will also make a daily allowance of one *pice*[^fn-p0327-1] to such of the c
 
 * * *
 
-### Letter 234: Budrûz Zumân Khân
+### Letter 236: Budrûz Zumân Khân
 
 #### LETTER CCXXXV.
 
@@ -4989,7 +4993,7 @@ You will also make a daily allowance of one *pice*[^fn-p0327-1] to such of the c
 
 * * *
 
-### Letter 235: Mahommed Ghyâs
+### Letter 237: Mahommed Ghyâs
 
 #### LETTER CCXXXVI.
 
@@ -5003,7 +5007,7 @@ You will also make a daily allowance of one *pice*[^fn-p0327-1] to such of the c
 
 The reader will scarcely require to be informed, that Moodhojee Bhonsillah was the *Rájah* of *Berar*, and one of the principal members of the Mahrattah state. The mode adopted by the *Sultan*, of drawing this person over to his interests, would not appear to have much consulted the dignity of the latter; however it may have been demanded, by the caution necessary to be observed in such a correspondence. I possess no means of ascertaining what success Tippoo had in this intrigue; but I believe that Moodhojee Bhonsillah took little or no very active part in the ensuing hostilities.[^fn-p0328-1] It was, indeed, the uniform policy of that chieftain, in all the contests of his neighbours, to maintain, as long as possible (virtually, at least, if not formally), such a line of neutrality, as generally left it very doubtful to which side he most leaned: nor was he used to make much distinction, on these occasions, between the chiefs of his own nation, and the other circumjacent powers. His son and successor, Raghojee Bhonsillah, has not, however, adhered to his father’s system, in this respect.
 
-### Letter 236: BUDRÛZ ZUMÂN KHÂN
+### Letter 238: BUDRÛZ ZUMÂN KHÂN
 
 #### LETTER CCXXXVII.
 
@@ -5015,7 +5019,7 @@ N.B. Two or three letters appear about this time, containing directions for coll
 
 * * *
 
-### Letter 237: ZYNÛL AABIDEEN
+### Letter 239: ZYNÛL AABIDEEN
 
 #### LETTER CCXXXVIII.
 
@@ -5025,7 +5029,7 @@ N.B. Two or three letters appear about this time, containing directions for coll
 
 With respect to lead and powder, do you act according to what is written in your instructions. That you should pursue your own opinion, in opposition thereto, occasions us the utmost surprise.[^fn-p0329-2]
 
-### Letter 238: BÛRHÂNÛDDEEN
+### Letter 240: BÛRHÂNÛDDEEN
 
 #### LETTER CCXXXIX.
 
@@ -5037,7 +5041,7 @@ It also appears, that the *Vakeels* of the *Sorapoor* man, as well as those of t
 
 * * *
 
-### Letter 239: BÛRHÂNÛDDEEN
+### Letter 241: BÛRHÂNÛDDEEN
 
 #### LETTER CCXL.
 
@@ -5051,7 +5055,7 @@ The *Sultan* seems here to revert to his former orders (see Letter CCXX) respect
 
 * * *
 
-### Letter 240: Râjah Râm Chundur
+### Letter 242: Râjah Râm Chundur
 
 #### LETTER CCXLI.
 
@@ -5061,7 +5065,7 @@ The *Sultan* seems here to revert to his former orders (see Letter CCXX) respect
 
 * * *
 
-### Letter 241: Mahommed Wâsil
+### Letter 243: Mahommed Wâsil
 
 #### LETTER CCXLII.
 
@@ -5073,7 +5077,7 @@ Agreeably to your request, we enclose an order to the *Bukhshy* of the *Ehshám*
 
 * * *
 
-### Letter 242: Meer Mohib Ali
+### Letter 244: Meer Mohib Ali
 
 #### LETTER CCXLIII.
 
@@ -5083,7 +5087,7 @@ Agreeably to your request, we enclose an order to the *Bukhshy* of the *Ehshám*
 
 * * *
 
-### Letter 243: GHÛLÂM AHMED
+### Letter 245: GHÛLÂM AHMED
 
 #### LETTER CCXLIV.
 
@@ -5097,7 +5101,7 @@ You will deal with the aforesaid [offender] according to law, and then let him g
 
 The fact here recorded, supposing the *Kázy’s* statement to be correct, is a very curious one, because of rare occurrence: indeed, I never heard of another instance of it. I am ignorant what punishment the Mahommedan law has appointed for this offence; but it is most probable, that the property of the present culprit, if not entirely confiscated, was, at least, heavily amerced.
 
-### Letter 244: BÛRHÂNÛDDEEN
+### Letter 246: BÛRHÂNÛDDEEN
 
 #### LETTER CCXLV.
 
@@ -5107,7 +5111,7 @@ The fact here recorded, supposing the *Kázy’s* statement to be correct, is a 
 
 * * *
 
-### Letter 245: BÛRHÂNÛDDEEN
+### Letter 247: BÛRHÂNÛDDEEN
 
 #### LETTER CCXLVI.
 
@@ -5121,7 +5125,7 @@ The fact here recorded, supposing the *Kázy’s* statement to be correct, is a 
 
 It is curious to observe the *Sultan* directing, in this and the preceding letter, a night assault to be made on the Mahrattah army, while, on other occasions, when that mode of attack has been adopted by the English against himself, he stigmatises it as a base proceeding, worthy only of robbers.
 
-### Letter 246: SHÂNOOR WÂLEH
+### Letter 248: SHÂNOOR WÂLEH
 
 #### LETTER CCLXVII.
 
@@ -5131,7 +5135,7 @@ It is curious to observe the *Sultan* directing, in this and the preceding lette
 
 * * *
 
-### Letter 247: BÛRHÂNÛDDEEN
+### Letter 249: BÛRHÂNÛDDEEN
 
 #### LETTER CCXLVIII.
 
@@ -5143,7 +5147,7 @@ Let loose the marauding horse, and other predatory troops [with you], upon the e
 
 * * *
 
-### Letter 248: MAHOMMED ALI
+### Letter 250: MAHOMMED ALI
 
 #### LETTER CCXLIX.
 
@@ -5151,7 +5155,7 @@ Let loose the marauding horse, and other predatory troops [with you], upon the e
 
 <span class="small-caps">IN</span> like manner as you have caused two thousand *Samories*,[^fn-p0334-5] inhabitants of *Zuferâbâd*, to flee [the country], even so must you send for them back [or cause them to return thither.]
 
-### Letter 249: Mahommed Abdûllah
+### Letter 251: Mahommed Abdûllah
 
 #### LETTER CCL.
 
@@ -5165,7 +5169,7 @@ Let loose the marauding horse, and other predatory troops [with you], upon the e
 
 It is probable, that the bullocks, here enumerated, were intended to be employed on the expedition now meditated by the *Sultan* against *Adoni*; and as his movement thither was intended to be very sudden and rapid, the cattle selected for the occasion would, of course, be previously brought into the best condition possible. Thick, or curdled milk, is, I believe, considered in *India* as particularly heartening to oxen.
 
-### Letter 250: Dárogha of the Post-Office
+### Letter 252: Dárogha of the Post-Office
 
 #### LETTER CCLI.
 
@@ -5179,7 +5183,7 @@ This letter is given principally for the purpose of shewing that the *Sultan* ha
 
 * * *
 
-### Letter 251: Shumsûddeen Khân
+### Letter 253: Shumsûddeen Khân
 
 #### LETTER CCLII.
 
@@ -5199,7 +5203,7 @@ Several orders, of a similar nature with the above, appear in the present collec
 
 * * *
 
-### Letter 252: Meer Mohib Ali
+### Letter 254: Meer Mohib Ali
 
 #### LETTER CCLIII.
 
@@ -5207,7 +5211,7 @@ Several orders, of a similar nature with the above, appear in the present collec
 
 <span class="small-caps">On</span> the subject of his securing the person of Râm Râo, the *Serishtedár* of the *Kundachár*, who had absconded, together with the persons of all his family; and intimating to him, that he [Mohib Ali] would otherwise be made responsible [for the amount of the claims against the fugitive].
 
-### Letter 253: Sânoor Waleh
+### Letter 255: Sânoor Waleh
 
 #### LETTER CCLIV.
 
@@ -5223,7 +5227,7 @@ N. B. There follows a letter, of the same date and tenor, addressed to Dileer Kh
 
 * * *
 
-### Letter 254: SHUMSÛDDEEN KHÂN
+### Letter 256: SHUMSÛDDEEN KHÂN
 
 #### LETTER CCLV.
 
@@ -5241,7 +5245,7 @@ If the foregoing letter, which is a close translation of the original, be unders
 
 > نوشته بودند که زر قیمت مصالح پساریان میخواهند در این باب هرچه ارشاد شود معلوم شد که ایشان حکم نامه را یک طرف داشته اند و نمیخوانند اگر در آن قلمي باشد که جنس کسیکه بسرکار خرید میشود زر آن بدهند باید داد اگر قلمي باشد که ندهند نباید داد
 
-### Letter 255: BÛRHÂNÛDDEEN
+### Letter 257: BÛRHÂNÛDDEEN
 
 #### LETTER CCLVI.
 
@@ -5254,7 +5258,7 @@ You write, “ that you had detached a *Risâla* of horse and a *Kushoon* “ of
 
 * * *
 
-### Letter 256: MIRZÂ MAHOMMED KHÂN BEHÂDÛR SUMSÂMÛL MÛLK
+### Letter 258: MIRZÂ MAHOMMED KHÂN BEHÂDÛR SUMSÂMÛL MÛLK
 
 #### LETTER CCLVII.
 
@@ -5275,7 +5279,7 @@ I have no certain knowledge who Sumsâmûl Mûlk was. The interchange of present
 
 * * *
 
-### Letter 257: MEER KÂZIM
+### Letter 259: MEER KÂZIM
 
 #### LETTER CCLVIII.
 
@@ -5313,13 +5317,13 @@ We have given directions to Ghûlâm Mahommed [the *Aumil* of *Mangalore*] to se
 
 #### OBSERVATIONS.
 
-It will probably have been observed by the reader, that several of the *Sultan's* former orders are repeated in the foregoing letter, for the second, and some of them for the third time. He will, hereafter, be seen to reiterate them again.
+It will probably have been observed by the reader, that several of the *Sultan’s* former orders are repeated in the foregoing letter, for the second, and some of them for the third time. He will, hereafter, be seen to reiterate them again.
 
 It may be inferred, from the seventh paragraph of the present letter, that the embassy to *Constantinople* had, at this time, actually departed from *Mangalore*.
 
 * * *
 
-### Letter 258: GHÛLÂM MAHOMMED
+### Letter 260: GHÛLÂM MAHOMMED
 
 #### LETTER CCLIX.
 
@@ -5339,13 +5343,13 @@ It would appear, from the beginning of Letter CCLVIII, that Meer Kâzim had actu
 
 * * *
 
-### Letter 259: Syed Ghuffâr
+### Letter 261: Syed Ghuffâr
 
 #### LETTER CCLX.
 
 #### *To the* <span class="small-caps">Sipahdâr, Syed Ghuffâr</span>; *dated* <span class="small-caps">Bangalore</span>, 24*th* <span class="small-caps">Ahmedy</span>.<br />(29*th April*.)
 
-<span class="small-caps">We</span> have received your application for letters from us to the *Jumaadárs* of the enemy's army. We shall arrive soon in person in that quarter, when, considering this matter duly, we will give our directions [or determine] accordingly.
+<span class="small-caps">We</span> have received your application for letters from us to the *Jumaadárs* of the enemy’s army. We shall arrive soon in person in that quarter, when, considering this matter duly, we will give our directions [or determine] accordingly.
 
 You request to know our pleasure regarding the pay of your brother, who has been lately raised to the rank of a *Risáladár*. The monthly pay of that rank, according to the former regulations of the *Jyshe Kuchurry*, is ten *pagodas*, exclusive of an allowance of twelve *annas fulmy*[^fn-p0345-1] for every man mustered.[^fn-p0345-2] Let him be paid accordingly.
 
@@ -5359,7 +5363,7 @@ I am by no means satisfied, that I have correctly translated the paragraph relat
 
 * * *
 
-### Letter 260: BÛRHÂNDÛDDEEN
+### Letter 262: BÛRHÂNDÛDDEEN
 
 #### LETTER CCLXI.
 
@@ -5385,7 +5389,7 @@ The *Sultan* appears to have been well satisfied with the conduct of his troops 
 
 * * *
 
-### Letter 261: BÛRHÂNDÛDDEEN
+### Letter 263: BÛRHÂNDÛDDEEN
 
 #### LETTER CCLXII.
 
@@ -5397,7 +5401,7 @@ A *Risáladár* [formerly] belonging to the *Risála* of General Matthews has be
 
 * * *
 
-### Letter 262: Dileer Khân Behâdûr Dileer Jung
+### Letter 264: Dileer Khân Behâdûr Dileer Jung
 
 #### LETTER CCLXIII.
 
@@ -5415,7 +5419,7 @@ It may be concluded, both from the reluctance of the *Patan* chief to send Mulh�
 
 * * *
 
-### Letter 263: Bûrhânûddeen
+### Letter 265: Bûrhânûddeen
 
 #### LETTER CCLXIV.
 
@@ -5435,7 +5439,7 @@ It is uncertain whether by the small fort of *Kittoor*, the *Sultan* means the p
 
 I rather think, however, that *Kittoor* itself is the place intended; both because it is, on other occasions, sometimes called a قلعه and sometimes a قلعچه and because the provisional order for its evacuation, contained in Letter CCLXI (and which is probably the order alluded to in the present dispatch) appears free from all ambiguity.[^fn-p0350-5]
 
-### Letter 264: Circular → Budrûz Zumân Khân / Kâzy of Nugr / Dewân of ditto / Dewân and Bukhshy of Ehshâm at Seringapatam / Dewân and Bukhshy at Fyze Hisâr, (Gooty) / Kilaadâr of Sumrputn Bulhâry / Kilaadâr of Seringapatam / Dewân of Furrûkhyâb Hisâr (Chittledoorg) / Dowlut Khân / Umldâr of Mangalore
+### Letter 266: Circular → Budrûz Zumân Khân / Kâzy of Nugr / Dewân of ditto / Dewân and Bukhshy of Ehshâm at Seringapatam / Dewân and Bukhshy at Fyze Hisâr, (Gooty) / Kilaadâr of Sumrputn Bulhâry / Kilaadâr of Seringapatam / Dewân of Furrûkhyâb Hisâr (Chittledoorg) / Dowlut Khân / Umldâr of Mangalore
 
 #### LETTER CCLXV.
 
@@ -5529,7 +5533,7 @@ Although it is probable, that the immediate object of the *Sultan*, in the foreg
 
 There is one passage in the foregoing production, which appears to point more particularly than any other to the English. It is that wherein he complains, not, as in Major Dirom’s translation, of ravages committed in *his* peculiar territories, but (according to my copy of this paper) of the injuries and losses which the Musulmans in general had sustained at the hands of the infidels; alluding distantly (as on other occasions he has done more openly) to our establishment in *Bengal*, the *Carnatic*, and other Mahommedan states of *India*. On the whole, it must be allowed, that the extensive views of aggrandizement, entertained at this time by the *Sultan*, are abundantly developed by this curious document.
 
-### Letter 265: Abdûl Nubby
+### Letter 267: Abdûl Nubby
 
 #### LETTER CCLXVI.
 
@@ -5539,7 +5543,7 @@ There is one passage in the foregoing production, which appears to point more pa
 
 * * *
 
-### Letter 266: Ali Râjah Beeby
+### Letter 268: Ali Râjah Beeby
 
 #### LETTER CCLXVII.
 
@@ -5549,7 +5553,7 @@ There is one passage in the foregoing production, which appears to point more pa
 
 * * *
 
-### Letter 267: Ghûlâm Munsoor
+### Letter 269: Ghûlâm Munsoor
 
 #### LETTER CCLXVIII.
 
@@ -5561,7 +5565,7 @@ Our special retinue will arrive the day after to-morrow at *Great Balapoor*. Sec
 
 * * *
 
-### Letter 268: Fuzl Ali Khân
+### Letter 270: Fuzl Ali Khân
 
 #### LETTER CCLXIX.<br />*To* <span class="small-caps">Fuzl Ali Khân</span> ; *same Date.* (*5th May.*)
 
@@ -5569,7 +5573,7 @@ Our special retinue will arrive the day after to-morrow at *Great Balapoor*. Sec
 
 * * *
 
-### Letter 269: Mahommed Ali
+### Letter 271: Mahommed Ali
 
 #### LETTER CCLXX.<br />*To the* <span class="small-caps">Sipahdár, Mahommed Ali</span> ; *same Date.* (*5th May.*)
 
@@ -5583,13 +5587,13 @@ This short letter is given, merely for the purpose of showing, in some degree, t
 
 * * *
 
-### Letter 270: BÛRHÂNÛDDEEN
+### Letter 272: BÛRHÂNÛDDEEN
 
 #### LETTER CCLXXI.
 
 #### *To* <span class="small-caps">BÛRHÂNÛDDEEN</span> ; *dated* 2*d* <span class="small-caps">BEHÁRY.</span> (6*th May.*)
 
-<span class="small-caps">YOUR</span> letter has been received  A rupture has taken place between Nizâm Ali Khân and the enemy [*i. e.* the Mahrattahs], in consequence of some pecuniary discussions ; and this has been followed by the aforesaid *Khán's* marching away, to the distance of six *coss* on the other side of [or beyond] *Bádámy*.
+<span class="small-caps">YOUR</span> letter has been received  A rupture has taken place between Nizâm Ali Khân and the enemy [*i. e.* the Mahrattahs], in consequence of some pecuniary discussions ; and this has been followed by the aforesaid *Khán’s* marching away, to the distance of six *coss* on the other side of [or beyond] *Bádámy*.
 
 We shall shortly relieve both *Bádámy* and *Ramdoorg* in a fit manner [*i. e.* effectually]. Do you [in the mean while] keep your mind at ease. You did right in giving up [or resigning] the captured horses and cattle [to the captors]. You must do the same thing in future.
 
@@ -5599,7 +5603,7 @@ It is certain, that the *Nizám* separated about this time from the Mahrattah ar
 
 The *Sultan* did not fulfil his promise, respecting the relief of *Bádámy*, as the Mahrattahs obtained possession of that place some time in the month of May.
 
-### Letter 271: Meer Kâzim
+### Letter 273: Meer Kâzim
 
 #### LETTER CCLXXII.
 
@@ -5613,7 +5617,7 @@ We have already written, desiring you to purchase pearls. They must be large and
 
 * * *
 
-### Letter 272: Meer Moaayenûddeen
+### Letter 274: Meer Moaayenûddeen
 
 #### LETTER CCLXXIII.
 
@@ -5629,7 +5633,7 @@ I am not certain who Moaayenûddeen was ; but I have an indistinct notion that h
 
 * * *
 
-### Letter 273: BÛRHÂNÛDDEEN
+### Letter 275: BÛRHÂNÛDDEEN
 
 #### LETTER CCLXXIV.
 
@@ -5645,7 +5649,7 @@ It is remarkable, that in the foregoing short letter, the *Sultan*, though, in g
 
 * * *
 
-### Letter 274: Meer Ghûlâm Mohyûddeen
+### Letter 276: Meer Ghûlâm Mohyûddeen
 
 #### LETTER CCLXXV.
 
@@ -5663,7 +5667,7 @@ It might be inferred, from the tenor of the orders contained in this dispatch, t
 
 * * *
 
-### Letter 275: Mahommed Mehdy
+### Letter 277: Mahommed Mehdy
 
 #### LETTER CCLXXVI.
 
@@ -5677,7 +5681,7 @@ This order, if understood literally, would amount to the exclusion of every pers
 
 * * *
 
-### Letter 276: Ghûlâm Hûsain / Sujjâd Sâheb / Ibn Sâheb / Sons of Shaikhûn Sâheb / Mûseem Sâheb
+### Letter 278: Ghûlâm Hûsain / Sujjâd Sâheb / Ibn Sâheb / Sons of Shaikhûn Sâheb / Mûseem Sâheb
 
 #### LETTER CCLXXVII.
 
@@ -5702,7 +5706,7 @@ No doubt, the proclamation, or manifesto, at page 293, is the enclosure here ref
 
 * * *
 
-### Letter 277: BÛRHÂNÛDDEEN
+### Letter 279: BÛRHÂNÛDDEEN
 
 #### LETTER CCLXXVIII.
 
@@ -5714,7 +5718,7 @@ When we shall have summoned you to our Presence, and heard [from you verbally] t
 
 * * *
 
-### Letter 278: Meer Moaayenûddeen
+### Letter 280: Meer Moaayenûddeen
 
 #### LETTER CCLXXIX.
 
@@ -5728,7 +5732,7 @@ When we shall have summoned you to our Presence, and heard [from you verbally] t
 
 The orders, here alluded to, appear to have been of the nature of sailing orders in our navy. They were each, probably, to be opened on a stated day ; when the place to which the troops were to march on that particular day would be ascertained. Secrecy, of course, was the object of this arrangement : but it does not appear upon what service Moaayenûddeen was to be employed. It was now eight days since the *Sultan* had arrived in the vicinity of *Great Balapoor* ; and he was, probably, advanced, at the date of the present orders, as far as *Ráidoorg*, from whence *Adoni* might be easily reached in six marches. On this point, however, we are unfortunately left entirely to conjecture, in consequence of none of the dispatches of the present period happening to specify the place from whence they were written. It is not unlikely, however, that Moaayenûddeen was pushed forward for the purpose of investing *Adoni*, previously to the arrival of the main army before it.
 
-### Letter 279: Commanders of the five BÁRGEER KUCHÚRRIES / SUWÁR KUCHURRY
+### Letter 281: Commanders of the five BÁRGEER KUCHÚRRIES / SUWÁR KUCHURRY
 
 #### LETTER CCLXXX.
 
@@ -5738,7 +5742,7 @@ The orders, here alluded to, appear to have been of the nature of sailing orders
 
 * * *
 
-### Letter 280: COMMANDERS of the two (or both) JYSHE KUCHURRIES
+### Letter 282: COMMANDERS of the two (or both) JYSHE KUCHURRIES
 
 #### LETTER CCLXXXI.
 
@@ -5748,7 +5752,7 @@ The orders, here alluded to, appear to have been of the nature of sailing orders
 
 * * *
 
-### Letter 281: BUKHSHIES of the EHSHAM KUCHURRY
+### Letter 283: BUKHSHIES of the EHSHAM KUCHURRY
 
 #### LETTER CCLXXXII.
 
@@ -5762,7 +5766,7 @@ No doubt the troops, here ordered to prepare for a rapid movement, were intended
 
 * * *
 
-### Letter 282: Syed Mahommed Khân
+### Letter 284: Syed Mahommed Khân
 
 #### LETTER CCLXXXIII.
 
@@ -5780,7 +5784,7 @@ N.B. Then follows the order to the *Aumil* of *Bulháry*.
 
 It is difficult to say, in what sense the foregoing extract should be understood. It may imply, either that the *Bukhshy* was not at liberty to send for his *Palenkeen*, without the *Sultan’s* authority; or that, not possessing the means of getting it conveyed to him (that is, the necessary carriage), he had been obliged to solicit the *Sultan* to give directions for its being forwarded to him. The former sense would, no doubt, consist perfectly well with the despotic nature of the *Sultan’s* government, and with the general system of control and restriction which pervaded every branch of it: but as the latter interpretation is equally warranted by the original, I am inclined to prefer it, on the principle of putting, in all cases of *absolute doubt*, the most favorable construction on his conduct.
 
-### Letter 283: URSHUD BAIG KHÂN
+### Letter 285: URSHUD BAIG KHÂN
 
 #### LETTER CCLXXXIV.
 
@@ -5790,13 +5794,13 @@ It is difficult to say, in what sense the foregoing extract should be understood
 
 * * *
 
-### Letter 284: CHISHTY YÂR KHÂN / ZYNÛL AABIDEEN
+### Letter 286: CHISHTY YÂR KHÂN / ZYNÛL AABIDEEN
 
 #### LETTER CCLXXXV.
 
 #### *To* <span class="small-caps">CHISHTY YÂR KHÂN</span> *and* <span class="small-caps">ZYNÛL AABIDEEN</span>; *dated* 20*th* <span class="small-caps">BEHÂRY</span>,<br />(24*th May*.)
 
-<span class="small-caps">YOUR</span> letter of the 14*th Behâry* [17th May] was received this day, and has informed us of Dowlat Khân's being ill of the stone in the bladder : we have, in consequence, sent by the post an emetic [to be taken the first day], together with [other proper] medicines for the seven subsequent days. These are all separately made up in cloth and sealed.
+<span class="small-caps">YOUR</span> letter of the 14*th Behâry* [17th May] was received this day, and has informed us of Dowlat Khân’s being ill of the stone in the bladder : we have, in consequence, sent by the post an emetic [to be taken the first day], together with [other proper] medicines for the seven subsequent days. These are all separately made up in cloth and sealed.
 
 The way of taking an emetic is this : dissolving the powder in about four *tolah* weight of hot water, let him swallow it. After this, whenever he feels inclined to vomit, he must drink eight *tolah* weight of warm water. When he has vomited five or six times, let him, after an interval of six hours, have some broth mixed with rice. In the evening, before he eats his dinner,[^fn-p0370-2] make him take, in a little cold water, half a *tolah* weight of seed of flea-wort,[^fn-p0370-3] *softened* with some oil of almonds. By the favor of God, in one or two vomitings, the stranguary, or obstruction of urine, will be removed.
 
@@ -5804,7 +5808,7 @@ The following morning [after the vomit] a dose of the other medicine is to be ta
 
 * * *
 
-### Letter 285: Mahommed Yoosûf
+### Letter 287: Mahommed Yoosûf
 
 #### LETTER CCLXXXVI.
 
@@ -5814,7 +5818,7 @@ The following morning [after the vomit] a dose of the other medicine is to be ta
 
 * * *
 
-### Letter 286: Mahommed Hyder
+### Letter 288: Mahommed Hyder
 
 #### LETTER CCLXXXVII.
 
@@ -5830,7 +5834,7 @@ If I rightly understand this letter, which I have translated as closely as I cou
 
 * * *
 
-### Letter 287: Syed Mahommed Khân
+### Letter 289: Syed Mahommed Khân
 
 #### LETTER CCLXXXVIII.
 
@@ -5840,7 +5844,7 @@ If I rightly understand this letter, which I have translated as closely as I cou
 
 <span class="small-caps">You</span> write, “ requesting of us to give directions to our secretaries to “ insert your name, along with that of Mahommed Hyder, the second “ *Dewán*, in the *Purwánehs* [addressed to your department].” It is known. Who has told you (whom we had ordered to repair to the Presence) to remain there? and wherefore have you continued [till now] to reside there?[^fn-p0373-2]
 
-### Letter 288: BÛRHÂNÛDDEEN
+### Letter 290: BÛRHÂNÛDDEEN
 
 #### LETTER CCLXXXIX.
 
@@ -5850,7 +5854,7 @@ Now that you have encamped near *Misry-kotah*, you must take up a strong positio
 
 * * *
 
-### Letter 289: BUDRÛZ ZUMÂN KHÂN
+### Letter 291: BUDRÛZ ZUMÂN KHÂN
 
 #### LETTER CCXC.
 
@@ -5860,7 +5864,7 @@ What is the use of your fixing yourself at *Sehngah* [^fn-p0374-1]? You must shi
 
 * * *
 
-### Letter 290: ALI RÂJAH BEEBY
+### Letter 292: ALI RÂJAH BEEBY
 
 #### LETTER CCXCI.
 
@@ -5870,7 +5874,7 @@ What is the use of your fixing yourself at *Sehngah* [^fn-p0374-1]? You must shi
 
 * * *
 
-### Letter 291: BUDRÛZ ZUMÂN KHÂN
+### Letter 293: BUDRÛZ ZUMÂN KHÂN
 
 #### LETTER CCXCII.
 
@@ -5882,7 +5886,7 @@ It is known. In the written instructions delivered to you it is directed, that y
 
 * * *
 
-### Letter 292: Abdûl Kureem
+### Letter 294: Abdûl Kureem
 
 #### LETTER CCXCIII.
 
@@ -5898,7 +5902,7 @@ It would appear by this letter that the unfortunate Goorkul had eluded the endea
 
 * * *
 
-### Letter 293: RÂJAH RÂM CHUNDUR
+### Letter 295: RÂJAH RÂM CHUNDUR
 
 #### LETTER CCXCIV.
 
@@ -5914,7 +5918,7 @@ Whatever might be the case in *Mysore*, it is, at least, certain, that in the pr
 
 * * *
 
-### Letter 294: Ghûlâm Hûsain Khân
+### Letter 296: Ghûlâm Hûsain Khân
 
 #### LETTER CCXCV.<br />*To* G<span class="small-caps">hûlâm</span> H<span class="small-caps">ûsain</span> K<span class="small-caps">hân</span>, *Second Munshoor of Bangalore; dated<br />11th Jaafury.* (*14th June.*)<br />(E<span class="small-caps">xtract</span>.)
 
@@ -5924,7 +5928,7 @@ You write, “ that instead of five or six *rupees*, which you have “ proposed
 
 If the gunpowder is not prepared, and the gun-barrels are not constructed agreeably to our instructions, and if every thing else, appertaining to your department, be not properly executed, you will be called to a strict account [for your neglect].
 
-### Letter 295: BÛRHÂNÛDDEEN
+### Letter 297: BÛRHÂNÛDDEEN
 
 #### LETTER CCXCVI.
 
@@ -5944,7 +5948,7 @@ If Hukeem Khân be meant for Abdûl Hukeem Khân, the *Nabob* of *Shánoor*, (wh
 
 * * *
 
-### Letter 296: MAHOMMED GHYÂS / NOOR MAHOMMED KHÂN
+### Letter 298: MAHOMMED GHYÂS / NOOR MAHOMMED KHÂN
 
 #### LETTER CCXCVII.
 
@@ -5964,7 +5968,7 @@ The most prominent feature in the *Sultan’s* correspondence with these envoys,
 
 Of Noor Mahommed Khân no more is heard. Mahommed Ghyâs[^fn-p0380-1] seems to have been subsequently confined to the humble sphere of superintendant of a provincial *Tosheh-kháneh*. Whether they lived to witness the annihilation of the *Khodádád Sircar*, I know not ; but it is probable they did not, as the *Sultan* reflects on their “ great age,” fourteen years prior to that event.[^fn-p0380-2]
 
-### Letter 297: Rujub Ali
+### Letter 299: Rujub Ali
 
 #### LETTER CCXCVIII.
 
@@ -5976,7 +5980,7 @@ N.B. A letter, of the same tenor and date, was written to Jymum Khân, *Kilaadâ
 
 * * *
 
-### Letter 298: Turbiyut Ali Khân / Râjah Râm Chundur
+### Letter 300: Turbiyut Ali Khân / Râjah Râm Chundur
 
 #### LETTER CCXCIX.
 
@@ -5984,7 +5988,7 @@ N.B. A letter, of the same tenor and date, was written to Jymum Khân, *Kilaadâ
 
 D<span class="small-caps">IRECTING</span> them to dispatch to *Fyze Hisár* [*Gooty*], on hired bullocks, five thousand twenty-four-pounds shot, and the same number of eighteen-pounds shot.[^fn-p0381-2]
 
-### Letter 299: MAHOMMED SHUFEEA
+### Letter 301: MAHOMMED SHUFEEA
 
 #### LETTER CCC.
 
@@ -6000,7 +6004,7 @@ It is probable, though my manuscript is silent on the subject, that the number o
 
 * * *
 
-### Letter 300: ALI RIZÂ / BÂL MUKN DOSS → USUD ALI KHÂN
+### Letter 302: ALI RIZÂ / BÂL MUKN DOSS → USUD ALI KHÂN
 
 #### LETTER CCCI.
 
@@ -6030,7 +6034,7 @@ It is to be wished, that the *four articles*, referred to in the preceding lette
 
 “ merous *new* inventions, and fresh contrivances *without measure* : and I ordained that the same should be preserved in our elevated family, and [be transmitted through] our eminent race, to the end that our sons of exalted degree, and our grandsons of illustrious descent, generation after generation, deriving from the perusal of the abundant benefits and ample advantages with which they are replete, may be thereby enabled to administer the various affairs of state, and the important concerns of sovereignty, with due order and regularity. Therefore, whatever ruler, not being of our line, shall surreptitiously adopt these our ordinances and institutes, will, in consequence thereof, be reckoned as one of our offspring.”
 
-The substance of the latter part of the foregoing extract has been given by Colonel Wilks (in the Preface to his History of *Mysoor*) from the *Súltâné Tuwáreckh* of Zynûl Aabideen Shoostry, the ground work of which production, as has been already observed elsewhere, was the *Târeekh e Khodâ-dâdy*, or Tippoo Sultan's Memoirs, as written, originally, by himself. “ ‘ tribunal.[^fn-p0387-1] [For my part] these are my intentions. The good which has “ ‘ been rendered to you by the *Usud Ilhye Sircar* is clear and evident to the “ ‘ whole world.[^fn-p0387-2] Moved by the humble supplications, as well as by the tender “ ‘ age of your master,[^fn-p0387-3] who had avowed himself to be our son, we[^fn-p0387-4] took upon “ ‘ ourselves [or willingly incurred] the evils [or dangers] which [menaced] your “ ‘ house and your life : and [hence] it is more manifest, even than the sun, that “ ‘ it was we who secured the duration of your master’s house. With all this [or “ ‘ notwithstanding this] I am desirous that your misdoings [or the wrongs you “ ‘ have done me] should become still more apparent to all mankind, and “ ‘ [therefore] I will never move from hence, with hostile designs, until both “ ‘ the chieftains in question shall have entered my dominions, have ravaged “ ‘ countries to the value of ten or twenty *lacks* of *rupees*, and have laid siege to “ ‘ one or two fortified places. They should [or let them], therefore, act in “ ‘ conformity with their engagements.’[^fn-p0387-5]
+The substance of the latter part of the foregoing extract has been given by Colonel Wilks (in the Preface to his History of *Mysoor*) from the *Súltâné Tuwáreckh* of Zynûl Aabideen Shoostry, the ground work of which production, as has been already observed elsewhere, was the *Târeekh e Khodâ-dâdy*, or Tippoo Sultan’s Memoirs, as written, originally, by himself. “ ‘ tribunal.[^fn-p0387-1] [For my part] these are my intentions. The good which has “ ‘ been rendered to you by the *Usud Ilhye Sircar* is clear and evident to the “ ‘ whole world.[^fn-p0387-2] Moved by the humble supplications, as well as by the tender “ ‘ age of your master,[^fn-p0387-3] who had avowed himself to be our son, we[^fn-p0387-4] took upon “ ‘ ourselves [or willingly incurred] the evils [or dangers] which [menaced] your “ ‘ house and your life : and [hence] it is more manifest, even than the sun, that “ ‘ it was we who secured the duration of your master’s house. With all this [or “ ‘ notwithstanding this] I am desirous that your misdoings [or the wrongs you “ ‘ have done me] should become still more apparent to all mankind, and “ ‘ [therefore] I will never move from hence, with hostile designs, until both “ ‘ the chieftains in question shall have entered my dominions, have ravaged “ ‘ countries to the value of ten or twenty *lacks* of *rupees*, and have laid siege to “ ‘ one or two fortified places. They should [or let them], therefore, act in “ ‘ conformity with their engagements.’[^fn-p0387-5]
 
 “ But what does it signify ? With the blessing of the [divine] Helper, after “ they shall have entered our dominions, we will move from hence.
 
@@ -6054,11 +6058,11 @@ The substance of the latter part of the foregoing extract has been given by Colo
 
 The sequel of the *Sultan’s* brief account of this war will be given hereafter, in its proper place.
 
-The foregoing narrative is not, perhaps, calculated to exhibit the *Sultan* to any great advantage, either as a politician or a general. If (as would seem from his own account and the correspondence of Usud Ali Khân to have been the fact) his his chief aim, in the present expedition, was to get the females of Mohâbut Jung's family into his power, by means of a capitulation; it is obvious, that this end was more likely to have been attained by a vigorous and menacing attack of the place, than by the slow and feeble mode of proceeding which he adopted. In the former case, the garrison might possibly have been intimidated into an early surrender, before the allied forces could come to its relief: as it was, it had every encouragement to hold out till their arrival. The *Sultan* appears to have been betrayed into this first error, by the expectation of accomplishing his object through negotiation: and this grand mistake was followed by another, of a military kind, which completely frustrated his views. He suffered the enemy, not only to reach *Adoni* without any material attempt to intercept them, but to remain in its vicinity during three or four days; and finally to remove the garrison and women in safety, without the least interruption. It is in vain that he endeavours to disguise these blunders: his endeavours, for this purpose, only prove his secret consciousness of them.
+The foregoing narrative is not, perhaps, calculated to exhibit the *Sultan* to any great advantage, either as a politician or a general. If (as would seem from his own account and the correspondence of Usud Ali Khân to have been the fact) his his chief aim, in the present expedition, was to get the females of Mohâbut Jung’s family into his power, by means of a capitulation; it is obvious, that this end was more likely to have been attained by a vigorous and menacing attack of the place, than by the slow and feeble mode of proceeding which he adopted. In the former case, the garrison might possibly have been intimidated into an early surrender, before the allied forces could come to its relief: as it was, it had every encouragement to hold out till their arrival. The *Sultan* appears to have been betrayed into this first error, by the expectation of accomplishing his object through negotiation: and this grand mistake was followed by another, of a military kind, which completely frustrated his views. He suffered the enemy, not only to reach *Adoni* without any material attempt to intercept them, but to remain in its vicinity during three or four days; and finally to remove the garrison and women in safety, without the least interruption. It is in vain that he endeavours to disguise these blunders: his endeavours, for this purpose, only prove his secret consciousness of them.
 
 * * *
 
-### Letter 301: ALI RIZÂ / BÂL MUKN DOSS → USUD ALI KHÂN
+### Letter 303: ALI RIZÂ / BÂL MUKN DOSS → USUD ALI KHÂN
 
 #### LETTER CCCII.
 
@@ -6070,7 +6074,7 @@ It is known. The firmament is prepared [^fn-p0394-2] and ripe with the ruin of t
 
 * * *
 
-### Letter 302: ALI RIZÂ / BÂL MUKN DOSS → USUD ALI KHÂN
+### Letter 304: ALI RIZÂ / BÂL MUKN DOSS → USUD ALI KHÂN
 
 #### LETTER CCCIII.
 
@@ -6080,7 +6084,7 @@ It is known. The firmament is prepared [^fn-p0394-2] and ripe with the ruin of t
 
 * * *
 
-### Letter 303: ALI RIZÂ / BÂL MUKN DOSS → USUD ALI KHÂN
+### Letter 305: ALI RIZÂ / BÂL MUKN DOSS → USUD ALI KHÂN
 
 #### LETTER CCCIV.
 
@@ -6095,7 +6099,7 @@ Nothing further is recorded in the correspondence respecting this negotiation, w
 
 * * *
 
-### Letter 304: Bûrhânûddeen
+### Letter 306: Bûrhânûddeen
 
 #### LETTER CCCV.
 
@@ -6105,7 +6109,7 @@ Nothing further is recorded in the correspondence respecting this negotiation, w
 
 * * *
 
-### Letter 305: Zynûl Aabideen / Mahommed Huleem / Meerân Hûsain / Husâin Khânpoony / Rujub Ali Baig / Shaikh Imâm / Imâm Khân / Ahmed Baig / Ghûlâm Mohyûddeen / Shaikh Omar
+### Letter 307: Zynûl Aabideen / Mahommed Huleem / Meerân Hûsain / Husâin Khânpoony / Rujub Ali Baig / Shaikh Imâm / Imâm Khân / Ahmed Baig / Ghûlâm Mohyûddeen / Shaikh Omar
 
 #### LETTER CCCVI.
 
@@ -6129,7 +6133,7 @@ It is probable, that the *Sultan* was now preparing to make some movement agains
 
 * * *
 
-### Letter 306: Budrûz Zumân Khân
+### Letter 308: Budrûz Zumân Khân
 
 #### LETTER CCCVII.
 
@@ -6141,7 +6145,7 @@ Your appointment of Mudâra Baig to the *Kilaadáry* of *Anundpoor* is approved.
 
 * * *
 
-### Letter 307: Bûrhânûddeen
+### Letter 309: Bûrhânûddeen
 
 #### LETTER CCCVIII.
 
@@ -6153,7 +6157,7 @@ What you write, of having chastised and defeated the enemy, is understood. Budr�
 
 What you write, with regard to your having relinquished to the captors the horses and camels taken from the enemy, is known ; and we approve of the same.
 
-We lately wrote to you, desiring you to turn, or pass, the rear of the enemy, and join us with your army. That, however, is not now necessary. You must remain where you are, in the districts of *Kittoor*, *Dhârwâr*, and *Shânoor*, and apply yourself to the chastisement of the enemy. Please God, we shall soon be disengaged from the business which occupies us here, when, after inflicting signal punishment on such part of the enemy's forces as may [venture to] advance on this side of *Adoni*, we shall proceed, by the route of *Hurpunhully*, and crossing the *Tungbhuddra*, pursue [from thence] our march to that quarter [*i. e.* to join you].
+We lately wrote to you, desiring you to turn, or pass, the rear of the enemy, and join us with your army. That, however, is not now necessary. You must remain where you are, in the districts of *Kittoor*, *Dhârwâr*, and *Shânoor*, and apply yourself to the chastisement of the enemy. Please God, we shall soon be disengaged from the business which occupies us here, when, after inflicting signal punishment on such part of the enemy’s forces as may [venture to] advance on this side of *Adoni*, we shall proceed, by the route of *Hurpunhully*, and crossing the *Tungbhuddra*, pursue [from thence] our march to that quarter [*i. e.* to join you].
 
 What you have stated, of the commendable services of Ghous Mahommed Khân, and of Sheer Khân, the *Umldâr*, and others, is comprehended, and we have, in consequence, issued orders to Mahommed Hyder and to Nursia, the *Taalûkdârs* of *Nugr*, to send you two pair of gold, and thirty pair of silver *hulkahs*,[^fn-p0400-1] each pair of the weight of one *seer*.[^fn-p0400-2] The former of these you are to present to the first *Munshoor* [Ghous Mahommed Khân], and to Sheer Khân, the *Umldár* aforesaid. The silver ones are to be given to the inferior officers, as marks of our approbation.
 
@@ -6167,7 +6171,7 @@ The foregoing letter appears twice in the collection, but in different places, a
 
 > “ What you write of the *backwardness* of the cavalry is understood. You “ must give orders to their *Bukhshy* to exert himself, for the purpose of infusing “ into them a proper spirit, so that they may not, hereafter, act in a cowardly “ manner, at the [critical] moment of service.”
 
-### Letter 308: MEER TÛRÂB ALI
+### Letter 310: MEER TÛRÂB ALI
 
 #### LETTER CCCIX.
 
@@ -6179,7 +6183,7 @@ I take this Meer Tûrâb Ali to be the same person who will hereafter be found m
 
 * * *
 
-### Letter 309: MAHOMMED ALI
+### Letter 311: MAHOMMED ALI
 
 #### LETTER CCCX.
 
@@ -6191,7 +6195,7 @@ With respect to the *Risâladâr*, Bubr Ali Baig, whom you represent to be very 
 
 * * *
 
-### Letter 310: BÛRHÂNÛDDEEN
+### Letter 312: BÛRHÂNÛDDEEN
 
 #### LETTER CCCXI.
 
@@ -6201,7 +6205,7 @@ With respect to the *Risâladâr*, Bubr Ali Baig, whom you represent to be very 
 
 * * *
 
-### Letter 311: ZYNÛL AABIDEEN
+### Letter 313: ZYNÛL AABIDEEN
 
 #### LETTER CCCXII.
 
@@ -6211,7 +6215,7 @@ With respect to the *Risâladâr*, Bubr Ali Baig, whom you represent to be very 
 
 * * *
 
-### Letter 312: BÛRHÂNÛDDEEN
+### Letter 314: BÛRHÂNÛDDEEN
 
 #### LETTER CCCXIII.
 
@@ -6225,7 +6229,7 @@ Agreeably to your desire, we have written [and enclosed] orders to the *Taalûkd
 
 * * *
 
-### Letter 313: RÂJÂH RÂM CHUNDUR
+### Letter 315: RÂJÂH RÂM CHUNDUR
 
 #### LETTER CCCXIV.
 
@@ -6237,11 +6241,11 @@ You have represented to us, “ that Syed Peer, the *Kilaadâr* of that “ plac
 
 As Syed Peer was not reproved for declining to obey an order not addressed to himself, it may be concluded, that he was justified in what he did by the regulations of his department; and, consequently, that the *Sultan* had issued his orders in an informal manner.
 
-It moreover may be inferred from the foregoing letter, that the *Sultan's* operations against *Adoni* had now terminated.
+It moreover may be inferred from the foregoing letter, that the *Sultan’s* operations against *Adoni* had now terminated.
 
 * * *
 
-### Letter 314: RUNMUST KHÂN
+### Letter 316: RUNMUST KHÂN
 
 #### LETTER CCCXV.
 
@@ -6257,7 +6261,7 @@ I am unable to say, whether the interview, here proposed by the *Sultan*, took p
 
 It must not be concluded, from the circumstance of the *Patan* chieftain being designated *Foujdár* in the title of the foregoing letter, that he was actually addressed by this disparaging appellation. Such an affront could not be reconciled with the general style of the letter, which is not deficient in courtesy. It is very possible, however, that the *Sultan* might have been in the habit of speaking of him, to his secretaries and others, as the *Foujdár* of *Kurnool*, and that term, like that of *Sánoor Wáleh*, might, in this manner, have come to be adopted by the transcribers, or registers, of the correspondence.
 
-### Letter 315: Râjah Râm Chundur
+### Letter 317: Râjah Râm Chundur
 
 #### LETTER CCCXVI.
 
@@ -6267,7 +6271,7 @@ It must not be concluded, from the circumstance of the *Patan* chieftain being d
 
 * * *
 
-### Letter 316: Khâjeh Ibûd Khân / Khâjeh Uzeemûllah Khân / Mahommed Kûli Khân / Ishmâel Baig Humdâny / Ishmâel Baig Isfahâny
+### Letter 318: Khâjeh Ibûd Khân / Khâjeh Uzeemûllah Khân / Mahommed Kûli Khân / Ishmâel Baig Humdâny / Ishmâel Baig Isfahâny
 
 #### LETTER CCCXVII.
 
@@ -6283,7 +6287,7 @@ It must not be concluded, from the circumstance of the *Patan* chieftain being d
 
 <span class="small-caps">Inviting</span> them to repair, with collected minds [*i. e.* with confidence], to the Presence, and to bring with them as many horsemen as possible: promising that the whole shall be provided for, according to their merits and to the regulations of the *Sircar*.
 
-### Letter 317: Meer Mahommed Sâdik
+### Letter 319: Meer Mahommed Sâdik
 
 #### LETTER CCCXVIII.
 
@@ -6299,7 +6303,7 @@ The phrase سُراغ بهم رسانيدن which I have rendered “*to trace*,
 
 * * *
 
-### Letter 318: Bûrhânûddeen
+### Letter 320: Bûrhânûddeen
 
 #### LETTER CCCXIX.
 
@@ -6313,13 +6317,13 @@ The *Daisye*, here mentioned, is, no doubt, the unfortunate chief of *Kittoor*, 
 
 * * *
 
-### Letter 319: SHUMSÛDDEEN KHÂN / GHÛLÂM HYDER
+### Letter 321: SHUMSÛDDEEN KHÂN / GHÛLÂM HYDER
 
 #### LETTER CCCXX.
 
 #### *To* <span class="small-caps">SHUMSÛDDEEN KHÂN</span> *and* <span class="small-caps">GHÛLÂM HYDER</span>, *DÁROGHAS of the TOSHEH-KHÁNEH*, (*at PUTN*) ; *dated* 14*th DÁRÁEY*. (17*th July*.)
 
-A <span class="small-caps">BOOK</span>, entitled *Fukhrû's Shûyookh* [or “ the glory of the *Shaikhs*”], has been dispatched to you by the post. Of this book you are to get forty copies correctly and plainly written by the transcribers there [*i. e.* at *Seringapatam*], leaving fifteen blank leaves at the beginning and end of each copy. Let this be expeditiously done,[^fn-p0408-1] and let the several copies be forwarded to us as they are finished, and an entry be made of the same in the register of your department.
+A <span class="small-caps">BOOK</span>, entitled *Fukhrû’s Shûyookh* [or “ the glory of the *Shaikhs*”], has been dispatched to you by the post. Of this book you are to get forty copies correctly and plainly written by the transcribers there [*i. e.* at *Seringapatam*], leaving fifteen blank leaves at the beginning and end of each copy. Let this be expeditiously done,[^fn-p0408-1] and let the several copies be forwarded to us as they are finished, and an entry be made of the same in the register of your department.
 
 You must compare the books, which were sent to you [lately] by the post, with the catalogue forwarded [at the same time], and depositing them in our library, make an entry thereof in the register of the [proper] department. Of the books in question we have retained seven volumes.
 
@@ -6331,7 +6335,7 @@ It is not improbable, that the books, mentioned in the last paragraph of the pre
 
 * * *
 
-### Letter 320: Runmust Khân
+### Letter 322: Runmust Khân
 
 #### LETTER CCCXXI.
 
@@ -6343,7 +6347,7 @@ N.B. This letter should properly have followed Letter CCCXVIII.
 
 * * *
 
-### Letter 321: Bûrhânûddeen
+### Letter 323: Bûrhânûddeen
 
 #### LETTER CCCXXII.
 
@@ -6357,7 +6361,7 @@ Informing him, finally, that the special retinue was arrived at *Kurgoor*; and d
 
 * * *
 
-### Letter 322: Mahommed Ali
+### Letter 324: Mahommed Ali
 
 #### LETTER CCCXXIII.
 
@@ -6371,11 +6375,11 @@ Our most holy camp[^fn-p0411-1] is pitched on the banks of the *Tungbuddra*, and
 
 ##### OBSERVATIONS.
 
-If any orders were sent to Bûrhânûdden, respecting the *Dárogha* of Mahommed Ali's *Jinsy*, they do not appear. It is not improbable, however, that under the loose system, by which the military authorities were regulated in the *Sultan's* armies, the present directions to the *Sipahdár* were deemed sufficient for the occasion.
+If any orders were sent to Bûrhânûdden, respecting the *Dárogha* of Mahommed Ali’s *Jinsy*, they do not appear. It is not improbable, however, that under the loose system, by which the military authorities were regulated in the *Sultan’s* armies, the present directions to the *Sipahdár* were deemed sufficient for the occasion.
 
 * * *
 
-### Letter 323: Ghûlâm Hûsain Khân
+### Letter 325: Ghûlâm Hûsain Khân
 
 #### LETTER CCCXXIV.
 
@@ -6385,7 +6389,7 @@ If any orders were sent to Bûrhânûdden, respecting the *Dárogha* of Mahommed
 
 Ordering him, finally, to make his written instructions the rule of his conduct.
 
-### Letter 324: KÛTBÛL MÛLK
+### Letter 326: KÛTBÛL MÛLK
 
 #### LETTER CCCXXV.
 
@@ -6405,13 +6409,13 @@ The first title generally conferred is that of *Behádúr*, then *Jung*, afterwa
 
 Such are the titles ordinarily granted by the imperial court ; but the *Soubahs* of the *Decan*, as if ambitious of surrounding themselves with superior splendor, have added to them the more eminent distinction of *ul Omra* ; or rather extended the application of this title, which, I believe, was usally restricted by the emperors to the single individual occasionally elevated to the rank of *Emirúl Omra*, or “ lord “ of lords.” At the court of *Hyderabad*, however, we meet with *Aazumúl Omra*, “ grandest of lords ;” *Shumsúl Omra*, “ the sun of lords ;” *Tájúl Omra*, “ the “ crown of lords,” &c.
 
-I have no where been able to discover any clear or distinct proof, that Tippoo Sultan ever conferred titles of any sort upon his subjects ; and yet there are some passages in the correspondence, which would seem, in some degree, to authorize such a belief. In a letter, for instance, to Râjah Râm Chundur, “ he directs him “ always to affix his *title seal*[^fn-p0414-1] to his *Urzies*.” We meet also with one dispatch addressed to a Mûlâim *Jung* ; and another to a Shaikh Abdúl Múlk, *Kilaadâr* of *Houscottah*. With respect, however, to the former of these titles, there is reason to suspect that it was no other than a ludicrous one, or kind of nick-name, since it signifies “ *gentle*, or *soft*, in battle,” and appears to have belonged to the leader of the *Sultan's* musical band. Besides these titled persons, it is certain that there was an officer of considerable distinction in the *Sultan's* service, called *Bubr Jung*, or “ the tiger of war :” and Mahommed Riza, another commander of rank, who was killed at the battle of *Sedaseer*, was also known, to Europeans at least, by the title of the *Binky Nabob*. It is proper to observe, however, that though Bubr Jung is, on one or two occasions, spoken of by the *Sultan* under that title, Mahommed Riza is no where mentioned, in the official documents, by the appellation of the *Binky Nabob*.
+I have no where been able to discover any clear or distinct proof, that Tippoo Sultan ever conferred titles of any sort upon his subjects ; and yet there are some passages in the correspondence, which would seem, in some degree, to authorize such a belief. In a letter, for instance, to Râjah Râm Chundur, “ he directs him “ always to affix his *title seal*[^fn-p0414-1] to his *Urzies*.” We meet also with one dispatch addressed to a Mûlâim *Jung* ; and another to a Shaikh Abdúl Múlk, *Kilaadâr* of *Houscottah*. With respect, however, to the former of these titles, there is reason to suspect that it was no other than a ludicrous one, or kind of nick-name, since it signifies “ *gentle*, or *soft*, in battle,” and appears to have belonged to the leader of the *Sultan’s* musical band. Besides these titled persons, it is certain that there was an officer of considerable distinction in the *Sultan’s* service, called *Bubr Jung*, or “ the tiger of war :” and Mahommed Riza, another commander of rank, who was killed at the battle of *Sedaseer*, was also known, to Europeans at least, by the title of the *Binky Nabob*. It is proper to observe, however, that though Bubr Jung is, on one or two occasions, spoken of by the *Sultan* under that title, Mahommed Riza is no where mentioned, in the official documents, by the appellation of the *Binky Nabob*.
 
 It is possible, that the different persons here mentioned, including Kûtbûl Mûlk, may have been in possession of the titles by which they were distinguished, at the time of their becoming subjects of the *Sultan*, or of his father: and, indeed, on no other supposition can the matter be satisfactorily explained; since, if the *Sultan* had ever bestowed titles, it is natural to conclude, that he would have decorated his principal servants with them: whereas the fact is, that not one of these, nor even a single individual of his own family, would ever appear to have received any distinctions of the kind in question.
 
 It remains to be considered, what could be the reason of the *Sultan’s* abstaining, during a reign of sixteen years, from assuming a privilege, so freely exercised by the *Soubah* of the *Decan* and other upstart rulers, and generally deemed an essential appendage of sovereignty. It could not be, that he entertained any doubts of his right to bestow titles of honour; since there are abundant proofs that he was never under the influence of any scruple respecting the authority of the imperial court, none of whose nominal vassals showed so little deference to it as he did. His conduct, therefore, in the instance under examination, is, perhaps, to be referred solely to that jealousy or mistrust, which formed a prominent feature of his character. He was, probably, afraid of making his servants too great; and might think the splendor of a titled retinue, more calculated to eclipse, than to exalt his own personal importance. Titles of honour might breed in those, on whom they were conferred, ambitious wishes and views, which would not otherwise be excited: they would also give the possessors of them too much consequence with the people, and thus might prove a source of various evils, more or less dangerous to his authority. The history of the rise of his own father’s power would tend to confirm the prudence of this reasoning: which in a mind, naturally prone to suspicion, as that of the *Sultan* was, may easily be conceived to have led to the conclusion, that “his security would be best promoted by the political insignificance of his agents.”
 
-### Letter 325: MAHMOOD ALI KHÂN
+### Letter 327: MAHMOOD ALI KHÂN
 
 #### LETTER CCCXXVI
 
@@ -6431,7 +6435,7 @@ I am not clear that I have rightly understood every word of the foregoing extrac
 
 Though there are some remarkable instances upon record of the great durability of *teek-built* ships, of which kind those constructed in Tippoo’s dock yards, no doubt, were; yet the *Sultan* is not to be understood as literally meaning, in this place, that he expected the ship in question to last one or two thousand years. It is a figurative mode of expression, denoting that the vessel was to be constructed in the strongest manner possible, and resembles the metaphor employed in Letter XCVIII, to Râjah Râm Chundur.
 
-### Letter 326: Bûrhânûddeen
+### Letter 328: Bûrhânûddeen
 
 #### LETTER CCCXXVII.
 
@@ -6441,7 +6445,7 @@ Though there are some remarkable instances upon record of the great durability o
 
 * * *
 
-### Letter 327: Kûtbûl Mûlk Kûtbûddeen Ali Khân Behâdûr
+### Letter 329: Kûtbûl Mûlk Kûtbûddeen Ali Khân Behâdûr
 
 #### LETTER CCCXXVIII.
 
@@ -6455,7 +6459,7 @@ Although there is an air of mystery in this short note, it might possibly only m
 
 * * *
 
-### Letter 328: Meer Moaayenûddeen
+### Letter 330: Meer Moaayenûddeen
 
 #### LETTER CCCXXIX.
 
@@ -6465,7 +6469,7 @@ Although there is an air of mystery in this short note, it might possibly only m
 
 * * *
 
-### Letter 329: Runmust Khân
+### Letter 331: Runmust Khân
 
 #### LETTER CCCXXX.
 
@@ -6475,7 +6479,7 @@ Although there is an air of mystery in this short note, it might possibly only m
 
 * * *
 
-### Letter 330: Kûtbûddeen Khân
+### Letter 332: Kûtbûddeen Khân
 
 #### LETTER CCCXXXI.
 
@@ -6493,7 +6497,7 @@ This letter, if contrasted with Letter CCCXXXIV, written nearly at the same time
 
 * * *
 
-### Letter 331: Budrûz Zumân Khân
+### Letter 333: Budrûz Zumân Khân
 
 #### LETTER CCCXXXII.
 
@@ -6507,7 +6511,7 @@ Although it appears, by Letters CCCVII and CCCVIII, that Budrûz Zumân Khân wa
 
 * * *
 
-### Letter 332: Moal Chund / Soojân Râe
+### Letter 334: Moal Chund / Soojân Râe
 
 #### LETTER CCCXXXIII.
 
@@ -6541,7 +6545,7 @@ To the rest, *Kumkháb* bags ; but paper not specified.
 
 ##### OBSERVATIONS.
 
-It is evident, from the foregoing letter, that the *Nuzr* formerly sent by the *Sultan* to Shâh Allum (see Letter LXXI) had been objected to, because the inscription on the coin, of which it was composed, did not contain the Emperor's name, which, it seems, was inserted in the gold *mohrs*, *now* transmitted. The words, in which the *Sultan's* apology for the disrespect alluded to is conveyed, imply that the second *Nuzr* (or that forwarded with the present dispatch) consisted of the *new coinage*, with the addition of the Emperor's name : but if this was actually the case, there is reason to believe that the die was formed expressly for this occasion, and that no more gold *mohrs* were struck from it, than were required for presentation to his Imperial Majesty.
+It is evident, from the foregoing letter, that the *Nuzr* formerly sent by the *Sultan* to Shâh Allum (see Letter LXXI) had been objected to, because the inscription on the coin, of which it was composed, did not contain the Emperor’s name, which, it seems, was inserted in the gold *mohrs*, *now* transmitted. The words, in which the *Sultan’s* apology for the disrespect alluded to is conveyed, imply that the second *Nuzr* (or that forwarded with the present dispatch) consisted of the *new coinage*, with the addition of the Emperor’s name : but if this was actually the case, there is reason to believe that the die was formed expressly for this occasion, and that no more gold *mohrs* were struck from it, than were required for presentation to his Imperial Majesty.
 
 The apology here tendered by the *Sultan*, for the affront which he had offered to the Emperor, in the instance of the *Nuzr* formerly sent to his Majesty, though too flimsy to impose on the Imperial Court, was probably accepted as a sufficient atonement for the offence ; since it was now no time for the reduced representative of the royal house of *Timur* to assume a lofty or inflexible tone in the assertion of any of its rights.
 
@@ -6551,7 +6555,7 @@ The great distance, joined to the difficulties of communication (arising from th
 
 Mahommed Baig Humdâny had been one of the principal commanders under the celebrated Nujuf Khân; after whose death he obtained, amidst the distractions which followed that event, still greater consideration and authority. He opposed, for some time, a firm resistance to the encroachments of Saindeah in the *Dehli* quarter; but at length fell, in one of the battles which took place between the Moghul and Mahrattah powers. Budl Baig Khân, Kâsim Khân, and Siddeek Baig Khân, were likewise leaders who had risen to distinction, while Nujuf Khân exercised the chief military authority under the court of *Dehli*.
 
-### Letter 333: Mahommed Baig Khân Humdâny
+### Letter 335: Mahommed Baig Khân Humdâny
 
 #### LETTER CCCXXXIV.
 
@@ -6565,7 +6569,7 @@ In token of my cordial regard [for you], I have written to Moal Chund and Soojâ
 
 * * *
 
-### Letter 334: Zynûl Aabideen
+### Letter 336: Zynûl Aabideen
 
 #### LETTER CCCXXXV.
 
@@ -6575,7 +6579,7 @@ In token of my cordial regard [for you], I have written to Moal Chund and Soojâ
 
 * * *
 
-### Letter 335: RÁJAH of the FRENCH
+### Letter 337: RÁJAH of the FRENCH
 
 #### LETTER CCCXXXVI.
 
@@ -6605,7 +6609,7 @@ These deficiencies cannot, I think, be reasonably attributed to ignorance; since
 
 It may appear strange, that the *Sultan* should, for the gratificationof his spleen or his pride, have run the hazard of giving offence, by this proceeding, to a prince with whom, if it was not his real interest, it was, at least, his apparent wish, to establish an intimate political connection. But Tippoo was not accustomed to look deeply into any subject; he was content to view things superficially: and hence it is probable, that it never occurred to him, that there was any danger of the disparaging style of the letter being detected in France; and that, even if any exception had been made to it, he would not have found it difficult to satisfy his royal correspondent, that no slight, or disrespect, to him, had been intended. In the meanwhile, his importance would be magnified in the eyes of those, among his own subjects, who should be admitted to a knowledge of the letter in question.
 
-Judging by the context of the fourth paragraph, and especially by the words, “ this circumstance has occasioned me the utmost surprise,” it might almost be inferred, that the proposal of the French King, to reimburse Tippoo for the advances which the latter had made, for the use of the French forces, during the second war in the *Carnatic*, proved offensive to the *Sultan*, and that the payment, thus honourably tendered, was actually declined. What the *fact* was, I do not possess the means of ascertaining, for none of the documents found at *Seringapatam* (at least to my knowledge) throw any light upon the subject. I incline to believe, however, that the offer of the French government to liquidate its debt was not accepted, and that the *Sultan* was led to the adoption of this liberal proceeding, by the hope that it might conduce, with other motives, to make the French monarch consent the more readily to the renewal of hostilities against the English in *India*; an object which, as is abundantly shown by the foregoing letter, the writer had very much at heart at this time. His wishes on the subject were, no doubt, more fully stated through Ghûlâm Ali Khân and the other ambassadors, dispatched to *France* by the way of *Constantinople*, as well as by those whom he sent thither by sea, subsequently to the date of the present letter; towards the close of which he intimates his having the latter deputation in contemplation. Fortunately, perhaps, for the British interests in *India*, these invitations to a new effort for their destruction arrived in *France*, when that nation was no longer able, however willing it might have been, to enter into the *Sultan's* views.
+Judging by the context of the fourth paragraph, and especially by the words, “ this circumstance has occasioned me the utmost surprise,” it might almost be inferred, that the proposal of the French King, to reimburse Tippoo for the advances which the latter had made, for the use of the French forces, during the second war in the *Carnatic*, proved offensive to the *Sultan*, and that the payment, thus honourably tendered, was actually declined. What the *fact* was, I do not possess the means of ascertaining, for none of the documents found at *Seringapatam* (at least to my knowledge) throw any light upon the subject. I incline to believe, however, that the offer of the French government to liquidate its debt was not accepted, and that the *Sultan* was led to the adoption of this liberal proceeding, by the hope that it might conduce, with other motives, to make the French monarch consent the more readily to the renewal of hostilities against the English in *India*; an object which, as is abundantly shown by the foregoing letter, the writer had very much at heart at this time. His wishes on the subject were, no doubt, more fully stated through Ghûlâm Ali Khân and the other ambassadors, dispatched to *France* by the way of *Constantinople*, as well as by those whom he sent thither by sea, subsequently to the date of the present letter; towards the close of which he intimates his having the latter deputation in contemplation. Fortunately, perhaps, for the British interests in *India*, these invitations to a new effort for their destruction arrived in *France*, when that nation was no longer able, however willing it might have been, to enter into the *Sultan’s* views.
 
 It must be acknowledged, that the *Sultan* complains, in this letter, of his desertion by the French, in the year 1783, in terms sufficiently moderate. He, however, indulges his natural resentment, on the occasion, more freely in his Memoirs; where, in his account of the siege of *Mangalore*, he thus expresses himself on the subject:
 
@@ -6623,7 +6627,7 @@ This letter, it will be observed, places, beyond all doubt, the fact of the oste
 
 * * *
 
-### Letter 336: Monsieur Cossigny
+### Letter 338: Monsieur Cossigny
 
 #### LETTER CCCXXXVII.
 
@@ -6649,7 +6653,7 @@ Of Pierre Monneron, I am unable to give any other account, than that he was a Fr
 
 Notwithstanding the proposed embassy by sea is thus early announced, it did not actually proceed from *Pondicherry*, according to Major Stewart, till the month of July in the following year (1787); that is to say, about eleven months after the date of the present letter.
 
-### Letter 337: Dâroghas of the Jinsy
+### Letter 339: Dâroghas of the Jinsy
 
 #### LETTER CCCXXXVIII.
 
@@ -6663,7 +6667,7 @@ Directing them to dispatch ten copies of the *Múfurrihûlkûloob*. Five of them
 
 The book here mentioned is, according to Major Stewart (Catalogue of Tippoo Sultan’s library) a collection of fables, in imitation of *Pilpay’s*. It may be inferred, from the *Sultan’s* sending for so many copies of this book, that they were designed as presents. If I understand the original rightly, there must be two editions of the work in question: one containing the fables at large, or complete; the other an abridgement.
 
-### Letter 338: BÛRHÂNÛDDEEN
+### Letter 340: BÛRHÂNÛDDEEN
 
 #### LETTER CCCXXXIX.
 
@@ -6671,7 +6675,7 @@ The book here mentioned is, according to Major Stewart (Catalogue of Tippoo Sult
 
 <span class="small-caps">OUR</span> special retinue is arrived at[^fn-p0440-1] *Kurknáth*, and we shall presently[^fn-p0440-2] cross the *Tungbuddra*. Send some men to procure intelligence[^fn-p0440-3] of the enemy’s army ; and communicate, occasionally, to the Presence, such accounts as you may receive.
 
-### Letter 339: SHÂH ABDÛLLAH SÂHEB
+### Letter 341: SHÂH ABDÛLLAH SÂHEB
 
 * * *
 
@@ -6689,7 +6693,7 @@ Our special retinue happening, at this time, to come into the vicinity of *Kurkn
 
 My information does not enable me to state, whether or not there is any *Durgáh*, or shrine, of particular sanctity, within the neighbourhood of *Kurknáth* : but it is not improbable that there is, and that Shâh Abdullâh Sâheb was the presiding priest of it. But whatever his office might be, it may be inferred, from the circumstance of the *Sultan’s* sending a *Dooly*, instead of a *Palankeen*, for him, that he did not hold the first rank among the order of the religious.
 
-### Letter 340: Ehsânûllah Khân
+### Letter 342: Ehsânûllah Khân
 
 #### LETTER CCCXLI.
 
@@ -6697,7 +6701,7 @@ My information does not enable me to state, whether or not there is any *Durgáh
 
 <span class="small-caps">Reduce</span> the monthly wages [or pay] of Shaikh Ali; take back the bounty[^fn-p0441-1] of a hundred *pagodas* [advanced to him]; and giving the same to [or distributing it among] those who shall raise men, fill up [by this means] the vacancies in your corps.
 
-### Letter 341: Budrûz Zumân Khân
+### Letter 343: Budrûz Zumân Khân
 
 * * *
 
@@ -6715,7 +6719,7 @@ It is known. Ten years ago, from ten to fifteen thousand men were hung upon the 
 
 The dreadful executions, here spoken of with so much levity by the *Sultan*, must refer to the time of his father, in the year 1776: but if the latter was actually guilty of the cruelty indirectly imputed to him by his son, it is more than any of his biographers (at least to my knowledge) have recorded of him. It must, however, be allowed, that it would not be easy to assign any satisfactory reason for Tippoo’s purposely exaggerating the fact in question.
 
-### Letter 342: Shânoor Wâleh / Abdûl Hukeem Khân
+### Letter 344: Shânoor Wâleh / Abdûl Hukeem Khân
 
 * * *
 
@@ -6733,7 +6737,7 @@ Forasmuch as the requisites[^fn-p0442-1] [or reciprocal duties] of union and con
 
 This is, perhaps, the most civil of all the letters addressed to the Patan chieftain by the *Sultan* ; who, however, as there is reason to believe, was at this very time firmly resolved upon his destruction.
 
-### Letter 343: BUKHSHY of the EHSHÁM at CHITTLEDOORG
+### Letter 345: BUKHSHY of the EHSHÁM at CHITTLEDOORG
 
 #### LETTER CCCXLIV.
 
@@ -6741,7 +6745,7 @@ This is, perhaps, the most civil of all the letters addressed to the Patan chief
 
 Y<span class="small-caps">OU</span> must send for the families of all the *Aumils*, who are natives[^fn-p0443-1] of the *Payen-Ghaut*, and, together with the *Aumils* themselves, keep them at *Chittledoorg*.
 
-### Letter 344: MEER FUTAH ALI
+### Letter 346: MEER FUTAH ALI
 
 * * *
 
@@ -6751,7 +6755,7 @@ Y<span class="small-caps">OU</span> must send for the families of all the *Aumil
 
 T<span class="small-caps">HERE</span> are heavy balances [of revenue] due from the country [*i.e.* from your district]. These must be realised ; and, with the produce, you must procure provisions for the *Ahmedies* from some other district.[^fn-p0443-2] In case you should have no assets [for the purpose], apply to Râjah Râm Chundur, who will give an assignment to the amount he may judge proper.
 
-### Letter 345: MEER JAAFUR WUFFA KHÂNY
+### Letter 347: MEER JAAFUR WUFFA KHÂNY
 
 * * *
 
@@ -6767,7 +6771,7 @@ T<span class="small-caps">HE</span> account of Gunaish Bhyroo’s arrival in hel
 
 I can give no account of the Gunaish Bhyroo, whose death is here so exultingly noticed by the *Sultan*. He may either have been an insurgent *Polygar* or a Mahrattah commander. If the official designation of Meer Jaafur had been given, it might have thrown some light on this point. The addition of *Wuffa Khány*, which follows the proper name of this person, is, if I am not mistaken, an appellation, by which a particular tribe, or family, of Moghul descent, was distinguished.
 
-### Letter 346: BÛRHÂNÛDDEEN
+### Letter 348: BÛRHÂNÛDDEEN
 
 * * *
 
@@ -6777,7 +6781,7 @@ I can give no account of the Gunaish Bhyroo, whose death is here so exultingly n
 
 <span class="small-caps">You</span> must not be in a hurry to give battle ; but if the enemy should advance upon your army, you must chastise them effectually.[^fn-p0444-2] Our special retinue will shortly cross the *Tungbuddra*, and arrive at that place [*i. e.* will join you]. Abdûl Ahmed Khân,[^fn-p0444-3] together with his family, must be taken into custody, and dispatched to *Nugr*.
 
-### Letter 347: Syed Ghuffâr
+### Letter 349: Syed Ghuffâr
 
 #### LETTER CCCXLVIII.
 
@@ -6791,7 +6795,7 @@ The task here assigned to Syed Ghuffâr would appear to have been no easy one. I
 
 Here follows in the manuscript a letter addressed to the *Dároghas* of the *Ṭosheh-kháneh*, containing directions for the composition of a particular dentifrice, with which the *Mahls* or *Harams* at *Seringapatam* and *Bangalore* were to be supplied, for the use of the ladies occupying them. I am prevented from translating this curious document, by my inability to give the names of the ingredients specified, in English. Some of the composition is ordered to be sent to the *Sultan*.
 
-### Letter 348: Bûrhânûddeen
+### Letter 350: Bûrhânûddeen
 
 * * *
 
@@ -6799,7 +6803,7 @@ Here follows in the manuscript a letter addressed to the *Dároghas* of the *Ṭ
 
 #### *To* <span class="small-caps">Bûrhânûddeen</span>; *dated 23d Hâshimy.*[^fn-p0446-1] *(24th August.)*
 
-<span class="small-caps">By</span> the Divine favour, the passage of the *Tungbuddra* is effected; and in two or three days, please the Almighty, we shall summon you and your army to the Presence. Proceeding by the road of *Nushapoor*,[^fn-p0446-2] and arriving in the vicinity of your camp, we shall send for you. If, in the meanwhile, any other force besides *Holkar's* [as that under Hurry Pundit, &c.] should make its appearance in any considerable numbers, with a view to attacking you, you must withdraw three or four *coss*, and take up a position among the woods: but if a superior force should not advance against you, and Holkar's only should present itself, you must remain where you are; and procuring constant intelligence of the enemy's army, keep on the alert, and write regularly [of what passes] to the Presence.
+<span class="small-caps">By</span> the Divine favour, the passage of the *Tungbuddra* is effected; and in two or three days, please the Almighty, we shall summon you and your army to the Presence. Proceeding by the road of *Nushapoor*,[^fn-p0446-2] and arriving in the vicinity of your camp, we shall send for you. If, in the meanwhile, any other force besides *Holkar’s* [as that under Hurry Pundit, &c.] should make its appearance in any considerable numbers, with a view to attacking you, you must withdraw three or four *coss*, and take up a position among the woods: but if a superior force should not advance against you, and Holkar’s only should present itself, you must remain where you are; and procuring constant intelligence of the enemy’s army, keep on the alert, and write regularly [of what passes] to the Presence.
 
 ##### OBSERVATIONS.
 
@@ -6821,7 +6825,7 @@ Tippoo, in his Memoirs, plumed himself considerably on the military operation in
 
 The *Sultan* next proceeds to relate his further operations against the enemy, in the same barbarous and perplexed style, which distinguishes the narrative from whence the preceding extract has been made. Nothing, however, of any moment, or indeed very intelligible, appears, till the period of his arrival at *Shánoor*; when he gives an account of the general engagement which was fought in the neighbourhood of that city, and of which I will, in its proper place, present the reader with a translation.
 
-### Letter 349: BUDRÛZ ZUMÂN KHÂN
+### Letter 351: BUDRÛZ ZUMÂN KHÂN
 
 * * *
 
@@ -6833,7 +6837,7 @@ The *Sultan* next proceeds to relate his further operations against the enemy, i
 
 Entrenching yourself strongly,[^fn-p0450-2] you will remain [at all times] in readiness to co-operate with Bûrhânûddeen in the chastisement of the enemy.
 
-### Letter 350: Kilaadâr of Putn
+### Letter 352: Kilaadâr of Putn
 
 #### LETTER CCCLI.
 
@@ -6891,7 +6895,7 @@ But, perhaps, none of the flights, with which this extraordinary performance abo
 
 > “ Owing to the justice of this king, the deer of the forest make their pillow of “ the lion and the tiger, and their mattress of the leopard and the panther.”
 
-### Letter 351: BÛRHÂNÛDDEEN
+### Letter 353: BÛRHÂNÛDDEEN
 
 * * *
 
@@ -6907,7 +6911,7 @@ It is known. *Nugr* and *Nergúnd* are one and the same.[^fn-p0454-1] Let the tr
 
 Our special retinue has passed the *Tungbuddra*, and will shortly shed lustre on that quarter.
 
-### Letter 352: BÛRHÂNÛDDEEN
+### Letter 354: BÛRHÂNÛDDEEN
 
 * * *
 
@@ -6923,9 +6927,9 @@ N.B. A similar letter follows here, addressed to Meer Moaayenûddeen Khân.
 
 The *Bubry* was a kind of printed cotton, of a particular pattern ; consisting of a stripe, resembling in form, and sometimes in color, the stripe on the skin of a tyger, one of the names of which animal is *Bubr*. Tippoo Sultan is well known to have considered the tyger as emblematical of his own family or government : probably on account of its affinity to the lion, by which appellation the *Caliph Ali* has been distinguished. Indeed the tiger and lion are so often called in *India* by the same name, that it would have been quite uncertain which of the two animals in question was meant by the *Sultan*, under the appellation of *Bubr*, if the distinctive mark of the *stripe* had not placed the matter out of doubt. This stripe, in short, may be said to have constituted the crest, or armorial bearing, of Tippoo; who caused it to be introduced into almost every article belonging to him. Hence it was found stamped on the binding of his books, engraved on his plate and his fire-arms, woven in his standards, &c. It even formed the watermark of the paper manufactured for his use.
 
-Orders for the fabrication and distribution of *Bubry* cloths appear in several of the letters forming the present collection. I believe it constituted the uniform dress of a considerable portion of the *Sultan's* regular troops.
+Orders for the fabrication and distribution of *Bubry* cloths appear in several of the letters forming the present collection. I believe it constituted the uniform dress of a considerable portion of the *Sultan’s* regular troops.
 
-### Letter 353: Ghous Mahommed Khân / Mahommed Akâ
+### Letter 355: Ghous Mahommed Khân / Mahommed Akâ
 
 * * *
 
@@ -6935,7 +6939,7 @@ Orders for the fabrication and distribution of *Bubry* cloths appear in several 
 
 <span class="small-caps">It</span> has come to the knowledge of the Presence, that the *Dároghas* and *Mútusuddies*, as well as Suddanund, and other servants of the jewel office, do not attend [there properly], in consequence whereof the business of one day is protracted to ten. Those [persons] must be strictly enjoined [or severely admonished]: nay, they must be scourged, and made to give [due] attendance, so that the jewellery article [^fn-p0455-1] [upon which they are employed] may be speedily finished.
 
-### Letter 354: Monsieur Cossigny
+### Letter 356: Monsieur Cossigny
 
 * * *
 
@@ -6947,11 +6951,11 @@ Orders for the fabrication and distribution of *Bubry* cloths appear in several 
 
 #### OBSERVATIONS.
 
-The style of this letter must be admitted to be sufficiently arrogant and peremptory; and was, certainly, but ill calculated to conciliate the good-will of the French governor, however it might serve to impress others with a high notion of the power of the writer. Either the *Sultan* must have trusted greatly to M. Cossigny's ignorance of the Persian language, as well as of the respect due to his rank and station; or else so deep and inveterate must his dislike to Europeans or Christians of every denomination, whether friends or foes, have been, that he could not always abstain from letting it appear in his intercourse with them, even when it was palpably (as in the present case) his interest so to do. It may indeed be doubted, whether he hated the French less than the English: and however he might wish and hope to render the former subservient to his views against the latter, still he would never seem to have forgotten, that they were both Nazarenes, and enemies of the true faith; and, consequently, alike the just objects of his abhorrence and contempt.
+The style of this letter must be admitted to be sufficiently arrogant and peremptory; and was, certainly, but ill calculated to conciliate the good-will of the French governor, however it might serve to impress others with a high notion of the power of the writer. Either the *Sultan* must have trusted greatly to M. Cossigny’s ignorance of the Persian language, as well as of the respect due to his rank and station; or else so deep and inveterate must his dislike to Europeans or Christians of every denomination, whether friends or foes, have been, that he could not always abstain from letting it appear in his intercourse with them, even when it was palpably (as in the present case) his interest so to do. It may indeed be doubted, whether he hated the French less than the English: and however he might wish and hope to render the former subservient to his views against the latter, still he would never seem to have forgotten, that they were both Nazarenes, and enemies of the true faith; and, consequently, alike the just objects of his abhorrence and contempt.
 
 I do not possess the means of ascertaining what degree of attention, if any, was paid by the French governor to the extraordinary demand contained in the foregoing letter.
 
-### Letter 355: Mûlâim Jung
+### Letter 357: Mûlâim Jung
 
 * * *
 
@@ -6961,7 +6965,7 @@ I do not possess the means of ascertaining what degree of attention, if any, was
 
 <span class="small-caps">You</span> have humbly stated, “ that you have instructed five youths of the “ *Usud-Ilhye* band [or corps] in the royal praises.[^fn-p0456-1] It is known and approved. Herewith is sent a copy of encomiastic odes, which you are likewise to teach to those five youths.
 
-### Letter 356: Bûrhânûddeen
+### Letter 358: Bûrhânûddeen
 
 * * *
 
@@ -6983,7 +6987,7 @@ But of whatever kind the disturbance was, the punishment of those concerned in i
 
 It is not quite clear, whether or not the muster, or inspection, directed to be taken in the foregoing letter, had any reference to the disturbance mentioned in the same letter; but the following dispatch, to Budrûz Zumân Khân, makes it most probable that it was unconnected with that occurrence.
 
-### Letter 357: BUDRÛZ ZUMÂN KHÂN
+### Letter 359: BUDRÛZ ZUMÂN KHÂN
 
 * * *
 
@@ -7017,7 +7021,7 @@ This practice, which does not obtain among the English in *India*, enables a mas
 
 However officious or supererogatory the representation of Râjah Râm Chundur might have been, it hardly merited the sharp reproof which it received from his master ; especially as its tendency was to effect a reduction of the public expence. But this is only one, among a variety of similar instances, of the excessive irritableness and austerity of the *Sultan’s* disposition, which seems to have rendered him, at all times, more prone to censure than to commend his servants.
 
-### Letter 359: Mahommed Ibrâheem
+### Letter 361: Mahommed Ibrâheem
 
 * * *
 
@@ -7035,7 +7039,7 @@ It must not be inferred from this letter, that the affair to which it relates wa
 
 It is not certain who was meant by the *Dewán* of *Seringapatam*; but I am inclined to think that the designation could apply only to Meer Sâdik.
 
-### Letter 360: BÛRHÂNÛDDEEN
+### Letter 362: BÛRHÂNÛDDEEN
 
 * * *
 
@@ -7045,7 +7049,7 @@ It is not certain who was meant by the *Dewán* of *Seringapatam*; but I am incl
 
 <span class="small-caps">Your</span> letter, containing an account of the victory obtained by our triumphant army, and of the flight of the enemy to the distance of a *Fursung*,[^fn-p0461-1] has passed under our view. You must, hereafter, whenever the enemy makes his appearance, and an opportunity offers, chastise him effectually, in the same manner that you have now defeated him. By the favor of God the Aider, the infidels here[^fn-p0461-2] shall also receive the due reward of their misdeeds.[^fn-p0461-3]
 
-### Letter 361: Bûdruz Zumân Khân
+### Letter 363: Bûdruz Zumân Khân
 
 #### LETTER CCCLXII.
 
@@ -7057,7 +7061,7 @@ It is known. It is well.[^fn-p0462-6] Displace the aforesaid *Kilaadár* ; and, 
 
 On the night[^fn-p0462-8] of the 13th of the month *Wásaaey*, we detached two *Kushoons* [with orders] to make a night-attack upon the enemy. The detachment accordingly surprized the enemy,[^fn-p0462-9] poured such a discharge of cannon and musquetry among them, that the reprobate crew,[^fn-p0462-10] unable to support [it], fell into the utmost disorder, and dispersed[^fn-p0463-1] with cropped ears and tails.[^fn-p0463-2] This is written for your information.
 
-### Letter 362: Kázy of Bangalore
+### Letter 364: Kázy of Bangalore
 
 * * *
 
@@ -7089,7 +7093,7 @@ The letter, which we are now considering, contains also a paragraph to the follo
 
 > “ You did right, in committing five youths to the charge of Uzeem-“ ûddeeen,[^fn-p0465-1] for the purpose of their being taught the encomiastic odes ; “ but there is no need for adding four more to the number.[^fn-p0466-1] The former “ are sufficient.”
 
-### Letter 364: NUBBY SHÂH
+### Letter 366: NUBBY SHÂH
 
 * * *
 
@@ -7109,7 +7113,7 @@ Whatever might have been the bigotry of the *Sultan*, it would appear, from the 
 
 Although the present collection furnishes several instances, in which the *Sultan* is seen to *repeat* orders already issued, yet it is certain, that he was not in the *habit* of doing so; and that is probably all that he meant, by saying that “ it was “ not his custom.” His commands were, in general, too peremptory, and the consequences of disobeying them too well understood, to make it often necessary to reiterate them.
 
-### Letter 365: MÛSHEER ûL MÛLK
+### Letter 367: MÛSHEER ûL MÛLK
 
 * * *
 
@@ -7141,9 +7145,9 @@ The Mahommed Iftikhâr Khân, mentioned in the foregoing letter, was the *Vakeel
 
 > “ At this period Mûftukhir Khân, the *Vakeel* of Hujjâm Nully, solicited an “ audience of leave. Sending, in consequence, for the aforesaid, I presented him “ with a *Khilaat* and five thousand *rupees* in money, and gave him his dismission. “ On this occasion I demanded of him what Hujjâm Nully Khân[^fn-p0470-1] was at that “ time employed about ? To this Mûftukhir Khân replied, that as it was then “ the season of the *No-roze*,[^fn-p0470-2] his master was most probably seated at that “ moment [in *Durbar*]. Hereupon I rejoined : ‘ does your master, on occasion “ ‘ of the *No-roze*, sit, *all standing*, or is there any elevated structure upon which “ ‘ he is seated during nine days ? State every particular at large.’[^fn-p0470-3] The afore- “ said not comprehending what I said, repeated his former answer. In this man- “ ner we two or three times bandied the subject about : when, at length, the “ *Vakeel* perceiving my drift, and being covered with shame and confusion, said, “ that he wished for an answer to the propositions which he had delivered to me “ from his master, on his first arrival in my Presence at *Mangalore*. To this I “ replied, by desiring him to state again what his master had proposed. Here- “ upon he said, that his master was ready, on learning my wishes, to give me the “ most satisfactory proofs of his pacific [or amicable] disposition, and to bind “ himself to the performance of his engagements by oaths : in return for which “ he entertained the hope, that I would join with him in chastising the Mahrat- “ tahs. As soon as I heard this, I said, ‘ I give you full power to decide for me “ ‘ on this occasion, and to say how I am to trust to the pacific professions of your “ ‘ master, who has in so many instances violated his solemn engagements with “ ‘ others.’ To this Mûftukhir Khân, who was a man of strict veracity and pure-breasted,[^fn-p0471-1] replied, ‘ that [there was no doubt] his master was an established “ ‘ liar,[^fn-p0471-2] and evil-minded [person], who, though he should give one or two of “ ‘ his sons as hostages [for his good faith], would not be restrained [by that “ ‘ consideration] from acting ill. Never should you pay the least regard to, or “ ‘ put the smallest confidence in, any of his words or actions.’ Upon this I “ demanded, ‘ how, when such was the estimation in which his master was held “ ‘ by all the world, I could place any faith in him ?’ Finally, having had this “ conversation with Mûftukhir Khân, I dismissed him.”
 
-However, difficult it may be to believe that Iftikhâr Khân should have so far betrayed the trust reposed in him, as to have expressed himself, regarding his master, in the gross terms ascribed to him by the *Sultan*, it must, on the other hand, be owned, that it would not be easy to assign any satisfactory reason for the latter's absolute fabrication of so extraordinary a story, which somewhat resembles the account he has been seen to give on another occasion, of the declarations of the Mahrattah *Vakeel* with respect to the rulers of the state. However this may be, it does not appear probable, from what is here related, that Iftikhâr Khân should have been charged with any communications to the court of *Hyderabad*, of a tendency much calculated to conciliate its good will, or “ to promote and “ preserve the mutual friendship and interests of the two states.”
+However, difficult it may be to believe that Iftikhâr Khân should have so far betrayed the trust reposed in him, as to have expressed himself, regarding his master, in the gross terms ascribed to him by the *Sultan*, it must, on the other hand, be owned, that it would not be easy to assign any satisfactory reason for the latter’s absolute fabrication of so extraordinary a story, which somewhat resembles the account he has been seen to give on another occasion, of the declarations of the Mahrattah *Vakeel* with respect to the rulers of the state. However this may be, it does not appear probable, from what is here related, that Iftikhâr Khân should have been charged with any communications to the court of *Hyderabad*, of a tendency much calculated to conciliate its good will, or “ to promote and “ preserve the mutual friendship and interests of the two states.”
 
-### Letter 366: Syed Mohyûddeen
+### Letter 368: Syed Mohyûddeen
 
 * * *
 
@@ -7153,7 +7157,7 @@ However, difficult it may be to believe that Iftikhâr Khân should have so far 
 
 <span class="small-caps">Your</span> letter, representing “ that the *Risáladárs* of the *Ahmedy* “ [corps stationed in your jurisdiction] refuse to receive any other sort “ of *Dál* than [that called] *Toor*,” has passed under [our] view. You must serve out to the *Risâladárs* of the *Ahmedy* such *Dál* as may be procurable, whether it be *Toor*, *Moong*, or *Mâsh*.[^fn-p0472-1]
 
-### Letter 367: Shumsûddeen Khân / Ghûlâm Hyder
+### Letter 369: Shumsûddeen Khân / Ghûlâm Hyder
 
 * * *
 
@@ -7167,7 +7171,7 @@ However, difficult it may be to believe that Iftikhâr Khân should have so far 
 
 This letter furnishes an additional proof of the lively interest taken by the *Sultan*, in whatever related to this favorite corps, the establishment of which he appears to have always considered with peculiar self-complacency, as bearing indubitable testimony to his zeal for the propagation of the Mahommedan religion. The same observation is applicable to the *Ahmedies*, for whom he manifested, on various occasions, an equal partiality. Even Letter CCCLXVII, affords an instance of this favorable disposition towards them : for it is highly probable, that if any other description of his troops had presumed to express the same dissatisfaction with the rations served out to them, which was declared by the *Risâladárs* of this body, they would have received a similar answer to that given to Shâh Noor Ullah, when the latter ventured to represent the badness of the rice delivered for the use of his retinue (see Letter CLXXVII). Here, on the contrary, the *Sultan*, so far from reproving the complainants, seems to have been sufficiently willing to indulge their preference for *Dál* of *Toor*, provided that article happened to be in the market or in the public store.
 
-### Letter 368: Syed Ahmed Sâheb
+### Letter 370: Syed Ahmed Sâheb
 
 * * *
 
@@ -7177,7 +7181,7 @@ This letter furnishes an additional proof of the lively interest taken by the *S
 
 <span class="small-caps">Desiring</span> him to offer up his prayers for the prosperity of the faith, and for the destruction of its enemies.
 
-### Letter 369: Runmust Khân Behâdûr
+### Letter 371: Runmust Khân Behâdûr
 
 * * *
 
@@ -7191,9 +7195,9 @@ This letter furnishes an additional proof of the lively interest taken by the *S
 
 #### OBSERVATIONS.
 
-It appears by this letter, that though the chief of *Kurnool* had found himself under the necessity of permitting the *Sultan’s* officers to recruit within his territories, he was not without apprehensions of incurring thereby the displeasure of the court of *Hyderabad*, whose vassal he was. While, however, Tippoo seemingly ingly concurs in the reasonableness of the Patan's desire to guard against any suspicion of acting collusively in this affair, he, in the same instant, calls upon that chieftain to promote its success, by his personal authority and influence; which, with whatever secrecy it might be employed, could not fail to expose him, still more, to the imputation which he was so anxious to escape. Whether this was merely one of those inconsistencies, or contradictions, which so often marked the conduct of the *Sultan*, and so frequently occur in his writings; or whether it proceeded from a latent design of embroiling Runmust Khân with the *Nizâm*, and, by that means, compelling the former to throw himself upon his (the *Sultan's*) protection, is a point, which it is now, perhaps, impossible to determine.
+It appears by this letter, that though the chief of *Kurnool* had found himself under the necessity of permitting the *Sultan’s* officers to recruit within his territories, he was not without apprehensions of incurring thereby the displeasure of the court of *Hyderabad*, whose vassal he was. While, however, Tippoo seemingly ingly concurs in the reasonableness of the Patan’s desire to guard against any suspicion of acting collusively in this affair, he, in the same instant, calls upon that chieftain to promote its success, by his personal authority and influence; which, with whatever secrecy it might be employed, could not fail to expose him, still more, to the imputation which he was so anxious to escape. Whether this was merely one of those inconsistencies, or contradictions, which so often marked the conduct of the *Sultan*, and so frequently occur in his writings; or whether it proceeded from a latent design of embroiling Runmust Khân with the *Nizâm*, and, by that means, compelling the former to throw himself upon his (the *Sultan’s*) protection, is a point, which it is now, perhaps, impossible to determine.
 
-### Letter 370: Meer Ghûlâm Hûsain
+### Letter 372: Meer Ghûlâm Hûsain
 
 * * *
 
@@ -7201,13 +7205,13 @@ It appears by this letter, that though the chief of *Kurnool* had found himself 
 
 #### *To* <span class="small-caps">Meer Ghûlâm Hûsain</span>, *Dârogha* (*or Superintendent*) *of the<br />Fleet*;[^fn-p0474-1] *dated 25th Wâsaaey*. (*24th September*.)
 
-<span class="small-caps">Your</span> letter, reporting, among other things, “ that four months had “ elapsed without Mahommed Ali Khân's making his appearance at “ *Onore*,[^fn-p0474-2] whither, however, he had sent his brother,” has been received. What business is it of that asylum of nobleness,[^fn-p0474-3] whether the aforesaid *Khân* comes or stays ? Do you apply yourself diligently to the discharge of the trust reposed in you, and see that the ships are equipped with the utmost dispatch. You must, moreover, take care that they are coppered, agreeably to our former orders.
+<span class="small-caps">Your</span> letter, reporting, among other things, “ that four months had “ elapsed without Mahommed Ali Khân’s making his appearance at “ *Onore*,[^fn-p0474-2] whither, however, he had sent his brother,” has been received. What business is it of that asylum of nobleness,[^fn-p0474-3] whether the aforesaid *Khân* comes or stays ? Do you apply yourself diligently to the discharge of the trust reposed in you, and see that the ships are equipped with the utmost dispatch. You must, moreover, take care that they are coppered, agreeably to our former orders.
 
 ##### OBSERVATIONS.
 
 I am ignorant of the amount, as well as of the nature, of the *Sultan’s* naval force, at this period. If we were to judge by the designation (*Armada*) which he has thought proper to apply to it, we might be led to conclude, that it was of considerable strength. But no inference can be safely drawn from so slight a circumstance; while, on the other hand, there is more than one reason for believing, that his marine must have been very insignificant at the time referred to. In the first place, it is pretty certain that Hyder Ali had bestowed little or no attention on this object; and it is equally clear, that his successor had not hitherto had either time or means to do much in pursuit of it. Besides, nothing was either known or seen of his *Armada*, during the war which ended in the partition treaty of 1792; and though, after that event, he applied himself seriously (as will appear by Appendix K.) to the formation of a respectable navy, he had, happily, not been enabled to effectuate his purpose, before his restless and impatient spirit plunged him into another premature war; in the short course of which, as little was heard of his navy as during that which preceded it.
 
-### Letter 371: Bûrhânûddeen / Budrûz Zumân Khân
+### Letter 373: Bûrhânûddeen / Budrûz Zumân Khân
 
 * * *
 
@@ -7219,7 +7223,7 @@ I am ignorant of the amount, as well as of the nature, of the *Sultan’s* naval
 
 Ghâzy Khân[^fn-p0476-1] is a person of extensive knowledge and experience, and [particularly] well acquainted with the roads [of this country]. He has, on this account, been sent with his *Risála* to join you; upon his doing which, you are to regulate your march by his advice and opinion.
 
-### Letter 372: BÛRHÂNÛDDEEN
+### Letter 374: BÛRHÂNÛDDEEN
 
 * * *
 
@@ -7231,9 +7235,9 @@ Ghâzy Khân[^fn-p0476-1] is a person of extensive knowledge and experience, and
 
 #### OBSERVATIONS.
 
-On the 25th of *Wásaaey* (or 24th of September), the *Sultan* had determined to send Ghâzy Khân, with no more than his own *Risála* of *Kuzzáks*, or *Looties*, to join Bûrhânûddeen's division : but, either in consequence of some intelligence of the enemy's motions, received subsequently to the dispatch of Letter CCCLXXII, or with a view to render the junction of his brother-in-law with his own army more secure and easy, he next day changes his plan, and resolves on re-inforcing the latter, to the extent which has been seen. It does not appear, either from the correspondence or from the *Sultan's* own Memoirs, where Bûrhânûddeen was at this time, or when his junction with the “victorious” army was effected.
+On the 25th of *Wásaaey* (or 24th of September), the *Sultan* had determined to send Ghâzy Khân, with no more than his own *Risála* of *Kuzzáks*, or *Looties*, to join Bûrhânûddeen’s division : but, either in consequence of some intelligence of the enemy’s motions, received subsequently to the dispatch of Letter CCCLXXII, or with a view to render the junction of his brother-in-law with his own army more secure and easy, he next day changes his plan, and resolves on re-inforcing the latter, to the extent which has been seen. It does not appear, either from the correspondence or from the *Sultan’s* own Memoirs, where Bûrhânûddeen was at this time, or when his junction with the “victorious” army was effected.
 
-### Letter 373: RÂJAH RÂM CHUNDUR
+### Letter 375: RÂJAH RÂM CHUNDUR
 
 * * *
 
@@ -7247,7 +7251,7 @@ You must inform us, [previously to our giving our orders on this subject], in wh
 
 N.B. A letter, requiring the same information with regard to this house, was written to Peer Khân, the *Kilaadár* of *Bangalore*. It may hence be inferred, that the *Sultan*, however willing he might be to accommodate the *Bukhshy* with a suitable residence, suspected the one pointed out by the latter himself to be too good for him. It also appears, that the *Sultan* did not think proper to rely on the single report of Râm Chundur, even in so trivial a matter.
 
-### Letter 374: SYED MAHOMMED
+### Letter 376: SYED MAHOMMED
 
 * * *
 
@@ -7263,15 +7267,15 @@ There is a vacant spot of ground behind the old palace, lately used as a *Tosheh
 
 #### OBSERVATIONS.
 
-When the peculiar circumstances, under which the foregoing letter was written, are adverted to, it will, no doubt, be allowed to furnish a striking proof, both of the coolness and activity of the *Sultan's* mind. He was, at the date of it, not only deliberating on the measures to be pursued with respect to *Shânoor*; in planning the future operations of the war in which he was engaged; and in providing for the safety of Bûrhânûddeen's army; but he was, in fact, on the eve of a general engagement with the Mahrattahs. Yet all these important and urgent considerations united, were not capable of diverting his attention from any of the minor objects of his interest. Thus, in the bustle of a camp, and in the face of an enemy, he could find leisure, and was sufficiently composed, to meditate on the rearing of silk-worms. This, indeed, was a very favorite, though, I believe, an unsuccessful pursuit with the *Sultan*; who actually established, or proposed to establish, no less than twenty-one principal stations within his dominions, where the breeding of the silk-worm was directed to be attended to with the utmost care and diligence. These stations are specified in one of the sections of the instructions issued to the *Meer Asof*, or revenue department, in the year 1794.
+When the peculiar circumstances, under which the foregoing letter was written, are adverted to, it will, no doubt, be allowed to furnish a striking proof, both of the coolness and activity of the *Sultan’s* mind. He was, at the date of it, not only deliberating on the measures to be pursued with respect to *Shânoor*; in planning the future operations of the war in which he was engaged; and in providing for the safety of Bûrhânûddeen’s army; but he was, in fact, on the eve of a general engagement with the Mahrattahs. Yet all these important and urgent considerations united, were not capable of diverting his attention from any of the minor objects of his interest. Thus, in the bustle of a camp, and in the face of an enemy, he could find leisure, and was sufficiently composed, to meditate on the rearing of silk-worms. This, indeed, was a very favorite, though, I believe, an unsuccessful pursuit with the *Sultan*; who actually established, or proposed to establish, no less than twenty-one principal stations within his dominions, where the breeding of the silk-worm was directed to be attended to with the utmost care and diligence. These stations are specified in one of the sections of the instructions issued to the *Meer Asof*, or revenue department, in the year 1794.
 
-### Letter 375: BÛRHÂNÛDDEEN
+### Letter 377: BÛRHÂNÛDDEEN
 
 * * *
 
 #### LETTER CCCLXXVI.<br />*To* BÛRHÂNÛDDEEN; *same Date. (27th September.)*
 
-W<span class="small-caps">E</span> hear that, besides Holkar, another body of the enemy's force is in motion towards you: you must, therefore, be extremely vigilant. We have dispatched Ghâzy Khân with four *Kushoons* to re-inforce you. Uniting this detachment to your army, you will come on [towards us] with the utmost circumspection.
+W<span class="small-caps">E</span> hear that, besides Holkar, another body of the enemy’s force is in motion towards you: you must, therefore, be extremely vigilant. We have dispatched Ghâzy Khân with four *Kushoons* to re-inforce you. Uniting this detachment to your army, you will come on [towards us] with the utmost circumspection.
 
 * * *
 
@@ -7289,7 +7293,7 @@ After inspecting *Sevendoorg*, you must hasten back to *Bangalore*, and there ap
 
 * * *
 
-### Letter 377: SYED MAHOMMED
+### Letter 379: SYED MAHOMMED
 
 #### LETTER CCCLXXVIII.
 
@@ -7303,7 +7307,7 @@ Tippoo Sultan is well known to have been extremely superstitious, and to have pl
 
 * * *
 
-### Letter 378: MAHOMMED USHRUF
+### Letter 380: MAHOMMED USHRUF
 
 #### LETTER CCCLXXIX.
 
@@ -7313,7 +7317,7 @@ Tippoo Sultan is well known to have been extremely superstitious, and to have pl
 
 You write, “ that, owing to the want of rain, it is to be apprehended “ that there may be some delay in realizing the revenue.” It is known. You must write to the *Aumils* of the several *Taalúks*, and direct them to distribute grain, &c. in charity. Almighty God will, in his great goodness and mercy, bestow the rain of his bounteousness [upon us].
 
-### Letter 379: Monsieur Cossigny
+### Letter 381: Monsieur Cossigny
 
 #### LETTER CCCLXXX.
 
@@ -7335,13 +7339,13 @@ The following letter, though dated nearly a month later than the foregoing one t
 
 * * *
 
-### Letter 380: MAHOMMED BAIG KHÂN HUMDÂNY
+### Letter 382: MAHOMMED BAIG KHÂN HUMDÂNY
 
 #### LETTER CCCLXXXI.
 
 #### *To* <span class="small-caps">MAHOMMED BAIG KHÂN HUMDÂNY</span> *and others; dated* 9*th*<br /><span class="small-caps">HYDERY</span>. (6*th November*.)<br />(<span class="small-caps">CIRCULAR</span>.)
 
-N<span class="small-caps">OT</span> long since, the ministers[^fn-p0483-1] of the state of *Poonah*, forgetting their innumerable obligations to me,[^fn-p0483-2] and joining with Nizâm Ali Khân, advanced vanced with a hundred thousand horse, and [a numerous train of] artillery, into the country belonging to me, spreading destruction wherever they came. Upon this I marched to repel the aggression; proceeding, in the first instance, against *Adoni*, a strong place in the possession of Nizâm Ali Khân, to which I laid siege. About the same time, Nizâm Ali Khân, apprehensive for the security of his nephew, and of the females of his late brother's [Busâlut Jung's] family, who were then shut up in the fort [of *Adoni*], dispatched his *whole* army, under the command of his [youngest] brother, Moghul Ali Khân, for the purpose of removing them from thence. This army proceeded accordingly by a route leading along the skirts of the mountains, which served to cover their march. In this manner they reached *Adoni* [in safety], and taking from thence Mohâbut Jung[^fn-p0484-1] and the women, hastened with them, night and day,[^fn-p0484-2] and [as before] under the protection of the mountains, to *Hyderabad*. I pursued the fugitives to the banks of the *Tungbuddra*; much of their baggage and cattle falling, by the way, into the hands of my people. The fort of *Adoni* was likewise captured on this occasion.
+N<span class="small-caps">OT</span> long since, the ministers[^fn-p0483-1] of the state of *Poonah*, forgetting their innumerable obligations to me,[^fn-p0483-2] and joining with Nizâm Ali Khân, advanced vanced with a hundred thousand horse, and [a numerous train of] artillery, into the country belonging to me, spreading destruction wherever they came. Upon this I marched to repel the aggression; proceeding, in the first instance, against *Adoni*, a strong place in the possession of Nizâm Ali Khân, to which I laid siege. About the same time, Nizâm Ali Khân, apprehensive for the security of his nephew, and of the females of his late brother’s [Busâlut Jung’s] family, who were then shut up in the fort [of *Adoni*], dispatched his *whole* army, under the command of his [youngest] brother, Moghul Ali Khân, for the purpose of removing them from thence. This army proceeded accordingly by a route leading along the skirts of the mountains, which served to cover their march. In this manner they reached *Adoni* [in safety], and taking from thence Mohâbut Jung[^fn-p0484-1] and the women, hastened with them, night and day,[^fn-p0484-2] and [as before] under the protection of the mountains, to *Hyderabad*. I pursued the fugitives to the banks of the *Tungbuddra*; much of their baggage and cattle falling, by the way, into the hands of my people. The fort of *Adoni* was likewise captured on this occasion.
 
 I next marched to chastise the ministers of *Poonah*, who, together with the forces of Nizâm Ali Khân,[^fn-p0484-3] had established themselves [^fn-p0485-1] at [or near] *Shánoor*. On this occasion I crossed the *Tungbhudra* with my whole army and artillery in boats, and proceeding with rapidity against the enemy, suddenly appeared before them. On the 7th *Zilhijjeh* [1st October 1786] an engagement ensued. Before, however, my troops could come to close action with them,[^fn-p0485-2] the fire from our guns sent such numbers of the infidels to the abode of perdition [or hell], that leaving their camp standing, and abandoning great part of their baggage, they took the road of flight. *Shánoor* became, in consequence, an [easy] conquest. Please God, the Aider, I shall again apply myself, after the celebration of the *Mohurrum*, to the chastisement of the enemy. All these particulars have been communicated to give delight to your odoriferous [noble] mind.
 
@@ -7355,7 +7359,7 @@ The following passage from the *Sultan’s Memoirs* will be found to contain som
 
 “ By this movement, the death-devoted Mahrattahs, who, favored by the *Shánoor*-man,[^fn-p0486-1] had established themselves behind a stream which passes close to “ *Shánoor*, were placed in the situation of an ill-fated bird, caught in a snare, “ whose own feet may be said to conduct it to its doom ;[^fn-p0486-2] the fact being, that “ *Shánoor* [where they had voluntarily cooped themselves up] did actually prove “ such a snare to them.
 
-“ It being an established rule under my government, for every *Kushoon*[^fn-p0486-3] to “ cover its camp with batteries,[^fn-p0486-4] I, in pursuance of this system, caused entrenchments to be thrown up around and in front of my position near *Shánoor*. “ Having done this, I proceeded to attack the enemy,[^fn-p0486-5] with which view, after “ allotting two *Kushoons* of regular, and ten thousand *Ehshám* infantry, for the “ protection of my lines and camp, I formed the remainder of my army (consisting, besides six *Kushoons* of regular infantry, of [a considerable force in] regular “ and irregular cavalry, *Ehshám* troops,[^fn-p0486-6] &c.) into four divisions, one of which “ I placed under the command of Mâh Mirzâ Khân,[^fn-p0486-7] whom I directed to charge “ across the river. Another division, conducted by Bûrhânûddeen, was to fall “ upon the enemy's left flank ; while Meer Moaayenûddeen, at the head of the “ third, was to attack their right. A fourth division[^fn-p0486-8] was led by myself.
+“ It being an established rule under my government, for every *Kushoon*[^fn-p0486-3] to “ cover its camp with batteries,[^fn-p0486-4] I, in pursuance of this system, caused entrenchments to be thrown up around and in front of my position near *Shánoor*. “ Having done this, I proceeded to attack the enemy,[^fn-p0486-5] with which view, after “ allotting two *Kushoons* of regular, and ten thousand *Ehshám* infantry, for the “ protection of my lines and camp, I formed the remainder of my army (consisting, besides six *Kushoons* of regular infantry, of [a considerable force in] regular “ and irregular cavalry, *Ehshám* troops,[^fn-p0486-6] &c.) into four divisions, one of which “ I placed under the command of Mâh Mirzâ Khân,[^fn-p0486-7] whom I directed to charge “ across the river. Another division, conducted by Bûrhânûddeen, was to fall “ upon the enemy’s left flank ; while Meer Moaayenûddeen, at the head of the “ third, was to attack their right. A fourth division[^fn-p0486-8] was led by myself.
 
 “ Every thing being thus prepared, and the third night after my arrival at “ *Shánoor* being dark and rainy, and therefore favorable to my purpose, I put my “ troops in motion for the assault of the enemy’s position. The distance between “ the two armies not exceeding a *coss* [or two miles], the advanced picquets of “ each were posted close to one another. Upon my reaching those of the enemy, “ the latter, to the amount of about two hundred horse, came forward, and “ demanding who we were, and what we wanted, forbad our advancing. I was “ myself, at this time, in front of the column thus challenged. To these questions no one presuming to reply without my authority, those scorpions advanced “ still nearer[^fn-p0487-1] to us, and repeated their enquiries. Upon this I directed a company of my advanced guard to reply to them *with fire;*[^fn-p0487-2] when a volley was “ instantly discharged amongst the scorpions by the foremost company of the “ victorious army, which sent numbers of the said scorpions to hell. Of the “ remainder, some escaped to their own camp, while others of the infidels were “ made prisoners.
 
@@ -7389,7 +7393,7 @@ The *Sultan* would not seem, even by his own narrative, to have followed up the 
 
 * * *
 
-### Letter 381: MEER ALI
+### Letter 383: MEER ALI
 
 #### LETTER CCCLXXXII.
 
@@ -7401,7 +7405,7 @@ N.B. Several letters appear at this period, acknowledging the *Sultan’s* recei
 
 * * *
 
-### Letter 382: Budrûz Zumân Khân
+### Letter 384: Budrûz Zumân Khân
 
 #### LETTER CCCLXXXIII.
 
@@ -7421,7 +7425,7 @@ Demolish the fort of *Kittoor*. Seize upon the disturbers of the country, and in
 
 Whether Budrûz Zumân Khân joined the *Sultan’s* army at the same time with Bûrhânûddeen, and was now sent back to his government ; or whether he had, all along, continued there, I am unable to determine. The circumstance, however, of his not being named by the *Sultan*, in the latter’s account of the battle of *Shánoor*, strongly indicates, that he did not participate in the honors of that day, since, if he had been present, it is most probable that he would have had a conspicuous station assigned to him on the occasion. I am equally ignorant, where Kumrûddeen Khân was at this period : but as it may be presumed, that, if he had been employed on a separate command, some letters to his address would have appeared in the collection, it is most likely, that he had remained in attendance upon the *Sultan* since the time of his return from the siege of *Nergúnd*. There is, indeed, reason to believe, that although he was occasionally placed at the head of an army, he was never much trusted by the *Sultan*, who appears to have entertained no very favorable opinion of his talents. This is particularly evinced in some minutes of a consultation, dated in 1794, in which the *Meer’s* incapacity is pretty plainly insinuated by the majority of the subscribing counsellors.
 
-### Letter 383: Monsieur Cossigny
+### Letter 385: Monsieur Cossigny
 
 #### LETTER CCCLXXXIV.
 
@@ -7431,7 +7435,7 @@ Whether Budrûz Zumân Khân joined the *Sultan’s* army at the same time with 
 
 * * *
 
-### Letter 384: Syed Ahmed Saheb / Boodhun Shâh / Nubby Shâh / Kuleem-ûllah Shâh
+### Letter 386: Syed Ahmed Saheb / Boodhun Shâh / Nubby Shâh / Kuleem-ûllah Shâh
 
 #### LETTER CCCLXXXV.
 
@@ -7443,11 +7447,11 @@ Whether Budrûz Zumân Khân joined the *Sultan’s* army at the same time with 
 
 You, Sir, are one of the elders [of the faith], and will therefore apply, with all your heart, to the best means of advancing the religion of Mahommed, and of administering to the support of Islâm.
 
-N. B. Here follows an inventory of the presents, respectively, sent to the persons addressed; by which it would appear, that the highest in the *Sultan's* estimation were Boodhun Shâh and Nubby Shâh.
+N. B. Here follows an inventory of the presents, respectively, sent to the persons addressed; by which it would appear, that the highest in the *Sultan’s* estimation were Boodhun Shâh and Nubby Shâh.
 
 * * *
 
-### Letter 385: Mohyûddeen Ali Khân / Chishty-yâr Khân / Râjah Râm Chundur / Nursia
+### Letter 387: Mohyûddeen Ali Khân / Chishty-yâr Khân / Râjah Râm Chundur / Nursia
 
 #### LETTER CCCLXXXVI.
 
@@ -7459,9 +7463,9 @@ N. B. Here follows an inventory of the presents, respectively, sent to the perso
 
 ###### OBSERVATIONS.
 
-The form of prayer here referred to does not appear; but it is most probable, that it appointed the *Sultan's* own name to be substituted in place of Shâh Allum's. If such was the case, it may be presumed, that, although this measure seems to have been determined on by Tippoo, so far back as July 1786,[^fn-p0496-1] he had not hitherto carried it into effect; at least not throughout the whole of his dominions. Being now elated with his recent successes against the Mahrattahs, he might, perhaps, think the occasion peculiarly favorable to the complete and final execution of his purpose.
+The form of prayer here referred to does not appear; but it is most probable, that it appointed the *Sultan’s* own name to be substituted in place of Shâh Allum’s. If such was the case, it may be presumed, that, although this measure seems to have been determined on by Tippoo, so far back as July 1786,[^fn-p0496-1] he had not hitherto carried it into effect; at least not throughout the whole of his dominions. Being now elated with his recent successes against the Mahrattahs, he might, perhaps, think the occasion peculiarly favorable to the complete and final execution of his purpose.
 
-### Letter 386: Shánoor-Man / Abdûl Hukeem Khân
+### Letter 388: Shánoor-Man / Abdûl Hukeem Khân
 
 #### LETTER CCCLXXXVII.
 
@@ -7477,7 +7481,7 @@ The form of prayer here referred to does not appear; but it is most probable, th
 
 Whatever message Abdûl Hukeem Khân may have sent to the *Sultan*, it is difficult to believe, after what had passed, that he should have entertained a serious intention of putting himself again in the power of the latter. He may, indeed, have been disappointed in his expectations from the Mahrattahs ; but he probably knew the *Sultan* too well, to hope for any better treatment, in the event of his return to *Shánoor*. Be this as it might, it is certain that he did not return thither till the conclusion of the war.
 
-### Letter 387: Râjah Râm Chundur
+### Letter 389: Râjah Râm Chundur
 
 #### LETTER CCCLXXXVIII.[^fn-p0498-1]
 
@@ -7487,11 +7491,11 @@ Whatever message Abdûl Hukeem Khân may have sent to the *Sultan*, it is diffic
 
 ###### OBSERVATIONS.
 
-This letter would seem to show, that it was not unusual with Tippoo Sultan's government to press into the public service, not only labourers and carriers of burdens (a custom, by the bye, very generally obtaining throughout India), but also fighting men, for the purpose of recruiting the army. It might likewise be inferred from this document, that neither of the oppressive practices in question was liable to affect the real peasant. I am, nevertheless, doubtful, how far either of these conclusions would be correct; and am, indeed, rather led to think, from various passages in the correspondence, that there was no period of the *Sultan's* reign, in which the peasantry, or *Ryots* (as they are called in the original), were *bonâ fide* exempt from compulsory service, as laborers or artizans. It is, on the other hand, not impossible, that the present order for impressing soldiers might be no more than a temporary expedient, suggested by the exigencies of the war: and, at any rate, it would appear to have extended only to such persons as had formerly borne arms, but were become, from whatever motives, averse to the resumption of them.
+This letter would seem to show, that it was not unusual with Tippoo Sultan’s government to press into the public service, not only labourers and carriers of burdens (a custom, by the bye, very generally obtaining throughout India), but also fighting men, for the purpose of recruiting the army. It might likewise be inferred from this document, that neither of the oppressive practices in question was liable to affect the real peasant. I am, nevertheless, doubtful, how far either of these conclusions would be correct; and am, indeed, rather led to think, from various passages in the correspondence, that there was no period of the *Sultan’s* reign, in which the peasantry, or *Ryots* (as they are called in the original), were *bonâ fide* exempt from compulsory service, as laborers or artizans. It is, on the other hand, not impossible, that the present order for impressing soldiers might be no more than a temporary expedient, suggested by the exigencies of the war: and, at any rate, it would appear to have extended only to such persons as had formerly borne arms, but were become, from whatever motives, averse to the resumption of them.
 
 * * *
 
-### Letter 388: Bukhshy of Ehshâm
+### Letter 390: Bukhshy of Ehshâm
 
 #### LETTER CCCLXXXIX.
 
@@ -7501,7 +7505,7 @@ This letter would seem to show, that it was not unusual with Tippoo Sultan's gov
 
 * * *
 
-### Letter 389: RÂJAH RÂM CHUNDUR
+### Letter 391: RÂJAH RÂM CHUNDUR
 
 #### LETTER CCCXC.
 
@@ -7511,7 +7515,7 @@ This letter would seem to show, that it was not unusual with Tippoo Sultan's gov
 
 * * *
 
-### Letter 390: MOHYÛDDEEN ALI KHÂN
+### Letter 392: MOHYÛDDEEN ALI KHÂN
 
 #### LETTER CCCXCI.
 
@@ -7520,7 +7524,7 @@ This letter would seem to show, that it was not unusual with Tippoo Sultan's gov
 
 <span class="small-caps">YOUR</span> letter, praying to be allowed the use of ten *Bándárs* [rocket-men] for the services of your house and gardens, has passed under our view. *Bándárs* are entertained for fighting, not for looking after houses and gardens. You must employ the *Piádehs* stationed with you in the services you mention.
 
-### Letter 391: Meer Moaayenûddeen Khân
+### Letter 393: Meer Moaayenûddeen Khân
 
 #### LETTER CCCXCII.
 
@@ -7532,7 +7536,7 @@ N.B. A similar order appears to have been addressed, at the same time, to Bûrh�
 
 * * *
 
-### Letter 392: Mahommed Ushruf
+### Letter 394: Mahommed Ushruf
 
 #### LETTER CCCXCIII.
 
@@ -7540,7 +7544,7 @@ N.B. A similar order appears to have been addressed, at the same time, to Bûrh�
 
 <span class="small-caps">Your</span> letter, enclosing a statement of the demands against the superseded *Aumil* of *Sumrputn*,[^fn-p0500-2] has been received, and has made us acquainted with the particulars of his embezzlements. Let the claims of the *Sircar* upon the aforesaid *Aumil* and others be realized, by means of flogging.
 
-### Letter 393: Zynûl Aabideen
+### Letter 395: Zynûl Aabideen
 
 #### LETTER CCCXCIV.
 
@@ -7556,7 +7560,7 @@ N.B. A similar order appears to have been addressed, at the same time, to Bûrh�
 
 There appears to have been a great iron-foundery and manufactory established *Khan-Khanhully*,[^fn-p0501-2] the business of which was, I believe, conducted on account, and for the exclusive benefit of, the *Sultan’s* government. There is, no doubt, some difficulty in understanding why an article, purchased, in fact, *of the Sultan*, and *for his* service, should be actually paid for in money, when a simple order to the directors of the works to furnish such articles, would apparently have answered the purpose as well. A similar practice, however, seems to have prevailed in other departments of the government; and the object of it might possibly have been to preserve the accounts of the proceeds or profits of the monopolies in question, as distinctly as possible.
 
-### Letter 394: Soojân Râe / Moal Chund
+### Letter 396: Soojân Râe / Moal Chund
 
 #### LETTER CCCXCV.
 
@@ -7568,7 +7572,7 @@ There appears to have been a great iron-foundery and manufactory established *Kh
 
 The letters to which numerical powers are assigned are stated to be thirty; being the number, including لا (*lám-alif*) and ء (*humza*) which occur in the *Koran*. Of the two last mentioned letters, the former, or لا, represented a *half*, and ء (*humza*) a *quarter*. The powers of the remaining twenty-eight letters were regulated according to their order in the alphabet; the first nine, to ذ (*zal*) inclusive, representing units; the next nine, to ع (*ain*) inclusive, tens; the third series to ه (*hé*) inclusive, hundreds; the last letter, or ي (*yé*), standing for a thousand.
 
-The foregoing rule is conveyed in the following verses, which are inserted here for the gratification of the Persian reader. Whether they may be considered as a specimen of the *Sultan's* poetical talent I cannot affirm; but, however this may be, they do no great credit to their author.
+The foregoing rule is conveyed in the following verses, which are inserted here for the gratification of the Persian reader. Whether they may be considered as a specimen of the *Sultan’s* poetical talent I cannot affirm; but, however this may be, they do no great credit to their author.
 
 > چو سازي نظر در کلام الله  
 > که سي حرف هستند با سلسله  
@@ -7587,7 +7591,7 @@ The remainder of this letter is occupied by an enumeration of the names of the m
 
 * * *
 
-### Letter 395: Mahommed Ushruf
+### Letter 397: Mahommed Ushruf
 
 #### LETTER CCCXCVI.
 
@@ -7597,7 +7601,7 @@ The remainder of this letter is occupied by an enumeration of the names of the m
 
 You write, that “ there is no *Mútusuddy* appointed for keeping the “ accounts of the *Tosheh-kháneh*, and that, with our leave, you will “ employ a *Serishtedár*[^fn-p0503-2] for the purpose; otherwise, you request that “ some one may be nominated and dispatched from the Presence.” It is known. If you will refer to your *Húkm-námeh* [or instructions] you will find it written there, “ that a separate *Mútusuddy* for keeping the “ accounts of the *Tosheh-kháneh* is unnecessary, and that this duty is “ to be performed by one of the numerous *Serishtedárs* of the *Muháls* “ [or revenue officers].” That you should propose, notwithstanding this [regulation], to employ a separate *Mútusuddy*, can be attributed to no other cause than ignorance and want of understanding. Look into your instructions, and act agreeably to them.
 
-### Letter 396: Râjah Râm Chundur
+### Letter 398: Râjah Râm Chundur
 
 #### LETTER CCCXCVII.
 
@@ -7607,7 +7611,7 @@ You write, that “ there is no *Mútusuddy* appointed for keeping the “ accou
 
 * * *
 
-### Letter 397: Boodhun Shâh
+### Letter 399: Boodhun Shâh
 
 #### LETTER CCCXCVIII.
 
@@ -7617,7 +7621,7 @@ You write, that “ there is no *Mútusuddy* appointed for keeping the “ accou
 
 * * *
 
-### Letter 398: Monsieur Moneron
+### Letter 400: Monsieur Moneron
 
 #### LETTER CCCXCIX.
 
@@ -7633,13 +7637,13 @@ You write, “ that during the stormy weather which prevails at sea “ [about t
 
 We observe the desire you have expressed, that we would write to your *Rájah* in recommendation of M. Cossigny’s confirmation in the government ment of *Pondicherry*; and we have, accordingly, in the letter which we have sent to your *Râjah* by the *Sirdârs* of our *Sircar*, not only made the request suggested by you, but have, moreover, taken that occasion to speak [in due commendation] of the courage and knowledge of business[^fn-p0506-1] which distinguish the said Monsieur.
 
-We received the copy which you sent us of M. Cossigny's letters to Nizâm Ali Khân and to the Mahrattahs, and all the particulars thereof are become known [to us].
+We received the copy which you sent us of M. Cossigny’s letters to Nizâm Ali Khân and to the Mahrattahs, and all the particulars thereof are become known [to us].
 
-You write, “ that five thousand soldiers' musquets will arrive imme-“ diately, either at *Calicut* or *Mangalore*; and that you will bring five “ thousand more along with yourself, when you return [to *Pondicherry*] “ from the *Mauritius*.” It is understood. We have written to the *Taalûkdârs* of *Calicut* and *Mangalore*, directing them to receive the musquets you may send, whenever they arrive, *provided you shall have fixed a proper* [or just] *price upon the same*.
+You write, “ that five thousand soldiers’ musquets will arrive imme-“ diately, either at *Calicut* or *Mangalore*; and that you will bring five “ thousand more along with yourself, when you return [to *Pondicherry*] “ from the *Mauritius*.” It is understood. We have written to the *Taalûkdârs* of *Calicut* and *Mangalore*, directing them to receive the musquets you may send, whenever they arrive, *provided you shall have fixed a proper* [or just] *price upon the same*.
 
 * * *
 
-### Letter 399: SHUMSÛDDEEN
+### Letter 401: SHUMSÛDDEEN
 
 #### LETTER CCCC.
 
@@ -7659,7 +7663,7 @@ Notwithstanding these ostensible, and, perhaps, sincerely-meant preparations for
 
 * * *
 
-### Letter 400: Ghûlâm Ali Khân / Lûtf Ali Khân / Shâh Noorûllah
+### Letter 402: Ghûlâm Ali Khân / Lûtf Ali Khân / Shâh Noorûllah
 
 #### LETTER CCCCI.
 
@@ -7687,7 +7691,7 @@ It is remarkable, that although the *Sultan* had, at this time, dispatched anoth
 
 * * *
 
-### Letter 401: Urshud Baig Khân
+### Letter 403: Urshud Baig Khân
 
 #### LETTER CCCCII.
 
@@ -7701,7 +7705,7 @@ As we may be pretty certain, that it was not the object of the present order to 
 
 * * *
 
-### Letter 402: Mahommed Eesau
+### Letter 404: Mahommed Eesau
 
 #### LETTER CCCCIII.
 
@@ -7717,7 +7721,7 @@ It appears by another letter in the collection, which I have not thought it nece
 
 * * *
 
-### Letter 403: DEWÁNS of ZUFERÁBÁD (GURRAMCOONDAH)
+### Letter 405: DEWÁNS of ZUFERÁBÁD (GURRAMCOONDAH)
 
 #### LETTER CCCCIV.
 
@@ -7727,7 +7731,7 @@ It appears by another letter in the collection, which I have not thought it nece
 
 * * *
 
-### Letter 404: Mahommed Durwaish
+### Letter 406: Mahommed Durwaish
 
 #### LETTER CCCCV.
 
@@ -7739,7 +7743,7 @@ Having deposited the diamond ring, now sent, in the box with which you were orig
 
 As there was from the beginning a diamond ring in the box [which you took with you], there will now, including that which has been just sent to you, be two, which is the number of diamond rings specified in your *Húkm-námeh* [or instructions], as you will perceive on a reference to the latter.
 
-### Letter 405: GHÛLÂM GHUZUNFUR
+### Letter 407: GHÛLÂM GHUZUNFUR
 
 #### LETTER CCCCVI.
 
@@ -7753,7 +7757,7 @@ It has come to our knowledge, through the channel of the Canarese newspapers, th
 
 * * *
 
-### Letter 406: BUDRÛZ ZUMÂN KHÂN
+### Letter 408: BUDRÛZ ZUMÂN KHÂN
 
 #### LETTER CCCCVII.
 
@@ -7763,7 +7767,7 @@ It has come to our knowledge, through the channel of the Canarese newspapers, th
 
 * * *
 
-### Letter 407: TURBIYUT ALI KHÂN
+### Letter 409: TURBIYUT ALI KHÂN
 
 #### LETTER CCCCVIII.<br />*To* <span class="small-caps">TURBIYUT ALI KHÂN</span> ; *dated 5th* <span class="small-caps">TÚLOOEY</span>. *(2d December.)*<br />(<span class="small-caps">EXTRACT</span>.)
 
@@ -7771,7 +7775,7 @@ It has come to our knowledge, through the channel of the Canarese newspapers, th
 
 * * *
 
-### Letter 408: MAHOMMED DURWAISH
+### Letter 410: MAHOMMED DURWAISH
 
 #### LETTER CCCCIX.<br />*To* <span class="small-caps">MAHOMMED DURWAISH</span> *and others ; dated 6th* <span class="small-caps">TÚLOOEY</span>.<br />*(3d December.)*
 
@@ -7779,7 +7783,7 @@ It has come to our knowledge, through the channel of the Canarese newspapers, th
 
 * * *
 
-### Letter 409: Dewân of Chittledoorg
+### Letter 411: Dewân of Chittledoorg
 
 #### LETTER CCCCX.
 
@@ -7789,7 +7793,7 @@ It has come to our knowledge, through the channel of the Canarese newspapers, th
 
 * * *
 
-### Letter 410: Monsieur Lally
+### Letter 412: Monsieur Lally
 
 #### LETTER CCCCXI.
 
@@ -7797,7 +7801,7 @@ It has come to our knowledge, through the channel of the Canarese newspapers, th
 
 <span class="small-caps">You</span> must allow no more than a single shop to be opened in your camp for the vending of spirituous liquors ; and over that you must place a guard, for the purpose of preventing the sale of spirits to any but the Europeans belonging to you ; it being a rule in our victorious army, that no shop of this kind shall be permitted to be established in it.
 
-### Letter 411: MONSIEUR COSSIGNY / GOVERNOR of MADRAS / GHÛLÂM ALI KHÂN / IMÂM of MUSCAT
+### Letter 413: MONSIEUR COSSIGNY / GOVERNOR of MADRAS / GHÛLÂM ALI KHÂN / IMÂM of MUSCAT
 
 #### LETTER CCCCXII.
 
@@ -7827,7 +7831,7 @@ N.B. Wrote to the same effect as the above to Meer Kâzim, the commercial agent 
 
 * * *
 
-### Letter 412: GHÛLÂM ALI KHÂN
+### Letter 414: GHÛLÂM ALI KHÂN
 
 #### LETTER CCCCXIII.
 
@@ -7837,7 +7841,7 @@ N.B. Wrote to the same effect as the above to Meer Kâzim, the commercial agent 
 
 * * *
 
-### Letter 413: CHISHTY YÂR KHÂN / ZYNÛL AABIDEEN
+### Letter 415: CHISHTY YÂR KHÂN / ZYNÛL AABIDEEN
 
 #### LETTER CCCCXIV.
 
@@ -7847,7 +7851,7 @@ N.B. Wrote to the same effect as the above to Meer Kâzim, the commercial agent 
 
 * * *
 
-### Letter 414: Mohyûddeen Ali Khân / Ghûlâm Ghuzunfur
+### Letter 416: Mohyûddeen Ali Khân / Ghûlâm Ghuzunfur
 
 #### LETTER CCCCXV.
 
@@ -7861,7 +7865,7 @@ N.B. By some letters which follow here, but which are not deemed sufficiently in
 
 * * *
 
-### Letter 415: SHUMSÛDDEEN KHÂN
+### Letter 417: SHUMSÛDDEEN KHÂN
 
 #### LETTER CCCCXVI.
 
@@ -7873,13 +7877,13 @@ It is known. In the *Tosheh-kháneh* [or treasury], and in the department where 
 
 ##### OBSERVATIONS.
 
-Notwithstanding the wonder here expressed by the *Sultan*, at his treasurer's not having taken upon him to break in upon a hoard of bullion, distinctly stated to have been appropriated to a specific purpose, it may be fairly doubted, whether if that officer had presumed to do so, his conduct would have escaped animadversion. It is true, that if we were to judge by the occasional intimations of the kind here conveyed, and which occur in the course of the correspondence, we might infer, that the public functionaries under Tippoo Sultan were invested with considerable discretionary powers: but, on the other hand, how many are the instances, in which the slightest exercise of such a power has brought upon them the severest reproofs of the *Sultan*, who was for ever directing them “ to mind “ their instructions, and to abstain from pursuing their own conceits.” The trust reposed in Shumsûddeen Khân was of a peculiarly delicate nature; and if he had ventured to act in the manner which his master affects to insinuate he should have done, and had so acted with impunity, it must be admitted, that such a fact would have materially altered our view of the *Sultan's* character, in one important particular, at least; since it would have shown him to have been of a far more confiding and unsuspicious disposition than the general tenor of his actions imply. The safest guide, however, to our judgment, on the present occasion, is the evident backwardness of the treasurer to exceed the letter of his orders. No doubt, he had very sufficient reasons for this cautious conduct.
+Notwithstanding the wonder here expressed by the *Sultan*, at his treasurer’s not having taken upon him to break in upon a hoard of bullion, distinctly stated to have been appropriated to a specific purpose, it may be fairly doubted, whether if that officer had presumed to do so, his conduct would have escaped animadversion. It is true, that if we were to judge by the occasional intimations of the kind here conveyed, and which occur in the course of the correspondence, we might infer, that the public functionaries under Tippoo Sultan were invested with considerable discretionary powers: but, on the other hand, how many are the instances, in which the slightest exercise of such a power has brought upon them the severest reproofs of the *Sultan*, who was for ever directing them “ to mind “ their instructions, and to abstain from pursuing their own conceits.” The trust reposed in Shumsûddeen Khân was of a peculiarly delicate nature; and if he had ventured to act in the manner which his master affects to insinuate he should have done, and had so acted with impunity, it must be admitted, that such a fact would have materially altered our view of the *Sultan’s* character, in one important particular, at least; since it would have shown him to have been of a far more confiding and unsuspicious disposition than the general tenor of his actions imply. The safest guide, however, to our judgment, on the present occasion, is the evident backwardness of the treasurer to exceed the letter of his orders. No doubt, he had very sufficient reasons for this cautious conduct.
 
 The *Sultan* appears to have distributed, about this time, various marks of his favour among his principal commanders. These tokens of approbation consisted chiefly of gold chains, rings, and what are called in the original *Puduks* or *Pudugs*. To some he gave seal-rings, with the names of the persons thus distinguished engraved upon them. Among these was a cornelian, with the inscription “ Budrûz Zumân Khân Behâdûr;” being the first instance, if I am not mistaken, in which the title of *Behâdûr* is applied by Tippoo to any of his servants. He presented, at the same time, to certain *Kuchurries*, or divisions of the army, official seals, some made of gold and others of silver, and having inscriptions engraved on them, alluding to their services in the cause of Islâm. The *Kushoons* composing these *Kuchurries* (namely, the second and third *Kuchurries* of regular infantry, and the second and third *Kuchurries* of *Bârgeer* cavalry) had probably particularly distinguished themselves in the late actions with the Mahrattahs.
 
 * * *
 
-### Letter 416: Monsieur Cossigny
+### Letter 418: Monsieur Cossigny
 
 #### LETTER CCCCXVII.
 
@@ -7903,7 +7907,7 @@ The barometer which [you] sent us in charge of [your] *Hurkáreh* is in all resp
 
 * * *
 
-### Letter 417: Urshud Baig Khân
+### Letter 419: Urshud Baig Khân
 
 #### LETTER CCCCXVIII.
 
@@ -7919,7 +7923,7 @@ This officer appears, from other parts of the correspondence, to have formed som
 
 * * *
 
-### Letter 418: Dewâns of Calicut
+### Letter 420: Dewâns of Calicut
 
 #### LETTER CCCCXIX.
 
@@ -7931,7 +7935,7 @@ N.B. Upon Urshud Baig’s “coming again to his senses,” as it is expressed i
 
 * * *
 
-### Letter 419: Monsieur Cossigny
+### Letter 421: Monsieur Cossigny
 
 #### LETTER CCCCXX.
 
@@ -7941,7 +7945,7 @@ N.B. Upon Urshud Baig’s “coming again to his senses,” as it is expressed i
 
 * * *
 
-### Letter 420: Shumsûddeen Khân
+### Letter 422: Shumsûddeen Khân
 
 #### LETTER CCCCXXI.
 
@@ -7959,7 +7963,7 @@ The *Sultan* appears to have sent for the treaties here mentioned, either in con
 
 * * *
 
-### Letter 421: Mûsheer ûl Mûlk
+### Letter 423: Mûsheer ûl Mûlk
 
 #### LETTER CCCCXXII.
 
@@ -7971,7 +7975,7 @@ I have, at this time, indirectly learned,[^fn-p0526-3] that that friend has plac
 
 * * *
 
-### Letter 422: Ghûlâm Hyder
+### Letter 424: Ghûlâm Hyder
 
 #### LETTER CCCCXXIII.
 
@@ -7981,7 +7985,7 @@ I have, at this time, indirectly learned,[^fn-p0526-3] that that friend has plac
 
 * * *
 
-### Letter 423: Syed Mahommed
+### Letter 425: Syed Mahommed
 
 #### LETTER CCCCXXIV.
 
@@ -7991,7 +7995,7 @@ I have, at this time, indirectly learned,[^fn-p0526-3] that that friend has plac
 
 * * *
 
-### Letter 424: Yâkoob / Armenian Merchants
+### Letter 426: Yâkoob / Armenian Merchants
 
 #### LETTER CCCCXXV.
 
@@ -8009,7 +8013,7 @@ I am not enabled to account for the sudden and extraordinary encouragement here 
 
 * * *
 
-### Letter 425: Meer Moaayenûddeen / Bûrhânûddeen / Mâh Mirzâ Khân / Hûsain Ali Khân
+### Letter 427: Meer Moaayenûddeen / Bûrhânûddeen / Mâh Mirzâ Khân / Hûsain Ali Khân
 
 #### LETTER CCCCXXVI.
 
@@ -8023,7 +8027,7 @@ N.B. A few words follow here, of which I am unable to make any sense. Something 
 
 * * *
 
-### Letter 426: Shumsûddeen Khân / Dároghas of the Tosheh-kháneh, or Treasury, at Seringapatam
+### Letter 428: Shumsûddeen Khân / Dároghas of the Tosheh-kháneh, or Treasury, at Seringapatam
 
 #### LETTER CCCCXXVII.
 
@@ -8039,7 +8043,7 @@ The treasure here mentioned was, most probably, designed for the Mahrattahs; and
 
 * * *
 
-### Letter 427: Dewâns of Zuferâbâd
+### Letter 429: Dewâns of Zuferâbâd
 
 #### LETTER CCCCXXVIII.<br />*To the* *<span class="small-caps">Dewâns</span>* *of* *<span class="small-caps">Zuferâbâd</span>*; *dated 29th* *<span class="small-caps">Yoosúfy</span>*. (*24th January.*)
 
@@ -8047,13 +8051,13 @@ The treasure here mentioned was, most probably, designed for the Mahrattahs; and
 
 * * *
 
-### Letter 428: Râjah Râm Chundur
+### Letter 430: Râjah Râm Chundur
 
 #### LETTER CCCCXXIX.<br />*To* <span class="small-caps">Râjah Râm Chundur</span>; *dated from* *<span class="small-caps">Anagoondy</span>*, *3d* *<span class="small-caps">Eezudy</span>*.<br />(*28th January.*)
 
 <span class="small-caps">Authorizing</span> him to take [from the public money] two thousand *rupees*, as a gift from the *Sultan*, to enable him to celebrate the marriage of his nephew, and to send for his connexions and relations from the *Carnatic*.
 
-### Letter 429: BUDRÛZ ZUMÂN KHÂN
+### Letter 431: BUDRÛZ ZUMÂN KHÂN
 
 #### LETTER CCCCXXX.
 
@@ -8065,9 +8069,9 @@ A cornelian seal, with your name engraved upon it, has arrived from *Putn*: but 
 
 #### OBSERVATIONS.
 
-It would appear by the foregoing letter, and is confirmed by the *Sultan's Memoirs*, that Budrûz Zumân Khân was chosen to conduct the negotiations now pending with the Mahrattahs. It may even be inferred, from the terms of this dispatch, that if he was not named in the letters of Râsta and Holkar, as the most eligible person that could be employed by the *Sultan* on this occasion, he was, very probably, mentioned as the individual who would be most agreeable to the Mahrattah chiefs. Similar suggestions often proceed in *India* from a hostile power: but when this is the case, it generally denotes either an actual, or an assumed superiority in the latter. If Tippoo tacitly yielded, in the present instance, to such a pretension, it is not unlikely that he was led to do so, as much by his impatience to prepare for a fresh contest with the English as by any other consideration. Except with some motive of this nature, he would hardly have consented to a measure so liable to be construed into an act of submission, as the deputation of a person of Budrûz Zumân's rank to the Mahrattah camp would be.[^fn-p0530-1]
+It would appear by the foregoing letter, and is confirmed by the *Sultan’s Memoirs*, that Budrûz Zumân Khân was chosen to conduct the negotiations now pending with the Mahrattahs. It may even be inferred, from the terms of this dispatch, that if he was not named in the letters of Râsta and Holkar, as the most eligible person that could be employed by the *Sultan* on this occasion, he was, very probably, mentioned as the individual who would be most agreeable to the Mahrattah chiefs. Similar suggestions often proceed in *India* from a hostile power: but when this is the case, it generally denotes either an actual, or an assumed superiority in the latter. If Tippoo tacitly yielded, in the present instance, to such a pretension, it is not unlikely that he was led to do so, as much by his impatience to prepare for a fresh contest with the English as by any other consideration. Except with some motive of this nature, he would hardly have consented to a measure so liable to be construed into an act of submission, as the deputation of a person of Budrûz Zumân’s rank to the Mahrattah camp would be.[^fn-p0530-1]
 
-### Letter 430: Meer Ibraheem
+### Letter 432: Meer Ibraheem
 
 #### LETTER CCCCXXXI.
 
@@ -8077,7 +8081,7 @@ It would appear by the foregoing letter, and is confirmed by the *Sultan's Memoi
 
 * * *
 
-### Letter 431: Urshud Baig Khân
+### Letter 433: Urshud Baig Khân
 
 #### LETTER CCCCXXXII.
 
@@ -8089,7 +8093,7 @@ It would appear by the foregoing letter, and is confirmed by the *Sultan's Memoi
 
 It will be sufficient to remark on this letter, that the order contained in it amounts to a gross infraction of the eighth article of the treaty of *Mangalore*, concluded between the English and Tippoo in March 1784.
 
-### Letter 432: Kureem Sâheb
+### Letter 434: Kureem Sâheb
 
 #### LETTER CCCCXXXIII.
 
@@ -8099,9 +8103,9 @@ Y<span class="small-caps">OUR</span> humble address, accompanied by a *Nuzr*, on
 
 #### OBSERVATIONS.
 
-Kureem Saheb was the second son of Hyder Ali by a concubine, but was adopted by Medina Begum ;[^fn-p0532-1] who, I believe, was a lawful wife of Hyder, as well as Fukhurûn Nisa Beeby, the mother of Tippoo Sultan. Kureem Saheb survived his brother, after whose death he came under the protection of the British government, together with the other branches of his father's family, and was still living in 1808. He is represented to be of weak intellects ; and would not, at any period, appear to have been entrusted with authority by his father, or to have been an object of jealousy to his brother. The foregoing letter is not the only one to his address which appears in the present collection. There is another of a prior date, acknowledging, as this does, the receipt of a *Nuzr* on occasion of a former victory.
+Kureem Saheb was the second son of Hyder Ali by a concubine, but was adopted by Medina Begum ;[^fn-p0532-1] who, I believe, was a lawful wife of Hyder, as well as Fukhurûn Nisa Beeby, the mother of Tippoo Sultan. Kureem Saheb survived his brother, after whose death he came under the protection of the British government, together with the other branches of his father’s family, and was still living in 1808. He is represented to be of weak intellects ; and would not, at any period, appear to have been entrusted with authority by his father, or to have been an object of jealousy to his brother. The foregoing letter is not the only one to his address which appears in the present collection. There is another of a prior date, acknowledging, as this does, the receipt of a *Nuzr* on occasion of a former victory.
 
-### Letter 433: MAHOMMED DURWAISH
+### Letter 435: MAHOMMED DURWAISH
 
 #### LETTER CCCCXXXIV.
 
@@ -8117,7 +8121,7 @@ By a subsequent letter it appears, that M. Cossigny recommended, that the *Vakee
 
 * * *
 
-### Letter 434: Kûtbûl Mûlk Mahommed Kûtbûddeen Khân Behâdûr
+### Letter 436: Kûtbûl Mûlk Mahommed Kûtbûddeen Khân Behâdûr
 
 #### LETTER CCCCXXXV.
 
@@ -8133,7 +8137,7 @@ It is therefore written, that you must, with the utmost expedition, collect all 
 
 #### OBSERVATIONS.
 
-Although the treaty, recently concluded between the *Sultan* and the Mahrattahs, would seem to have provided for the restoration of *Adoni* and its dependencies to the *Nizám*, yet it is, nevertheless, probable, that the latter might not yet have formally acceded to it, or even have had time to do so. Here, then, we see Tippoo, with his characteristic perfidy, eagerly endeavouring to avail himself of the short interval which might be expected to elapse before the completion of the general peace, in order to impoverish and depopulate, as much as possible, the country he was about to relinquish. I am ignorant of the success of the *Sultan's* barbarous policy upon the present occasion. It appears, however, but too probable, that the inhabitants of *Adoni*, and of the surrounding country, would have reason to deplore, for a long time, his temporary occupation of it.
+Although the treaty, recently concluded between the *Sultan* and the Mahrattahs, would seem to have provided for the restoration of *Adoni* and its dependencies to the *Nizám*, yet it is, nevertheless, probable, that the latter might not yet have formally acceded to it, or even have had time to do so. Here, then, we see Tippoo, with his characteristic perfidy, eagerly endeavouring to avail himself of the short interval which might be expected to elapse before the completion of the general peace, in order to impoverish and depopulate, as much as possible, the country he was about to relinquish. I am ignorant of the success of the *Sultan’s* barbarous policy upon the present occasion. It appears, however, but too probable, that the inhabitants of *Adoni*, and of the surrounding country, would have reason to deplore, for a long time, his temporary occupation of it.
 
 * * *
 
@@ -8189,7 +8193,7 @@ The documents, here spoken of, consist of translations of five curious letters f
 
 Of the five letters to Budrûz Zumân Khân,[^fn-p0545-1] mentioned above, I have given only one (which, in the order of time, immediately follows Letter CCCCXXX); the others, though not less interesting, belonging to a much later period than that embraced by the present publication. There being no reason to doubt the authenticity of the letter in question (which, on the contrary, is strongly confirmed by its conformity, in point both of matter and manner, with other productions of the *Sultan’s* pen), I can no otherwise account for its not appearing in my collection, than by supposing that it may have been deemed by the writer of too delicate (or rather indelicate) a nature, to be entered in the usual registry of his correspondence. It must, at the same time, be allowed, that many things are preserved in that record, of which the *Sultan* had still greater cause to be ashamed.
 
-### Letter 435: Tippoo Sultan → Budrûz Zumân Khân
+### Letter 437: Tippoo Sultan → Budrûz Zumân Khân
 
 #### LETTER *dated from* *<span class="small-caps">Hugly</span>*, *near* *<span class="small-caps">Kopul</span>*, *4th* *<span class="small-caps">Eezidy</span>*, *year* *<span class="small-caps">Dullo</span>*<br />(*or* 29*th January* 1787.)
 
@@ -8239,8 +8243,6 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 
 “ 3d June. *Poonah*. To Governor General.—In reply to my enquiries relative “ to the late discussions on Tippoo’s titles, the minister has informed me, that “ hitherto the *Paishwa* used to address him by the name of Futtah Ali Khân, “ that he had now desired to be stiled Tippoo Sultan Khân Behâdûr. To the “ first of which, as it had no relation to royalty, but was actually the name given “ to him at his birth by his mother, in consequence of a vow to name her child, “ if a male, after a famous Mahommedan *Peer*,[^fn-p0550-1] at *Colar*, in the *Carnatic*,[^fn-p0550-2] whose “ name was Tippoo Sultan, no objection could be made. That Khân, as it had “ formerly joined to Futtah Ali, was nothing new, and, in fact, did away any “ royalty that might otherwise be imputed to the word *Sultan*; and that the “ appellation of Behâdûr was the only word of additional dignity to be used in the “ *Paishwa’s* future addresses to this prince, who is not even styled *Nabob* by this “ *Durbár*.”
 
-* * *
-
 ### Notes
 
 [^fn-p0061-1]: (1) i. e. *Bidnore*.
@@ -8262,7 +8264,7 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0067-2]: (1) For an account of this personage, see Letter VIII.
 [^fn-p0068-1]: (2) An Agent. Apâjee Râo was probably a Mahrattah Chief, in the interest of Tippoo Sultan.
 [^fn-p0068-2]: (3) *i. e.* the *Brahmens* attached to the Mission. For further particulars respecting whom, see Letters CLXV. and CLXVII.
-[^fn-p0069-1]: (4) The *Sultan's* own Memoirs are entirely silent on the subject of *Nergúnd*.
+[^fn-p0069-1]: (4) The *Sultan’s* own Memoirs are entirely silent on the subject of *Nergúnd*.
 [^fn-p0069-2]: (5) The *Sultan* himself, in his Memoirs, states the sum at twelve *lacks* of *rupees*.
 [^fn-p0070-1]: (6) Amongst these, the modes of address employed by many of the Pseudo-princes of India, in writing even to the English governors, and other persons in high official situations under the British Government, deserve to be particularly noticed ; some of them being such as would not now be tolerated, if attempted to be introduced for the first time. The same advantage was taken of our inexperience in other matters of a ceremonial kind ; with regard to many of which, I am inclined to think, we do not occupy the station to which we are entitled.
 [^fn-p0071-1]: (1) These were officers at *Bangalore*. Râm Chundur was the *Dewán* of the *Kuchurry*: Turbiyut Ali Khân (who, I believe, was a grandson of the Mûrtuza Ali of *Arcot*, mentioned in Orme’s History) appears to have been the Chief Collector of the District.
@@ -8549,11 +8551,11 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0228-1]: (1) The articles are specified in the original, but I cannot make them out.
 [^fn-p0228-2]: (1*) Literally, “it is therefore written that you,” &c.
 [^fn-p0229-1]: (2) عسكر is the Arabic of لشكر and both words signify an army in general: but Tippoo Sultan applied the former term, exclusively, to his regular troops. The *Suwár-uskur* were the regular cavalry, and the *Piádeh-uskur* the regular infantry.
-[^fn-p0230-1]: (1) If there is no mistake in these dates, the communication between *Seringapatam* and the scene of Zynûl Aabideen's operations must have been quick and uninterrupted, and the distance not considerable.
+[^fn-p0230-1]: (1) If there is no mistake in these dates, the communication between *Seringapatam* and the scene of Zynûl Aabideen’s operations must have been quick and uninterrupted, and the distance not considerable.
 [^fn-p0231-1]: (2) I do not know the amount of this weight or measure : the *Goonies*, or *Gunnies*, are bags made of a sort of hempen cloth.
 [^fn-p0231-2]: (3) This title would appear to have been applied, in this place, rather sneeringly.
 [^fn-p0231-3]: (4) Men employed about tents, &c.
-[^fn-p0231-4]: (5) For an extract from the *Futhúl' Mújáhideen*, containing the rules here spoken of, the reader is referred to Appendix, I.
+[^fn-p0231-4]: (5) For an extract from the *Futhúl’ Mújáhideen*, containing the rules here spoken of, the reader is referred to Appendix, I.
 [^fn-p0233-1]: (6) It has been affirmed by some, that Tippoo Sultan was in conversation “ remarkably “ lively and entertaining ;” but I have strong doubts of the correctness of this statement. It very ill accords with his general character, and is, in some measure, contradicted by himself in one of his “ Dreams,” where he distinctly says, “ that it was not his custom to “ enter into playful discourse with any one.”
 [^fn-p0235-1]: (1) See Letter CXXXV.
 [^fn-p0236-1]: (1) See Letter CXLVII.
@@ -8591,13 +8593,13 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0260-1]: (5) Original كهندني سنگين
 [^fn-p0260-2]: (6) Original مثل *misl*.
 [^fn-p0261-1]: (7) Original برادري
-[^fn-p0261-2]: (8) The object of this order was probably to guard against the danger of the *Daisye's* effecting his escape on horseback.
+[^fn-p0261-2]: (8) The object of this order was probably to guard against the danger of the *Daisye’s* effecting his escape on horseback.
 [^fn-p0261-3]: (9) Name uncertain; but probably meant for the *Bulgong*, mentioned in Letter CLXXXVI.
 [^fn-p0262-1]: (10) With the exception of the short Letter CLXX, immediately following.
 [^fn-p0262-2]: (11) See Letter CXCVI.
 [^fn-p0262-3]: (12) Called also *Bullam*.
 [^fn-p0262-4]: (13) This fortress was erected (according to the *Sultan’s* own account) on the scite of one which had been raised about twenty-five years before (or A.D. 1764), by Hybut Jung (a distinguished officer in the service of Hyder Ali Khân, better known by the name of Fuzloollah Khân) but which had been subsequently demolished by the *Rájah* of *Bul*. “I “ directed,” says ths Sultan, “ that it should be constructed with nine sides, than which “ there is no better figure” for a fortification. He called it *Munzirábád*, because the numerical powers of the several letters composing that word, when added together (according to the *Ubjee* diagram), indicate the year of the *Higera* in which the place was conquered, *viz.* 1198.
-[^fn-p0263-1]: (14) In the original it is سواری خاص by which the *Sultan* appears, from the context, to have meant his father's *retinue*; so that the period, here referred to, must have been that of the invasion of the *Carnatic* in 1780.
+[^fn-p0263-1]: (14) In the original it is سواری خاص by which the *Sultan* appears, from the context, to have meant his father’s *retinue*; so that the period, here referred to, must have been that of the invasion of the *Carnatic* in 1780.
 [^fn-p0263-2]: (15) The name of this fort is not given in this place, but I conclude, from the context, that it was the *Merkerrah*, afterwards mentioned.
 [^fn-p0263-3]: (16) The original has it همه‌‌‌ها خود سر شده بجای خودها نشستند literally, “ they all, becoming “ self-headed, continued in their places.”
 [^fn-p0263-4]: (17) Original بسمع مبارک
@@ -8669,7 +8671,7 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0294-2]: (10) Probably, ship lascars.
 [^fn-p0294-3]: (11) Literally, “ shall be appointed to *oahdehs*, or commands.”
 [^fn-p0295-1]: (1) A blank occurs here in the manuscript. The word wanting is, probably, *balance*.
-[^fn-p0295-2]: (2) These orders were most probably provisional, and to be complied with only in the event of Runmust Khân's discharging the demand against him.
+[^fn-p0295-2]: (2) These orders were most probably provisional, and to be complied with only in the event of Runmust Khân’s discharging the demand against him.
 [^fn-p0296-1]: (3) A sort of silver tissue.
 [^fn-p0296-2]: (1) In Letter CXCVI they are stated at *forty* thousand.
 [^fn-p0296-3]: (2) Original دارالسلطنت
@@ -8681,7 +8683,7 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0301-1]: (1) Though the name is here also, as in the preceding letter, omitted, there can be no doubt, that the person addressed is the *Imaum* of *Muscat*.
 [^fn-p0302-1]: (2) That is, “ will be sold by the *officers of government*, on the *Sultan’s* account, and “ from his granaries.”
 [^fn-p0302-2]: (1) Original شقي
-[^fn-p0303-1]: (2) The name which I have left blank is in the manuscript written *Ahmednugr*: but I know of no such place in Tippoo's dominion, and therefore suspect the right reading to have been, “and put them into the *Ahmedy* [corps at] *Nugr*.”
+[^fn-p0303-1]: (2) The name which I have left blank is in the manuscript written *Ahmednugr*: but I know of no such place in Tippoo’s dominion, and therefore suspect the right reading to have been, “and put them into the *Ahmedy* [corps at] *Nugr*.”
 [^fn-p0303-2]: (3) The second person being here employed, what follows is to be considered as an exact transcript of the original dispatch, and not, as in the preceding part, the mere *heads* of it.
 [^fn-p0303-3]: (4) Name uncertain.
 [^fn-p0303-4]: (1) In the original معزول
@@ -8706,7 +8708,7 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0309-2]: (5) These are properly artillery-men; but we hear of no gun being attached to the embassy.
 [^fn-p0309-3]: (6) Very probably some European, converted to the Mahommedan faith.
 [^fn-p0310-1]: (1) He is, in other places, called the *Taalúkdár* of *Nugr*.
-[^fn-p0310-2]: (2) In the original بر نرسيا محصلي نموده which is much the same as *Suzáwully*, already explained. It does not appear what means Ghûlâm Ali possessed of coercing a person of Nursia's authority.
+[^fn-p0310-2]: (2) In the original بر نرسيا محصلي نموده which is much the same as *Suzáwully*, already explained. It does not appear what means Ghûlâm Ali possessed of coercing a person of Nursia’s authority.
 [^fn-p0311-1]: (3) Originally حشمت مرتبت It is not often that the *Sultan* uses this complimentary phraseology, in writing even to his principal officers. Perhaps, on the present occasion, it was meant to compensate for the severity of other parts of this dispatch. Most probably the address, or القاب as it is called in Persian, suitable to the rank of every person written to, was put at the head of the letter, though omitted in the register, or letter-book. It is very rare, however, that this address, or any part of it, is repeated by the *Sultan* in the body of his letter.
 [^fn-p0312-1]: (1) Two or three words occur here, which are unintelligible to me.
 [^fn-p0312-2]: (2) *i. e.* “ evades paying the amount of the abstracts.”
@@ -8876,7 +8878,7 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0385-1]: (8) The reader will probably not be displeased at being presented, in this place, with that portion of the *Memoirs* immediately preceding the one given in the text, and referred to therein by the *Sultan*, on whose extraordinary character it will be found to throw no inconsiderable light. I have translated it as closely as I could, without involving the sense in obscurity : but the original is written in such a perplexed and barbarous style, as has made this a very difficult task.
 
     “ After sending off the *Ahmedies* [in the way that has been related],[^fn-p0385-2] the special retinue “ [or cavalcade] proceeded to the seat of the *Sultanut*, *Putn*. Here, with a view to the “ [proper] arrangement of affairs, great and small, I framed various *Húkm-námehs* [or ordi- “ nances] and numerous other *things* ; all in the very best manner, and comprehending in- “ stitutes, civil and fiscal, general as well as particular rules for war and peace [literally, “ for the *battle* and the *banquet*], and regulations for the government of the people at large. “ They moreover treated of the [proper] mode of dealing with the noble and the ignoble “ [or the high and low], of taking [or levying] tribute from the subject, and of affording “ protection to the people ; of making progress through the country, and inspecting the “ fortresses ; and of duly guarding the kingdom on all sides. In fine, they comprised nu-
-[^fn-p0386-1]: (9) In the original مرآتہ (*Murráteh*); for an explanation of which perversion of the true name, the reader is referred to the preface of Colonel Wilks's History of *Mysoor*.
+[^fn-p0386-1]: (9) In the original مرآتہ (*Murráteh*); for an explanation of which perversion of the true name, the reader is referred to the preface of Colonel Wilks’s History of *Mysoor*.
 [^fn-p0386-2]: (10) See observations on Letter VIII.
 [^fn-p0386-3]: (11) Original عہدها
 [^fn-p0387-1]: (12) Original باركاه “ court, place of audience, royal tribune.”
@@ -8909,7 +8911,7 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0391-4]: (39) Original في الجملة
 [^fn-p0391-5]: (39*) Original في الجملة
 [^fn-p0391-6]: (40) There is a word here in the manuscript which I do not understand, but which is probably the name of some wheeled carriage. The original is, in this place, more than usually perplexed and obscure, and I have, in consequence, been compelled to take some little freedom in the translation. The *Sultan* would appear to have been conscious, that there was something in the translation he was relating, not altogether creditable to his military character, and, in his attempt to gloss over the business, he has accordingly fallen into the most bewildered style that can be imagined.
-[^fn-p0391-7]: (41) Original هردولب ملّب
+[^fn-p0391-7]: (41) Original هردولب مُلبّب
 [^fn-p0391-8]: (42) Original جانها بدر بردند “ carried off their lives.”
 [^fn-p0392-1]: (43) The fort of *Adoni* appears, by the Hindostan newspapers already referred to, to have been taken possession of by the *Sultan* on the 11th of July 1786.
 [^fn-p0392-2]: (44) The *Bár-kuchurry* was the department of regular infantry. The *Bukhshy* of a *Kushoon* was an office subordinate to the *Sipahdár* and to the *Risáladár* : but the *Bukhshy* of a *Kuchurry*, or one of the general divisions of the army, appears to have corresponded in some degree with a general officer of our staff.
@@ -8930,14 +8932,14 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0396-2]: (3) Original ترحم احوال خلايق “ compassion for the condition of God’s creatures.”
 [^fn-p0396-3]: (1) This letter should properly follow the one which it now precedes ; but it is inserted here, for the purpose of preserving the continuity of the subject.
 [^fn-p0399-1]: (1) Original علتي ضرور “ A necessary point, article, consequence.”
-[^fn-p0399-2]: (2) So I understand the original of this passage; which, however, by the alteration of a single diacritical point, would imply, that Bûrhânûddeen's facilities of foraging would, by this means, be augmented.
+[^fn-p0399-2]: (2) So I understand the original of this passage; which, however, by the alteration of a single diacritical point, would imply, that Bûrhânûddeen’s facilities of foraging would, by this means, be augmented.
 [^fn-p0400-1]: (3) A *Hulkah* is a kind of bracelet or ring, worn round the wrist.
 [^fn-p0400-2]: (4) In the original دك خام or a *light seer*, opposed to a *seer* of *full* or perfect weight. A *full seer* is equal to about two pounds avordupoise. The *light seer* does not exceed a pound and a half.
 [^fn-p0400-3]: (5) In a preceding part of this letter, the distance prescribed is from two to three *coss*. In Letter CCCV it is stated at ten or twelve *coss*.
 [^fn-p0401-1]: (1) Corresponding, I believe, with the 20th of June 1786: consequently, this letter should properly have followed Letter CCCIII.
 [^fn-p0401-2]: (1*) Either the *Sipahdâr* left the rest to be guessed by his master, or the transcriber omitted what should have followed, namely, the words “ and carried them off.” The latter is the most probable, as will appear from Letter CCCXXIII, where the same subject recurs.
 [^fn-p0401-3]: (2) Original شرارت which is not less vague in its signification than the word by which I have been obliged to render it.
-[^fn-p0402-1]: (1) Though this restriction of the sense is not authorized by the manuscript, yet it seems more probable that the words which I have ventured to supply should have been omitted by the transcriber, than that the disaffection, or disloyalty, referred to, should have been so universal, as the original, without this correction, would imply. The *inhabitants* of a frontier province might waver in their attachment; but as all the *Kilaadárs* must have been of the *Sultan's* own appointment, it would be difficult to believe that they should all have proved unfaithful to him.
+[^fn-p0402-1]: (1) Though this restriction of the sense is not authorized by the manuscript, yet it seems more probable that the words which I have ventured to supply should have been omitted by the transcriber, than that the disaffection, or disloyalty, referred to, should have been so universal, as the original, without this correction, would imply. The *inhabitants* of a frontier province might waver in their attachment; but as all the *Kilaadárs* must have been of the *Sultan’s* own appointment, it would be difficult to believe that they should all have proved unfaithful to him.
 [^fn-p0402-2]: (2) (2*) Original باغي شده “ having revolted, or rebelled.”
 [^fn-p0402-3]: (3) The sense may be, and punish them by hanging them, &c.,” or “ that some were to be punished (perhaps flogged) and others to be hung.” The original is تنبيه ساخته بر درختان آويزان نمايند
 [^fn-p0402-4]: (1*) Original معه خط قلعدار كويل where the word خط (*khutt*) sufficiently denotes that the enclosure referred to was addressed to Zynûl Aabideen; since, if it had been addressed to the *Sultan*, it would have been called an *urzee*, instead of a *khutt*.
@@ -8969,7 +8971,7 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0416-1]: (1) The original is پهور which I do not understand. It comes nearest to the *Hindivy* word *Putwár*, a rudder.
 [^fn-p0417-1]: (1) Original اعتمادیست
 [^fn-p0417-2]: (2) Besides Yenkut Rungia, twelve other persons appear to have been ordered to be sent in custody; but there is some obscurity in the original, which I am unable to dispel.
-[^fn-p0417-3]: (1*) A letter of the 24th *Dáráey* (not inserted) is dated from *Durrojee*, which I take to be he *Daroje* of Colonel Wilks's map, placed about twelve miles west of *Kurgoade*, or *Kurgoor*.
+[^fn-p0417-3]: (1*) A letter of the 24th *Dáráey* (not inserted) is dated from *Durrojee*, which I take to be he *Daroje* of Colonel Wilks’s map, placed about twelve miles west of *Kurgoade*, or *Kurgoor*.
 [^fn-p0417-4]: (2*) Original درسركارعلي اندكي كاراست
 [^fn-p0417-5]: (3) Original بالفعل “for the present,” or “at present;” also “actually, in fact.” The sense, however, seems to require the construction which I have given.
 [^fn-p0418-1]: (1) That is *Daroje*, where the *Sultan* still was on the 29th *Dáráey*.
@@ -8987,7 +8989,7 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0420-1]: (7) Original از جمله واجبات ضرور است
 [^fn-p0420-2]: (8) Original مومي اليه This is a term by which none but persons of mean or ordinary consideration are referred to, and was probably never before applied to a crowned head.
 [^fn-p0420-3]: (9) The person who reads or pronounces the *Khútbah* is called a *Khuteeb*.
-[^fn-p0422-1]: (1) Original شقه خاص *Shûkkeh* is properly applied only to the letter of a person of rank and a superior. From the letter here alluded to being called a *Shûkkeh-khâss* (a special *Shûkkeh*) it may be inferred, that if not written in the Emperor's own hand, it was, at least, signed by him, and bore his private seal. A more public one would, probably, have been styled a *Firmaun*.
+[^fn-p0422-1]: (1) Original شقه خاص *Shûkkeh* is properly applied only to the letter of a person of rank and a superior. From the letter here alluded to being called a *Shûkkeh-khâss* (a special *Shûkkeh*) it may be inferred, that if not written in the Emperor’s own hand, it was, at least, signed by him, and bore his private seal. A more public one would, probably, have been styled a *Firmaun*.
 [^fn-p0422-2]: (2) The *Urzdusht*, or “humble address,” is that forming Letter LXXI of the present collection, which was accompanied by the exceptionable *Nuzr* mentioned in the text.
 [^fn-p0422-3]: (3) This person affected to be of the order of religious or devotees, called *Fakeers*, as is implied by the title of *Shâh* prefixed to his name. This holy character, however, did not prevent his taking an active part in the management of the court of *Dehli*, under the direction of the Mahrattahs; who found him as subservient to their views in that quarter as they could desire.
 [^fn-p0423-1]: (4) Original ركنات which may be meant for the plural of noble ركن though the regular plural is اركان (*urkán*). Possibly, however, some other word may have been intended.
@@ -9099,7 +9101,7 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0461-2]: (2) That is, those immediately opposed to the *Sultan* himself.
 [^fn-p0461-3]: (3) Original بد کردار
 [^fn-p0462-1]: (1) That is, the *Beeby* of *Cannanore*.
-[^fn-p0462-2]: (2) Probably the *Bullalraedoorg* of Colonel Wilks's map.
+[^fn-p0462-2]: (2) Probably the *Bullalraedoorg* of Colonel Wilks’s map.
 [^fn-p0462-3]: (3) Original خاين “ dishonest, fraudulent.”
 [^fn-p0462-4]: (4) Original متاذي from اذيت “ vexation, oppression,” &c.
 [^fn-p0462-5]: (5) Original اگرحکم شود literally, “ if order be :” *i. e.* “ if it be ordered.”
@@ -9146,7 +9148,7 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0476-4]: (3*) Original اسباب جنكي *i. e.* guns, tumbrils, ordnance stores, and the like.
 [^fn-p0476-5]: (4) I think, but am not certain, that this is the meaning of the passage, which is not perfectly legible.
 [^fn-p0476-6]: (5) I take the *Lumchur* to have been a long gun, calculated for distant cannonading.
-[^fn-p0478-1]: (1) I have here introduced the word *temporary*, though not authorized by the original; because we must either conclude this to have been the *Sultan's* meaning, or suppose him guilty of the absurdity of first desiring to be informed what was the proper situation for the silk-worms, and, in the next moment, determining upon it, without waiting for the communication he had required.
+[^fn-p0478-1]: (1) I have here introduced the word *temporary*, though not authorized by the original; because we must either conclude this to have been the *Sultan’s* meaning, or suppose him guilty of the absurdity of first desiring to be informed what was the proper situation for the silk-worms, and, in the next moment, determining upon it, without waiting for the communication he had required.
 [^fn-p0480-1]: (1) Original قصه ها طول وطويل
 [^fn-p0480-2]: (1*) Original هفت اقليم the geographers of the East dividing the globe into seven climates, this term is, of course, employed to denote the earth at large.
 [^fn-p0481-1]: (2) Namely, the 7th of *Zilhijjeh*, or 1st October.
@@ -9158,7 +9160,7 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 [^fn-p0485-1]: (6) Original رخت ادبار داشتند “ who had fixed their miserable equipage,” “ taken up “ their wretched quarters.”
 [^fn-p0485-2]: (7) Original هنوز کار بشمشیر وسنان نرسیده بود literally, “ the business had not yet arrived at “ sword and bayonet.”
 [^fn-p0486-1]: (8) Meaning Abdûl Hukeem Khân.
-[^fn-p0486-2]: (9) I have been obliged to depart, in some measure, from the letter, though, I trust, not from the spirit, of my original, according to which the bird's own feet are made to conduct it to the kitchen مطبخ where its destiny is obvious. In like manner, *Shánoor* is represented to have proved a kitchen, or, in other words, a slaughter-house, to which their own steps had led the Mahrattahs.
+[^fn-p0486-2]: (9) I have been obliged to depart, in some measure, from the letter, though, I trust, not from the spirit, of my original, according to which the bird’s own feet are made to conduct it to the kitchen مطبخ where its destiny is obvious. In like manner, *Shánoor* is represented to have proved a kitchen, or, in other words, a slaughter-house, to which their own steps had led the Mahrattahs.
 [^fn-p0486-3]: (10) That is, as I suppose, *when marching on actual service*, or *in time of war*.
 [^fn-p0486-4]: (11) This is the word employed in the original, by which probably is meant field-redoubts or entrenchments.
 [^fn-p0486-5]: (12) This account is at variance with that given by the *Sultan* in his letter to the Governor of Madras, and referred to under Letter CCCLXXX.
@@ -9268,20 +9270,19 @@ Although, if rigidly understood, the preceding letter would warrant a belief, th
 
 ## APPENDIX
 
+* * *
+
 ### APPENDIX.
 
 * * *
 
-### ل
+ل
 
-عرض غلامان اینست اگر از <mark>نصال بکس همراه ست</mark> ده <mark>زلف جا به</mark> مضایقه ندارد  
-بملاقات هم سرفراز فرمود بظاهر سخنان <mark>ستی</mark> هم باید فرمود و در دل آنچه که <mark>هست</mark>  
-و ملاقات در بنگلور یا بجای دیگر <mark>باشد</mark> مضایقه ندارد در صورت موقوفی آمدن رو  
-نوع در خاطر او <mark>خطور</mark> گذشت معروضه غلام <mark>علی و سید علی</mark>
+*[Facsimile plate, p. 553]*
 
-#### A
+A
 
-<mark>[Perso-Arabic manuscript facsimile]</mark>
+*[Facsimile plate, p. 494]*
 
 Swaine Sc 12 Queen S<sup>t</sup> Golden Sq<sup>re</sup>
 
@@ -9328,7 +9329,7 @@ Fringy <sup>the 5th of the month Rubbâny</sup>
 “ of Mahommed 1221, arrived in the Presence, with Doveton, the English *Fringy*,  
 “ at *Yoosúfábád*, with Doveton, the English *Fringy*.”
 
-The foregoing memorandum is followed by a minute (also in the *Sultan's* handwriting) wherein the *Sultan*, after stating his own opinion pretty fully, calls upon his counsellors to deliver their sentiments, with regard to the measures proper to be pursued at this period (*viz.* the return of the hostages); after which follows a note of dates, furnished by Ali Rizâ Khân, and apparently designed to set the *Sultan* right, with respect to some of those given in the engraved memorandum. The dates in question relate, 1st. to the arrival of the hostages at *Madras*; &c., 2d. to their departure from thence; specifying precisely the day and hour of each occurrence, and differing considerably, in both articles, from the *Sultan's* statement.
+The foregoing memorandum is followed by a minute (also in the *Sultan’s* handwriting) wherein the *Sultan*, after stating his own opinion pretty fully, calls upon his counsellors to deliver their sentiments, with regard to the measures proper to be pursued at this period (*viz.* the return of the hostages); after which follows a note of dates, furnished by Ali Rizâ Khân, and apparently designed to set the *Sultan* right, with respect to some of those given in the engraved memorandum. The dates in question relate, 1st. to the arrival of the hostages at *Madras*; &c., 2d. to their departure from thence; specifying precisely the day and hour of each occurrence, and differing considerably, in both articles, from the *Sultan’s* statement.
 
 ##### <span class="small-caps">Translation</span>
 
@@ -9348,7 +9349,7 @@ The manuscript, from which the two foregoing articles have been taken, is compos
 
 <span class="small-caps">The</span> account of the *Sultan’s* march from *Seringapatam* to *Bidnore*, and of his first operations against General Matthews, is unfortunately wanting ; that part of the manuscript, which contained those details, having been destroyed by the accident noticed in the Preface. Some previous skirmishing between the hostile armies had been described ; but what remains of the narrative commences as follows :— “ A discharge of artillery and musketry succeeded, which occasioned the loss of a few of those who looked on.[^fn-p0558-1] Then the troops of the *Usud-Ilhye*,[^fn-p0558-2] and the French people, advancing on each side of the road, gave another discharge of musketry. Immediately on hearing this discharge, I (being then seated at the distance of a hundred yards) advanced rapidly with a division, when about sixty of the English people were sent to hell. The rest being pursued left behind them the two guns they had previously seized on : and thus the aforesaid *Nazarenes* were driven back, discomfited and disheartened, to [the position occupied by] their worthless leader, who thereupon, with all his forces, sought [refuge in] the fort and batteries. Writings of the said worthless leader were found in the pockets of four of the English *Sirdars* [or officers] who were among the slain.[^fn-p0558-3] On this day about three hundred *Nazarenes* were made prisoners and twenty guns taken. On the second, or following day, I myself, taking two thousand light troops with me, attacked and gained possession of a large powder-magazine at some distance from the fort, and of a magazine of grain close to it. Six hours after the capture of these two places, the enemy sent about four thousand men to attack us. This force advancing by a concealed route [or secretly], an action ensued between them and the *Usud Ilhye* army, in which both parties, passing from the fire of musketry, fought with the bayonet and sword. On this occasion, also, about two hundred of these good-for-nothing people were sent to hell. A few persons, too, of the army of the *Ahmedy Sircar* tasted the sherbet of martyrdom ; and one *Risáladár*, after being wounded, was carried off by the *Nazarenes*.
 
-“ The third day I had all the powder and grain removed from the said magazines, and lodged in a place of safety. On the same day, the *Nazarenes* set fire to the palace of the *Rájah*, and to ten or twelve other noble buildings ; keeping up, also, such a fire [from their guns], that there was not a span's space of the wall [of the outer town] which was not reached by their shot.
+“ The third day I had all the powder and grain removed from the said magazines, and lodged in a place of safety. On the same day, the *Nazarenes* set fire to the palace of the *Rájah*, and to ten or twelve other noble buildings ; keeping up, also, such a fire [from their guns], that there was not a span’s space of the wall [of the outer town] which was not reached by their shot.
 
 “ On the fourth day, carrying on my approaches in front of the *Dárúl Imáret*,[^fn-p0559-1] and in front of the mosque, and by two other sides, I erected batteries close to the fort, in which I placed some large guns, which I had caused to be removed from the walls of the city.
 
@@ -9386,17 +9387,11 @@ The manuscript, from which the two foregoing articles have been taken, is compos
 
 “ One day the *Nazarenes*, at break of day, attacked and penetrated into the “ trenches at the edge of the ditch. I was seated, at the time, in my quarters, “ having just performed my customary exercises,[^fn-p0564-7] when hearing the noise of “ musquetry and of men, I took a company of *Usud-Ilhyes*, and ran on foot to “ the trenches, where I found the *Nazarenes* standing. The *Usud-Ilhye* people, “ instantly attacking them with sword and bayonet, sent several of them to hell, “ and made some of them prisoners. The remnant of the sword took to flight.
 
-هر گاه از <mark>ملک</mark> سر <mark>دلسو</mark> و <mark>فح</mark> معین بکند سوال و جواب ان باستصواب شخص معتمد از که مقرر خواهم بمعرفت او سوال و جواب خواهم نمود <mark>سوار</mark> واسطه مشارالیه سوال و جواب کنم که باید <mark>دلوا</mark> <mark>قلم یک</mark>
-
-<mark>الامر</mark> نوشت و خواند و خرید و <mark>فروخت</mark> و <mark>ادبیا</mark> به و خط که از <mark>جار</mark> رسد باستصواب شخص که از حضور مقرر شده است با صلاح او خواهم نمود <mark>قلم یک</mark>
-
-<mark>امیر خست</mark> و قلم اور <mark>رضامندی</mark> بو د شد <mark>الی ایام</mark> امر مهمی <mark>لا ادال بار</mark> داشته هر یک کار خواهم نمود کار امر لا فراموش که کار دیگر بکنم موافق از <mark>وم صور سراه</mark> باید <mark>دلوا</mark> <mark>قلم یک</mark>
-
-<mark>...</mark>
+*[Facsimile plate, p. 505]*
 
 *J. Swaine Sc.*
 
-[Engraved facsimile of a Persian manuscript document (اقرارنامه) bearing the square seal of Tipu Sultan (تیپو سلطان) and five stanzas/clauses of shikasta-nasta'liq script]
+[Engraved facsimile of a Persian manuscript document (اقرارنامه) bearing the square seal of Tipu Sultan (تیپو سلطان) and five stanzas/clauses of shikasta-nasta’liq script]
 
 *J. Swaine Sc.*
 
@@ -9476,7 +9471,7 @@ of whom nothing in particular is recorded, till the death of Allumgeer, at which
 
 After some time, taking offence at the great state assumed by Khân Gooreh, the *Daise-pándeh*[^fn-p0574-2] of *Serhutty*,[^fn-p0574-3] who was a tributary of the *Shánoor* government, he sent a numerous force against that chieftain, under the direction of his nephew, Khân Meea ; who, allowing himself to be surprised and shamefully defeated by very inferior numbers, fell wounded into the hands of the enemy. This misfortune did not, however, prevent Abdûl Ghuffâr from assembling another army, with the avowed purpose of redeeming the credit of his arms, and of effectually chastising
 
-> “ On one of these occasions he happened to receive a trifling service from the *Puttail* of the village “ (who was a *Lingayet*, named Soampa) which some superstitious notion appears to have led him to “ requite in the most absurd and extravagant manner ; since, sending for him the following day, he “ publickly adopted him, in open *Durbâr*, conferred upon him the office of *Daise-pândeh* of *Lukmaiser*, “ with a *Jageer* of five thousand rupees, and gave him the title of *Khân-gooreh*, or, as it may be “ interpreted, *Lord of the village.*[^fn-p0575-1] He continued in high favour with Enkus Khân during the life of “ the latter, who did not forget him at his death, but bestowed upon him, at that moment, his own “ state elephant, together with his standard and *Nobut.*[^fn-p0575-2] These honourable pledges of their patron's “ esteem, constituted, henceforward, the chief pride and most valued distinction of the *Khân-gooreh's* “ family ; who, to this day, hold the memory of their original benefactor in such reverence, that they “ never light a lamp or candle of an evening, without invoking his name.
+> “ On one of these occasions he happened to receive a trifling service from the *Puttail* of the village “ (who was a *Lingayet*, named Soampa) which some superstitious notion appears to have led him to “ requite in the most absurd and extravagant manner ; since, sending for him the following day, he “ publickly adopted him, in open *Durbâr*, conferred upon him the office of *Daise-pândeh* of *Lukmaiser*, “ with a *Jageer* of five thousand rupees, and gave him the title of *Khân-gooreh*, or, as it may be “ interpreted, *Lord of the village.*[^fn-p0575-1] He continued in high favour with Enkus Khân during the life of “ the latter, who did not forget him at his death, but bestowed upon him, at that moment, his own “ state elephant, together with his standard and *Nobut.*[^fn-p0575-2] These honourable pledges of their patron’s “ esteem, constituted, henceforward, the chief pride and most valued distinction of the *Khân-gooreh’s* “ family ; who, to this day, hold the memory of their original benefactor in such reverence, that they “ never light a lamp or candle of an evening, without invoking his name.
 
 > “ The *Khán-goorehs* (who are also sometimes called *Kunchun-goorehs*) continued in the undisturbed “ possession of their office and lands, from the time of the transfer of the *Soubah* of *Bunkapoor* to the “ *Patan* chieftain, Jubbâr Meea, till the administration of Abdûl Ghûffar Khân ; who, as above related, “ involved himself in a frivolous quarrel with
 
@@ -9488,7 +9483,7 @@ After some time, taking offence at the great state assumed by Khân Gooreh, the 
 
 > “ 3. *Chuk Khân Gooreh Behâdûr*,
 
-> “ the fourth son of Soampa, who attaching himself to the Mahrattah chief, Balajee Râo, obtained from the latter the farm of the entire district of *Serhutty*, yielding a yearly revenue of “ two *lacks* and sixty thousand *rupees*, of which he agreed to pay one *lack* of *rupees* annually to “ the Mahrattah government. This arrangement continued in force till the year 1764, when the “ successes of Hyder Ali Khân obliged, not only the *Patan* chief of *Shânoor*, but most of the his successful adversary : but learning, in the mean while, that the Mahrattahs, whose power had, by this time, become extremely formidable to their neighbours, were preparing to march to the *Gooreh's* assistance, he determined, with more prudence than spirit, to retire from the contest ; and accordingly, in consideration of a trifling sum of money, agreed to be paid by his vassal, he not only receded from all his late arrogant pretensions, but, together with an honorary dress, accompanied by corresponding assurances of future favor and protection, conferred upon the *Daise-pândeh* the additional title of *Behâdûr*.[^fn-p0576-1]
+> “ the fourth son of Soampa, who attaching himself to the Mahrattah chief, Balajee Râo, obtained from the latter the farm of the entire district of *Serhutty*, yielding a yearly revenue of “ two *lacks* and sixty thousand *rupees*, of which he agreed to pay one *lack* of *rupees* annually to “ the Mahrattah government. This arrangement continued in force till the year 1764, when the “ successes of Hyder Ali Khân obliged, not only the *Patan* chief of *Shânoor*, but most of the his successful adversary : but learning, in the mean while, that the Mahrattahs, whose power had, by this time, become extremely formidable to their neighbours, were preparing to march to the *Gooreh’s* assistance, he determined, with more prudence than spirit, to retire from the contest ; and accordingly, in consideration of a trifling sum of money, agreed to be paid by his vassal, he not only receded from all his late arrogant pretensions, but, together with an honorary dress, accompanied by corresponding assurances of future favor and protection, conferred upon the *Daise-pândeh* the additional title of *Behâdûr*.[^fn-p0576-1]
 
 Khân Jehân dying about this time, was succeeded in the government of the *Decan* by Meer Hûsain Ali Khân, the younger of the two ambitious brothers, celebrated, in the history of this turbulent period, under the appellation of the the *Siyuds* of *Bârheh*. Hereupon the *Patan* chieftain dispatched his son, Ghufoor Meea, to *Bûrhânpoor*, with a considerable *Nuzr* in money, and other valuable presents for the new viceroy, who, in return for this seasonable complement, confirmed him in the possession of his *Jâgeer*, as well as of the other dignities enjoyed by his predecessor. After this he gave himself up to a life of ease and dissipation, and at length dying, in the twenty-eighth year[^fn-p0576-2] of his government, was succeeded by his above-mentioned son,
 
@@ -9496,7 +9491,7 @@ Khân Jehân dying about this time, was succeeded in the government of the *Deca
 
 who was scarcely seated on the *Musnud*, before he was called upon to repel an invasion of the Mahrattahs, headed by a chieftain of the Râsta family, by whom great
 
-> “ *Polygars* of the surrounding country, to submit to the conqueror's authority. At this period, the “ *Daise-pândeh of Serhutty* was
+> “ *Polygars* of the surrounding country, to submit to the conqueror’s authority. At this period, the “ *Daise-pândeh of Serhutty* was
 
 > “ *4. Dud Kunchun Gooreh,*
 
@@ -9504,7 +9499,7 @@ who was scarcely seated on the *Musnud*, before he was called upon to repel an i
 
 > “ The *Daise-pândehs* of *Serhutty* continued, from this time until the year 1792, under the protection “ of the Mysore government. They then became once more subject to the authority of the “ Mahrattahs ; who, by virtue of the partition treaty of *Seringapatam*, acquired possession of all the “ country situated to the northward of the *Tungbuddra*. Since this period, no further change would “ appear to have taken place in their condition.” great ravages were, for some time, committed in the *Patan* territories. At length Ghufoor Meea, encountering the enemy in the environs of *Misry-Kotah*, gave them a considerable defeat ; which, however, only obtained him a temporary respite from hostilities, since the fugitives, having procured a reinforcement from Gopaul Râo Ghoarpurreh, the *Názim* (or governor) of *Mirij*, were soon in a condition to renew their depredations on the *Shánoor* districts, immediately adjoining to their own frontier, which they accordingly continued to harass for nearly two years longer. At the end of this period the *Patan* was glad to avail himself of the mediation of Gopaul Râo, in order to effect an accommodation with the invaders, who, upon his paying them about a *lack of rupees*, in goods and money, and ceding to them the fort and district of *Misry-Kotah*, agreed to withdraw from his dominions.
 
-From this time Ghufoor Meea remained at peace until his death, which took place in the ninth year of his government,[^fn-p0577-1] and during the *Nawáb*, Asof Jah's,[^fn-p0577-2] viceroyalty of the *Decan*. He was succeeded by
+From this time Ghufoor Meea remained at peace until his death, which took place in the ninth year of his government,[^fn-p0577-1] and during the *Nawáb*, Asof Jah’s,[^fn-p0577-2] viceroyalty of the *Decan*. He was succeeded by
 
 ##### 8. *Abdûl Mujeed Khán*,[^fn-p0577-3]
 
@@ -9524,7 +9519,7 @@ not long after whose accession Nizâm Ali Khân (who had, by this time, seized u
 
 Hyder Ali Khân, having gained possession of the fort of *Dhârwâr*, through the treachery of its governor, Rûstum Khân[^fn-p0580-1] (who, on this occasion, engaged in the service of Hyder) proceeded from thence against *Shânoor* ; where Abdûl Hukeem, hastily collecting together what forces he could, dispatched them, under the command of Jubbâr Meea, with orders to oppose the enemy’s advance. The two armies met in the environs of *Anwutty* ; where Hyder completely routed the *Patans*, and followed up his success so closely, that both *Shânoor* and *Bunkapore* were presently invested. Abdûl Hukeem, alarmed at the rapid progress of the invader, determined to seek an accommodation with him ; and, for this purpose, made overtures, to which Hyder, “ moved,” says our author, “ by respect for the “ honourable ancestry of the *Patan*, readily assented.” This sentiment may seem somewhat at variance with the general character of Hyder, if not, indeed, with the usual nature of upstart power : but the issue of this very negotiation evinces, that he really did hold nobility of descent in some estimation, since it was one of the conditions of the treaty concluded on this occasion, that a double union, by marriage, should be formed between his own family and that of the *Patan*.[^fn-p0581-1] It may be thought, that Hyder was actuated in this proceeding solely by considerations of policy, grounded on the notion, that such a connection was calculated to conduce to the consolidation of his usurped authority. It would be difficult, however, to show, how such a purpose could be promoted by an union with a state, now so depressed, as to require, instead of being enabled to afford, assistance. Be this as it might, it is certain, that no benefit ultimately resulted to either party from this contract.
 
-Our author has not communicated any of the minuter articles of the treaty in question; nor have I been able to supply the omission from any other source of information. It may be presumed, however, that the *Patan* government bound itself, on this occasion, both to pay a certain annual tribute, or *paishcush*, to the Mysore chieftain, and to furnish him, when required, with a specific military force. The former supposition is rendered probable, by the allusions, which we have seen made in Tippoo Sultan's correspondence with Abdûl Hukeem, to his pecuniary claims on the *Patan*: while the latter conclusion is also, in some measure, warranted, by the fact of Hyder's having been accompanied, in most of his subsequent expeditions, by a body of *Patan* troops. Thus Kheera Meea, with five hundred horse and a thousand infantry, was present at the reduction of *Gooty*, *Bulháry*, *Kurpah*, and other places, which submitted, about this time, to the authority of his father-in-law; and though he was prevented, by sickness, from attending the latter, during his invasion of the *Carnatic*, yet on that occasion, also, did the stipulated contingent of the *Patan* state, headed by another commander, appear among the auxiliary forces of the Mysorean.
+Our author has not communicated any of the minuter articles of the treaty in question; nor have I been able to supply the omission from any other source of information. It may be presumed, however, that the *Patan* government bound itself, on this occasion, both to pay a certain annual tribute, or *paishcush*, to the Mysore chieftain, and to furnish him, when required, with a specific military force. The former supposition is rendered probable, by the allusions, which we have seen made in Tippoo Sultan’s correspondence with Abdûl Hukeem, to his pecuniary claims on the *Patan*: while the latter conclusion is also, in some measure, warranted, by the fact of Hyder’s having been accompanied, in most of his subsequent expeditions, by a body of *Patan* troops. Thus Kheera Meea, with five hundred horse and a thousand infantry, was present at the reduction of *Gooty*, *Bulháry*, *Kurpah*, and other places, which submitted, about this time, to the authority of his father-in-law; and though he was prevented, by sickness, from attending the latter, during his invasion of the *Carnatic*, yet on that occasion, also, did the stipulated contingent of the *Patan* state, headed by another commander, appear among the auxiliary forces of the Mysorean.
 
 Previously to his departure from the neighbourhood of *Shánoor*, in prosecution of his ulterior plans of conquest, Hyder (whether in conformity with any private article of the treaty, which has been alluded to, or merely at the subsequent solicitation of his new ally, is uncertain) undertook to put the latter, once more, in possession of the greater part of the districts, which, as has been seen, had been wrested from him, a few years before, by the Mahrattahs. This object he accordingly accomplished to a certain extent, recovering some of the districts in question by force, and others by bribery. Nor is it, by any means, necessary, in order to our admitting the probability of this statement, to suppose, that Hyder and the Mahrattahs were, at this juncture, still at war; since aggressions, of the kind here spoken of, frequently take place among neighbouring states and chieftains in *India*, without leading to a positive rupture, or to general hostilities between them. They are considered, perhaps, as mere border disputes, and are not uncommonly adjusted without any serious or formal appeal to the sword.
 
@@ -9593,7 +9588,7 @@ From this time we hear nothing more of *Shânoor* or its chieftain, till the yea
 
 ##### 10. *Abdûl Khyre Khân,*
 
-commonly called Kheera Meea, whose inheritance was now reduced to a single *Mahal*, which the Mahrattahs had the generosity to assign him for his maintenance, and of which, if still living, he probably continues in possession at this day. His wife, I believe, had been withdrawn some years before from his protection, by her brother, in whose *Haram* she was found, if I recollect rightly, at the capture of *Seringapatam* ; when, I am also inclined to think, that she was pensioned, along with the rest of the late *Sultan's* family, by the British government.
+commonly called Kheera Meea, whose inheritance was now reduced to a single *Mahal*, which the Mahrattahs had the generosity to assign him for his maintenance, and of which, if still living, he probably continues in possession at this day. His wife, I believe, had been withdrawn some years before from his protection, by her brother, in whose *Haram* she was found, if I recollect rightly, at the capture of *Seringapatam* ; when, I am also inclined to think, that she was pensioned, along with the rest of the late *Sultan’s* family, by the British government.
 
 ### APPENDIX, E.
 
@@ -9603,7 +9598,7 @@ commonly called Kheera Meea, whose inheritance was now reduced to a single *Maha
 
 #### <span class="small-caps">Commercial Regulations.</span>
 
-The *Sultan's* regulations for the commercial department of his government, of which it is proposed to give an outline in the present article, were issued at two different periods; one section of them being dated the 14th of *Ahmedy* of the year *Sáhir*, or A.M. 1221,[^fn-p0589-1] and another, the 3d of *Ahmedy* of the following year, *Rásikh*.[^fn-p0589-2] They are introduced by two passages from the *Koran*, headed in the following manner:—
+The *Sultan’s* regulations for the commercial department of his government, of which it is proposed to give an outline in the present article, were issued at two different periods; one section of them being dated the 14th of *Ahmedy* of the year *Sáhir*, or A.M. 1221,[^fn-p0589-1] and another, the 3d of *Ahmedy* of the following year, *Rásikh*.[^fn-p0589-2] They are introduced by two passages from the *Koran*, headed in the following manner:—
 
 > “ Two verses from the Word of God, which descended [or were delivered] in  
 > “ honor of maritime commerce, are here transcribed.”
@@ -9642,7 +9637,7 @@ instance swerve from, the duties of his station,[^fn-p0591-1] all the rest were 
 
 9. They were to report their proceedings fully and regularly to the *Sultan*, whose pleasure on the occasion would be signified in writing, at the back, or at the bottom of the said report.
 
-10. In any transaction relating to large pecuniary advances, or being of such importance as to require particular secrecy, the written documents, necessary to be submitted on the occasion, were to be written in the hand-writing of some member of the board, or of one of the heads of the department,[^fn-p0591-2] and delivered to the *Sultan* by such member himself; when a written answer, duly authenticated by the *Sultan's* own signature, would, in like manner, be secretly returned to him.
+10. In any transaction relating to large pecuniary advances, or being of such importance as to require particular secrecy, the written documents, necessary to be submitted on the occasion, were to be written in the hand-writing of some member of the board, or of one of the heads of the department,[^fn-p0591-2] and delivered to the *Sultan* by such member himself; when a written answer, duly authenticated by the *Sultan’s* own signature, would, in like manner, be secretly returned to him.
 
 11.[^fn-p0591-3] *Nubby Málik* [the Prophet is Lord]. All *Húkm-námehs* and other papers bearing the seal and signature of the Presence, must be deposited in a box, to which the seal [of the department] is to be affixed. This box shall be lodged in the treasury at the seat of the empire [*Seringapatam*], where it will be taken charge of by the *Meer Meerán*. Copies [only, of these documents] are to be [taken, and] retained by the proper officers. *Nubby Málik* [as before].
 
@@ -9831,7 +9826,7 @@ on the contrary, were directed to be aiding to them in their commercial pursuits
 
 #### <span class="small-caps">Copy</span> *of* <span class="small-caps">Instructions</span>, *relative to* <span class="small-caps">Intelligence</span>, *directed to the*<br />*Dároghas of Hurkárehs, and others.*[^fn-p0604-1]
 
-[*In the Sultan's own hand.*]
+[*In the Sultan’s own hand.*]
 
 > The *Dároghas* and *Náigs*, together with the spies,  
 > are to go the rounds ; to see with their own eyes ;  
@@ -9839,7 +9834,7 @@ on the contrary, were directed to be aiding to them in their commercial pursuits
 
 <span class="small-caps">Instructions</span> directed to Ghûlâm Ahmed *Dárogha* of *Hurkárehs*, and Syed Ali, *Dárogha* of Couriers, and Meer Bâker, *Dárogha* of the *Paish-kheema*,[^fn-p0604-2] and Shama Nâig, and Shaisa Nâig, and Sadaseo Nâig, as follows :
 
-You, the above mentioned *Hurkáreh Náigs*, must, during the space of one month, place spies throughout the whole fort, in the town of *Gájam*, and in the two camp *huzars*, &c. and also over the doors of the great *Meers'* houses, and [by these means] gain intelligence of every person who goes to the dwelling of another, and of what people say ; and acquire knowledge of the true state of things.
+You, the above mentioned *Hurkáreh Náigs*, must, during the space of one month, place spies throughout the whole fort, in the town of *Gájam*, and in the two camp *huzars*, &c. and also over the doors of the great *Meers’* houses, and [by these means] gain intelligence of every person who goes to the dwelling of another, and of what people say ; and acquire knowledge of the true state of things.
 
 You three *Dároghas* must write the occurrences of every day in three separate Persian reports, with your own hands ; and you three *Náigs* must, with your own hands, write three separate Canary reports, and bring and deliver them to the Presence. But first you must give intelligence to all persons, that it is the order of the Presence, that no one shall go to the house of another to converse ; but that whatever they may have to say must be communicated in their respective *Kuchurries*. If, notwithstanding this order, any person should go to the house of another, you must, upon his returning out of the same, bring him that moment to the gate of the palace, and report [the circumstance] to the Presence.
 
@@ -9855,7 +9850,7 @@ To this purport other instructions have been written, directed to Akibut Mahomme
 
 The following is a translation of a note addressed to Tippoo, by no less a personage than Mahommed Mukhdoom, the son of Lala Meea. This document shows, that the *Sultan* employed spies of all ranks.
 
-### Letter 436: Mahommed Mukhdoom → Tippoo Sultan
+### Letter 438: Mahommed Mukhdoom → Tippoo Sultan
 
 “ Cherisher of the World ! Health be unto you !
 
@@ -9870,7 +9865,7 @@ The following is a translation of a note addressed to Tippoo, by no less a perso
 
 * * *
 
-### APPENDIX F.<sup>*</sup>
+### APPENDIX F.*
 
 (*Referred to in L<span class="small-caps">ETTER</span> LXVII.*)
 
@@ -9886,7 +9881,7 @@ which may be thus rendered :
 The Units reach just to the line ;  
 The Tens not quite so low are seen :  
 The Hundreds to the right incline ;  
-While 'Thousands to the left do lean.
+While ‘Thousands to the left do lean.
 
 Thus ١٢٣٤٥٦٧٨٩ Stand for 1, 2, 3, 4, 5, 6, 7, 8 & 9.  
 ١٢٣٤٥٦٧٨٩ Stand for 10, 20, 30, &c. to 90.  
@@ -9966,11 +9961,11 @@ Behâdûr Khân ruled over *Kurnool* between seven and eight years,[^fn-p0614-2]
 
 ##### 7. *Mûnuwer Khân Punny,*
 
-who happening to reside, at this period, at *Nundiâl*, the *Polygar* of *Gudduck*, encouraged thereto, and assisted by the French, took advantage of his absence from *Kurnool*, and the confusion which prevailed there, in consequence of the sudden and disastrous death of Behâdûr Khân, to surprize and seize upon that place. Mûnuwer Khân hereupon hastened to *Kurpah*, where he solicited the aid of its chief, Abdûl Nuby Khân, towards the recovery of his inheritance. Abdûl Nuby, who could not feel himself very secure on his own *Musnud*, so recently after the tragic events of *Gingee* and *Raechooty*, is nevertheless said to have afforded him some assistance in money. By this means Mûnuwer Khân was enabled to collect together about seven hundred foot soldiers and three hundred horse, with which small force he did not hesitate to advance against *Kurnool*. The attempt to recover his capital with such a handful of men appeared little short of desperate, and would, probably, have proved so, if the garrison left in it by the *Polygar* of *Gudduck* had prudently remained within the walls. Instead of this, however, they unwisely came out, and giving battle to the Patan, were defeated with great slaughter. Hereupon the *Polygar's* commander, being panic struck, immediately surrendered the place. According to Meer Hûsain, however, this extraordinary success of Mûnuwer Khân was not so much owing, either to the indiscretion of the enemy, or to the valor of his own followers, as to the powerful aid which he derived from the presence and prayers of a celebrated *Peer*,[^fn-p0614-3] established in the neighbourhood of *Kurnool*, and called Shâh Mustân, whom he had had the good fortune to encounter on his march, and to propitiate in his favor. It was (if our author may be believed) the appearance of this holy personage, at the head of the Patan's little band, which, by striking unusual terror into the enemy, principally contributed to the victory obtained over the latter.
+who happening to reside, at this period, at *Nundiâl*, the *Polygar* of *Gudduck*, encouraged thereto, and assisted by the French, took advantage of his absence from *Kurnool*, and the confusion which prevailed there, in consequence of the sudden and disastrous death of Behâdûr Khân, to surprize and seize upon that place. Mûnuwer Khân hereupon hastened to *Kurpah*, where he solicited the aid of its chief, Abdûl Nuby Khân, towards the recovery of his inheritance. Abdûl Nuby, who could not feel himself very secure on his own *Musnud*, so recently after the tragic events of *Gingee* and *Raechooty*, is nevertheless said to have afforded him some assistance in money. By this means Mûnuwer Khân was enabled to collect together about seven hundred foot soldiers and three hundred horse, with which small force he did not hesitate to advance against *Kurnool*. The attempt to recover his capital with such a handful of men appeared little short of desperate, and would, probably, have proved so, if the garrison left in it by the *Polygar* of *Gudduck* had prudently remained within the walls. Instead of this, however, they unwisely came out, and giving battle to the Patan, were defeated with great slaughter. Hereupon the *Polygar’s* commander, being panic struck, immediately surrendered the place. According to Meer Hûsain, however, this extraordinary success of Mûnuwer Khân was not so much owing, either to the indiscretion of the enemy, or to the valor of his own followers, as to the powerful aid which he derived from the presence and prayers of a celebrated *Peer*,[^fn-p0614-3] established in the neighbourhood of *Kurnool*, and called Shâh Mustân, whom he had had the good fortune to encounter on his march, and to propitiate in his favor. It was (if our author may be believed) the appearance of this holy personage, at the head of the Patan’s little band, which, by striking unusual terror into the enemy, principally contributed to the victory obtained over the latter.
 
 Mûnuwer Khân remained, from this time, in quiet possession of his country, until the period when Shahnuwâz Khân [^fn-p0615-1] being raised to the office of chief minister to Sulâbut Jung (the brother and successor of Nâsir Jung) dispatched an army from *Hyderabad*, for the declared purpose of reducing *Kurnool*, and of punishing, in the person of the ruling chief, the treason and ingratitude of his predecessor. The Patan, however, not only had the address to avert the impending danger, but, by means of the proper application of bribes, and of suitable submissions, to obtain a confirmation of his *Jágeer*, on condition of paying a certain annual tribute to the government of *Hyderabad*. The amount of this tribute is not stated: but it was, probably, the same which was, some time after, exacted of him by a new adversary, still more formidable than the one whom he had lately appeased.
 
-The enemy who now disturbed the repose which Mûnuwer Khân vainly flattered himself he had secured, by his recent pacification with the *Soubah*, was the celebrated Hyder Ali Khân; who, some time after he had made the Patan Chief of *Shánoor* submit to his authority, advanced against *Kurnool*, with the professed determination of reducing the latter place also to subjection. Mûnuwer Khân prepared, as well as he could, to repel the invader, whom, however, he could not prevent from investing his capital. In these perilous circumstances, as on all other critical occasions that had arisen, since his memorable overthrow of the troops of the *Polygar* of *Gudduck*, and his subsequent establishment in his principality, he sought the council and assistance of Shâh Mustân (already mentioned in the relation of those events) and one of whose most steady and zealous disciples he had now become, if he had not been always so. The holy man, presuming, perhaps, on the remarkable effects attributed, by his superstitious admirers, to his former interposition in behalf of the Patan, boldly desired him to be of good cheer, and to rely on the speedy discomfiture of his enemy. Whether this enthusiast had actually persuaded himself, that he possessed any supernatural means of realizing the hopes he raised, or depended, for producing that result, on some secret correspondence which he might have entered into with the invader's army, is not mentioned by my author. However this might be, he mounted the following morning, bare-headed and bare-footed, on an elephant provided for the occasion, and taking with him a select body of Afghans, proceeded, with great rapidity, in the direction of Hyder's camp. Hereupon, some of the principal persons in the confidence of that chieftain, observing the movement of the *Peer*, and probably apprized of his purpose, were induced, either by superstitious considerations, or by motives still less excusable, to represent to their master the obloquy and danger to which he would expose himself, by persisting in the attack of a place, which was evidently under the protection of so venerable and powerful a saint as Shâh Mustân. They concluded with earnestly exhorting him, as he valued his own interest and safety, or the prosperity of his house, to desist from a purpose so pregnant with evil. Hyder, who was but little subject to the influence of superstition, offended, either at the freedom or the folly of this advice, sharply demanded of those from whom it proceeded, “ whether *his* state was not under the protection of a saint, as well “ as that of *Kurnool*?” To this reasonable interrogatory, the others, being, of course, obliged to reply in the affirmative, Hyder sneeringly observed, “ that “ such being the case, he would leave the two saints to settle their own quarrel as “ they pleased, while, at any rate, he was determined to bend the neck of “ Mûnuwer Khân to the yoke of obedience.” During this conversation, the *Shâh* continued to advance towards the Mysorean camp: but whether it was owing to his observing any movements in the latter, which indicated a resistance he had not reckoned upon, or to any intelligence conveyed to him from thence, or, finally, to a sudden conviction of the extravagance and hopelessness of his enterprise, he thought proper, while still at some distance from the enemy’s lines, to turn short round, and hasten back to *Kurnool*; where, on his arrival, he instantly advised Mûnuwer Khân “ to give some money to his visitor, and to “ send him away:” adding, “ that as things were then circumstanced, he could “ answer for the preservation of nothing beyond the walls of the fort.” Whether the prowess of the *Shâh* would have been adequate for the defence of these, was not put to the proof; for the Patan wisely dispatched a *Vakeel* to Hyder, with such proposals of accommodation as the latter judged it expedient to accept, although, according to Meer Hûsain, they amounted only to the payment of an annual tribute of a *lack* of *rupees*, and the immediate delivery of a large supply of provisions: to which, however, were added abundant assurances of future attachment and submission. Perhaps the chief motive of Hyder, in granting such easy terms to Mûnuwer Khân, arose from his impatience to proceed against *Kurpah*, which he appears to have done directly after his departure from *Kurnool*.
+The enemy who now disturbed the repose which Mûnuwer Khân vainly flattered himself he had secured, by his recent pacification with the *Soubah*, was the celebrated Hyder Ali Khân; who, some time after he had made the Patan Chief of *Shánoor* submit to his authority, advanced against *Kurnool*, with the professed determination of reducing the latter place also to subjection. Mûnuwer Khân prepared, as well as he could, to repel the invader, whom, however, he could not prevent from investing his capital. In these perilous circumstances, as on all other critical occasions that had arisen, since his memorable overthrow of the troops of the *Polygar* of *Gudduck*, and his subsequent establishment in his principality, he sought the council and assistance of Shâh Mustân (already mentioned in the relation of those events) and one of whose most steady and zealous disciples he had now become, if he had not been always so. The holy man, presuming, perhaps, on the remarkable effects attributed, by his superstitious admirers, to his former interposition in behalf of the Patan, boldly desired him to be of good cheer, and to rely on the speedy discomfiture of his enemy. Whether this enthusiast had actually persuaded himself, that he possessed any supernatural means of realizing the hopes he raised, or depended, for producing that result, on some secret correspondence which he might have entered into with the invader’s army, is not mentioned by my author. However this might be, he mounted the following morning, bare-headed and bare-footed, on an elephant provided for the occasion, and taking with him a select body of Afghans, proceeded, with great rapidity, in the direction of Hyder’s camp. Hereupon, some of the principal persons in the confidence of that chieftain, observing the movement of the *Peer*, and probably apprized of his purpose, were induced, either by superstitious considerations, or by motives still less excusable, to represent to their master the obloquy and danger to which he would expose himself, by persisting in the attack of a place, which was evidently under the protection of so venerable and powerful a saint as Shâh Mustân. They concluded with earnestly exhorting him, as he valued his own interest and safety, or the prosperity of his house, to desist from a purpose so pregnant with evil. Hyder, who was but little subject to the influence of superstition, offended, either at the freedom or the folly of this advice, sharply demanded of those from whom it proceeded, “ whether *his* state was not under the protection of a saint, as well “ as that of *Kurnool*?” To this reasonable interrogatory, the others, being, of course, obliged to reply in the affirmative, Hyder sneeringly observed, “ that “ such being the case, he would leave the two saints to settle their own quarrel as “ they pleased, while, at any rate, he was determined to bend the neck of “ Mûnuwer Khân to the yoke of obedience.” During this conversation, the *Shâh* continued to advance towards the Mysorean camp: but whether it was owing to his observing any movements in the latter, which indicated a resistance he had not reckoned upon, or to any intelligence conveyed to him from thence, or, finally, to a sudden conviction of the extravagance and hopelessness of his enterprise, he thought proper, while still at some distance from the enemy’s lines, to turn short round, and hasten back to *Kurnool*; where, on his arrival, he instantly advised Mûnuwer Khân “ to give some money to his visitor, and to “ send him away:” adding, “ that as things were then circumstanced, he could “ answer for the preservation of nothing beyond the walls of the fort.” Whether the prowess of the *Shâh* would have been adequate for the defence of these, was not put to the proof; for the Patan wisely dispatched a *Vakeel* to Hyder, with such proposals of accommodation as the latter judged it expedient to accept, although, according to Meer Hûsain, they amounted only to the payment of an annual tribute of a *lack* of *rupees*, and the immediate delivery of a large supply of provisions: to which, however, were added abundant assurances of future attachment and submission. Perhaps the chief motive of Hyder, in granting such easy terms to Mûnuwer Khân, arose from his impatience to proceed against *Kurpah*, which he appears to have done directly after his departure from *Kurnool*.
 
 Mûnuwer Khân continued subject to the pecuniary contribution imposed upon him at this juncture (but which, as may be collected from Tippoo Sultan’s correspondence with Runmust Khân,[^fn-p0616-1] was not very punctually discharged) till the partition treaty of *Seringapatam*, in 1792, which at once transferred this tribute to the *Nizám*, and released the principality of *Kurnool* from all future dependence on the ruler of *Mysore*. During the war which preceded the treaty, Mûnuwer Khân had been required to repair to the standard of the *Nizám*, with the military quota, which, as a feudatory of the *Soubah* of the *Decan*, he was bound to furnish : and though he was himself, at this period, too old and infirm to undergo the fatigues of the field, he nevertheless sent his contingent, headed by his son, Alif Khân, along with Secunder Jah,[^fn-p0617-1] when the latter joined the British forces under Lord Cornwallis.
 
@@ -10024,9 +10019,9 @@ According to the prohibitions in the holy word of God, the Almighty has forbidde
 
 If (which God forbid !) any act, forbidden by the holy word, should come to my knowledge, I will drive the unworthy person, committing the same, from among the people of *Islám*; for the most glorious and high God has declared, that whosoever commits one of the eight sins, abovementioned, is the son of rejection. And I am descended, on both sides, and through three generations, from nobles and *Siyuds* of the tribe of *Koreish*, and of the Mahommedan religion, and am true and faithful both in tongue and hand.
 
-And I declare, under the aforesaid solemn sanctions, that except the wealth of my Royal Master, the Shadow of God, at the time of his becoming a servant of the *Khodádád Sircar*, your slave[^fn-p0620-1] was possessed of three *pagodas*. After becoming the servant of the *Sircar* (the centre of bounty) I sent for my family, who possessed in *jewels*, &c. about three thousand *rupees*. Since that time your slave, who is always ready to sacrifice his life[^fn-p0620-2] in your Majesty's service, swears by the book of God (witness God, and the Prophet of God !) that all he has acquired in cattle, arms, effects, clothes, and vessels of brass, jewels, money, and presents, from his Lord and Master, including profit and original property, as above stated, amounts, in all, to about 1,08,200 *rupees* : out of which sum he expended, during the three years that he laboured under your Majesty's displeasure, and confined himself to his own house, about 15,000 *rupees*. There consequently remain 93,200 *rupees*, as detailed in the subjoined statement.
+And I declare, under the aforesaid solemn sanctions, that except the wealth of my Royal Master, the Shadow of God, at the time of his becoming a servant of the *Khodádád Sircar*, your slave[^fn-p0620-1] was possessed of three *pagodas*. After becoming the servant of the *Sircar* (the centre of bounty) I sent for my family, who possessed in *jewels*, &c. about three thousand *rupees*. Since that time your slave, who is always ready to sacrifice his life[^fn-p0620-2] in your Majesty’s service, swears by the book of God (witness God, and the Prophet of God !) that all he has acquired in cattle, arms, effects, clothes, and vessels of brass, jewels, money, and presents, from his Lord and Master, including profit and original property, as above stated, amounts, in all, to about 1,08,200 *rupees* : out of which sum he expended, during the three years that he laboured under your Majesty’s displeasure, and confined himself to his own house, about 15,000 *rupees*. There consequently remain 93,200 *rupees*, as detailed in the subjoined statement.
 
-I swear by the book of God, and by the words[^fn-p0620-3] of the Prophet, that your slave represents his true situation ; but if he should [be suspected to] have embezzled any of the *Sircar's* property, or to have taken bribes from any *Asof*, *Mútusuddy*, *Amuldár*, or *Serishtedár*, or to have done injury to any inhabitant of the *Sircar*, let orders be issued from the Presence full of splendor (the Shadow of God) for enquiry to be made therein ; and if your slave shall be found guilty, let a severe punishment be inflicted on the unfaithful offender [*i. e.* on me]. Let him be rolled up in a mat, and burnt, and let his dwelling and family be destroyed ; but though your sacred Majesty should forgive, God will surely punish that wicked doer.
+I swear by the book of God, and by the words[^fn-p0620-3] of the Prophet, that your slave represents his true situation ; but if he should [be suspected to] have embezzled any of the *Sircar’s* property, or to have taken bribes from any *Asof*, *Mútusuddy*, *Amuldár*, or *Serishtedár*, or to have done injury to any inhabitant of the *Sircar*, let orders be issued from the Presence full of splendor (the Shadow of God) for enquiry to be made therein ; and if your slave shall be found guilty, let a severe punishment be inflicted on the unfaithful offender [*i. e.* on me]. Let him be rolled up in a mat, and burnt, and let his dwelling and family be destroyed ; but though your sacred Majesty should forgive, God will surely punish that wicked doer.
 
 From the beginning of his service, your slave has not given a farthing to any of his relations ; and in your slave’s house, marriage ceremonies have seldom exceeded five and twenty *rupees*, and at no time one thousand *rupees*. Your slave’s pay was twelve hundred *rupees* per month : in lieu of half of which your Majesty graciously conferred upon him a *Jágeer* of three thousand *pagodas*. Of this, whatever I have spent, I have spent : the remainder is ready to be laid, together with my life and heart, an humble sacrifice at your sacred and august feet.
 
@@ -10089,7 +10084,7 @@ The two sections referred to are very short, both together not exceeding sixteen
 
 The third chapter is introduced by some general observations on the different modes of attack; in the course of which, notwithstanding all that has been elsewhere said against it by the *Sultan* himself, the *Shub-khoon*, or night-assault, is declared to be *the best*, when the situation of the enemy is favourable to it; that is, when he is encamped on a plain, or in an open country. Particular directions are accordingly given for conducting this species of attack.
 
-It is in the same place directed, that if, in the hour of battle, any soldier fall back out of his station, he shall be instantly put to death; and that if any *Risáladár* turn his back to the enemy, he shall be put to death, *by his Sipahdár's own hand*.
+It is in the same place directed, that if, in the hour of battle, any soldier fall back out of his station, he shall be instantly put to death; and that if any *Risáladár* turn his back to the enemy, he shall be put to death, *by his Sipahdár’s own hand*.
 
 Any *Sipahdár* disobeying the orders herein given, or abandoning his guns to the enemy, or seeking his safety in flight, was, on due proof of the same, to be hung in public. On the other hand, if he distinguished himself, he was to be advanced in [rank and] *Jágeer*, and to have an elephant bestowed on him.
 
@@ -10118,7 +10113,7 @@ perfect his men in their excercise, and was to be responsible for any deficiency
 - 7. The standard of the *Sircar* was not to be moved backward and forward, but to remain on a march constantly under the immediate eye of the *Sipahdár*, and in charge of a guard belonging to the first *Risála*. When the corps took up its ground after a march, the standard was to be erected in the most secure part of the encampment.
 - 8. He was to take care, that the troops under his command encamped in regular order, and that the proper guards were placed and relieved every twenty-four hours.
 - 9. He was to give the guns, tumbrils, and ammunition stores, belonging to his *Kushoon*, in particular charge to the *Risáladárs*, who were to take care that every thing appertaining thereto was in constant readiness for service. If any repairs of the articles in question should be wanting, or if there should be any other deficiency in them, the said *Risáladárs* were immediately to report the same to their *Sipahdár*, who was to give directions for supplying what was necessary, and for the execution of the requisite repairs.
-- 10. The guns and tumbrils were, on a march and in action, to be attached to the *Sipahdár's* own *Risála*.[^fn-p0627-1] When the corps was encamped, they were, in like manner, to be stationed, the guns in front, and the tumbrils in the rear of his *Risála*.
+- 10. The guns and tumbrils were, on a march and in action, to be attached to the *Sipahdár’s* own *Risála*.[^fn-p0627-1] When the corps was encamped, they were, in like manner, to be stationed, the guns in front, and the tumbrils in the rear of his *Risála*.
 - 11. The *Sipahdár* was to recommend to the Presence a person properly qualified (and particularly in point of reading and writing) to fill the office of *Sur* (or *Head*) *Yusákchy* (or brigade-major). The duty of this officer will be described in the proper place.
 #### II. *The Bukhshy and Mútusuddies*.
 
@@ -10173,7 +10168,7 @@ He may be compared with the *Naig* of the British native infantry of India. If h
 
 #### IX. *The Yuzukdárs.*
 
-The word يزك (*yuzuk*) properly signifies a guard: it is also applied, in Tippoo Sultan's regulations, to a sentinel's post, as well as to a specific number of men; that is, as I suppose, six rank and file. The word *Yuzukdár* would strictly mean a centinel ; but it appears to have been likewise used to denote a private soldier, or rank and file in general.
+The word يزك (*yuzuk*) properly signifies a guard: it is also applied, in Tippoo Sultan’s regulations, to a sentinel’s post, as well as to a specific number of men; that is, as I suppose, six rank and file. The word *Yuzukdár* would strictly mean a centinel ; but it appears to have been likewise used to denote a private soldier, or rank and file in general.
 
 If the *Yuzukdár* sat down, or neglected to move about, while posted as a centinel, he was to receive a hundred strokes of a cane. If he was found sleeping, or if any thing under his charge was stolen during his guard, he was to be punished with five hundred strokes. He was to render strict obedience to the *Dufaadár* ; and, failing herein, he was to receive a hundred strokes. When judged deserving of promotion, he was to be made a *Dufaadár*.
 
@@ -10226,11 +10221,11 @@ Of the ships to be built, twenty were to be line of battle, and twenty large fri
 - 6 Line of battle Ships, *viz.*
 - 3 of 72 guns each, and
 - 3 . . 62 . . d°
-- The 72's were to mount 30 guns, twenty-four pounders
+- The 72’s were to mount 30 guns, twenty-four pounders
 - 30 . . . . eighteen . . . . d°
 - 6 . . . . twelve . . . . . . d°
 - 6 . . . . nine . . . . . . d°
-- The 62's were to mount 24 guns, eighteen . . . . d°
+- The 62’s were to mount 24 guns, eighteen . . . . d°
 - 24 . . . . twelve . . . . . . d°
 - 4 . . . . twenty-four . . d°
 - 10 . . . . six . . . . . . . . d°
@@ -10433,29 +10428,29 @@ The above *Teep* being composed of 2 *Yooz*, of 30 men each, *viz.*
 | 63 Privates, from 21 to 30 *fanams* each : calculated at 3 *pagodas* | 189 | 0 |
 |  | 222 | 8 |
 | *Carried forward* | 592 | 5½ |
-| *Pagodas. Fanams.* |  |  |
-| *Brought forward* 592 5½ |  |  |
+|  | *Pagodas.* | *Fanams.* |
+| *Brought forward* | 592 | 5½ |
 | 4th Artificers : |  |  |
-| 2 Smiths 2 Carpenters } . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19 0 |  |  |
+| 2 Smiths 2 Carpenters } . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 19 | 0 |
 | 5th Officers and Staff : |  |  |
-| First Officer, pay 80 *Imaumies*, or *rupees*, (including horse). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24 0 |  |  |
-| Second dº . . 60 *rupees* (without horse) . . . . . . . . . . . 18 0 |  |  |
-| Third dº . . 50 . . dº . . . . . . (dº) . . . . . . . . . . . . 15 0 |  |  |
-| Fourth dº . . 50 . . dº . . . . . . (dº) . . . . . . . . . . . . 15 0 |  |  |
-| 72 0 |  |  |
+| First Officer, pay 80 *Imaumies*, or *rupees*, (including horse). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 24 | 0 |
+| Second dº . . 60 *rupees* (without horse) . . . . . . . . . . . | 18 | 0 |
+| Third dº . . 50 . . dº . . . . . . (dº) . . . . . . . . . . . . | 15 | 0 |
+| Fourth dº . . 50 . . dº . . . . . . (dº) . . . . . . . . . . . . | 15 | 0 |
+|  | 72 | 0 |
 | Staff : |  |  |
-| 2 Pilots, at from 100 to 150 *rupees*, or 45 *pagodas* each 90 0 |  |  |
-| 2 *Dároghas*, at 7½ *pagodas* each . . . . . . . . . . . . 15 0 |  |  |
-| 1 Physician and Surgeon (in one) . . . . . . . . . . . . 9 0 |  |  |
-| 1 *Mirzáey Duftur* . . . . . . . . . . . . . . . . . . . . . 11 0 |  |  |
-| 125 0 |  |  |
-| Total monthly expence of a frigate while in port . . . . . . . . . 808 5 |  |  |
-| Expence of twenty frigates . . . . . . . . . . . . . . . . 16,171 *pagodas* |  |  |
-| Add twenty line of battle Ships . . . . . . . . . . . . . 29,431 |  |  |
-| Total monthly expence of forty ships in port, exclusive of wear and tear, ammunition, stores, &c. . . . . . . . . . . . . . . . . . . . 45,602 *Cantarai pagodas* |  |  |
-| Or nearly . . . . . . . . . . . . . . . . . . . . . . . 38,000 *Star pagodas* |  |  |
-| Being, at eight shillings the *Star pagoda*, . . . . £15,200 *sterling* |  |  |
-| Or, per annum . . . . . . . . . . . . . . . . £182,400[^fn-p0643-1] |  |  |
+| 2 Pilots, at from 100 to 150 *rupees*, or 45 *pagodas* each | 90 | 0 |
+| 2 *Dároghas*, at 7½ *pagodas* each . . . . . . . . . . . . | 15 | 0 |
+| 1 Physician and Surgeon (in one) . . . . . . . . . . . . | 9 | 0 |
+| 1 *Mirzáey Duftur* . . . . . . . . . . . . . . . . . . . . . | 11 | 0 |
+|  | 125 | 0 |
+| Total monthly expence of a frigate while in port . . . . . . . . . | 808 | 5 |
+| Expence of twenty frigates . . . . . . . . . . . . . . . . | 16,171 *pagodas* |  |
+| Add twenty line of battle Ships . . . . . . . . . . . . . | 29,431 |  |
+| Total monthly expence of forty ships in port, exclusive of wear and tear, ammunition, stores, &c. . . . . . . . . . . . . . . . . . . . | 45,602 *Cantarai pagodas* |  |
+| Or nearly . . . . . . . . . . . . . . . . . . . . . . . | 38,000 *Star pagodas* |  |
+| Being, at eight shillings the *Star pagoda*, . . . . | £15,200 *sterling* |  |
+| Or, per annum . . . . . . . . . . . . . . . . | £182,400[^fn-p0643-1] |  |
 
 The above pay and allowances were to be received by the men and officers when on shore. When afloat, or embarked, they were, in addition thereto, to receive the rations to be presently stated.
 
@@ -10537,14 +10532,14 @@ The *Meer Yumms*, *Meer Buhrs*, and *Serishtedárs*, attached to the three sever
 
 To the foregoing ordinance is subjoined a supplementary section, dated 24th of *Tukky*, year *Sáz*, or A.M. 1225,[^fn-p0647-2] containing a detailed statement of the establishment of artificers appointed for the service of the three dock-yards of *Jumálábád*, *Wájidábád*, and *Májidábád*, of which the following is an abstract.
 
-| *Men.* | *Monthly Pay and Subsistence. Cantarai Pagodas.* |  |
+|  | *Men.* | *Monthly Pay and Subsistence. Cantarai Pagodas.* |
 | --- | --- | --- |
 | Carpenters (including three *Chowdries* and twelve *Dufaadárs*, and divided into twelve gangs of ten men, inclusive of one *Dufaadár* | 123 | 316 |
 | Smiths (including two *Chowdries* and four *Dufaadárs*) and divided in like manner into four gangs of eight men each, inclusive of one *Dufaadár* | 34 | 94 |
 | Total artificers to each dock-yard | 157 | 410 |
 | Three dock-yards | 471 | 1,230 |
-| Being per annum ......... *Cantarai pagodas* | 14,760 |  |
-| Or *Star pagodas* | 12,300 |  |
+| Being per annum ......... *Cantarai pagodas* |  | 14,760 |
+| Or *Star pagodas* |  | 12,300 |
 
 which, at eight shillings the *Star pagoda*, makes . . . . . . . . . . . . . . . *£*4,920 sterling  
 If this sum be added to . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . *£*182,400  
@@ -10703,37 +10698,37 @@ N. B. Each gun was in length two *dirais* (or *guz*) and a half [about seven fee
 
 Two *Jowks* of *Burkundáz*, or matchlock-men, each consisting of :
 
-|  |  |  |
-| --- | --- | --- |
-| 1 *Jowkdár*, pay 3 *pagodas* 6 *fanams* : subsistence 10 *pagodas*, calculated at 2 *fanams* on 50 men . . . . . . 13 6 ——— |  |  |
-| Carried forward . . . . . . . . . . . . . . . . . . . . . . . . . . 71 |  |  |
-| *Pay per man.* *Pagodas. Fanams.* | *Total number of men.* |  |
-| Brought forward . . . . . . . . . . . . | 71 |  |
-| 5 *Jumaadárs*, pay 3 *pagodas* 6 *fanams* : subsistence 9 *fanams*, calculated at 1 *fanam* on 9 men. . . . . . . | 4 | 5 |
-| 45 Privates. . . . at each . . . . . . . . . . . . . . . . . . . . . | 3 | 6 |
-| 5 *Nujm-wálehs* |  |  |
-| ——— The two *Jowks* . . . . . . . . . . . . . . . . . . . . . . . | 112 |  |
-| Two *Jowks* of *Khulásies*,[^fn-p0654-1] each *Jowk* consisting as follows : |  |  |
-| 1 *Jowkdár*, pay 2 *pagodas* : subsistence 12 *pagodas*, calculated on 60 men at 2 *pagodas* each. . . . . . . . . . | 14 | 0 |
-| 6 *Dufaadárs*, pay 2 *pagodas* 7 *fanams* : subsistence 9 *fanams*, calculated on 9 men at 1 *fanam* each . . . . . | 3 | 6 |
-| 54 Privates. . . . at each . . . . . . . . . . . . . . . . . . . . . | 2 | 4 |
-| ——— The two *Jowks* . . . . . . . . . . . . . . . . . . . . . . . | 122 |  |
-| The guns were drawn each by twelve bullocks having three men (drivers) attached to them . . . . . . . . . . . . . . . . . . . . . | 6 |  |
-| The two tumbrils were drawn by forty bullocks, having ten drivers attached | 10 |  |
-| There was, besides, an ammunition cart to each *Kushoon*, drawn by twenty bullocks, having five drivers attached to them. . . . . . . . . . | 5 |  |
-| To twelve spare bullocks, drivers . . . . . . . . . . . . . . . . . . . . . | 2 |  |
-| Spare cart drawn by eight bullocks, with drivers . . . . . . . . . . | 2 |  |
-| Two *Chowdries*[^fn-p0654-2] of bullocks, with their assistants[^fn-p0654-3] . . . . . . . . . | 23 |  |
-| To the whole of the bullock-drivers belonging to the guns were attached four *Dufaadárs* . . . . . . . . . . . . . . . . . . . . . . | 4 |  |
-| A *Dárogha* over the whole . . . . . . . . . . . . . . . . . . . . . . . . | 1 |  |
-| One camel-driver to two camels, carrying 108 rockets . . . . . . . . . . | 1 |  |
-| One *Moallum*, or teacher of the *Koran*. . . . . . . . . . . . . . . . . | 1 |  |
-| 360 |  |  |
-| Add . . . . . . . . . . . . . . . | 1,392 |  |
-| Total strength of the *Kushoon* (including all descriptions of men) . . . . . . | 1,752 |  |
-| Those carrying firelocks amounted to......................... 1,146 |  |  |
-| Total of twenty-seven *Kushoons*............................ 47,304 |  |  |
-| and of firelocks .............................. 30,942 |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| 1 *Jowkdár*, pay 3 *pagodas* 6 *fanams* : subsistence 10 *pagodas*, calculated at 2 *fanams* on 50 men . . . . . . | 13 | 6 | ——— |
+| Carried forward . . . . . . . . . . . . . . . . . . . . . . . . . . |  |  | 71 |
+|  | *Pay per man.* *Pagodas. Fanams.* |  | *Total number of men.* |
+| Brought forward . . . . . . . . . . . . |  |  | 71 |
+| 5 *Jumaadárs*, pay 3 *pagodas* 6 *fanams* : subsistence 9 *fanams*, calculated at 1 *fanam* on 9 men. . . . . . . | 4 | 5 |  |
+| 45 Privates. . . . at each . . . . . . . . . . . . . . . . . . . . . | 3 | 6 |  |
+| 5 *Nujm-wálehs* |  |  |  |
+| ——— The two *Jowks* . . . . . . . . . . . . . . . . . . . . . . . |  |  | 112 |
+| Two *Jowks* of *Khulásies*,[^fn-p0654-1] each *Jowk* consisting as follows : |  |  |  |
+| 1 *Jowkdár*, pay 2 *pagodas* : subsistence 12 *pagodas*, calculated on 60 men at 2 *pagodas* each. . . . . . . . . . | 14 | 0 |  |
+| 6 *Dufaadárs*, pay 2 *pagodas* 7 *fanams* : subsistence 9 *fanams*, calculated on 9 men at 1 *fanam* each . . . . . | 3 | 6 |  |
+| 54 Privates. . . . at each . . . . . . . . . . . . . . . . . . . . . | 2 | 4 |  |
+| ——— The two *Jowks* . . . . . . . . . . . . . . . . . . . . . . . |  |  | 122 |
+| The guns were drawn each by twelve bullocks having three men (drivers) attached to them . . . . . . . . . . . . . . . . . . . . . |  |  | 6 |
+| The two tumbrils were drawn by forty bullocks, having ten drivers attached |  |  | 10 |
+| There was, besides, an ammunition cart to each *Kushoon*, drawn by twenty bullocks, having five drivers attached to them. . . . . . . . . . |  |  | 5 |
+| To twelve spare bullocks, drivers . . . . . . . . . . . . . . . . . . . . . |  |  | 2 |
+| Spare cart drawn by eight bullocks, with drivers . . . . . . . . . . |  |  | 2 |
+| Two *Chowdries*[^fn-p0654-2] of bullocks, with their assistants[^fn-p0654-3] . . . . . . . . . |  |  | 23 |
+| To the whole of the bullock-drivers belonging to the guns were attached four *Dufaadárs* . . . . . . . . . . . . . . . . . . . . . . |  |  | 4 |
+| A *Dárogha* over the whole . . . . . . . . . . . . . . . . . . . . . . . . |  |  | 1 |
+| One camel-driver to two camels, carrying 108 rockets . . . . . . . . . . |  |  | 1 |
+| One *Moallum*, or teacher of the *Koran*. . . . . . . . . . . . . . . . . |  |  | 1 |
+|  |  |  | 360 |
+| Add . . . . . . . . . . . . . . . |  |  | 1,392 |
+| Total strength of the *Kushoon* (including all descriptions of men) . . . . . . |  |  | 1,752 |
+| Those carrying firelocks amounted to......................... |  |  | 1,146 |
+| Total of twenty-seven *Kushoons*............................ |  |  | 47,304 |
+| and of firelocks .............................. |  |  | 30,942 |
 
 It appears by the foregoing statement, that a considerable change had been made in the formation of a *Kushoon*, since the period when the establishment given in the *Futhúl Mújáhideen* was formed; the strength of a *Kushoon* consisting then (including all descriptions, as above) of 2,928 men, of which number 2,400 appear to have carried muskets.
 
@@ -10741,7 +10736,7 @@ It is not, however, to be inferred from this circumstance, that the aggregate am
 
 In order to arrive at the total amount of the regular foot forces of Tippoo Sultan, at the period immediately in question (or 1793), we must
 
-| *Men.* | *Firelocks.* |  |
+|  | *Men.* | *Firelocks.* |
 | --- | --- | --- |
 | make the following additions to the foregoing enumeration | 47,304 | 30,942 |
 | Monsieur Vigie’s [^fn-p0655-1] (formerly Lally’s) corps, 500 Europeans and 500 *Sepoys*. | 1,000 | 800 |
@@ -10756,18 +10751,18 @@ N.B. To this corps (the monthly expence of which is stated by the *Sultan* himse
 | *Bildars*, or pioneers | 735 |  |
 | Elephant-drivers to seven elephants attached to the heavy guns | 7 |  |
 | Carried forward | 51,014 | 32,606 |
-| Men. Firelocks. |  |  |
-| Brought forward .... 51,014 32,606 |  |  |
-| *Khulásies* (or gun lascars) to the heavy park, fourteen *Jowks* including *Jowkdárs*.................... 714 |  |  |
-| Add also the following establishment of artillery men: To the four long brass guns (*viz.* two long eighteen-pounders and two long eight-pounders). 4 *Surkheels* and } (Pay the same as those of the 56 Gunners } *Kushoons*.) ............ 60 56 |  |  |
-| To the 10 iron battering guns (*viz.* six twenty-four pounders and four ten-pounders) : 10 *Surkheels*, pay 9 *pagodas* each } .............. 140 Gunner, 3 *pagodas* 9 *fanams* } 150 140 |  |  |
-| To the six howitzers : 6 *Surkheels*, pay 6 *pagodas* each } 36 Gunners .................. } 42 36 |  |  |
-| Drivers to one hundred carts, drawn by three hundred bullocks, and appropriated to the carriage of the *Sultan’s* baggage . . . . . . . . . . . . . . . . . . . . . . . 100 |  |  |
-| For bringing in forage to the above, forty-eight bullocks and fifty-two bullock-men, including *Dárogha* and three *Chowdries* . . . . . . . . . . . . . . . . . . . . . . . . . . . 52 |  |  |
-| *Chowdries* and *Dufaadárs* to 636 hired carts attached to the heavy park. . . . . . . . . . . . . . . . . . . . . . . . . . — |  |  |
-| Artificer’s yard . . . . . . . . . . . . . . . . . . . . . . . . . . . 625 |  |  |
-| One General in Chief of Infantry (at the monthly pay of 240 pagodas) 1 *Yusákchy* or aid-de-camp to ditto, and 1 *Mútusuddy* to ditto. . . . . . . . . . . . . . . . . . . . . . . . 3 |  |  |
-| In all . . 52,760 [^fn-p0656-1] 32,838 |  |  |
+|  | Men. | Firelocks. |
+| Brought forward .... | 51,014 | 32,606 |
+| *Khulásies* (or gun lascars) to the heavy park, fourteen *Jowks* including *Jowkdárs*.................... | 714 |  |
+| Add also the following establishment of artillery men: To the four long brass guns (*viz.* two long eighteen-pounders and two long eight-pounders). 4 *Surkheels* and } (Pay the same as those of the 56 Gunners } *Kushoons*.) ............ | 60 | 56 |
+| To the 10 iron battering guns (*viz.* six twenty-four pounders and four ten-pounders) : 10 *Surkheels*, pay 9 *pagodas* each } .............. 140 Gunner, 3 *pagodas* 9 *fanams* } | 150 | 140 |
+| To the six howitzers : 6 *Surkheels*, pay 6 *pagodas* each } 36 Gunners .................. } | 42 | 36 |
+| Drivers to one hundred carts, drawn by three hundred bullocks, and appropriated to the carriage of the *Sultan’s* baggage . . . . . . . . . . . . . . . . . . . . . . . | 100 |  |
+| For bringing in forage to the above, forty-eight bullocks and fifty-two bullock-men, including *Dárogha* and three *Chowdries* . . . . . . . . . . . . . . . . . . . . . . . . . . . | 52 |  |
+| *Chowdries* and *Dufaadárs* to 636 hired carts attached to the heavy park. . . . . . . . . . . . . . . . . . . . . . . . . . | — |  |
+| Artificer’s yard . . . . . . . . . . . . . . . . . . . . . . . . . . . | 625 |  |
+| One General in Chief of Infantry (at the monthly pay of 240 pagodas) 1 *Yusákchy* or aid-de-camp to ditto, and 1 *Mútusuddy* to ditto. . . . . . . . . . . . . . . . . . . . . . . . | 3 |  |
+| In all . . | 52,760 [^fn-p0656-1] | 32,838 |
 
 The total of the foot forces amounted, however, according to an abstract in the *Sultan’s* own hand, to 52,774 men, making a difference in the two statements of fourteen men : which may either be referred to the omission (on account of the great obscurity of the passage in the original) of the *Chowdries*, &c. attached to the hired carts, or to some other petty error in the detail.
 
@@ -10946,7 +10941,7 @@ The foregoing seems to have been the establishment of *Kuzzáks*, or *Looties*, 
 [^fn-p0579-2]: (28) That is in A. H. 1172, or A. D. 1759.
 [^fn-p0579-3]: (29) Here, again, our author has omitted mentioning, in what relation Abdûl Hukeem stood to his predecessor: but it is most probable that he was a younger brother of the Kureem Meea, who was engaged in the conspiracy against Nâsir Jung.
 [^fn-p0580-1]: (30) He was governor of *Dhârwâr* on the part of the *Soubah* of the *Decan*.
-[^fn-p0581-1]: (31) Abdûl Hukeem, on this occasion, gave his daughter in marriage to Hyder's second son, Kureem Sâheb, whose sister (by the same mother) was bestowed upon Kheera Meea, the eldest son of the *Patan* chief.
+[^fn-p0581-1]: (31) Abdûl Hukeem, on this occasion, gave his daughter in marriage to Hyder’s second son, Kureem Sâheb, whose sister (by the same mother) was bestowed upon Kheera Meea, the eldest son of the *Patan* chief.
 [^fn-p0582-1]: (32) For a very particular account of the singular practice of *Dhurna*, the reader is referred to a most curious communication from Lord Teignmouth, in the Asiatic Researches.
 [^fn-p0583-1]: (33) It is well known, that the famous adventurer, spoken of in the text, became still more conspicuous, at a later period, during which he furnished considerable employment to the British forces in *Mysore*. It was on this occasion, that Lord Viscount Wellington (then the Honorable Colonel Wellesly) gave that earnest of the consummate military skill and enterprizing spirit, of which he subsequently afforded so many eminent proofs, in the course of the Mahrattah war of 1803-4, but of which the most brilliant evidence was reserved for another period, and a still more arduous theatre.
 
@@ -10956,21 +10951,21 @@ The foregoing seems to have been the establishment of *Kuzzáks*, or *Looties*, 
 [^fn-p0584-1]: (*) Original مهرّته or مرتّه which I take to be the word alluded to by Colonel Wilks, at page xxiii of his Preface.
 [^fn-p0584-2]: (†) Original سروچشم “head and eyes.”
 [^fn-p0585-1]: (*) Meaning the English, the Mahrattahs, and the Nizâm.
-[^fn-p0585-2]: (†) In the Sultan's reference to them they are said to be *four*.
+[^fn-p0585-2]: (†) In the Sultan’s reference to them they are said to be *four*.
 [^fn-p0585-3]: (‡) That is, Mahommed Rizâ.
 [^fn-p0585-4]: (§) Corresponding to the 10th June 1794.
 [^fn-p0585-5]: (||) The original signature, in this place, appears, in the Canarese character. It is, probably, that of Purnia. Thereis another signature rather obscurely written, which may be read Budrûz Zumân. It is not the least curious circumstance attending this opinion, in which the Mahrattahs are called *infidels*, that it should have been subscribed (as there is reason to believe it was) by a Hindoo ! availing himself of the confusion of the moment, he effected his escape, and collecting together a numerous force, which the recent subversion of the Mahommedan dynasty of *Mysore* made particularly easy, made head for a considerable time against the British army. He was in the end, however, defeated and slain, in an action with Colonel Wellesley, on the 10th September 1800.
 [^fn-p0587-1]: (34) Which, according to the *Ubjud* notation, amounts to 1199 A.H.
 [^fn-p0587-2]: (35) It is not stated by my author, on what side the difficulty, here spoken of, lay : but it was, of course, on that of Tippoo Sultan.
-[^fn-p0588-1]: (36) Meer Hûsain Ali says, that he lived five years after his restoration to his principality; which would place his death in the early part of the year 1792. It would also appear, from the same authority, that the actual Chief of *Shânoor*, at the period of the peace of 1792, was Abdûl Khyre Khân. I am unable to reconcile these statements with the account given by Captain Moore (in his interesting narrative of the operations of Captain Little's detachment) of his interview, in April 1792, with the *Nabob* of *Shânoor* whom he designates Abdûl Hukeem Khân. It is possible, that he may have mistaken the name of the ruling chief; and what favors this conjecture is, the circumstance of his calling that chief, on the same occasion, the *brother* (*i. e.* the brother-in-law) of Tippoo; an appellation which, it is evident, belonged not to Abdûl Hukeem, but to his son, Abdûl Khyre. In the “ Historical and Political View of the *Decan*,” of which I am not in possession, but which is quoted by Captain Moore, Abdûl Hukeem Khân is said to have been “ the *seventh* in lineal descent, as “ occupant, and the *fourth*, as *sovereign ruler* of *Shânoor* and its dependencies. The former part of this statement agrees exactly with the detailed genealogy given in the present article, Abdûl Hûkeem having been the *seventh* in descent from Jubbâr Meea, the first occupant of the principality in question. What is meant by his being the *fourth sovereign* ruler of it, is not equally apparent; since Hûsain Ali says nothing of Abdûl Ghuffâr Khân's (who must have been the *first* of those rulers) having attained to, or assumed, a state of absolute independence. But there is a passage in his account of Ibraheem Khân, the fourth chief of the *Patan* dynasty of *Kurnool*, which may serve to explain this point. That chief is there said to have obtained from Khân Jehân Kokeh, the viceroy of the *Decan*, instead of the usual patent of confirmation in his *Jâgeer*, a new grant, in which the former stipulations,[^fn-p0588-2] whatever they might have been, were wholly omitted. Now, as Abdûl Ghuffâr Khân is stated to have paid his court to the same viceroy, it is not improbable that he was equally successful on that occasion with his countryman. But however this might be, it is certain, that the claims of these chiefs to absolute independence or sovereign rule, if ever advanced, were far from being recognized by the subsequent viceroys of the *Decan*.
+[^fn-p0588-1]: (36) Meer Hûsain Ali says, that he lived five years after his restoration to his principality; which would place his death in the early part of the year 1792. It would also appear, from the same authority, that the actual Chief of *Shânoor*, at the period of the peace of 1792, was Abdûl Khyre Khân. I am unable to reconcile these statements with the account given by Captain Moore (in his interesting narrative of the operations of Captain Little’s detachment) of his interview, in April 1792, with the *Nabob* of *Shânoor* whom he designates Abdûl Hukeem Khân. It is possible, that he may have mistaken the name of the ruling chief; and what favors this conjecture is, the circumstance of his calling that chief, on the same occasion, the *brother* (*i. e.* the brother-in-law) of Tippoo; an appellation which, it is evident, belonged not to Abdûl Hukeem, but to his son, Abdûl Khyre. In the “ Historical and Political View of the *Decan*,” of which I am not in possession, but which is quoted by Captain Moore, Abdûl Hukeem Khân is said to have been “ the *seventh* in lineal descent, as “ occupant, and the *fourth*, as *sovereign ruler* of *Shânoor* and its dependencies. The former part of this statement agrees exactly with the detailed genealogy given in the present article, Abdûl Hûkeem having been the *seventh* in descent from Jubbâr Meea, the first occupant of the principality in question. What is meant by his being the *fourth sovereign* ruler of it, is not equally apparent; since Hûsain Ali says nothing of Abdûl Ghuffâr Khân’s (who must have been the *first* of those rulers) having attained to, or assumed, a state of absolute independence. But there is a passage in his account of Ibraheem Khân, the fourth chief of the *Patan* dynasty of *Kurnool*, which may serve to explain this point. That chief is there said to have obtained from Khân Jehân Kokeh, the viceroy of the *Decan*, instead of the usual patent of confirmation in his *Jâgeer*, a new grant, in which the former stipulations,[^fn-p0588-2] whatever they might have been, were wholly omitted. Now, as Abdûl Ghuffâr Khân is stated to have paid his court to the same viceroy, it is not improbable that he was equally successful on that occasion with his countryman. But however this might be, it is certain, that the claims of these chiefs to absolute independence or sovereign rule, if ever advanced, were far from being recognized by the subsequent viceroys of the *Decan*.
 [^fn-p0589-1]: (1) Corresponding with 25th March 1793.
 [^fn-p0589-2]: (2) Corresponding with the 2d April 1794.
-[^fn-p0589-3]: (3) See Sale's *Koran*, Chapters XVI and XXX.
+[^fn-p0589-3]: (3) See Sale’s *Koran*, Chapters XVI and XXX.
 [^fn-p0590-1]: (4) The term *Mulikût Tûjâr* properly signifies “ Prince of merchants,” and is a title given in *Persia*, exclusively, I believe, to the chief, or, at least the most favoured merchant of the kingdom.
-[^fn-p0590-2]: (5) Thus, in the above enumeration, sulphur and silk stuffs were among the articles to be imported, the rest being articles of exportation. For a more detailed list of the exports and imports of *Mysore*, the reader is referred to Colonel Beatson's View, page 171 of the Appendix.
-[^fn-p0591-1]: (6) This case is qualified by the usual deprecatory expression "which God forbid!"
+[^fn-p0590-2]: (5) Thus, in the above enumeration, sulphur and silk stuffs were among the articles to be imported, the rest being articles of exportation. For a more detailed list of the exports and imports of *Mysore*, the reader is referred to Colonel Beatson’s View, page 171 of the Appendix.
+[^fn-p0591-1]: (6) This case is qualified by the usual deprecatory expression “which God forbid!”
 [^fn-p0591-2]: (7) That is, not by any clerk or secretary.
-[^fn-p0591-3]: (8) This article is in the hand-writing of the *Sultan*. Here the *Sultan's* usual signature is *prefixed* as well as *added* to the article. It appears at the *end* of all the other articles. This signature consisted of the words *Nubby Málik*, written in the contracted form of a cypher.
+[^fn-p0591-3]: (8) This article is in the hand-writing of the *Sultan*. Here the *Sultan’s* usual signature is *prefixed* as well as *added* to the article. It appears at the *end* of all the other articles. This signature consisted of the words *Nubby Málik*, written in the contracted form of a cypher.
 [^fn-p0592-1]: (9) Besides the instructions addressed directly to the *Mulikût Tújâr* department, other orders, relating to the same branch of the public service, are contained in the regulations for the revenue department. These I have incorporated with the present article.
 [^fn-p0592-2]: (10) In the original خضري والياسي *Khizries* and *Eliâsies*, here meant for ships : but of what particular class, or whether there was any difference between them, does not distinctly appear. *Khizr* is the name of a prophet, sometimes confounded with *Elias* : and as the tradition, or legend, respecting the former, respresents him as a sort of tutelary guardian of the waters, this is probably the reason of both of their names being used by Tippoo to denote ships of war, which I suppose to be exclusively intended in this place.
 [^fn-p0593-1]: (11) Which, accordingly, appears in the instructions to the *Meer Asof*, or revenue department.
@@ -10980,18 +10975,18 @@ The foregoing seems to have been the establishment of *Kuzzáks*, or *Looties*, 
 [^fn-p0593-5]: (15) On account of the pirates which infested them.
 [^fn-p0594-1]: (16) The meaning is, that they were to be escorted till out of the reach of danger from the pirates, “ who,” says the *Sultan* in another place, “ float on the waters of our coasts like so many air “ bubbles, and for the destruction and capture of whom every possible stratagem must be employed.”
 [^fn-p0594-2]: (17) For the same purpose, 810 *utls* were directed to be sent annually by the *Asof* of *Seringapatam* to *Jumâlâbâd*, and 7200 *utls* to *Nugr* : I suspect, however, that for 810 we should read 8100. For some account of the *utl*, the reader is referred to Note 5 of Appendix B.
-[^fn-p0594-3]: (18) The official seals, here mentioned, are described in one of the *Sultan's* letters, not included in the present volumes. They were constructed and transmitted to the factories some time in
+[^fn-p0594-3]: (18) The official seals, here mentioned, are described in one of the *Sultan’s* letters, not included in the present volumes. They were constructed and transmitted to the factories some time in
 [^fn-p0595-1]: (19) The two last articles (*viz*. wax and honey) are added from the instructions to the *Meer Asofs*, or revenue department.
 [^fn-p0595-2]: (20) The merchants building *large* ships would, of course, agreeably to the stipulation contained in the seventh article of Section I, be exempted from this prohibition.
 [^fn-p0595-3]: (21) That is, an *utl* of light, in contra-distinction to one of *full*, or complete weight. The terms *khâm* (unripe) and *poakhteh* (ripe) when applied to weights or measures of the same denomination, denote respectively *small* and *great*. Thus a *poakhteh* (or *pucka*) *seer* means a large *seer*, and a *khâm* (or *kucha*) *seer* a small one.
-[^fn-p0595-4]: (*) See Prefatory Remarks, on the *Sultan's Kalendar*.
+[^fn-p0595-4]: (*) See Prefatory Remarks, on the *Sultan’s Kalendar*.
 [^fn-p0595-5]: (†) Thus it appears that, at this time, the *Sultan* had a factory at the port of *Juddah*, which, however, must have been subsequently withdrawn, as no mention is made of it i<sup>n</sup> the present regulations.
 [^fn-p0596-1]: (22) A *râhity* was the name given by Tippoo to the *Cantarai pagoda* of ten *fanams*; consequently, four lacks of *rahities* were equivalent to 3,20,000 *star pagodas*, or *£*128,000 sterling.
 [^fn-p0596-2]: (23) Original طلا و نقره مسکوک و غير مسکوک that is, “gold and silver, coined and uncoined.” What was meant by purchasing “coined gold and silver,” I do not clearly comprehend. Perhaps coins suited to foreign markets might be intended.
 [^fn-p0596-3]: (24) There is a fuller enumeration of the articles in question in other places.
 [^fn-p0596-4]: (25) By cinnamon must be meant here, I conclude, the cassia lignea; as the true cinnamon is not, I believe, produced in *Mysore*.
 [^fn-p0596-5]: (26) Meaning, most probably, both exports and imports.
-[^fn-p0597-1]: (27) This is one of the *Sultan's* new names. I do not know to what place it was applied.
+[^fn-p0597-1]: (27) This is one of the *Sultan’s* new names. I do not know to what place it was applied.
 [^fn-p0597-2]: (28) Something is added, respecting the emoluments of these agents, which I omit, because I do not clearly understand the passage.
 [^fn-p0597-3]: (29) That is, the *Gûmâshtehs*, or agents, of the board of trade, might dispose of the commodities in question, to such merchants as chose to deal in them, and were precluded from procuring them, in any other manner, by the restrictive regulations of the *Sultan*.
 [^fn-p0598-1]: (30) It is usual to present *pawn* to the inferior classes of public officers and servants, on dismissing them to their stations. The superior orders receive, on such occasions, dresses and other marks of approbation.
@@ -11010,7 +11005,7 @@ The foregoing seems to have been the establishment of *Kuzzáks*, or *Looties*, 
 [^fn-p0601-2]: (43) The *Meer Sudoor* department superintended the forts and garrisons, the latter of which were, for the most part, composed of the troops called *Ehshâm*.
 [^fn-p0602-1]: (44) The *Meer Asofs* were at the head of the reveuue department, as the *Meer Meerâns* were at the head of the military department.
 [^fn-p0602-2]: (45) The *Meer Khâzins* had charge of the treasury, mint, &c.
-[^fn-p0602-3]: (46) Although not expressly stated in this place, yet it may be inferred, from other passages on similar occasions, that this record was to contain each individual's opinion.
+[^fn-p0602-3]: (46) Although not expressly stated in this place, yet it may be inferred, from other passages on similar occasions, that this record was to contain each individual’s opinion.
 [^fn-p0602-4]: (47) The use of a *Mulikût Tûjâr*, or any other commercial agent, with a military expedition, is not very obvious. Perhaps the *Sultan* had no other view in the measure, than that stated in Article 4 and Note 51 of the following Section.
 [^fn-p0602-5]: (48) That is (as I understand the passage) on their own account.
 [^fn-p0603-1]: (49) Original اکراصافان و عمال از مال خود تجارت نمایند مضایقه ندارد which may either mean, that they might employ their own *money* in commercial speculations, or traffic in such commodities as they possessed.
@@ -11059,7 +11054,7 @@ The foregoing seems to have been the establishment of *Kuzzáks*, or *Looties*, 
 [^fn-p0622-4]: (14) Corresponding to the month of July 1798.
 [^fn-p0623-1]: (1) I do not understand how this allusion applies to the *Nazarenes*, or Christians.
 [^fn-p0624-1]: (2) It has been elsewhere mentioned, that the compiler of this work was Zynûl Aabideen Khân Shoostry. (See Letter CXXXVII.)
-[^fn-p0624-2]: (3) Colonel Marriott's copy of the work must be a later edition than the original one, as it refers, on a certain occasion, to the battle fought near *Kòpul*, in A.H. 1200, with the Mahrattahs.
+[^fn-p0624-2]: (3) Colonel Marriott’s copy of the work must be a later edition than the original one, as it refers, on a certain occasion, to the battle fought near *Kòpul*, in A.H. 1200, with the Mahrattahs.
 [^fn-p0624-3]: (4) From a passage in the Introduction, I think it likely that one, at least, of these two missing chapters, treated of the obligations of true believers to wage war against the infidels.
 [^fn-p0624-4]: (5) Thus the terms کهکشان (galaxy) and ثریا (Pleiades) are applied, I do not know how, to different evolutions.
 [^fn-p0625-2]: (7) It would appear by this passage, that a *Kushoon* consisted, at this time, as well as in 1793, of four battalions, here called *Risálas*, but, at the latter period, *Teebs* or *Teeps*. See Appendix L.
@@ -11126,8 +11121,8 @@ The foregoing seems to have been the establishment of *Kuzzáks*, or *Looties*, 
 [^fn-p0652-2]: (10) Formerly called *Risâlas* : this last term seeming to be limited by the regulation of 1793 to the *Kushoons* composing the *Usud Ilhye Kuchurry*,
 [^fn-p0652-3]: (11) If the *Teep* was short of the full compliment, the *Teepdár* was to receive no more than the pay of a *Yoozdár*. This regulation was, of course, designed to stimulate the *Teepdár*, or *Risâladár*, to exert himself in keeping his corps complete. The same regulation appears to have applied to the subordinate officers.
 [^fn-p0652-4]: (12) The *Yooz* appears to have been what is elsewhere called a *Jowk*, or company. The latter term (like that of *Risâla*) was now confined, I believe, to the *Kushoons* forming the *Usud Ilhye Kuchurry*, and to the companies of rocket-men, gunners, &c.
-[^fn-p0652-5]: (13) It ought to be observed, that the pay of the fourth *Teep* was fixed through all the ranks on a reduced scale. Thus the *Teepdár*'s pay (including horse allowance) was only twenty-seven *pagodas* per month ; the *Yusákchy*'s, seven *pagodas* and a half ; the *Yoozdár*'s, fifteen *pagodas* ; the *Surkheel*'s, six *pagodas* ; the *Jumaadár*'s, five *pagodas* and one *fanam* ; and the Private's, four *pagodas* and two *fanams*. The men and officers of the fourth *Teep* were probably removed occasionally, and when meriting advancement, to the senior *Teeps*.
-[^fn-p0653-1]: (14) This pay considerably exceeded what the privates of the East-India Company's Sepoy corps receive.
+[^fn-p0652-5]: (13) It ought to be observed, that the pay of the fourth *Teep* was fixed through all the ranks on a reduced scale. Thus the *Teepdár*’s pay (including horse allowance) was only twenty-seven *pagodas* per month ; the *Yusákchy*’s, seven *pagodas* and a half ; the *Yoozdár*’s, fifteen *pagodas* ; the *Surkheel*’s, six *pagodas* ; the *Jumaadár*’s, five *pagodas* and one *fanam* ; and the Private’s, four *pagodas* and two *fanams*. The men and officers of the fourth *Teep* were probably removed occasionally, and when meriting advancement, to the senior *Teeps*.
+[^fn-p0653-1]: (14) This pay considerably exceeded what the privates of the East-India Company’s Sepoy corps receive.
 [^fn-p0653-2]: (15) The detail gives only 85; but, as there can be no doubt of the total (87) being right, it follows that there is some omission : possibly of a drummer and trumpeter. A similar discrepancy occurs in the specification of an *Usud Ilhye Kushoon*, on the formation of which the *Jowk* corresponded with the *Yooz*, and the *Risála* with the *Teep*.
 [^fn-p0653-3]: (16) Original تفنکچه
 [^fn-p0654-1]: (16) I am doubtful what the employment of these men was ; but I think it likely that they answered to our own *Lascars*.
@@ -11140,11 +11135,11 @@ The foregoing seems to have been the establishment of *Kuzzáks*, or *Looties*, 
 [^fn-p0658-1]: (23) Of these twenty-five thousand *Ehshâm* troops (armed, I believe, with swords and matchlocks) fifteen thousand were distributed among the several forts throughout the country. These were ordered to be relieved *annually*, and were paid at the computation of forty days to the month, and at the rate of two *pagodas* per man. The subsistence to their officers was fixed at two *fanams* and a quarter per man. The remaining ten thousand *Ehsham* were stationed at *Seringapatam*, or with the *Hûzoor*. The pay of the latter was two *pagodas* four *fanams* : and the subsistence of the officers, three *fanams* per man.
 [^fn-p0658-2]: (24) By the ordinance of March 1793, the regular cavalry was formed somewhat differently from the establishment of August 1793, as stated above. It then consisted of four *Kuchurries*, composed each of four *Mokubs*, the latter being of the same strength as those given in the text : consequently, the aggregate amount of the latter establishment exceeded that of the former by two *Mokubs*, or about seven hundred and fifty men.
 [^fn-p0658-3]: (25) It does not appear, why the number of horses exceeded that of men. Perhaps the difference might arise from some of the officers being allowed more than one horse.
-[^fn-p0658-4]: (26) But although neither the ordinance of March 1793, nor the *Sultan's* memoranda of the same year, furnish the details of a *Mokub*, or regiment, of regular cavalry, as then constituted, I find, in a regulation dated in February 1797, a specification of a *Kuchurry* of regular cavalry, of which an abstract follows. The *Kuchurry* in question is called, in the *Hûkm-nâmeh* here referred to, “ *Hafiz Sawâr e* “ *Uskur.*” Whether this was a newly formed corps, or an old one to which a new name was now given, I have not the means of ascertaining. The *Kuchurry* is stated to have consisted (including all descriptions) of 1,619 men and 1,582 horses : of the latter of which 1,562 were stable horses ; the remaining twenty belonged to the persons mounted on them. The whole were commanded by two *Bukhshies*, with the usual staff. The *Kuchurry* was divided into four *Mokubs* ; and each *Mokub* into four *Teeps* or *Teebs*. The *Teep* was composed of two *Yooz* ; and each *Yooz* divided into two stables.
+[^fn-p0658-4]: (26) But although neither the ordinance of March 1793, nor the *Sultan’s* memoranda of the same year, furnish the details of a *Mokub*, or regiment, of regular cavalry, as then constituted, I find, in a regulation dated in February 1797, a specification of a *Kuchurry* of regular cavalry, of which an abstract follows. The *Kuchurry* in question is called, in the *Hûkm-nâmeh* here referred to, “ *Hafiz Sawâr e* “ *Uskur.*” Whether this was a newly formed corps, or an old one to which a new name was now given, I have not the means of ascertaining. The *Kuchurry* is stated to have consisted (including all descriptions) of 1,619 men and 1,582 horses : of the latter of which 1,562 were stable horses ; the remaining twenty belonged to the persons mounted on them. The whole were commanded by two *Bukhshies*, with the usual staff. The *Kuchurry* was divided into four *Mokubs* ; and each *Mokub* into four *Teeps* or *Teebs*. The *Teep* was composed of two *Yooz* ; and each *Yooz* divided into two stables.
 [^fn-p0659-1]: (*) I take the *Shurbáshurn* to be another name for the *Yusákchy*.
 [^fn-p0659-2]: (†) The number of *Horses* composing a Stable would appear, by some documents, to have been twenty-two. This would make the number of Stable Horses to a *Kuchurry* no more than 1,408; which I do not know how to reconcile to the preceding detail.
 [^fn-p0660-1]: (27) The *Lootie*, or *Kuzzâk* cavalry, are said to receive no pay: in lieu of which they are allowed to retain whatever booty they can acquire.
-[^fn-p0574-4]: (*) *Serhutty* is situated, according to the map prefixed to Colonel Wilks's History of Mysore, about twelve miles north-east of *Lukmaiser*, which is placed about twenty miles north of *Shánoor*.
+[^fn-p0574-4]: (*) *Serhutty* is situated, according to the map prefixed to Colonel Wilks’s History of Mysore, about twelve miles north-east of *Lukmaiser*, which is placed about twenty miles north of *Shánoor*.
 [^fn-p0588-2]: (*) Original مشروطه
 [^fn-p0611-1]: (*) When it is recollected, that the pen spoken of was formed of a strong sharp-pointed *reed*, it will not, perhaps, appear incredible, that such an instrument should have inflicted a mortal wound.
 [^fn-p0625-1]: (6) [Unlinked note, p. lxix] Though not stated in this its proper place, it is elsewhere mentioned, that the promotion of a *Sipahdâr* was to be to the rank of *Sipah-sâlâr*, or commander (as it is explained) of two or three *Kushoons*.

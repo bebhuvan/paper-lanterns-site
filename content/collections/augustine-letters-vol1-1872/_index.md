@@ -252,27 +252,27 @@
   {
    "format": "epub",
    "file": "augustine-letters-vol1-1872.epub",
-   "bytes": 469650,
-   "sha256": "b792d753d14c2954441d2580ba0b9a87f331a6feb16f8e4004157951ccb4500f"
+   "bytes": 469448,
+   "sha256": "05f4fe59e5baf3168c67909a5ee838ad81ccac38ec398fe14c373aa22d6a9360"
   },
   {
    "format": "markdown",
    "file": "augustine-letters-vol1-1872.md",
-   "bytes": 1029979,
-   "sha256": "15f869462d92b38e5b8f9a1a10d4294bcf45f1f29d877a1ff929dc0a04b6c391"
+   "bytes": 1030673,
+   "sha256": "3112a623b92a3f9c81eca77271145ab5f9ad6fa8c4a7278b5d5c07246a606d03"
   },
   {
    "format": "tei",
    "file": "augustine-letters-vol1-1872.tei.xml",
-   "bytes": 1174459,
-   "sha256": "d4bc544b10540950b3af88f5baea8ca38cd4eea241001efedb5fbf1abc27a200"
+   "bytes": 1175153,
+   "sha256": "4716d8e1327f11df845066490abfc857f023ddba6170bb58228975bd24980c37"
   }
  ],
  "scan_base": "https://archive.org/download/worksofaureliusa06augu/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:29:37Z",
-  "source_ast_sha256": "9d3e8ec8e7d3ac3a2f1e946edfe9044adb564bc2a3f5fa9ef0c733e643bc9120",
+  "compiled_at": "2026-12-01T14:56:17Z",
+  "source_ast_sha256": "66efbbebaabacd12defd4b389d19cdacd013a7e11cbf35ac69a866b3a11811f5",
   "hugo_renderer_version": "1.0.0"
  }
 }

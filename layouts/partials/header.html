@@ -14,13 +14,14 @@
 <a class="sheet-search" href="{{ "/search/" | relURL }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>Search {{ lang.FormatNumber 0 (add $c.letters_all $c.curated_letters) }} letters</span></a>
 <nav class="sheet-nav" aria-label="Main">
 {{- $items := slice
-  (dict "href" "/collections/" "label" "Collections" "sub" (printf "%d whole volumes, from title page to index" $c.books) "on" (or (eq $here.Section "collections") (eq $here.Section "sets")))
+  (dict "href" "/collections/" "label" "Collections" "sub" (printf "%d whole letter volumes, from title page to index" $c.letter_books) "on" (or (and (eq $here.Section "collections") (ne $here.Params.collection "historical-diaries")) (eq $here.Section "sets")))
+  (dict "href" "/diaries/" "label" "Diaries" "sub" (printf "%d historical diaries and journals (%s entries)" $c.diary_books (lang.FormatNumber 0 $c.diary_entries)) "on" (or (eq $here.Section "diaries") (eq $here.Params.collection "historical-diaries")))
   (dict "href" "/letters/" "label" "Letters" "sub" (printf "%d single letters chosen by hand" $c.curated_letters) "on" (eq $here.Section "letters"))
-  (dict "href" "/essays/" "label" "Essays" "sub" (printf "%d essays, %d lectures, %d speeches" $c.essays $c.lectures $c.speeches) "on" (in (slice "essays" "lectures" "speeches") $here.Section))
   (dict "href" "/people/" "label" "People" "sub" (printf "%d people, as the volumes credit them" $c.people) "on" (eq $here.Section "people"))
   (dict "href" "/explore/" "label" "Explore" "sub" (printf "%d decades of letters, the %s to the %s" $c.decades $c.first $c.last) "on" (eq $here.Section "explore"))
   (dict "href" "/journal/" "label" "Journal" "sub" "Essays and notes from the making of Paper Lanterns" "on" (eq $here.Section "journal"))
   (dict "href" "/about/" "label" "About" "sub" "Why Paper Lanterns exists, and how it is made" "on" (eq $here.RelPermalink "/about/"))
+  (dict "href" "/essays/" "label" "Essays, lectures & speeches" "sub" (printf "Archive (not under active development) · %d essays, %d lectures, %d speeches" $c.essays $c.lectures $c.speeches) "on" (in (slice "essays" "lectures" "speeches") $here.Section))
 -}}
 <ol>
 {{- range $i, $it := $items }}

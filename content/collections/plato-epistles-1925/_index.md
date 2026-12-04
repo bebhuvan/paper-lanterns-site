@@ -103,13 +103,13 @@
  "text_direction": "ltr",
  "counts": {
   "letters": 13,
-  "notes": 1,
+  "notes": 131,
   "pages": 178,
   "dated_letters": 9
  },
  "provenance_tier": "community",
  "quality": {
-  "score": 84.0,
+  "score": 88.0,
   "out_of": 100.0,
   "pillars": [
    {
@@ -119,7 +119,7 @@
    },
    {
     "key": "structure",
-    "score": 21.0,
+    "score": 25.0,
     "out_of": 25.0
    },
    {
@@ -138,14 +138,14 @@
     "out_of": 10.0
    }
   ],
-  "flagged": 142,
+  "flagged": 11,
   "blockers": 0
  },
  "proof": {
   "total_pages": 178,
   "p1_proofed": 0,
   "verified": 0,
-  "machine_reread": 0
+  "machine_reread": 1
  },
  "page_kinds": "ffffffffffffffffffffffffnnnLLLLLLLnnLLLLLLLLLLLLLLLLLnnLLLLLLLLLLnnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLL.aaaaaaaaaaaaaaaaaaa.iiiiiiiiii",
  "page_runs": [
@@ -299,27 +299,27 @@
   {
    "format": "epub",
    "file": "plato-epistles-1925.epub",
-   "bytes": 153958,
-   "sha256": "e446191e922175271e973afca171a84485eeafbddcf55ceadf22fac3f58030c4"
+   "bytes": 155967,
+   "sha256": "297bd5c0a348d76649c8107c5adce54739a0345c3f7bb4596504ac1915ea2978"
   },
   {
    "format": "markdown",
    "file": "plato-epistles-1925.md",
-   "bytes": 264249,
-   "sha256": "0d323a15a30443fd820e677418d7e59a7ef8861effbc0ff939798f0056a20b48"
+   "bytes": 266264,
+   "sha256": "06bc5fd6bb75198f01e311ff3d4177a50339a3a087266c26b4d12b3a9cbb9583"
   },
   {
    "format": "tei",
    "file": "plato-epistles-1925.tei.xml",
-   "bytes": 301962,
-   "sha256": "8cea58a2887067b9fe6aa1ef7b9f98c540a81200213f85e3ace46202d0642527"
+   "bytes": 313386,
+   "sha256": "550b8f1303f54c0dd9695235771270fb1e590ea4844d8b5de37e1665fd20510b"
   }
  ],
  "scan_base": "https://archive.org/download/thirteenepistles0000plat/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:30:59Z",
-  "source_ast_sha256": "813444e740785a4f519f86110cca947d8cb14fb43b1282a55985487c934706a1",
+  "compiled_at": "2026-11-30T14:21:16Z",
+  "source_ast_sha256": "75e20553f5bf060eaf6c815c95f6d9d5a849f879f775fbbf7e6c037053ba342a",
   "hugo_renderer_version": "1.0.0"
  }
 }

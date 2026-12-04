@@ -97,13 +97,13 @@
  "text_direction": "ltr",
  "counts": {
   "letters": 218,
-  "notes": 735,
+  "notes": 736,
   "pages": 476,
   "dated_letters": 1
  },
  "provenance_tier": "community",
  "quality": {
-  "score": 95.0,
+  "score": 87.5,
   "out_of": 100.0,
   "pillars": [
    {
@@ -118,7 +118,7 @@
    },
    {
     "key": "notes",
-    "score": 15.0,
+    "score": 7.5,
     "out_of": 20.0
    },
    {
@@ -132,7 +132,7 @@
     "out_of": 10.0
    }
   ],
-  "flagged": 2,
+  "flagged": 5,
   "blockers": 0
  },
  "proof": {
@@ -209,27 +209,27 @@
   {
    "format": "epub",
    "file": "cicero-letters-vol4-1900.epub",
-   "bytes": 527119,
-   "sha256": "ecc6874bce216298953120b9837e405f41cf0a6c55a8f5597c3447548dfc9df8"
+   "bytes": 527100,
+   "sha256": "203f8fbf234f730909b4166b3332b14a983ccbd075a29ab81677acfe557b7101"
   },
   {
    "format": "markdown",
    "file": "cicero-letters-vol4-1900.md",
-   "bytes": 1081992,
-   "sha256": "1f7bd1dc7700f9bebe8bb066dd3b0773076a3dfc775f127c742836ace6a6ad58"
+   "bytes": 1084433,
+   "sha256": "b35e32dd23fa9a43b2206dff9c902621a5553352e23133b60dec6cc2a53933e3"
   },
   {
    "format": "tei",
    "file": "cicero-letters-vol4-1900.tei.xml",
-   "bytes": 1373766,
-   "sha256": "7a1cc9e6baefb0d247945a02cc6acff70cd165bc679cd384b4ba0c49e63ae44b"
+   "bytes": 1376230,
+   "sha256": "3f3fee323c1a0fe001eb58ba9c54bfd79607ae113887c16d43a069d646fb99c7"
   }
  ],
  "scan_base": "https://archive.org/download/letterswholeexta04ciceuoft/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:29:49Z",
-  "source_ast_sha256": "6c36969373bcd382ed5e8cd19e4083991e4feea55a24fd0930765e73f06fd95a",
+  "compiled_at": "2026-12-01T14:56:52Z",
+  "source_ast_sha256": "790c963573cc6686638cc2f63a5be54b57d50af76e9ffaa64a6e092b1266f518",
   "hugo_renderer_version": "1.0.0"
  }
 }

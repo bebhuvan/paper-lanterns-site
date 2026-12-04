@@ -2,7 +2,7 @@
 
 - **Author / Editor**: Victor Hugo (ed. Paul Meurice)
 - **Year**: 1898
-- **Letters**: 233
+- **Letters**: 232
 - **Pages**: 270
 
 ## Frontmatter
@@ -43,7 +43,7 @@ Electrotyped and Printed by H. O. Houghton and Company.
 
 I. <span class="small-caps">Letters to Various Persons.—Journey on the Rhine</span> 1
 
-II. <span class="small-caps">The Coup d'Etat.—Letters from Brussels</span> . . . 55
+II. <span class="small-caps">The Coup d’Etat.—Letters from Brussels</span> . . . 55
 
 III. <span class="small-caps">Letters from Exile</span> . . . . . . . . 115
 
@@ -133,7 +133,7 @@ Do come and see us this winter. Bring Theodore; bring your good father. I do not
 
 14*th May,* 1838.
 
-You have written a grand poem, my friend. *La chute d'un ange* is one of your most majestic creations. What will be the edifice, if these are only the bas-reliefs! Never has the breath of nature more deeply penetrated and more amply inspired a work of art, from the base to the summit, and in its minutest details.
+You have written a grand poem, my friend. *La chute d’un ange* is one of your most majestic creations. What will be the edifice, if these are only the bas-reliefs! Never has the breath of nature more deeply penetrated and more amply inspired a work of art, from the base to the summit, and in its minutest details.
 
 I thank you for the happy hours which I have just spent closeted with your genius. I fancy that I have an ear for your voice. Consequently my admiration for you comes not only from my soul, but from my heart; for with a poet like you, to create is to charm, and with a listener like me, to admire is to love.
 
@@ -177,7 +177,7 @@ I have finished my third act,[^fn-p0022-1] dearest. It is almost as long as the 
 
 I am feeling so unwell, and the loneliness of the house is so unbearable to me, that I am going away. I shall write my last act when I return. It will be no loss, for I am worn out with fatigue, and if I were to go on working now I believe I should fall ill. When I come back I shall be set up again, and I shall finish it in a week. So all is for the best.
 
-I hope you have had a good and pleasant journey. I fancy I can see you comfortably settled in my kind friend Vacquerie's house. Take a good rest, my Adèle, enjoy yourself, and tell all my little darlings to have plenty of fun, and to be very happy. I am always thinking of you all, and I pray God to keep you happy.
+I hope you have had a good and pleasant journey. I fancy I can see you comfortably settled in my kind friend Vacquerie’s house. Take a good rest, my Adèle, enjoy yourself, and tell all my little darlings to have plenty of fun, and to be very happy. I am always thinking of you all, and I pray God to keep you happy.
 
 I hope, also, that Charles and Toto are working hard, as they are bound to do, as befits those who have gained a prize.
 
@@ -201,17 +201,15 @@ That is my advice. And, next, I am devotedly attached to you.
 
 <span class="small-caps">Paris</span>, 31*st July*, 1840.
 
-I send you a very good piece of news, dearest, as quickly as possible. Charles [^fn-p0023-2] has gained the first prize for an essay in the open competition. M. Jauffret gave it out this morning before all his class in the college. When he came to Charles's name the whole class burst forth ; there were three rounds of applause. The dear boy is very happy. I have seen him twice to-day, as well as M. Poirson [^fn-p0024-1] and M. Jauffret. Are you not also delighted ? Kiss our dear little girls for me. I love you fondly, my Adèle.
+I send you a very good piece of news, dearest, as quickly as possible. Charles [^fn-p0023-2] has gained the first prize for an essay in the open competition. M. Jauffret gave it out this morning before all his class in the college. When he came to Charles’s name the whole class burst forth ; there were three rounds of applause. The dear boy is very happy. I have seen him twice to-day, as well as M. Poirson [^fn-p0024-1] and M. Jauffret. Are you not also delighted ? Kiss our dear little girls for me. I love you fondly, my Adèle.
 
 Here is the letter I received from M. Poirson : —
-
-### Letter 11: A. Poirson.
 
 > I wish to congratulate you to-day, dear sir, and to sympathize with your paternal joy and pride. There have been many more glorious and more intoxicating moments in your life, but can there have been a happier one ?
 
 A. <span class="small-caps">Poirson.</span>
 
-### Letter 12: Victor Hugo → Mme. Victor Hugo
+### Letter 11: Victor Hugo → Mme. Victor Hugo
 
 #### XI.
 
@@ -229,7 +227,7 @@ I will write to you from my first stopping-place. My fondest love to you all, my
 
 Love me, my Adèle, and think a little of me.
 
-### Letter 13: Victor Hugo → Mme. Victor Hugo
+### Letter 12: Victor Hugo → Mme. Victor Hugo
 
 #### XII.
 
@@ -245,7 +243,7 @@ I beg my dear children and you to write me really nice long letters. I need them
 
 Do not let any one but members of the family read this diary of mine. I shall be delighted if it amuses and interests you and your father a little. If by chance there is any one not of the family at Saint-Prix, even an intimate friend, I beg you not to let him read the diary. I have already pointed out to you the danger of so doing. Good-by, dearest; my very best love to you all, my dear ones; I think only of you.
 
-### Letter 14: Victor Hugo → Mme. Victor Hugo
+### Letter 13: Victor Hugo → Mme. Victor Hugo
 
 #### XIII.
 
@@ -255,7 +253,7 @@ Do not let any one but members of the family read this diary of mine. I shall be
 
 I am continuing my journey up the Rhine slowly, as you see, dearest. Here is the continuation of my diary. I try to see everything, so as to have a complete and distinct idea of this beautiful country.
 
-I cannot remember the date of Marie de Medici's death, nor that of Rubens' birth. Your father is sure to know them. Ask him to fill in the spaces I have left blank. If he were with me, which would be a delight to me, I should not leave any.
+I cannot remember the date of Marie de Medici’s death, nor that of Rubens’ birth. Your father is sure to know them. Ask him to fill in the spaces I have left blank. If he were with me, which would be a delight to me, I should not leave any.
 
 I have made a sketch of Andernach for my little Didine, but it is too large to go into a letter. It would have to be folded. I am keeping it in my album to give you in Paris, my darling Didine. I have left Andernach, and am now at St. Goar, a wonderful place, of which I will send you a drawing of some sort.
 
@@ -263,7 +261,7 @@ I travel slowly because I must do so, and yet I am sorry to do so, for I long to
 
 Good-by, dearest ; good-by, my Adèle. Think of me and love me. I will soon write again. Go on writing to Mayence. I will write to you all from Mayence, for I hope you will all have written to me. Fondest love to you, and also to your kind father. Kisses for you, dearest, for you, my Didine, for you, my Charles, to you both, my Toto and Dédé. You must all think of your father, who loves you so dearly.
 
-### Letter 15: Victor Hugo → Mme. Victor Hugo
+### Letter 14: Victor Hugo → Mme. Victor Hugo
 
 #### XIV.
 
@@ -271,7 +269,7 @@ Good-by, dearest ; good-by, my Adèle. Think of me and love me. I will soon writ
 
 <span class="small-caps">Aix-la-Chapelle</span>, *25th September*, 1840.
 
-I think, dearest, you must have already received the first twelve pages of my diary. I am now sending you the next installment, hoping greatly that it may interest you all a little. I am at Aix-la-Chapelle, and I leave for Cologne to-morrow. From there I intend to go up the Rhine as far as possible. In a few days I will send you the account of my journey from Liège to Aix-la-Chapelle. Tell Didine [^fn-p0027-1] to follow me on the map. I hope to get good news of you all at Mayence, for I want it badly. It seems an age since I left you all, and I feel quite sad when I recall my poor Toto's tearful face on old Bontemps' doorstep.
+I think, dearest, you must have already received the first twelve pages of my diary. I am now sending you the next installment, hoping greatly that it may interest you all a little. I am at Aix-la-Chapelle, and I leave for Cologne to-morrow. From there I intend to go up the Rhine as far as possible. In a few days I will send you the account of my journey from Liège to Aix-la-Chapelle. Tell Didine [^fn-p0027-1] to follow me on the map. I hope to get good news of you all at Mayence, for I want it badly. It seems an age since I left you all, and I feel quite sad when I recall my poor Toto’s tearful face on old Bontemps’ doorstep.
 
 Work well, my dear children. My Charlie, remember you are now among the clever boys of the fifth form. You also, Toto, will soon begin your school life; you must do it with credit. Play well, too. Write me long letters, — all of you, mind, — my beloved ones, my dear little Dédé included. I hope her chicken, her pigeon, her kid, her cat, and her rabbit will not keep her from writing to her papa. I beg she will work well, and be very obedient to her sister, who is a sensible girl. I do not mean by this that Dédé is not a good child. I hope her dear kind mamma is pleased with her.
 
@@ -279,7 +277,7 @@ Tell your father, my Adèle, that I miss him every moment in this charming journ
 
 And then I miss you all as well, and should like to have you close to me, dear faces which I kiss and which I love.
 
-### Letter 16: Victor Hugo → Mme. Victor Hugo
+### Letter 15: Victor Hugo → Mme. Victor Hugo
 
 #### XV.
 
@@ -289,7 +287,7 @@ And then I miss you all as well, and should like to have you close to me, dear f
 
 Good-morning, my darling Adèle; my fondest love to you. I am now at Bingen. To-morrow I shall be at Mayence and I shall get your letters; I shall get letters from all of you, my beloved ones. It will be like seeing you all again. I am quite joyful. You and the others must write to Trèves in future. If time allows, I think of writing the same work on the Moselle, a beautiful and little known river, that I am now finishing on the Rhine.
 
-“ On the 14th of September *M. Jules Janin, author, and M. Victor Hugo, id.*, passed through Bingen,” — the names are entered there in the visitors’ book of the Victoria Hotel, by Jules Janin himself, whose handwriting I think I recognized. M. Victor Hugo, the landlord informs me, did not look very like his portraits, and had mustaches. The two gentlemen were in high spirits, and had three charming ladies with them. They made all the excursions in the neighborhood. Their arrival upset the whole town. They were very good fellows, however. The landlord asked me if I knew them. I said yes, slightly, but only by name. Now strangers are shown their names written in the visitors' book. It has made quite a stir in the little Roman town of Bingen, which, however, was once visited by Charlemagne. As for me, I travel quite incognito and unrecognized, and I am glad of it.
+“ On the 14th of September *M. Jules Janin, author, and M. Victor Hugo, id.*, passed through Bingen,” — the names are entered there in the visitors’ book of the Victoria Hotel, by Jules Janin himself, whose handwriting I think I recognized. M. Victor Hugo, the landlord informs me, did not look very like his portraits, and had mustaches. The two gentlemen were in high spirits, and had three charming ladies with them. They made all the excursions in the neighborhood. Their arrival upset the whole town. They were very good fellows, however. The landlord asked me if I knew them. I said yes, slightly, but only by name. Now strangers are shown their names written in the visitors’ book. It has made quite a stir in the little Roman town of Bingen, which, however, was once visited by Charlemagne. As for me, I travel quite incognito and unrecognized, and I am glad of it.
 
 I hope to find nice letters from everybody at Mayence, and to hear that you are all well, and that the holidays, which, alas! are drawing to a close, have been well spent in much pleasure and a little work.
 
@@ -301,7 +299,7 @@ My kind regards to your good father. I hope all my scribblings amuse and interes
 
 One more kiss for you, dearest. You see there is room for it.
 
-### Letter 17: Victor Hugo → Mme. Victor Hugo
+### Letter 16: Victor Hugo → Mme. Victor Hugo
 
 #### XVI.
 
@@ -311,7 +309,7 @@ One more kiss for you, dearest. You see there is room for it.
 
 I ought to scold you, dearest, for having written me such a short letter. But as it was gentle and loving, I forgive you this time, on condition that it does not occur again, and that you will at any rate write me a good long letter to Trèves. You ought to understand that, after an absence which already seems very long to me, I want to hear a little of what is going on in Paris, or at all events at Saint-Prix. So write to me everything you hear about everything that you know will interest me. I believe some of our friends go to see you at Saint-Prix. Repeat to me what they tell you. Here are letters for all the children, for Julie, and for your good father. It was a great pleasure to me to hear that Julie was quite well.
 
-Have you seen Mme. Menessier-Nodier? Have you even written to her? Have you asked her to the house? Do not forget, dearest, to pay some attentions in that quarter; they are friends of seventeen years' standing.
+Have you seen Mme. Menessier-Nodier? Have you even written to her? Have you asked her to the house? Do not forget, dearest, to pay some attentions in that quarter; they are friends of seventeen years’ standing.
 
 I am going to see Mannheim, Heidelberg, and Frankfort; then, if the weather holds up, I shall come down the Rhine and follow the course of the Moselle, as I have already told you. My next letter will bring you the continuation of my diary.
 
@@ -325,7 +323,7 @@ So write to me soon and often, my darling Adèle. I shall love you the more.
 
 Your dear old <span class="small-caps">Husband</span>.
 
-### Letter 18: Victor Hugo → Toto
+### Letter 17: Victor Hugo → Toto
 
 #### XVII.
 
@@ -349,7 +347,7 @@ So, my dear little Toto, go back to school bravely, work well, write to me, plea
 
 I love you, I love you dearly, my little Toto.
 
-### Letter 19: Victor Hugo → Béranger
+### Letter 18: Victor Hugo → Béranger
 
 #### XVIII.
 
@@ -357,27 +355,27 @@ I love you, I love you dearly, my little Toto.
 
 <span class="small-caps">Mayence</span>, *4th October*, 1840.
 
-I am at Mayence, a place which has been French, which will become French again one day, — which still is so in heart and mind, and will be until it is marked thus on the map by the red or blue line of the frontier. Just now I was at my window overlooking the Rhine. I was listening vaguely to the noise of the water-mills moored to the old sunken piles of Charlemagne's bridge, and thinking of the great things which Napoleon did here, when from a neighboring window a woman's voice, a sweet voice, wafted me snatches of the charming lines : —
+I am at Mayence, a place which has been French, which will become French again one day, — which still is so in heart and mind, and will be until it is marked thus on the map by the red or blue line of the frontier. Just now I was at my window overlooking the Rhine. I was listening vaguely to the noise of the water-mills moored to the old sunken piles of Charlemagne’s bridge, and thinking of the great things which Napoleon did here, when from a neighboring window a woman’s voice, a sweet voice, wafted me snatches of the charming lines : —
 
-> “ J'aime qu'un russe soit russe,  
-> Et qu'un anglais soit anglais ;  
-> Si l'on est prussien en Prusse,  
+> “ J’aime qu’un russe soit russe,  
+> Et qu’un anglais soit anglais ;  
+> Si l’on est prussien en Prusse,  
 > En France, soyons français.  
 > . . . . . .  
 > Mes amis ! mes amis !  
 > Soyons de notre pays !  
 > . . . . . .  
-> Qui s'écriait à Pavie  
-> Tout est perdu fors l'honneur ?  
+> Qui s’écriait à Pavie  
+> Tout est perdu fors l’honneur ?  
 > . . . . . .  
 > Consolons par ce mot-là  
 > Ceux que le nombre accabla.”
 
-These noble lines of yours, heard in this way and in this spot, touched me deeply. I send you the fragments as they were borne to me on the breeze. They brought tears to my eyes, and I felt irresistibly impelled to write to you. My heart was sad in a place where a Frenchman ought not to be a foreigner ; where a white soldier and a blue soldier, *i. e.,* Austria and Prussia, mount guard in front of the citadel defended in '94 by our people in Mayence, and enlarged by Napoleon in 1807. Your lines have gladdened my heart. This song of a woman is the protest of a whole people. I thought you would like to know that the Rhine reëchoes with your voice, and that the town of Frauenlob sings the songs of Béranger.
+These noble lines of yours, heard in this way and in this spot, touched me deeply. I send you the fragments as they were borne to me on the breeze. They brought tears to my eyes, and I felt irresistibly impelled to write to you. My heart was sad in a place where a Frenchman ought not to be a foreigner ; where a white soldier and a blue soldier, *i. e.,* Austria and Prussia, mount guard in front of the citadel defended in ’94 by our people in Mayence, and enlarged by Napoleon in 1807. Your lines have gladdened my heart. This song of a woman is the protest of a whole people. I thought you would like to know that the Rhine reëchoes with your voice, and that the town of Frauenlob sings the songs of Béranger.
 
 I am only passing through Mayence, but I am taking a deep impression away with me. I owe this to you, and I thank you for it. Dear great poet, I am your devoted admirer.
 
-### Letter 20: Victor Hugo → Mme. Victor Hugo
+### Letter 19: Victor Hugo → Mme. Victor Hugo
 
 #### XIX.
 
@@ -399,7 +397,7 @@ In about three weeks I shall see you all again. It will be a happy day for me, a
 
 My darling Adèle, my beloved Didine, remember that I expect to find several letters from you both at Trèves, and that I must have them. And from you too, my little Dédé. If Charlie and Toto can write to me, in spite of their lessons, they will give their papa a great deal of pleasure. I hope, also, to get a letter from your good father, to whom I send my kindest regards. We shall soon meet again, my darlings. A thousand kisses to you all.
 
-### Letter 21: Victor Hugo → Mme. Victor Hugo
+### Letter 20: Victor Hugo → Mme. Victor Hugo
 
 #### XX.
 
@@ -425,7 +423,7 @@ Please write me *a long letter* to Forbach, and give me the latest news of you a
 
 When you see them, kiss my two dear little schoolboys, Charlie and Toto, for me.
 
-### Letter 22: Victor Hugo → Chateaubriand
+### Letter 21: Victor Hugo → Chateaubriand
 
 #### XXI.
 
@@ -437,7 +435,7 @@ Five and twenty years have passed, and there remain only great things and two gr
 
 Let me offer them to you as a fresh token of my old and profound admiration.
 
-### Letter 23: Victor Hugo → Savinien Lapointe
+### Letter 22: Victor Hugo → Savinien Lapointe
 
 #### XXII.
 
@@ -453,7 +451,7 @@ I believe in God, and I believe in humanity. God sets a goal at the end of every
 
 Always follow the grave and mysterious monitions of your conscience. I have said in one of my works, and I think it more than ever : *The poet has the care of souls.* In the profound darkness which still envelops so many minds, men like you among the people are the torches which light the work of others. Endeavor to increase unceasingly the quantity and the purity of your light.
 
-### Letter 24: Victor Hugo → Charles de Lacretelle
+### Letter 23: Victor Hugo → Charles de Lacretelle
 
 #### XXIII.
 
@@ -467,7 +465,7 @@ I am glad that my speech[^fn-p0038-1] is so highly thought of at Bel-Air. It rep
 
 Go on, my dear good colleague, love those who love you, and write for those who understand you.
 
-### Letter 25: Victor Hugo → Alphonse Karr
+### Letter 24: Victor Hugo → Alphonse Karr
 
 #### XXIV.
 
@@ -477,19 +475,19 @@ Go on, my dear good colleague, love those who love you, and write for those who 
 
 <span class="small-caps">My dear Alphonse Karr</span>,[^fn-p0039-1] — You are poetry in-carnate which complains of a poet and is right.
 
-I, on my side, am not wrong. I have something of the poet, but a great deal of the soldier. As you remark so wittily, Salvandy's speech was emptied over my head, but after all, I have got the seat! and you are there too, and so are all my ideas and yours.
+I, on my side, am not wrong. I have something of the poet, but a great deal of the soldier. As you remark so wittily, Salvandy’s speech was emptied over my head, but after all, I have got the seat! and you are there too, and so are all my ideas and yours.
 
 After all, the Academy has been a great institution, and can and should become so again, thanks to all the thoughtful and promising men of whom I am but the henchman, thanks to the real poets and the genuine writers. It contains, even at the present moment, worthy men who love you and who will welcome you; Academies, like everything else, will belong to the coming generation.
 
 In the mean while, I am the living gap by which these ideas enter to-day, and through which these men will pass to-morrow.
 
-That, I can imagine, is of small importance to you just now, who are living face to face with the ocean, with nature, and with God; but fall back towards us a little; turn your thoughts from great Etretat to little Paris; don't you think that we must be somewhat tired of being governed in literature by M. Roger, and in politics by M. Fulchiron?
+That, I can imagine, is of small importance to you just now, who are living face to face with the ocean, with nature, and with God; but fall back towards us a little; turn your thoughts from great Etretat to little Paris; don’t you think that we must be somewhat tired of being governed in literature by M. Roger, and in politics by M. Fulchiron?
 
 I too love you, and most sincerely, for you have a noble heart and a noble mind.
 
 Scold Gatayes for me ; he has been of infinite service to me, and now neglects me, ungrateful man !
 
-### Letter 26: Victor Hugo → Pierre Vinçard
+### Letter 25: Victor Hugo → Pierre Vinçard
 
 #### XXV.
 
@@ -505,7 +503,7 @@ In the upper ranks, selfishness and idleness ; in the lower ones, envy and sloth
 
 But, dear sir, I do not despise the complaint of a sterling and honest man, even when it is ill-founded ; I try to enlighten him ; it is a sacred duty for me. You see that I endeavor to discharge it.
 
-### Letter 27: Victor Hugo → Keeper of the Archives Israelites
+### Letter 26: Victor Hugo → Keeper of the Archives Israelites
 
 #### XXVI.
 
@@ -517,7 +515,7 @@ You have misunderstood me, dear sir, and I greatly regret it, for it would be a 
 
 Is that equivalent to saying that in the present day Jews kill and eat little children? Why, dear sir, in these days Jews like you are full of learning and enlightenment, and Christians like me are full of esteem and regard for Jews like you. So extend your forgiveness to *Les Burgraves,* dear sir, and accept my sincere regards.
 
-### Letter 28: Victor Hugo → Mme. Victor Hugo
+### Letter 27: Victor Hugo → Mme. Victor Hugo
 
 #### XXVII.
 
@@ -531,11 +529,11 @@ None the less I am truly sad when I think of the week which I might have spent w
 
 I was so happy all that day I spent at Havre! — so completely and perfectly happy! I saw you all full of beauty, life, joy, and health![^fn-p0042-1] I felt I was loved in that radiant circle. You looked your very best, and were kind, sweet, and charming to me. My warmest thanks to you for it.
 
-I have been seeing Charlie almost every day this week. I shall see him again shortly. He is just now in for his examination (Latin prose), which he entered as head of his class. I am very pleased with him. We spent Sunday together at Mme. de Villeneuve's, who was delightful, and spoke of you in the warmest and most feeling manner. It was the fête of Maisons. Charles enjoyed it very much. I was sad amid all this enjoyment. I could not help comparing this Sunday with the last, and thinking how sweet, happy, and full that one was.
+I have been seeing Charlie almost every day this week. I shall see him again shortly. He is just now in for his examination (Latin prose), which he entered as head of his class. I am very pleased with him. We spent Sunday together at Mme. de Villeneuve’s, who was delightful, and spoke of you in the warmest and most feeling manner. It was the fête of Maisons. Charles enjoyed it very much. I was sad amid all this enjoyment. I could not help comparing this Sunday with the last, and thinking how sweet, happy, and full that one was.
 
 In a month Charlie will be at your side; in two months I shall be with you all. I wish these two months were over. But I really need this journey. Good-by, my darling Adèle; I will let you know soon where to write to me.
 
-### Letter 29: Victor Hugo → Mme. Victor Hugo
+### Letter 28: Victor Hugo → Mme. Victor Hugo
 
 #### XXVIII.
 
@@ -553,7 +551,7 @@ Dearest, as I am returning so soon, my letters will not be so frequent; do not b
 
 So good-by for the present only, my beloved ones.
 
-### Letter 30: Victor Hugo → Mlle. Louise Bertin
+### Letter 29: Victor Hugo → Mlle. Louise Bertin
 
 #### XXIX.
 
@@ -579,7 +577,7 @@ My kindest regards to you,
 
 My love to kind Armand. May God keep him, and may he never suffer as I do now.
 
-### Letter 31: Victor Hugo → Louis Boulanger
+### Letter 30: Victor Hugo → Louis Boulanger
 
 #### XXX.
 
@@ -589,7 +587,7 @@ My love to kind Armand. May God keep him, and may he never suffer as I do now.
 
 <span class="small-caps">Dear Louis,</span>—I began a long letter to you, and I am sending you a few lines. You will understand. I write to you in the depths of despair. You are my friend, and I must make you share this grief with me. God has taken away the very light of our life and of our home. Oh, my poor child, my poor darling, she was too happy. I was right, then, in my thoughts which so often dwelt on her, to be frightened at so much happiness. Dear Louis, love me. I am hurrying to Paris, but I wanted to write to you. Alas! I am broken-hearted.
 
-### Letter 32: Victor Hugo → Victor Pavie
+### Letter 31: Victor Hugo → Victor Pavie
 
 #### XXXI.
 
@@ -605,7 +603,7 @@ Be happy! be blest! My blessing must be acceptable to God, for in his kingdom th
 
 My fondest love to you.
 
-### Letter 33: Victor Hugo → Alphonse Karr
+### Letter 32: Victor Hugo → Alphonse Karr
 
 #### XXXII.
 
@@ -615,7 +613,7 @@ My fondest love to you.
 
 You have drawn tears from me at this dreadful time; you have harrowed me and relieved me; thanks, dear, noble Alphonse Karr. You have a great heart; you have spoken appropriately of her and of him. My poor dear child! Can you realize that I shall never see her again?
 
-### Letter 34: Victor Hugo → Edouard Thierry
+### Letter 33: Victor Hugo → Edouard Thierry
 
 #### XXXIII.
 
@@ -625,7 +623,7 @@ You have drawn tears from me at this dreadful time; you have harrowed me and rel
 
 We have both received a blow almost at the same time, — you in the loss of your brother, I in that of my daughter. What can you say to me, and what can I say to you? Let us weep together, let us hope together. Death has its revelations, — the great sorrows which open the heart open the mind as well; light comes to us with our grief. As for me, I have faith; I believe in a future life. How could I do otherwise? My daughter was a soul; I saw this soul; I touched it, so to speak. It was with me for eighteen years; my eyes are still full of its radiance; even in this world she visibly belonged to the life above. I suffer as you do; hope as I do.
 
-### Letter 35: Victor Hugo → Charles de Lacretelle
+### Letter 34: Victor Hugo → Charles de Lacretelle
 
 #### XXXIV.
 
@@ -633,11 +631,11 @@ We have both received a blow almost at the same time, — you in the loss of you
 
 <span class="small-caps">Paris</span>, *9th July*, 1844.
 
-Your excellent letter, my dear and venerable friend, has done me more good than I can tell you. In the deep melancholy in which I am plunged, the contemplation of an old man's soul, beautiful, strong, and serene as yours, is a great help to bearing my life. It is comforting and useful to us younger men, who are afflicted and tried by Providence, to let our thoughts rest on your white hairs, on your mature wisdom. You, too, have lived, struggled, and suffered. Where I have wounds, you have scars. Now you are calm, contented, resigned, and happy, and you gaze mildly at the majestic region whence come all the rays which give light to our eyes, and all the misfortunes which illumine our souls. For nothing is more true than that misfortune brings understanding. How many things have I seen in myself and outside myself since my sorrow! The highest hopes spring from the deepest griefs. Let us thank God for having given us the right to suffer, since it brings with it the right to hope.
+Your excellent letter, my dear and venerable friend, has done me more good than I can tell you. In the deep melancholy in which I am plunged, the contemplation of an old man’s soul, beautiful, strong, and serene as yours, is a great help to bearing my life. It is comforting and useful to us younger men, who are afflicted and tried by Providence, to let our thoughts rest on your white hairs, on your mature wisdom. You, too, have lived, struggled, and suffered. Where I have wounds, you have scars. Now you are calm, contented, resigned, and happy, and you gaze mildly at the majestic region whence come all the rays which give light to our eyes, and all the misfortunes which illumine our souls. For nothing is more true than that misfortune brings understanding. How many things have I seen in myself and outside myself since my sorrow! The highest hopes spring from the deepest griefs. Let us thank God for having given us the right to suffer, since it brings with it the right to hope.
 
 As for you, my good and venerable friend, you are happy already, even in this world. Your beautiful and noble old age participates in the joys promised to the elect. What can a blessed eternity give you better than the noble and charming wife who loves and admires you, than the gentle, amiable, and noble children whom you make happy, and who make you happy? God is just. He has begun your Paradise on earth; for you death will be a continuation of it.
 
-### Letter 36: Victor Hugo → Victor Pavie
+### Letter 35: Victor Hugo → Victor Pavie
 
 #### XXXV.
 
@@ -645,11 +643,11 @@ As for you, my good and venerable friend, you are happy already, even in this wo
 
 [*November*, 1844.]
 
-Alas! what a sad echo your heart awakens in mine! Like me, you are face to face with the great sorrow of your life. To see one's flower wither, one's future destroyed, one's hopes turned into despair! Alas! I could not have wished such a thing for my worst enemy! why does Providence send this anguish to one of my best and dearest friends? Let us repeat the grand words: *In a better land!* My respects to the poor mother.
+Alas! what a sad echo your heart awakens in mine! Like me, you are face to face with the great sorrow of your life. To see one’s flower wither, one’s future destroyed, one’s hopes turned into despair! Alas! I could not have wished such a thing for my worst enemy! why does Providence send this anguish to one of my best and dearest friends? Let us repeat the grand words: *In a better land!* My respects to the poor mother.
 
 V.
 
-### Letter 37: Victor Hugo → Théophile Gautier
+### Letter 36: Victor Hugo → Théophile Gautier
 
 #### XXXVI.
 
@@ -659,7 +657,7 @@ V.
 
 Do you remember, my friend, what an outcry there was when — it was toward the end of the Restoration — some one you know took it into his head one fine day, in some paper or other, and apropos of some discussion or other on art in the Middle Ages, to put forth, in the presence of all the shaven chins of France and Europe, a clear, explicit, and formal profession of faith, without ambiguity or reserve, in favor of the beard?
 
-God, he said, if my memory serves me, — God wished to make, and has made, the head of man beautiful. He raised the forehead to give room for the intelligence; He kindled the glance under the arch of the eyebrow, as a lamp shining in the deep and mysterious cavern of thought; He placed pride, disdain, and passion in the open and mobile nostril, grace in the expressive and smiling mouth, dignity in the transparent and calm cheeks, serenity and reflection in the prominent and well-cut chin; and on the whole countenance He stamped the serenity and strength of a nature which knows and understands itself. But this head of man, of Adam, which God has made beautiful, society tends to make ugly. Society, civilization, the whole group of complicated and necessary phenomena due to the healthy and normal labor of the mind and to the aberrations of moral liberty, leave their mark on the human face. The calculations of interest take the place of the speculations of the intellect; when the inmate dwindles in size the house shrinks; so the brow becomes narrow and low. When interest has superseded intelligence, pride disappears, the nostril contracts; the eye grows dull, — the pupil remains, but the expression is gone; the glass is there, but not the lamp. The nose is crushed, becomes flat or prominent, and has a tendency to get farther from the mouth as in the animal, a distressing sign of stupidity. A number of infirmities and complaints incidental to civilization and unknown in a state of nature — for animals never have anything the matter with their jaws — attack the mouth, wither the lips, blacken the teeth, and poison the breath. The eye has just lost its expression, the mouth loses its smile. Finally, the chin becomes shapeless and retires into the background; for in the line of the human profile the chin follows the fortunes of the forehead, of which it is, at the bottom of the face, the expressive complement, advancing when the forehead is developed, retreating when it contracts, — a melancholy and humiliating transformation which inevitably goes on from generation to generation. But God had foreseen this transformation. This ugliness, bred of civilization, which in course of time overlays the beauty of the natural man, God wished from the beginning to palliate and hide, and for that purpose He gave to man, the very day on which He created him, that splendid mask of folly, [the beard.] What a number of things, in fact, are concealed by the beard, to the great advantage of the human face: the sunken cheeks, the retreating chin, the faded lips, the contracted nostrils, the distance from the nose to the mouth, the toothless gums, the smile which has lost its charm. Substitute for all these horrors, some of which are plagues and others ridiculous, a rich and splendid growth which frames and fills out the face by continuing the hair of the head, and mark the effect. Equilibrium is reëstablished, beauty returns. The moral is that a man's head must indeed be beautiful, modeled by intelligence and illumined by thought, to be beautiful without a beard; that a human face must indeed be ugly, irredeemably disfigured by pettiness and vulgarity, to be ugly with a beard. Therefore, let your beards grow, all ye who are ugly and who wish to be handsome !
+God, he said, if my memory serves me, — God wished to make, and has made, the head of man beautiful. He raised the forehead to give room for the intelligence; He kindled the glance under the arch of the eyebrow, as a lamp shining in the deep and mysterious cavern of thought; He placed pride, disdain, and passion in the open and mobile nostril, grace in the expressive and smiling mouth, dignity in the transparent and calm cheeks, serenity and reflection in the prominent and well-cut chin; and on the whole countenance He stamped the serenity and strength of a nature which knows and understands itself. But this head of man, of Adam, which God has made beautiful, society tends to make ugly. Society, civilization, the whole group of complicated and necessary phenomena due to the healthy and normal labor of the mind and to the aberrations of moral liberty, leave their mark on the human face. The calculations of interest take the place of the speculations of the intellect; when the inmate dwindles in size the house shrinks; so the brow becomes narrow and low. When interest has superseded intelligence, pride disappears, the nostril contracts; the eye grows dull, — the pupil remains, but the expression is gone; the glass is there, but not the lamp. The nose is crushed, becomes flat or prominent, and has a tendency to get farther from the mouth as in the animal, a distressing sign of stupidity. A number of infirmities and complaints incidental to civilization and unknown in a state of nature — for animals never have anything the matter with their jaws — attack the mouth, wither the lips, blacken the teeth, and poison the breath. The eye has just lost its expression, the mouth loses its smile. Finally, the chin becomes shapeless and retires into the background; for in the line of the human profile the chin follows the fortunes of the forehead, of which it is, at the bottom of the face, the expressive complement, advancing when the forehead is developed, retreating when it contracts, — a melancholy and humiliating transformation which inevitably goes on from generation to generation. But God had foreseen this transformation. This ugliness, bred of civilization, which in course of time overlays the beauty of the natural man, God wished from the beginning to palliate and hide, and for that purpose He gave to man, the very day on which He created him, that splendid mask of folly, [the beard.] What a number of things, in fact, are concealed by the beard, to the great advantage of the human face: the sunken cheeks, the retreating chin, the faded lips, the contracted nostrils, the distance from the nose to the mouth, the toothless gums, the smile which has lost its charm. Substitute for all these horrors, some of which are plagues and others ridiculous, a rich and splendid growth which frames and fills out the face by continuing the hair of the head, and mark the effect. Equilibrium is reëstablished, beauty returns. The moral is that a man’s head must indeed be beautiful, modeled by intelligence and illumined by thought, to be beautiful without a beard; that a human face must indeed be ugly, irredeemably disfigured by pettiness and vulgarity, to be ugly with a beard. Therefore, let your beards grow, all ye who are ugly and who wish to be handsome !
 
 When the writer in question had penned these bold and memorable words, like the brave and gallant man that he is, he did not retreat; he did not flinch. Another man, foreseeing, as he foresaw it, the storm about to break over his head, might, perhaps, have preferred repose to glory, and thrown the pages into the fire. He, seeing them written, thought they were to the point and worth publishing, and like an honest man who takes a serious step, he signed them. But, whatever may have been his expectation, the event surpassed it. The matter was even more serious than he had supposed. You shoot at a sparrow, and kill a partridge. He imagined he had only made a profession of faith. He had issued a proclamation. When this audacious and shameless declaration appeared, you recollect, my friend, what a grand hubbub there was! what a frightful battle! what a glorious row! what a magnificent uproar! The war of the chins against the beards broke out. For twelve long months the noise in the papers was deafening.
 
@@ -673,7 +671,7 @@ Fifteen years have passed. The same thing has happened which always befalls the 
 
 Everybody,—except, perhaps, the man who started this grand quarrel and achieved this great success.
 
-### Letter 38: Victor Hugo → Editor of the Phare de la Loire
+### Letter 37: Victor Hugo → Editor of the Phare de la Loire
 
 #### XXXVII.
 
@@ -687,7 +685,7 @@ To-day, of these five hundred thousand francs there remain three hundred thousan
 
 I am grateful, however. I have always possessed the two blessings without which I could not live, — a tranquil conscience and complete independence.
 
-### Letter 39: Victor Hugo → Arsène Houssaye
+### Letter 38: Victor Hugo → Arsène Houssaye
 
 #### XXXVIII.
 
@@ -699,7 +697,7 @@ Madame Victor Hugo has told me of the terrible blow which has just befallen you.
 
 We are the slaves of destiny and thought. We go hither and thither, we work, we even smile ; but, whatever we do, there is always a sad and sombre thing in the heart, — the memory of the departed child. God help you, dear poet ! I can only give you my hand, and bow my head to your affliction as to my own.
 
-### Letter 40: Lamartine
+### Letter 39: Lamartine
 
 #### XXXIX.
 
@@ -711,7 +709,7 @@ We are the slaves of destiny and thought. We go hither and thither, we work, we 
 
 Occasionally, however, for the good of the just and holy popular cause which we love and which we both serve, I could wish that you were more severe. You are so strong that you can be, you are so noble that you ought to be. But I am dazzled with the book, and delighted with its success.
 
-### Letter 41: Lamartine
+### Letter 40: Lamartine
 
 #### XL.
 
@@ -723,14 +721,14 @@ Occasionally, however, for the good of the just and holy popular cause which we 
 
 You are doing great things. The abolition of capital punishment, this signal lesson given by a newly born Republic to the old time-honored monarchies, is a grand achievement. I applaud with hands and heart. You have the genius of the poet, the genius of the writer, the genius of the orator ; you have wisdom and courage. You are a great man. I admire you and love you.
 
-### Letter 42: Mme. Victor Hugo
+### Letter 41: Mme. Victor Hugo
 
 #### XLI.
 
 #### *To* <span class="small-caps">Mme. Victor Hugo.</span>
 
 *24th June,* [1848].[^fn-p0057-1]  
-<span class="small-caps">From the Assembly,</span>[^fn-p0057-2] *8 o'clock in the morning.*
+<span class="small-caps">From the Assembly,</span>[^fn-p0057-2] *8 o’clock in the morning.*
 
 <span class="small-caps">Dearest</span>,—
 
@@ -740,7 +738,7 @@ What a terrible thing ! and how sad to think that all this blood shed on both si
 
 We are sitting permanently ; the Assembly will resume work in a few minutes.
 
-### Letter 43: Mme. Victor Hugo
+### Letter 42: Mme. Victor Hugo
 
 #### XLII.
 
@@ -748,7 +746,7 @@ We are sitting permanently ; the Assembly will resume work in a few minutes.
 
 *25th June,* [1848], *a quarter to nine.*
 
-Here is the news. The situation is serious. To-day's fighting will be fiercer than yesterday's. The number of the insurgents has increased. Troops from the suburbs and fresh regiments have arrived. All the National Guards within a radius of sixty leagues are on the move and coming to defend Paris.
+Here is the news. The situation is serious. To-day’s fighting will be fiercer than yesterday’s. The number of the insurgents has increased. Troops from the suburbs and fresh regiments have arrived. All the National Guards within a radius of sixty leagues are on the move and coming to defend Paris.
 
 It is thought, however, that the events of to-day will be decisive. But what a sad ending for so many honest fellows killed on both sides !
 
@@ -756,7 +754,7 @@ Bixio was shot in the chest yesterday, and Dornès in the groin. Both are dying.
 
 Do not be anxious, dearest. All will be well. Calm my Dedé. I embrace you all with a sad heart.
 
-### Letter 44: Mme. Victor Hugo
+### Letter 43: Mme. Victor Hugo
 
 #### XLIII.
 
@@ -770,7 +768,7 @@ I have been here for the last four and twenty hours with a mandate of order, pea
 
 Above all, be easy on my account. I am well, though worn out with fatigue.
 
-### Letter 45: Charles de Lacretelle
+### Letter 44: Charles de Lacretelle
 
 #### XLIV.
 
@@ -778,9 +776,9 @@ Above all, be easy on my account. I am well, though worn out with fatigue.
 
 <span class="small-caps">From the Assembly</span>, 1*st July*, 1848.
 
-We are all safe and sound, my dear old friend. God did not want my life, for I gladly risked it to arrest this disastrous effusion of French blood. I write to you in haste from the vortex called the Assembly. My wife sends her best love to yours. We are moving to-day. In future write to me at No. 5, Rue d'Isly. My kindest regards to yourself.
+We are all safe and sound, my dear old friend. God did not want my life, for I gladly risked it to arrest this disastrous effusion of French blood. I write to you in haste from the vortex called the Assembly. My wife sends her best love to yours. We are moving to-day. In future write to me at No. 5, Rue d’Isly. My kindest regards to yourself.
 
-### Letter 46: V. → Ulric Güttinguer
+### Letter 45: V. → Ulric Güttinguer
 
 #### XLV.
 
@@ -800,7 +798,7 @@ Oh ! how I long to be near you, amid nature, with my family, with yours ! Alas !
 
 V.
 
-### Letter 47: Lamartine
+### Letter 46: Lamartine
 
 #### XLVI.
 
@@ -816,7 +814,7 @@ My son is returning to the Minister at the same time his nomination for diplomat
 
 I press your hand, dear Lamartine, and I renew the assurance of my profound admiration and long-standing friendship.
 
-### Letter 48: Charles de Lacretelle
+### Letter 47: Charles de Lacretelle
 
 #### XLVII.
 
@@ -830,11 +828,11 @@ But this placid serenity in no way detracts from your warm-heartedness, and when
 
 The history which we are making does not deserve a historian like you. So I congratulate you on spending your life quietly at home in meditation and the composition of poetry. But send me, who am in the fight, a word of encouragement from time to time. The battle is not yet over. We who are in the thick of the fray still need strength and determination. As for me, my heart is divided between fear and hope. I have profound faith in the future of civilization and of France, but I do not hide from myself what the storm may bring. We may founder, as we may reach the land ; I believe in two possibilities : a fearful shipwreck, a splendid port. May God conduct us ! but let us help God.
 
-### Letter 49: Gustave d'Eichtal
+### Letter 48: Gustave d'Eichtal
 
 #### XLVIII.
 
-#### *To* <span class="small-caps">Gustave d'Eichtal.</span>
+#### *To* <span class="small-caps">Gustave d’Eichtal.</span>
 
 *26th October,* 1849.
 
@@ -844,7 +842,7 @@ We must all labor to restore him this feeling for and love of the ideal. We must
 
 You belong to those who decipher this great unknown, which is dark for the weak and radiant for the strong. You belong to those who affirm and hope. I rejoice to feel, like you, full of faith, that is, full of love. The ultra-Catholics of our day have no faith, and the proof of it is that they are full of hatred. Their eyes are blinded, and their hearts are turned to stone. Let us pity them, and let us pray to God that the great destinies of mankind may be accomplished soon enough to make them, in spite of themselves, happy and confident.
 
-### Letter 50: Henri de Lacretelle
+### Letter 49: Henri de Lacretelle
 
 #### XLIX.
 
@@ -858,7 +856,7 @@ How blest you are among your flowers and trees, with the conversation of your go
 
 Write us some fine verses, send me some noble letters, and love me.
 
-### Letter 51: Michelet
+### Letter 50: Michelet
 
 #### L.
 
@@ -874,7 +872,7 @@ I send you my protest; I should like to send it to all the noble and generous yo
 
 I congratulate you on being persecuted for the holy cause of the French Revolution and the human mind.
 
-### Letter 52: Mrs. Maria Chapman
+### Letter 51: Mrs. Maria Chapman
 
 #### LI.
 
@@ -886,7 +884,7 @@ I congratulate you on being persecuted for the holy cause of the French Revoluti
 
 I have hardly anything to add to your letter. I could indorse every line of it. Continue your sacred task. All great minds and good hearts are on your side.
 
-I agree with you that it is impossible that the United States of America should not, within a certain time, before long, give up slavery. Slavery in such a country! Was there ever such a monstrous contradiction? It is barbarism installed in the very heart of a society the whole of which is the affirmation of civilization. Liberty in chains, blasphemy proceeding from the altar, the negro's fetters riveted to the pedestal of Washington's statue! It is unheard of. I go further: it is impossible. It is a phenomenon which will disappear of itself. The light of the nineteenth century is sufficient to dissolve it.
+I agree with you that it is impossible that the United States of America should not, within a certain time, before long, give up slavery. Slavery in such a country! Was there ever such a monstrous contradiction? It is barbarism installed in the very heart of a society the whole of which is the affirmation of civilization. Liberty in chains, blasphemy proceeding from the altar, the negro’s fetters riveted to the pedestal of Washington’s statue! It is unheard of. I go further: it is impossible. It is a phenomenon which will disappear of itself. The light of the nineteenth century is sufficient to dissolve it.
 
 What! slavery legalized in the illustrious nation which for the last sixty years has demonstrated progress by its advance and liberty by its prosperity! Slavery in the United States! It is the duty of this great republic to set this bad example no longer. It is a disgrace, and she is not one of those that hang the head! It is not for young nations to harbor slavery when old ones are discarding it. What! slavery is to quit Turkey and remain in America! The pashas are turning it out, and the country of Franklin is to adopt it! No, a thousand times no!
 
@@ -896,7 +894,7 @@ The United States must either give up slavery or give up liberty! They will not 
 
 Accept, madam, with my warmest adhesion to the cause, the homage of my respect.
 
-### Letter 53: Monsieur Partarrieu-Lafosse
+### Letter 52: Monsieur Partarrieu-Lafosse
 
 #### <span class="small-caps">LII.</span>
 
@@ -914,7 +912,7 @@ In accordance with section 295 of the Code of Criminal Procedure I apply to you 
 
 Receive the assurance of my distinguished consideration.
 
-### Letter 54: Angelo Brofferio
+### Letter 53: Angelo Brofferio
 
 #### LIII.
 
@@ -924,7 +922,7 @@ Receive the assurance of my distinguished consideration.
 
 <span class="small-caps">Dear and Eloquent Colleague,</span> — I have been a long while answering your letter ; but you know what a stormy time we have gone through. Last month the Republic, liberty, progress, all the principles and truths of the nineteenth century were called in question. For a whole week I had to stand in this great breach and repulse the furious assault of the past on the present and the future.
 
-With God's help we have conquered. The old parties have beat a retreat, and the Revolution has gained all the ground which they have lost. You know all this good news already, but it is a pleasure to me to tell it to you again, to you, Brofferio, who carry the standard of the people and of liberty so high aloft and so proudly in the Parliament of Piedmont.
+With God’s help we have conquered. The old parties have beat a retreat, and the Revolution has gained all the ground which they have lost. You know all this good news already, but it is a pleasure to me to tell it to you again, to you, Brofferio, who carry the standard of the people and of liberty so high aloft and so proudly in the Parliament of Piedmont.
 
 Dear colleague, — for we are colleagues; besides the mandate of our countries we have the mandate of humanity, — dear and eloquent colleague, I thank you for the courage with which you inspire me, I congratulate you on the progress which you are achieving, and I press your two hands in mine.
 
@@ -933,11 +931,11 @@ Dear colleague, — for we are colleagues; besides the mandate of our countries 
 [^fn-p0016-1]: (1) *La Esmeralda*, for which Mlle. Bertin was composing the music.
 [^fn-p0019-1]: (1) Lawsuit with the *Comédie Française.*
 [^fn-p0022-1]: (1) Of the play *Les Jumeaux,* which was never finished.
-[^fn-p0023-1]: (1) Jules Lacroix, who translated several of Shakespeare's plays into French verse, had asked Victor Hugo if it would be better to translate Shakespeare entirely into Alexandrine verse, or to mix up prose and verse as in the English text.
+[^fn-p0023-1]: (1) Jules Lacroix, who translated several of Shakespeare’s plays into French verse, had asked Victor Hugo if it would be better to translate Shakespeare entirely into Alexandrine verse, or to mix up prose and verse as in the English text.
 [^fn-p0023-2]: (2) Charles Hugo, eldest son of the poet.
 [^fn-p0024-1]: (1) Headmaster of the Collège Charlemagne.
 [^fn-p0025-1]: (1) This diary was intended to form, and eventually did form, the book called *Le Rhin.*
-[^fn-p0027-1]: (1) Léopoldine, Victor Hugo's eldest daughter.
+[^fn-p0027-1]: (1) Léopoldine, Victor Hugo’s eldest daughter.
 [^fn-p0035-1]: (1) An artist of merit, a friend of Victor Hugo.
 [^fn-p0037-1]: (1) *Le retour de l’empereur.*
 [^fn-p0037-2]: (2) Savinien Lapointe was a shoemaker and a poet.
@@ -958,29 +956,29 @@ Dear colleague, — for we are colleagues; besides the mandate of our countries 
 [^fn-p0059-1]: (1) Written in pencil.
 [^fn-p0059-2]: (2) Victor Hugo was one of the commissioners appointed by the Assembly on the 24th of June to make known to the population of Paris the steps which had been taken. On the 24th and 25th of June he had been at the barricades, haranguing the insurgents.
 [^fn-p0063-1]: (1) The *Assemblée Législative*, to which Victor Hugo had been elected in 1849.
-[^fn-p0064-1]: (1) Michelet's course of lectures at the Collège de France had been suspended by the Government.
-[^fn-p0067-1]: (1) The article was signed by Charles Hugo and published in the *Evénement,* the newspaper founded by Victor Hugo in 1848. Victor Hugo defended his son, and made a speech against capital punishment. The jury found Charles Hugo guilty, and the court sentenced him to six months' imprisonment and to pay a fine of 500 francs.
+[^fn-p0064-1]: (1) Michelet’s course of lectures at the Collège de France had been suspended by the Government.
+[^fn-p0067-1]: (1) The article was signed by Charles Hugo and published in the *Evénement,* the newspaper founded by Victor Hugo in 1848. Victor Hugo defended his son, and made a speech against capital punishment. The jury found Charles Hugo guilty, and the court sentenced him to six months’ imprisonment and to pay a fine of 500 francs.
 [^fn-p0067-2]: (2) A poacher, who had killed two gendarmes and a forester.
 
 ## II. The Coup d'Etat.—Letters from Brussels. 1851-1852.
 
-### II. THE COUP D'ETAT.—LETTERS FROM BRUSSELS.<br />1851-1852.
+### II. THE COUP D’ETAT.—LETTERS FROM BRUSSELS.<br />1851-1852.
 
 * * *
 
-[<span class="small-caps">The</span> *coup d'état* of the 2d of December breaks out. In the morning of that day Victor Hugo leaves his house in the Rue de la Tour d'Auvergne and joins the representatives of the Left for the twelve days' struggle related in *L'Histoire d'un crime.* On the 4th, communications are still uninterrupted. He sends Mme. Victor Hugo the following note in pencil.]
+[<span class="small-caps">The</span> *coup d’état* of the 2d of December breaks out. In the morning of that day Victor Hugo leaves his house in the Rue de la Tour d’Auvergne and joins the representatives of the Left for the twelve days’ struggle related in *L’Histoire d’un crime.* On the 4th, communications are still uninterrupted. He sends Mme. Victor Hugo the following note in pencil.]
 
-### Letter 55: Victor Hugo → Mme. Victor Hugo
+### Letter 54: Victor Hugo → Mme. Victor Hugo
 
 #### I.<br />*To* <span class="small-caps">Mme. Victor Hugo.</span>
 
 [4*th December*, 1851.]
 
-<span class="small-caps">Dearest</span>,—I spent the night with an excellent friend of the Davidal family, M. de la Roellerie. Thank them warmly on my behalf. Yesterday evening I presided over the meeting of the Left. Nothing is hopeless. I am starting this morning for the Faubourg Saint-Antoine. In God's keeping !
+<span class="small-caps">Dearest</span>,—I spent the night with an excellent friend of the Davidal family, M. de la Roellerie. Thank them warmly on my behalf. Yesterday evening I presided over the meeting of the Left. Nothing is hopeless. I am starting this morning for the Faubourg Saint-Antoine. In God’s keeping !
 
 [Madame Victor Hugo was left without news for several days. Subsequently she received, through an indirect channel, under the name of Madame Rivière, the two following letters.]
 
-### Letter 56: Albert Durand
+### Letter 55: Albert Durand
 
 #### II.
 
@@ -994,7 +992,7 @@ Dear colleague, — for we are colleagues; besides the mandate of our countries 
 
 M. Rivière begs you to show this letter to his wife.
 
-### Letter 57: Albert Durand
+### Letter 56: Albert Durand
 
 #### III.
 
@@ -1008,7 +1006,7 @@ Your friend,
 
 <span class="small-caps">Albert Durand.</span>
 
-### Letter 58: Victor Hugo → “Madame Rivière” (Mme. Victor Hugo)
+### Letter 57: Victor Hugo → “Madame Rivière” (Mme. Victor Hugo)
 
 #### IV.
 
@@ -1030,7 +1028,7 @@ What I commend to you above all is to be of good heart. I know that you have a l
 
 My warmest greetings to our friends, — to Auguste, to Meurice,[^fn-p0071-1] to his charming wife. I close this letter at once, so that it may reach you to-day.
 
-### Letter 59: Victor Hugo → Mme. Victor Hugo
+### Letter 58: Victor Hugo → Mme. Victor Hugo
 
 #### V.
 
@@ -1040,7 +1038,7 @@ My warmest greetings to our friends, — to Auguste, to Meurice,[^fn-p0071-1] to
 
 I open your letter, dearest, and answer it at once. Do not be uneasy. The *drawings*[^fn-p0072-1] are in safety. *I have them with me here,* and so I shall be able to go on with my work. I had put them into another portmanteau. I took them with me when I left Paris.
 
-For twelve days I have been betwixt life and death, but I have not had a moment's uneasiness. I have been satisfied with myself. And then I know that I have done my duty, and that I have done it thoroughly. That is a source of satisfaction. I met with complete devotion from those around me. Sometimes my life was at the mercy of ten persons at once. A word might have ruined me, but it was never spoken.
+For twelve days I have been betwixt life and death, but I have not had a moment’s uneasiness. I have been satisfied with myself. And then I know that I have done my duty, and that I have done it thoroughly. That is a source of satisfaction. I met with complete devotion from those around me. Sometimes my life was at the mercy of ten persons at once. A word might have ruined me, but it was never spoken.
 
 I owe an immense deal to M. and Mme. de M——, whom I mentioned to you. It was they who saved me at the most critical moment. Pay a *very friendly* visit to Mme. de M——. She lives near you, at No. 2, Rue Navarin. Some day I will tell you all that they did for me. In the mean while you cannot show yourself too grateful to them. It was all the more meritorious on their part because they are in the other camp, and the service they rendered me *might have seriously compromised them.* Give them credit for all this, and be very nice to Mme. de M—— and her husband, who is the best of men. The mere sight of him will make you like him. He is another Abel.[^fn-p0072-2]
 
@@ -1054,7 +1052,7 @@ Live sparingly. Make the money which I left you last a long time. I have enough 
 
 Yesterday I saw the Minister of the Interior, M. Ch. Rogier, who paid me a visit in the Rue Jean-Goujon twenty years ago. When I came in I said to him laughingly, “I have come to return your visit.”
 
-He was very cordial. I told him that I had a duty, to write the history of what has happened, at once and while it was fresh. As actor, eye-witness, and judge, I am the historian for it. *That I could not accept* *any condition as to residence.* That they might expel me if they chose. That, however, I should only publish this *historical* work on condition of its not aggravating the condition of my sons, who are in the man's power at this moment. He might torture them, in fact.
+He was very cordial. I told him that I had a duty, to write the history of what has happened, at once and while it was fresh. As actor, eye-witness, and judge, I am the historian for it. *That I could not accept* *any condition as to residence.* That they might expel me if they chose. That, however, I should only publish this *historical* work on condition of its not aggravating the condition of my sons, who are in the man’s power at this moment. He might torture them, in fact.
 
 Let me know your views. If anything from my pen can in any way inconvenience them, I will be silent. In that case I will confine myself to finishing my book *Les Misères* here. Who knows, perhaps this was the only chance of finishing it. We must never accuse or judge Providence. What a blessing, for instance, that my sons were in prison during the events of the 3d and the 4th !
 
@@ -1066,13 +1064,13 @@ Padlock the trunk. I will let you know later on how you are to send it to me.
 
 Perhaps it will be advisable for you to come here for a few days, to settle a number of matters of importance, which it is impossible to write about. If you agree, we will discuss it in our next letters.
 
-I must close; the post is going. I seem to have forgotten a great many things. Dearest, I know that you have been full of courage and dignity in these terrible days. Go on as you have begun. You win the respect of all. Let me know about Victor's and Adèle's health. As for Charles, he is made of iron.
+I must close; the post is going. I seem to have forgotten a great many things. Dearest, I know that you have been full of courage and dignity in these terrible days. Go on as you have begun. You win the respect of all. Let me know about Victor’s and Adèle’s health. As for Charles, he is made of iron.
 
 Give them all my best love, and press the generous hands of Auguste and of Paul Meurice.
 
-My fondest love to you. Do not forget the visit to the M——'s.
+My fondest love to you. Do not forget the visit to the M——‘s.
 
-### Letter 60: Victor Hugo → Mme. Victor Hugo
+### Letter 59: Victor Hugo → Mme. Victor Hugo
 
 #### VI.
 
@@ -1080,7 +1078,7 @@ My fondest love to you. Do not forget the visit to the M——'s.
 
 <span class="small-caps">Brussels</span>, *Sunday morning, 28th December*, [1851].
 
-Dumas is going to Paris, and undertakes to deliver this letter to you. Dearest, I hope that you are all well there. I shall, perhaps, find some of your letters at the post to-day, and it will be a great joy to me in my solitude. There is nothing new here. Yesterday morning, however, I had a visit from two gendarmes. They laid their hands on me a little; very civilly though. They just conducted me to the *procureur du roi*. They went so far as to march me to the police, to give an explanation of *my forged passport*. The whole thing ended by quasi apologies on their part, by a laugh from me, and good-evening. The Opposition papers here wanted to make a fuss about it. I thought this unnecessary. At heart this government is afraid of the man of the *coup d'état*, and we must not find fault with it for worrying the refugees a little. I forgive them, but the proceedings are none the less very Belgian, — very *welche*, as Voltaire says.
+Dumas is going to Paris, and undertakes to deliver this letter to you. Dearest, I hope that you are all well there. I shall, perhaps, find some of your letters at the post to-day, and it will be a great joy to me in my solitude. There is nothing new here. Yesterday morning, however, I had a visit from two gendarmes. They laid their hands on me a little; very civilly though. They just conducted me to the *procureur du roi*. They went so far as to march me to the police, to give an explanation of *my forged passport*. The whole thing ended by quasi apologies on their part, by a laugh from me, and good-evening. The Opposition papers here wanted to make a fuss about it. I thought this unnecessary. At heart this government is afraid of the man of the *coup d’état*, and we must not find fault with it for worrying the refugees a little. I forgive them, but the proceedings are none the less very Belgian, — very *welche*, as Voltaire says.
 
 Perhaps it will be feasible to make some arrangement here by which the Belgian booksellers would agree not to pirate the book. It is a great idea. Overtures have been made to me. We shall see what will come of it.
 
@@ -1090,7 +1088,7 @@ Love me, all of you, — Charles, Victor, Auguste, Paul Meurice, my four sons, a
 
 Dumas urges me to close my letter. I embrace you all, and I look forward to the day when I shall no longer do it on paper.
 
-### Letter 61: Victor Hugo → Mme. Victor Hugo
+### Letter 60: Victor Hugo → Mme. Victor Hugo
 
 #### VII.
 
@@ -1108,7 +1106,7 @@ I am more popular here than I thought. Yesterday, at a printers’ dinner, they 
 
 I have only space for a couple of lines more. Fondest love to you all. Charlie, Victor, Adèle, I kiss you on your six cheeks. Write to me.
 
-### Letter 62: Victor Hugo → Mme. Victor Hugo
+### Letter 61: Victor Hugo → Mme. Victor Hugo
 
 #### VIII.
 
@@ -1124,7 +1122,7 @@ I send you an article of the *Messager des Chambres* here on the incident which 
 
 To-day the year closes on a great ordeal for us all, — our two sons in prison and me in exile. That is hard, but good. A little frost improves the crop. As for me, I thank God.
 
-To-morrow, New Year's Day, I shall not be there to embrace you all, my loved ones. But I shall think of you. All my feelings will go out towards you. I shall be in Paris, in the Conciergerie. Talk about me at this family and prison dinner, which I am so sorry to miss ; I fancy I shall hear you.
+To-morrow, New Year’s Day, I shall not be there to embrace you all, my loved ones. But I shall think of you. All my feelings will go out towards you. I shall be in Paris, in the Conciergerie. Talk about me at this family and prison dinner, which I am so sorry to miss ; I fancy I shall hear you.
 
 Thank you for the journal which you are keeping for me. I believe it will be very useful, for you see a side of things which escapes me.
 
@@ -1138,7 +1136,7 @@ Schoelcher arrived this evening, disguised as a priest. I have not seen him yet.
 
 I embrace you tenderly, my poor dear wife and my beloved children. My fondest love to you. Good-by for the present, Charles. Dearest, give Auguste and Paul Meurice a warm shake of the hand. Give my respects to Mme. Paul Meurice. What a happy time you must all still have together in that prison! How I should like to be with you and with them!
 
-### Letter 63: Victor Hugo → Mme. Victor Hugo
+### Letter 62: Victor Hugo → Mme. Victor Hugo
 
 #### IX.
 
@@ -1146,9 +1144,9 @@ I embrace you tenderly, my poor dear wife and my beloved children. My fondest lo
 
 <span class="small-caps">Brussels</span>, *5th January*, 1852.
 
-I have received all the letters of my dear children, and all yours; and the longer they are, the more they please me. So don't be afraid of writing volumes.
+I have received all the letters of my dear children, and all yours; and the longer they are, the more they please me. So don’t be afraid of writing volumes.
 
-You can in case of need, and for non-confidential matters, write to me direct to M. Lanvin, 16 Place de l'Hôtel de Ville. I have taken up my abode there to-day, and have told my landlord that if any one asks for M. Lanvin or for M. Victor Hugo, he is inquiring for me. So I am living there in my two characters.
+You can in case of need, and for non-confidential matters, write to me direct to M. Lanvin, 16 Place de l’Hôtel de Ville. I have taken up my abode there to-day, and have told my landlord that if any one asks for M. Lanvin or for M. Victor Hugo, he is inquiring for me. So I am living there in my two characters.
 
 When Charles arrives he will find me in this vast hall, with three windows looking on the splendid square of the Hôtel de Ville. I have hired (for a mere trifle) the indispensable furniture, a bed, a table, etc., and a good stove. I work there in comfort and feel at home there. If I come across an old carpet for fifteen francs, I shall be perfectly happy.
 
@@ -1162,7 +1160,7 @@ All is going on well here. Some of the refugees are in low spirits (among them S
 
 My dear, good, brave souls, you are my joy ; I embrace you.
 
-### Letter 64: Victor Hugo → André van Hasselt
+### Letter 63: Victor Hugo → André van Hasselt
 
 #### X.
 
@@ -1172,13 +1170,13 @@ My dear, good, brave souls, you are my joy ; I embrace you.
 
 It is not I who am banished, dear sir, but liberty ; it is not I whom am exiled, but France. France an outcast from truth, from justice, from greatness, is France in exile and a stranger to herself. Let us pity her and love her more than ever.
 
-*I* do not suffer. I look and wait. I have fought, I have done my duty ; I am vanquished, but happy. A conscience at rest is like a clear sky within one's self.
+*I* do not suffer. I look and wait. I have fought, I have done my duty ; I am vanquished, but happy. A conscience at rest is like a clear sky within one’s self.
 
 Soon I shall have my family with me, and I shall wait quietly for God to restore me my country. But I will only have her free.
 
 *Ex imo corde.*
 
-### Letter 65: Victor Hugo → Mme. Victor Hugo
+### Letter 64: Victor Hugo → Mme. Victor Hugo
 
 #### XI.
 
@@ -1194,7 +1192,7 @@ I embrace you, my good and noble wife. Your letters inspire me with faith and st
 
 I am still expecting Charles at the end of the month. Be careful of what you say.
 
-### Letter 66: Victor Hugo → Mme. Victor Hugo
+### Letter 65: Victor Hugo → Mme. Victor Hugo
 
 #### XII.
 
@@ -1202,7 +1200,7 @@ I am still expecting Charles at the end of the month. Be careful of what you say
 
 <span class="small-caps">Brussels</span>, *Sunday*, 11*th January*, [1852].
 
-You know by this time that I am banished by the Bonaparte, that is to say, *expelled*, this is the word which the fellow uses. Yesterday I was at Schoelcher's; Charras arrived, and we all three had a talk. Charras was telling us about his arrest, his imprisonment, his release, and things of the other world, when Labrousse dropped in and said to me: “You are banished, with sixty-eight representatives of the people, as socialist leaders. . . . I have seen the decree. Your name caught my eye and I was looking for you to tell you of it.” “I hope that my name is in the list, too,” said Charras. “And mine as well!” said Schoelcher. Whereupon we continued our conversation.
+You know by this time that I am banished by the Bonaparte, that is to say, *expelled*, this is the word which the fellow uses. Yesterday I was at Schoelcher’s; Charras arrived, and we all three had a talk. Charras was telling us about his arrest, his imprisonment, his release, and things of the other world, when Labrousse dropped in and said to me: “You are banished, with sixty-eight representatives of the people, as socialist leaders. . . . I have seen the decree. Your name caught my eye and I was looking for you to tell you of it.” “I hope that my name is in the list, too,” said Charras. “And mine as well!” said Schoelcher. Whereupon we continued our conversation.
 
 This, however, ought to reassure you a little as regards Belgium. He cannot decently arrest us immediately after the date of our *expulsion*. I am well aware that he does not care a fig for decency. But all the same he will not put forth his hand beyond the frontier to seize us just now. A few months hence, I dare say. But he has plenty to do at the present moment. So set your mind at rest.
 
@@ -1216,7 +1214,7 @@ A subscription is being got up here, among us exiles, for the poorest of us. I a
 
 Dearest, I fill up the space left with fond love to you all. Write to me, all of you, and *at length.*
 
-### Letter 67: Victor Hugo → Paul Meurice
+### Letter 66: Victor Hugo → Paul Meurice
 
 #### XIII.
 
@@ -1226,11 +1224,11 @@ Dearest, I fill up the space left with fond love to you all. Write to me, all of
 
 <span class="small-caps">My dear Friend,</span> — My wife has already told you how pleased I was with your letter, and how much I was indebted to you for the details about the 2d of December. Go on sending me everything that you can collect. I am writing a formidable and curious book, which will begin with the facts and end with ideas.
 
-Never was there a finer opportunity or a more inexhaustible subject. I shall treat the Bonaparte in proper fashion. I will see to the fellow's historical future. I will hand him down to posterity by the ears.
+Never was there a finer opportunity or a more inexhaustible subject. I shall treat the Bonaparte in proper fashion. I will see to the fellow’s historical future. I will hand him down to posterity by the ears.
 
 Give my respects to your noble wife, and accept a warm shake of the hand for yourself.
 
-### Letter 68: Victor Hugo → Members of the French Academy
+### Letter 67: Victor Hugo → Members of the French Academy
 
 #### XIV.
 
@@ -1246,14 +1244,14 @@ I have done my duty.
 
 I have, by every available means, including armed resistance, defended the Constitution proceeding from universal suffrage, the Republic, and the law against the treachery of the 2d of December.
 
-Those who are banished are forbidden, by order of the *coup d'état,* to reënter France on pain of transportation to Cayenne, that is to say, on pain of death.
+Those who are banished are forbidden, by order of the *coup d’état,* to reënter France on pain of transportation to Cayenne, that is to say, on pain of death.
 
 In this state of affairs, in face of the brute force which is triumphant, and against which I renew my indignant protests from my place of exile, I am unable to take part in the election to the Academy which will be held on the 22d of January, and I beg you, my dear colleagues, to accept, with the expression of my regret, the assurance of my heartfelt cordiality and my high consideration.
 
 <span class="small-caps">Victor Hugo,</span>  
     Representative of the People.
 
-### Letter 69: Victor Hugo → André van Hasselt
+### Letter 68: Victor Hugo → André van Hasselt
 
 #### XV.
 
@@ -1267,7 +1265,7 @@ All we can do now is to pity her: the poor Academy looks quite foolish over ther
 
 As for me, I recline luxuriously on your excellent sofa and read your admirable books. O ingratitude of man! I begin to look with scorn on my portmanteau, which I had raised to the dignity of sofa, and which you have deprived of its employment. It is all up, I am transformed from a Spartan into a sybarite. I shall soon come and pay my respects to Mme. van Hasselt and shake you by the hand.
 
-### Letter 70: Victor Hugo → Mme. Victor Hugo
+### Letter 69: Victor Hugo → Mme. Victor Hugo
 
 #### XVI.
 
@@ -1275,7 +1273,7 @@ As for me, I recline luxuriously on your excellent sofa and read your admirable 
 
 <span class="small-caps">Brussels,</span> *Saturday,* 17*th January,* [1852].
 
-I have only a minute, dearest wife. I send this by Schoelcher's servant, an old woman who has the courage of ten men, and who has proved it. She will tell you her history. Everything is going on fairly well here. All the Liberal press is on our side, and warmly. I send you some extracts from it about my banishment. A number of papers throughout Belgium have reprinted my speech of ’47 on the return of the Bonapartes. It produces a great effect here. I am glad to think that Charles is coming, and that I shall see him in a fortnight. I am convinced that he will prove himself a man here.
+I have only a minute, dearest wife. I send this by Schoelcher’s servant, an old woman who has the courage of ten men, and who has proved it. She will tell you her history. Everything is going on fairly well here. All the Liberal press is on our side, and warmly. I send you some extracts from it about my banishment. A number of papers throughout Belgium have reprinted my speech of ’47 on the return of the Bonapartes. It produces a great effect here. I am glad to think that Charles is coming, and that I shall see him in a fortnight. I am convinced that he will prove himself a man here.
 
 I shall probably manage to build a literary citadel, from which we shall bombard the Bonaparte. If not at Brussels, then at Jersey. Hetzel has been to see me. He has a plan similar to mine. Again, Belgium will turn towards us, I think, to protect its bookselling trade. I send you two pages of a pamphlet. Read it, and give it to the inmates of the Conciergerie to read. It is a symptom. Hetzel told me yesterday that a book with the title, *Le Deux Décembre, par Victor Hugo,* would command a sale of at least 200,000 copies.
 
@@ -1283,15 +1281,15 @@ When we are all four free, we may do some work together. *L’Evénement,* why n
 
 To bring the matter to a successful issue, I must live like a Stoic and a poor man, and say to them all: I have no need of money; I can wait, you see. A man in want of money is at the mercy of speculators, and is lost. Look at Dumas. I have a pallet, a table, and a couple of chairs. I work all day, and I live at the rate of 1200 francs a year. They feel that I am strong, and I am overwhelmed with offers. When we have settled something, you will join me, and we will make the whole family comfortable again. I want you to be all happy and pleased, — you, my wife, and you, my dear daughter, all of you in fact.
 
-I think that Meurice, Auguste, Charles, and Victor might write a history of the period from February, '48, down to the 2d of December, together.
+I think that Meurice, Auguste, Charles, and Victor might write a history of the period from February, ’48, down to the 2d of December, together.
 
-Distribute the work among yourselves. Each will do his share here. We will work at the same table, with the same inkstand, and the same thoughts. I send you all, in the Tour d'Auvergne and La Conciergerie, the fond love of a happy exile.
+Distribute the work among yourselves. Each will do his share here. We will work at the same table, with the same inkstand, and the same thoughts. I send you all, in the Tour d’Auvergne and La Conciergerie, the fond love of a happy exile.
 
 I will reply to all of you by the next post. In the mean while write me, all of you, long letters. Dearest, do not forget to fill up the sheets well.
 
 By the way, I have seen the filth which he calls his Constitution!
 
-### Letter 71: Victor Hugo → Mme. Victor Hugo
+### Letter 70: Victor Hugo → Mme. Victor Hugo
 
 #### <span class="small-caps">XVII.</span>
 
@@ -1305,13 +1303,13 @@ All kinds of attentions are showered on me here. There is no “people” at pre
 
 Similar scenes occur every day. I shall be obliged, on account of this, to breakfast at another café. I attract a crowd there, and that bothers me.
 
-The burgomaster comes to see me occasionally. The other day he said to me: “I am at your disposal. What can I do for you?” “One thing.” “What is it?” “Not whitewash the front of your Hôtel de Ville.” “But it looks better white.” “No, it is better black.” “Well, you are an authority. I promise you that the front shall not be whitewashed. But is there anything I can do for yourself?” “One thing.” “What is it?” “Blacken the belfry.” (They have restored it, not badly, but it is white.) “Goodness! blacken the belfry! but it looks better white.” “No, it is better black." "Very well; I will speak to the town councilors, and it shall be done. I will tell them it is for you."
+The burgomaster comes to see me occasionally. The other day he said to me: “I am at your disposal. What can I do for you?” “One thing.” “What is it?” “Not whitewash the front of your Hôtel de Ville.” “But it looks better white.” “No, it is better black.” “Well, you are an authority. I promise you that the front shall not be whitewashed. But is there anything I can do for yourself?” “One thing.” “What is it?” “Blacken the belfry.” (They have restored it, not badly, but it is white.) “Goodness! blacken the belfry! but it looks better white.” “No, it is better black.” “Very well; I will speak to the town councilors, and it shall be done. I will tell them it is for you.”
 
 This note is only a line, by the way. Continue to write me long letters. Alas! when shall we all be together again? Oh, if only a good proscription could drive you all out of France!
 
 Love to my Adèle. Greetings to Auguste and Paul Meurice.
 
-### Letter 72: Victor Hugo → Mme. Victor Hugo
+### Letter 71: Victor Hugo → Mme. Victor Hugo
 
 #### XVIII.
 
@@ -1339,13 +1337,13 @@ I write this in haste, dearest. To-morrow, or the day after at latest, Mme. K., 
 
 Send me my portfolio and my albums of sketches by Charles. Before sending them, let Paul Meurice, Auguste, and Mme. Bouclier each choose a sketch from the albums.
 
-Dearest mamma, in a couple of days you will get a longer letter. I think it is best to sublet, and I will explain to you what I consider feasible. In the mean while continue to be *radiant.* Mélanie's remark is stupid and worthy of her. Yes, *be radiant.* We are passing through a useful and splendid period of adversity. Everything that is happening is of use, to France as a lesson, to our children as an ordeal, to us both as a bond of love and a hallowing of our life.
+Dearest mamma, in a couple of days you will get a longer letter. I think it is best to sublet, and I will explain to you what I consider feasible. In the mean while continue to be *radiant.* Mélanie’s remark is stupid and worthy of her. Yes, *be radiant.* We are passing through a useful and splendid period of adversity. Everything that is happening is of use, to France as a lesson, to our children as an ordeal, to us both as a bond of love and a hallowing of our life.
 
 I approve beforehand of all that you do and all that you say. I know that you have a wise mind and a great heart. You could not have given Villemain a better answer. He is a friend, however, and I will write to him.
 
 One more word for you all. I love you dearly.
 
-### Letter 73: Victor Hugo → Mme. Victor Hugo
+### Letter 72: Victor Hugo → Mme. Victor Hugo
 
 #### XIX.
 
@@ -1357,7 +1355,7 @@ I begin, dearest, by thanking you for everything. This letter will be brought to
 
 There has been a *re*disposition to expel me from here. The Belgian ministry stood its ground, and was shaken by it. Read what I write to Victor on this subject. By the way, you must all read all the letters which I address to each. It is the same letter that I continue, and, as I suppose that you all read it, I do not repeat facts. It is also necessary to be very prudent at the Conciergerie. Read my letters, and speak of them only among yourselves. Be on your guard against the police, — *always at hand and on the lookout.* You must be more watched now than ever.
 
-All that you tell me of the effect of the spoliation decree is wonderfully true and just. That epitome of every crime, the Second of December, has produced less impression on the bourgeois, whether shopkeeper or banker, than this confiscation.[^fn-p0094-1] To meddle with the law is a trifle; to lay hands on a family is everything. The poor bourgeoisie has its heart in its breeches' pocket. It is improving a little, however, they say, and the Liberal opposition is reappearing. This is a good sign; and what I admire is the courage of the women. Everywhere the women are raising their heads before the men. I applaud them with all my heart.
+All that you tell me of the effect of the spoliation decree is wonderfully true and just. That epitome of every crime, the Second of December, has produced less impression on the bourgeois, whether shopkeeper or banker, than this confiscation.[^fn-p0094-1] To meddle with the law is a trifle; to lay hands on a family is everything. The poor bourgeoisie has its heart in its breeches’ pocket. It is improving a little, however, they say, and the Liberal opposition is reappearing. This is a good sign; and what I admire is the courage of the women. Everywhere the women are raising their heads before the men. I applaud them with all my heart.
 
 Now let us talk of Charles. He is coming here. He must work, or die of ennui and vacuity. But at what? There are no *paying* papers, and besides the Belgian government would not allow a French writer to make use of the liberty of the press here. What is to be done? What useful work is there for him? Here is what has occurred to me: in the first place, what I have already written to Charles, the four to write a history of the last four years with the help of the *Evénement* collection, and distribute the work among themselves before Charles leaves; Charles would do his share here, and the book would sell very well, *in a finished state; *this is the way things are managed in Belgium.
 
@@ -1369,7 +1367,7 @@ Thank Béranger for me. As for Villemain, I am grateful to him for everything. I
 
 I send you all my heart, my thought, my life. I send you, you specially, my fondest love.
 
-### Letter 74: Victor Hugo → Angelo Brofferio
+### Letter 73: Victor Hugo → Angelo Brofferio
 
 #### XX.
 
@@ -1379,7 +1377,7 @@ I send you all my heart, my thought, my life. I send you, you specially, my fond
 
 <span class="small-caps">My eloquent and dear Colleague</span>,—I thank you from the bottom of my heart. As orator, you answered me from your tribune; as exile, you bid me welcome. I was glad of your sympathy as a politician and a citizen; I am proud of the offer of hospitality which you make me with such dignity, which I should accept with such pleasure. I do not know what Providence has in store for me; imperious public duties have a greater call on me than ever. It may be necessary for me not to leave the frontier nearest to Paris. Brussels and London are posts of combat. The writer must now take the place of the speaker; I shall continue with the pen the war which I waged against despots with my voice. It is the Bonaparte, the Bonaparte alone, whom I must now grapple with; to do this I may have to remain here or go to London. But depend on it that the day when I can leave Belgium or England, it will be for Turin. I shall be delighted to grasp you by the hand. What a number of things you combine in yourself! You are Italy, that is to say, glory; you are Piedmont, that is to say, liberty; you are Brofferio, that is to say, eloquence. Yes, I certainly shall go and see you before long, and see your villa on the Lago Maggiore; I shall visit you, to find all that I love, blue sky, sunshine, untrammeled thought, fraternal hospitality, nature, poetry, friendship. When my second son has come out of prison, I shall be able to realize this dream and gather my family around your fireside. We shall speak of France, now, alas! resembling Italy, fallen and great ; we shall speak of the inevitable future, of the assured triumph, of the last necessary war, of the great federal Continental parliament, in which I shall perhaps have the supreme joy of sitting by your side.
 
-### Letter 75: Victor Hugo → Mme. Victor Hugo
+### Letter 74: Victor Hugo → Mme. Victor Hugo
 
 #### XXI.
 
@@ -1387,25 +1385,25 @@ I send you all my heart, my thought, my life. I send you, you specially, my fond
 
 *Saturday, 14th February,* [1852].
 
-Do not say, dearest, that I have no time to read. Write me nice long letters, I beg of you. Do not get out of the sweet habit of having long talks with me on paper. Your letter, which is so short, reached us yesterday evening, Friday. We had not had any for ten days after Charles's arrival. I have very little time for writing. I get up at eight (I wake up Charles, who generally stays in bed in spite of this), and then I set to work. I go on working up to twelve ; then comes breakfast. Up to three I have visitors. At three, I begin work again. At five, dinner. Digestion (a stroll or a visit) up to ten o'clock. At ten I come home and work till twelve. At twelve I make my bed and retire to rest. I make my bed for the following reason : the sheets are about the size of napkins and the blankets no bigger than table-covers. I have been obliged to invent a plan of arranging them so as to have my feet covered, and every night I make my bed. Charles sleeps through it all.
+Do not say, dearest, that I have no time to read. Write me nice long letters, I beg of you. Do not get out of the sweet habit of having long talks with me on paper. Your letter, which is so short, reached us yesterday evening, Friday. We had not had any for ten days after Charles’s arrival. I have very little time for writing. I get up at eight (I wake up Charles, who generally stays in bed in spite of this), and then I set to work. I go on working up to twelve ; then comes breakfast. Up to three I have visitors. At three, I begin work again. At five, dinner. Digestion (a stroll or a visit) up to ten o’clock. At ten I come home and work till twelve. At twelve I make my bed and retire to rest. I make my bed for the following reason : the sheets are about the size of napkins and the blankets no bigger than table-covers. I have been obliged to invent a plan of arranging them so as to have my feet covered, and every night I make my bed. Charles sleeps through it all.
 
 I promised our dear Paul Meurice a drawing. The one out of the small album does not count. By the side of my bed, in front of the looking-glass, behind the lacquered box with a small lid, there is a large well-executed sketch representing two castles, of which one is in the distance. Have a white margin of about three inches put round it, and give it to Paul Meurice from me. Thank him for his charming letter. Tell Auguste, — who writes to me, as he always does, a letter full of profound observations, — tell Meurice and Victor, that I will write them the lines they want. The least I can do for them is to send them a few stanzas in their imprisonment.
 
 Charles is very kind and nice. He makes up to me a little for the separation from you all. The difficult thing is to make him work. Up to the present I have only been able to get out of him a few pages, — very well done, however, — on what took place in the Conciergerie. Tell our three prisoners to put down their reminiscences and those of the others, and to send me all the facts that they can.
 
-I return to Charles. Pending *L'histoire des quatre années,* which Hetzel thinks an excellent thing and likely to sell well, I told him to write a book on his six months' imprisonment and our journey to Lille. *La Conciergerie et les Caves* would be a good, interesting volume. He promises to do it, he is as gentle as a lamb, but he does not begin. I do not complain, for I don't want you to scold him. I work enough for all. Only I am afraid that time will be wasted. The years fly by and habits are formed.
+I return to Charles. Pending *L’histoire des quatre années,* which Hetzel thinks an excellent thing and likely to sell well, I told him to write a book on his six months’ imprisonment and our journey to Lille. *La Conciergerie et les Caves* would be a good, interesting volume. He promises to do it, he is as gentle as a lamb, but he does not begin. I do not complain, for I don’t want you to scold him. I work enough for all. Only I am afraid that time will be wasted. The years fly by and habits are formed.
 
-The other night he had gone out and I was at work. At twelve o'clock a knock at the door. “Come in.” “Monsieur,” says the landlady, “has your son a key?” (of the street door). “No, he has not.” “Then I will wait up for him.” “No, don’t do that.” “What then?” “You go to bed. I will come down into your shop [the entrance is a tobacco shop]; I can write just as well at your counter as at my table, and I will sit up for him.”
+The other night he had gone out and I was at work. At twelve o’clock a knock at the door. “Come in.” “Monsieur,” says the landlady, “has your son a key?” (of the street door). “No, he has not.” “Then I will wait up for him.” “No, don’t do that.” “What then?” “You go to bed. I will come down into your shop [the entrance is a tobacco shop]; I can write just as well at your counter as at my table, and I will sit up for him.”
 
 I went down to the counter, perched myself on the shopwoman’s high stool, and wrote there. At three in the morning Charles came in, and was astounded to find me scribbling at the counter and sitting up for him. I did not reproach him, but since then he has never come in later than twelve.
 
 As regards my negotiations with the booksellers, people in Belgium are afraid, and a free book-trade in this country, even for purely literary works, is impossible at the present moment. The success which I thought within my grasp eludes me. So we must wait for a time. Hetzel is going to London and will try to get it done there. All this makes it necessary for us to adhere strictly to our economical life of exiles, living on three francs a day. However, I give Charles a little pocket-money occasionally. It all goes in smoke.
 
-Just now there was a knock at my door. I left off my letter. It was the manager of the *Variétés*, M. Carpier, who had come from Paris, he said, on purpose to see me. He asked me, with many entreaties and offers, to write a play for Frédéric, *Don César*. He said a great deal about Auguste, whose eminent success as a dramatist he foresees. He seemed to me an intelligent man. He told me that Maupas had uttered a cry of delight at the idea of a play from me, fancying, no doubt, that literature would take me away from politics. I told him that I would see about it after the publication of my book, but that I could only break silence now by a slap in the face to the *coup d'état.* He offered to bring his company to rehearse at Brussels or in London, wherever I might be. I am to see him again.
+Just now there was a knock at my door. I left off my letter. It was the manager of the *Variétés*, M. Carpier, who had come from Paris, he said, on purpose to see me. He asked me, with many entreaties and offers, to write a play for Frédéric, *Don César*. He said a great deal about Auguste, whose eminent success as a dramatist he foresees. He seemed to me an intelligent man. He told me that Maupas had uttered a cry of delight at the idea of a play from me, fancying, no doubt, that literature would take me away from politics. I told him that I would see about it after the publication of my book, but that I could only break silence now by a slap in the face to the *coup d’état.* He offered to bring his company to rehearse at Brussels or in London, wherever I might be. I am to see him again.
 
 Farewell for the present, dear, dearest wife. My love to Dédé, and a great deal to yourself.
 
-### Letter 76: Victor Hugo → Mme. Victor Hugo
+### Letter 75: Victor Hugo → Mme. Victor Hugo
 
 #### XXII.
 
@@ -1431,15 +1429,15 @@ Talking of good politics and good literature, here is a noble letter : —
 
 > <span class="small-caps">Monsieur</span>, — As I do not admit your right to plunder my family, I cannot admit your right to assign me an allowance in the name of France. I refuse the dowry.
 >
-> <span class="small-caps">Hélène d'Orléans.</span>
+> <span class="small-caps">Hélène d’Orléans.</span>
 
 Charles will tell you that I took him to Louvain. I had a great reception there. The librarian was waiting for me at the library, the director of the Academy at the Academy, the city magistrate at the Hôtel de Ville. I was presented with a medal. The curé was not waiting for me at the church. I went there, however. The town was all agog. The students of the University followed me in the streets at a distance. One of them wrote to me as follows : “ We did not cheer you for fear of offending our poor little government.”
 
-Dearest, I am finishing this at ten o'clock at night. I am going to send it to Serrière, who starts to-morrow morning. Several representatives — Yvan, Labrousse, Barthélemy — are with me who are talking of you, and who send you their respects. I will write to Abel and to Béranger. I will write to my Victor and my brave and charming little Adèle. I say “ little,” although she is as big as you, but I still see her a tiny little thing, and saying, *Papa é i.*
+Dearest, I am finishing this at ten o’clock at night. I am going to send it to Serrière, who starts to-morrow morning. Several representatives — Yvan, Labrousse, Barthélemy — are with me who are talking of you, and who send you their respects. I will write to Abel and to Béranger. I will write to my Victor and my brave and charming little Adèle. I say “ little,” although she is as big as you, but I still see her a tiny little thing, and saying, *Papa é i.*
 
 Thank Meurice for his kind and interesting letter, and embrace all my inmates of the Conciergerie. Love to you, to you all.
 
-### Letter 77: Victor Hugo → Mme. Victor Hugo
+### Letter 76: Victor Hugo → Mme. Victor Hugo
 
 #### XXIII.
 
@@ -1449,13 +1447,13 @@ Thank Meurice for his kind and interesting letter, and embrace all my inmates of
 
 I have spent the day with Marc Dufraisse, he dictating to me, and I writing. In this way I have scribbled twenty closely written pages without realizing it, the result of which is, dearest, that I am worn out this evening. I wanted to write to all my Conciergerie, I wanted to write to my darling Adèle, and I have hardly time to send you a dozen lines. The big packet must be for next time.
 
-Yesterday I invited Girardin to dinner, and we talked together very cordially. He told me of an article of Gautier's which touches me. Thank Gautier for me. Girardin said that it was charming, and promised to send it me, as well as one by Janin. So you must thank Janin, too. I am sure that thanks coming from you will please him still more than if they came from me. I have just read a good paragraph in the *Emancipation,* a Jesuit and Bonapartist paper here. I transcribe it for you. The subject is the *Corps Législatif:* —
+Yesterday I invited Girardin to dinner, and we talked together very cordially. He told me of an article of Gautier’s which touches me. Thank Gautier for me. Girardin said that it was charming, and promised to send it me, as well as one by Janin. So you must thank Janin, too. I am sure that thanks coming from you will please him still more than if they came from me. I have just read a good paragraph in the *Emancipation,* a Jesuit and Bonapartist paper here. I transcribe it for you. The subject is the *Corps Législatif:* —
 
 > The elections are perfectly free. Yet a paper which should venture to suggest the name of Victor Hugo or of Charras to the electors would inevitably be suspended.
 
 This is delightful. Here is what the *Messager des Chambres* says on the same subject: —
 
-> What the ministry of the interior concedes ostensibly, freedom of voting, the police has orders to withdraw. Thus in the Faubourg Saint-Antoine several workmen, heads of families, have been threatened with a prosecution for clandestine printing, — for having printed, with one of the small lithographic presses which every tradesman possesses, tickets with the name of Victor Hugo. Of all the exiles, the illustrious poet is the one for whom M. Bonaparte has the most hatred: it is personal animosity, enhanced by the constantly increasing popularity of the poet. Detested in aristocratic and middle-class circles before the *coup d'état*, M. Hugo has regained all the ground lost in them. He is now considered one of the most energetic champions of law and liberty.
+> What the ministry of the interior concedes ostensibly, freedom of voting, the police has orders to withdraw. Thus in the Faubourg Saint-Antoine several workmen, heads of families, have been threatened with a prosecution for clandestine printing, — for having printed, with one of the small lithographic presses which every tradesman possesses, tickets with the name of Victor Hugo. Of all the exiles, the illustrious poet is the one for whom M. Bonaparte has the most hatred: it is personal animosity, enhanced by the constantly increasing popularity of the poet. Detested in aristocratic and middle-class circles before the *coup d’état*, M. Hugo has regained all the ground lost in them. He is now considered one of the most energetic champions of law and liberty.
 
 Shrove Tuesday here is very frolicsome, and rather farcical. From my room on the Grande Place I could see the centre of the masquerades. My window was a box for the play. The Flemings have a sleepy look all the year through. On Shrove Tuesday there comes an access of gayety which makes them wild. They are very funny in this state. They get five at a time into the same blouse, with enormous hats on, and dance together. They smear their faces, cover themselves with flour, paint themselves black, red, and yellow; it is killing. Yesterday the Grande Place was full of scenes from Teniers and Callots. And then deafening blasts from trumpets all the night. Under my window I read the following notice: *Société des Crocodiles. Dernier grand bal.*
 
@@ -1467,7 +1465,7 @@ My darling daughter, play my air *Brama* from time to time, and think of me whil
 
 Love to Auguste and Meurice. Have you given Meurice the large sketch with the two castles?
 
-### Letter 78: Victor Hugo → Mme. Victor Hugo
+### Letter 77: Victor Hugo → Mme. Victor Hugo
 
 #### XXIV.
 
@@ -1483,13 +1481,13 @@ Charles and I still get on nicely and quietly together. If he would only set to 
 
 We live with our eyes turned toward Paris, awaiting your letters, dearest; awaiting a big packet from the Conciergerie. It is raining; the weather is cold; it is Lent; we feel lonely. We sadly want a ray of sunshine. It depends on you to send it us.
 
-Tell Victor, tell Auguste, tell M. and Mme. Paul Meurice that Charles and I are constantly talking of them. Yesterday, at the exiles' table, Charles recited some lines of Auguste's which set the whole colony in a roar. It was the story of *Madame Revel* replaced by *Philippe-le-Bel.* You probably know it.
+Tell Victor, tell Auguste, tell M. and Mme. Paul Meurice that Charles and I are constantly talking of them. Yesterday, at the exiles’ table, Charles recited some lines of Auguste’s which set the whole colony in a roar. It was the story of *Madame Revel* replaced by *Philippe-le-Bel.* You probably know it.
 
 Embrace them all for me, — even the men, and especially the women.
 
 This is only a line to bid you good-morning, — a small interruption in my work. Give my Victor-Toto and my Adèle-Dédé two kisses for me.
 
-### Letter 79: Victor Hugo → Mme. Victor Hugo
+### Letter 78: Victor Hugo → Mme. Victor Hugo
 
 #### XXV.
 
@@ -1501,9 +1499,9 @@ Charles was getting into idle ways, and wasting his time. On the other hand, he 
 
 His tastes lie in the direction of small plays, light poetry, of facile and sterile things. I try to check this, and to direct his mind towards serious work, calculated to promote his views and be of service to him in the future. I insist on his writing his book on the Conciergerie. Do you speak to him about it, too.
 
-As for me, you can picture my life. It is still the same. I get up at eight; work; breakfast at eleven, — we have got beyond chocolate, Charles preferred a cutlet; visitors up to three; work till five; table d'hôte dinner, with Charles, Dumas, Noël Parfait, Bancel, etc., up to ten; from ten to twelve work. I dine out sometimes, but not often. There is a nice rich old Polish lady here, — Mme. de Laska, — who is very fond of Charles. I have dined there once. Last week I met Girardin, Quinet, and Dumas, when dining with a publisher here, — M. Muquardt. The Brussels publishers are afraid of my book on the Second of December. I shall evidently be obliged to publish it in London. The important point, however, is to do it. It will certainly be published, — how, or by whom, does not matter.
+As for me, you can picture my life. It is still the same. I get up at eight; work; breakfast at eleven, — we have got beyond chocolate, Charles preferred a cutlet; visitors up to three; work till five; table d’hôte dinner, with Charles, Dumas, Noël Parfait, Bancel, etc., up to ten; from ten to twelve work. I dine out sometimes, but not often. There is a nice rich old Polish lady here, — Mme. de Laska, — who is very fond of Charles. I have dined there once. Last week I met Girardin, Quinet, and Dumas, when dining with a publisher here, — M. Muquardt. The Brussels publishers are afraid of my book on the Second of December. I shall evidently be obliged to publish it in London. The important point, however, is to do it. It will certainly be published, — how, or by whom, does not matter.
 
-### Letter 80: Victor Hugo → Mme. Victor Hugo
+### Letter 79: Victor Hugo → Mme. Victor Hugo
 
 #### XXVI.
 
@@ -1529,7 +1527,7 @@ Dearest, do not forget that I must have a dozen or so good pages next time. All 
 
 Kiss my Victor, kiss my Adèle, and tell them to kiss you. I shall seem to be among you. My love to Paul Meurice and Auguste Vacquerie. My kind regards to Mme. Paul.
 
-### Letter 81: Victor Hugo → Mme. Victor Hugo
+### Letter 80: Victor Hugo → Mme. Victor Hugo
 
 #### XXVII.
 
@@ -1545,7 +1543,7 @@ Hetzel says that a line from me to Desnoyers would open the columns of the *Siè
 
 I am up to the neck in my cesspool of the Second of December. As soon as I have emptied it, I shall cleanse the wings of my mind and publish some poetry.
 
-### Letter 82: Victor Hugo → Mme. Victor Hugo
+### Letter 81: Victor Hugo → Mme. Victor Hugo
 
 #### XXVIII.
 
@@ -1561,7 +1559,7 @@ I should like to be able to write to you at length, for I have a piece of news t
 
 The worthy man will be a Senator one of these days. He took his departure.
 
-### Letter 83: Victor Hugo → Mme. Victor Hugo
+### Letter 82: Victor Hugo → Mme. Victor Hugo
 
 #### XXIX.
 
@@ -1583,11 +1581,11 @@ Have you seen this story?
 
 > M. Villemain having been obliged to go to the Elysée on some matter relating to the French Academy, M. Bonaparte said to him in rather a sour tone: “Monsieur Villemain, the French Academy won’t make friends with me; it is not like the Academy of Sciences, which has given me three Senators.” “The French Academy is more fortunate,” replied M. Villemain, “it has given you three exiles.”
 
-This exhausts my budget of news for to-day. But my heart is full. I could go on writing to you on that subject indefinitely. Charles has gone out, but I send you his fond love as well as mine, and also to Dédé and Toto. I am very weary of Toto’s imprisonment. If he is as weary of my exile, it will be a joyful day when we meet again. I have heard of Paul Meurice's great success. Congratulate him and embrace him for me.
+This exhausts my budget of news for to-day. But my heart is full. I could go on writing to you on that subject indefinitely. Charles has gone out, but I send you his fond love as well as mine, and also to Dédé and Toto. I am very weary of Toto’s imprisonment. If he is as weary of my exile, it will be a joyful day when we meet again. I have heard of Paul Meurice’s great success. Congratulate him and embrace him for me.
 
 My warmest regards to Auguste.
 
-### Letter 84: Victor Hugo → Mme. Victor Hugo
+### Letter 83: Victor Hugo → Mme. Victor Hugo
 
 #### XXX.
 
@@ -1609,7 +1607,7 @@ We think here that all is going on satisfactorily in Paris. I rather distrust ou
 
 Dearest, nothing can be nobler, more dignified, or better than your letters. Their only fault is that they are sometimes short. So write to me at length and often.
 
-### Letter 85: Victor Hugo → Mme. Victor Hugo
+### Letter 84: Victor Hugo → Mme. Victor Hugo
 
 #### XXXI.
 
@@ -1631,7 +1629,7 @@ In any event, I will do what you wish, what you all wish, my beloved ones.
 
 My pain in the heart is better. Fond love to you and the children. Consult Auguste about my plan. My warmest regards to him and to Meurice.
 
-### Letter 86: Victor Hugo → Mme. Victor Hugo
+### Letter 85: Victor Hugo → Mme. Victor Hugo
 
 #### XXXII.
 
@@ -1641,7 +1639,7 @@ My pain in the heart is better. Fond love to you and the children. Consult Augus
 
 Dearest, the day before yesterday, as Lamoricière was leaving my room, Bixio arrived and gave me your letter.
 
-You scold me for the shortness of my letters, and I thank you for scolding me; but I do not deserve it. I write incessantly; the farther I get, the greater the mass of material. It is now clear that there will be two volumes. In the morning I write the book; after twelve o'clock I get up the case, take down *evidence*, listen to witnesses, etc. In the evening I work at the book again. I have not even time for an hour's walk in the day; barely half an hour, after dinner, — and besides, it is very cold in the evening. You see that when I write, two pages from me is more meritorious than ten from any one else. However, I delight in talking to you.
+You scold me for the shortness of my letters, and I thank you for scolding me; but I do not deserve it. I write incessantly; the farther I get, the greater the mass of material. It is now clear that there will be two volumes. In the morning I write the book; after twelve o’clock I get up the case, take down *evidence*, listen to witnesses, etc. In the evening I work at the book again. I have not even time for an hour’s walk in the day; barely half an hour, after dinner, — and besides, it is very cold in the evening. You see that when I write, two pages from me is more meritorious than ten from any one else. However, I delight in talking to you.
 
 Charles has set to work, and, I hope, in earnest. He will write and we shall send you before long the first letter to the *Siècle*. It is rather a difficult thing to do. To avoid politics at a time like this and to manage to be interesting is no easy matter. But I am sure that Charles will get through it admirably.
 
@@ -1649,7 +1647,7 @@ Dearest, if the non-settlement of my affairs in London should entail a longer st
 
 I have not much space left, and will fill it with affectionate messages. I embrace you and Dédé and Victor. Tell Victor that Charles is working. Now, then, a race between Victor and Charles! I embrace you once more. Our warmest regards to Vacquerie, and to Meurice, whose *Benvenuto* delights me.
 
-### Letter 87: Victor Hugo → Mme. Victor Hugo
+### Letter 86: Victor Hugo → Mme. Victor Hugo
 
 #### XXXIII.
 
@@ -1661,7 +1659,7 @@ Dearest, your letter has reached me. Although I do not reproach myself, for my w
 
 I have not yet seen the man from London. I was expecting him yesterday, and I still expect him. I am afraid, sad to say, that even in England there is no such thing as a free press, and that they shrink from publishing my book. This is between ourselves, for you must not mention this hitch to any one. The people at the Elysée would be delighted to hear of it, and would try to throw more difficulties in the way. In that case my mind is made up : I shall publish the book at my own expense, no matter how.
 
-By this time you will have received Charles's article. It is very remarkable, and will, I think, be much noticed. As soon as the first article is inserted, I am sure that Charles will work, — and that is a great point.
+By this time you will have received Charles’s article. It is very remarkable, and will, I think, be much noticed. As soon as the first article is inserted, I am sure that Charles will work, — and that is a great point.
 
 My dear wife, my dear little daughter, my Victor, how I miss you ! I am often very sad here. I long for the time when we shall all meet. I should like to see a smile on the sweet face of my Adèle-Dédé. Do you know, my Dédé, that it will soon be six months — six months — since I saw you! And you, my Victor, make your mother happy till I come.
 
@@ -1671,7 +1669,7 @@ When we are together, I shall write some verses, I shall publish a big volume of
 
 Mme. Guyon has brought me a very noble letter from Janin. Thank him if you meet him. Tell our dear Théophile, too, how touched I am at reading my name in his fine articles.
 
-### Letter 88: Victor Hugo → Mme. Victor Hugo
+### Letter 87: Victor Hugo → Mme. Victor Hugo
 
 #### XXXIV.
 
@@ -1691,7 +1689,7 @@ Dearest wife and daughter, I love you. You are my delight and my joy.
 
 My warmest regards to Paul Meurice. Has Auguste come back?
 
-### Letter 89: Victor Hugo → Mme. Victor Hugo
+### Letter 88: Victor Hugo → Mme. Victor Hugo
 
 #### XXXV.
 
@@ -1701,7 +1699,7 @@ My warmest regards to Paul Meurice. Has Auguste come back?
 
 A line in haste, dearest. Having no messenger, I send it by post. This very day a volume of mine has gone to press in London. *No one has dared to buy the manuscript;* it is being printed, that is all they have ventured to do in England.
 
-It will appear on the 25th of July, and will be called *Napoléon le Petit.* It is about the size of *Le Dernier Jour d'un Condamné.*
+It will appear on the 25th of July, and will be called *Napoléon le Petit.* It is about the size of *Le Dernier Jour d’un Condamné.*
 
 I wrote this book after you left us.[^fn-p0121-1] I shall publish the history of the Second of December later. Being obliged to postpone it, I did not want Bonaparte to profit by the delay. I hope that you will all like *Napoléon le Petit.* It is one of my best things. I wrote it in a month, working almost night and day.
 
@@ -1713,7 +1711,7 @@ Do not mention *Napoléon le Petit* to any one, except Auguste and Paul Meurice;
 
 I have a great many things to say to you, but the post is going. Farewell for the present. I love you all.
 
-### Letter 90: Victor Hugo → Mme. Victor Hugo
+### Letter 89: Victor Hugo → Mme. Victor Hugo
 
 #### XXXVI.
 
@@ -1729,7 +1727,7 @@ You will have heard that in the papers here and in Germany I have been made sena
 
 Charles is finishing his novel. He read me the first chapters, which are admirably done. It is very remarkable, as regards both style and matter. I have no doubt whatever of its success, and I think you will be pleased.
 
-### Letter 91: Victor Hugo → Mme. Victor Hugo
+### Letter 90: Victor Hugo → Mme. Victor Hugo
 
 #### XXXVII.
 
@@ -1743,7 +1741,7 @@ Dearest, before the week is over, I hope we shall see each other and be together
 
 A number of incidents have happened and are still happening, and a violent Bonapartist storm will burst over the book. This is a matter of course. I will tell you the details when we meet.
 
-You must have spent a happy week at Villequier. A portion of my heart lies buried there. Dearest, you went to see Didine's and Charles's grave; you prayed for yourself and for me, did you not?
+You must have spent a happy week at Villequier. A portion of my heart lies buried there. Dearest, you went to see Didine’s and Charles’s grave; you prayed for yourself and for me, did you not?
 
 As one must be prepared for everything, and incidents may delay us, do not be uneasy if we should not arrive in Jersey by the end of the week. I firmly believe, however, that we shall.
 
@@ -1755,7 +1753,7 @@ Ponsard has been to see me. Janin has been, and he shed tears when he embraced m
 
 I have only space left to send my fondest love to you and my Dédé.
 
-### Letter 92: Victor Hugo → Mme. Victor Hugo
+### Letter 91: Victor Hugo → Mme. Victor Hugo
 
 #### XXXVIII.
 
@@ -1769,9 +1767,9 @@ Just as we were sitting down, a number of representatives and refugees from all 
 
 Bocage came expressly from Paris. The whole journey was one long ovation.
 
-When I left, Madier-Montjau addressed me in a really fine speech, which came from the heart. I spoke pretty well in reply. Then came speeches from the writers, from the representatives, from the Belgians, among them Cappellemans, whom you saw at Paul's and who made some touching remarks. When I embarked for London on the Ravensbourne at three o'clock, the quay was covered with an enormous crowd, the women were waving their handkerchiefs, the men were shouting, *Vive Victor Hugo.* I had tears in my eyes, and so had Charles. I replied, *Vive la République,* which produced a still louder burst of cheering.
+When I left, Madier-Montjau addressed me in a really fine speech, which came from the heart. I spoke pretty well in reply. Then came speeches from the writers, from the representatives, from the Belgians, among them Cappellemans, whom you saw at Paul’s and who made some touching remarks. When I embarked for London on the Ravensbourne at three o’clock, the quay was covered with an enormous crowd, the women were waving their handkerchiefs, the men were shouting, *Vive Victor Hugo.* I had tears in my eyes, and so had Charles. I replied, *Vive la République,* which produced a still louder burst of cheering.
 
-At that moment came a pelting shower of rain, which, however, did not disperse them. All remained on the quay as long as the steamer was in sight. Alexandre Dumas' white waistcoat could be distinguished in the middle of them. Alexandre Dumas was kind and charming up to the last minute. He insisted on being the last to embrace me. I cannot tell you how deeply all this manifestation touched me. I saw with joy that I had sowed some good seed.
+At that moment came a pelting shower of rain, which, however, did not disperse them. All remained on the quay as long as the steamer was in sight. Alexandre Dumas’ white waistcoat could be distinguished in the middle of them. Alexandre Dumas was kind and charming up to the last minute. He insisted on being the last to embrace me. I cannot tell you how deeply all this manifestation touched me. I saw with joy that I had sowed some good seed.
 
 Madier-Montjau and Charras begged me, on behalf of all our fellow-exiles in Belgium, to see Mazzini, Ledru-Rollin, and Kossuth here, to settle the interests of European democracy with them. They said : “Speak as our leader.” This will keep me in London till Wednesday. So expect us in Jersey on Thursday or Friday.
 
@@ -1779,7 +1777,7 @@ I hope that you are fairly comfortable there, and that before long you will be q
 
 If Auguste is with you in Jersey, it will be a great pleasure to me to embrace him. I wrote to Victor to be there by the 5th, and I count on it. We shall then be the old happy group.
 
-My book will not appear till Thursday. There have been delays enjoined by prudence which I will explain to you. I am going to give the first five hundred francs which it will bring in to the exiles' fund.
+My book will not appear till Thursday. There have been delays enjoined by prudence which I will explain to you. I am going to give the first five hundred francs which it will bring in to the exiles’ fund.
 
 I embrace you, my dearest wife. I embrace my Dédé, whom I have not seen for eight months. Alas, yes, it will be eight months to-morrow. What happiness! To meet again!
 
@@ -1787,7 +1785,7 @@ I embrace you, my dearest wife. I embrace my Dédé, whom I have not seen for ei
 
 [^fn-p0071-1]: (1) Auguste Vacquerie and Paul Meurice were, at this moment, in the Conciergerie prison with Charles and François-Victor Hugo.
 [^fn-p0072-1]: (1) By *drawings* Victor Hugo meant his manuscripts.
-[^fn-p0072-2]: (2) Abel Hugo, the poet's son.
+[^fn-p0072-2]: (2) Abel Hugo, the poet’s son.
 [^fn-p0073-1]: (1) The four prisoners in the Conciergerie.
 [^fn-p0076-1]: (1) The history of the 2d of December, which Victor Hugo had decided to write on his arrival.
 [^fn-p0082-1]: (1) A Belgian writer and poet.
@@ -1801,7 +1799,7 @@ I embrace you, my dearest wife. I embrace my Dédé, whom I have not seen for ei
 
 ### III. LETTERS FROM EXILE.<br />1852–1870.
 
-### Letter 93: Victor Hugo → M. Luthereau
+### Letter 92: Victor Hugo → M. Luthereau
 
 #### I.
 
@@ -1813,9 +1811,9 @@ I embrace you, my dearest wife. I embrace my Dédé, whom I have not seen for ei
 
 I shall write soon to my excellent colleague Yvan. He ought to look us up in Jersey. We would spend a year there and then go to Madeira or Teneriffe together. After which M. Bonaparte would fall and all of us would return to France singing a final chorus. Tell him of this plan.
 
-To-morrow I move with my family into a pretty little house which I have taken, near the sea. My address now will be : St. Luke's, 3 Marine Terrace. But there is no need to put an address. All letters directed simply to Jersey reach me.
+To-morrow I move with my family into a pretty little house which I have taken, near the sea. My address now will be : St. Luke’s, 3 Marine Terrace. But there is no need to put an address. All letters directed simply to Jersey reach me.
 
-### Letter 94: Victor Hugo → André van Hasselt
+### Letter 93: Victor Hugo → André van Hasselt
 
 #### II.
 
@@ -1833,7 +1831,7 @@ We talk about you among ourselves; my wife and my daughter read your fine works,
 
 About ten or twelve miles from here there is a huge rock, an island called Sark. It is a sort of fairy palace full of marvels. A man named Ludder or Lupper has just bought the manorial rights of it for £6000. Here is one of those cases in which poets envy millionaires. I should like to buy such an island and give it to Mme. van Hasselt. She would be obliged to come there. We should have your pleasant talk, dear poet. And I should still be the richer of the two.
 
-### Letter 95: Victor Hugo → Alphonse Esquiros
+### Letter 94: Victor Hugo → Alphonse Esquiros
 
 #### III.
 
@@ -1851,7 +1849,7 @@ I have spent my winter in writing some sombre lines. They will be called *Châti
 
 Oh, my dear comrade in thought and in action, let us not lose heart. Let us persist, let us struggle on, let us redouble our efforts, let us persevere in the war against unrighteousness, hatred, and darkness.
 
-### Letter 96: Victor Hugo → André van Hasselt
+### Letter 95: Victor Hugo → André van Hasselt
 
 #### IV.
 
@@ -1869,7 +1867,7 @@ What you do not have, what could not be contained in such a small space, what I 
 
 You have read fragments of the speech.[^fn-p0133-1] I send you the whole of it. Do not be distressed, but rejoice that the victims preach magnanimity to the persecutors. It is a noble sight, and worthy of your mind.
 
-### Letter 97: Victor Hugo → Noël Parfait
+### Letter 96: Victor Hugo → Noël Parfait
 
 #### V.
 
@@ -1885,7 +1883,7 @@ The equinox is blowing with force here; but it makes no difference, we live in p
 
 The book [^fn-p0134-1] I have told you about is at last going to appear. When you see all my dear friends, — Charras, Deschanel, Place, Laussedat, Labrousse, Madier, our brave and eloquent Madier, — greet them for me.
 
-### Letter 98: Victor Hugo → Mlle. Louise Bertin
+### Letter 97: Victor Hugo → Mlle. Louise Bertin
 
 #### VI.
 
@@ -1907,7 +1905,7 @@ Remain yourself. Cherish the proud isolation of your mind. That certain men shou
 
 Do not, with your virile intelligence, sink into the monarchist trifling. Look at the real future. Your eyes are strong enough to gaze steadfastly at that sun. . . .
 
-### Letter 99: Victor Hugo → Emile Deschanel
+### Letter 98: Victor Hugo → Emile Deschanel
 
 #### VII.
 
@@ -1919,13 +1917,13 @@ Will you still object? Am I right in calling you my poet? Do you know that your 
 
 The Jersey papers quote from every part of the book,[^fn-p0135-1] and are full of it; and, oddly enough, the English papers themselves quote it in French. They say that the lines are untranslatable, which made an English lady here ask the other day *if they were obscene.* I replied: Not a doubt of it; the Bonaparte is in every line.
 
-How I should like to be among you again, if it were only for an hour. Do you still dine at the Aigle? Do you remember Charles's tirades against the white asparagus? and that excellent faro![^fn-p0136-1] and our pleasant talks! and our hearty laughter! And our long discourse on the soul and on God, which we put off to another day, which has never come! And your course of lectures, as the climax of all! I can see you now at the end of the large room, which was not large enough, seated in your chair with the light on you, — gentle, pleasing, modest, applauded, charming, — surrounded by a crowd of men whose hands clap, and by pretty women whose hearts beat. . . . My mind goes back to those days as it does to my native land.
+How I should like to be among you again, if it were only for an hour. Do you still dine at the Aigle? Do you remember Charles’s tirades against the white asparagus? and that excellent faro![^fn-p0136-1] and our pleasant talks! and our hearty laughter! And our long discourse on the soul and on God, which we put off to another day, which has never come! And your course of lectures, as the climax of all! I can see you now at the end of the large room, which was not large enough, seated in your chair with the light on you, — gentle, pleasing, modest, applauded, charming, — surrounded by a crowd of men whose hands clap, and by pretty women whose hearts beat. . . . My mind goes back to those days as it does to my native land.
 
 Here, in winter, everything is sombre, dark, violent, terrible, tempestuous, severe. The rain pours down my window-pane like a stream of silver; all nature plunges with frenzy into the tumult, and I have little to do but to storm like the wind and roar like the sea.
 
 When you see our convalescent Hetzel, who makes his pallor an excuse for his laziness, tell him to write to me. Say bravo to Dumas from me for two delightful numbers of the *Mousquetaire,* which have reached my den. And you, think of me; write me a nice long letter, marked by that charming feeling, that exquisite style, that profound and gentle mind, which is applauded at Brussels and loved in Jersey.
 
-### Letter 100: Victor Hugo → Villemain
+### Letter 99: Victor Hugo → Villemain
 
 #### <span class="small-caps">VIII.</span>
 
@@ -1933,7 +1931,7 @@ When you see our convalescent Hetzel, who makes his pallor an excuse for his laz
 
 *19th March,* 1854.
 
-. . . No, my friend, I have no personal complaint to make. I thank God for all that He has been pleased to do with me, for the ordeal which I undergo, for the desolation amid which I meditate. I welcome adversity, welcome injustice, welcome hatred, welcome calumny, which creeps into the exile's life like the worm into the sepulchre. If all these things which the world has agreed to call misfortune, and which I bear, add a single grain to the sum total of human progress, I bless destiny.
+. . . No, my friend, I have no personal complaint to make. I thank God for all that He has been pleased to do with me, for the ordeal which I undergo, for the desolation amid which I meditate. I welcome adversity, welcome injustice, welcome hatred, welcome calumny, which creeps into the exile’s life like the worm into the sepulchre. If all these things which the world has agreed to call misfortune, and which I bear, add a single grain to the sum total of human progress, I bless destiny.
 
 * * *
 
@@ -1941,11 +1939,11 @@ Do you know what Jersey is? Take a map of the Archipelago and look out Lemnos. T
 
 It is from there that I write to you; not from the island where the lightning is made, but from the island where it is expected. For sooner or later upon such things and such men the thunderbolt must surely fall. . . .
 
-### Letter 101: Victor Hugo → David d'Angers
+### Letter 100: Victor Hugo → David d'Angers
 
 #### <span class="small-caps">IX.</span>
 
-#### *To* <span class="small-caps">David d'Angers.</span>
+#### *To* <span class="small-caps">David d’Angers.</span>
 
 <span class="small-caps">Marine Terrace,</span> *26th April,* 1854.
 
@@ -1955,7 +1953,7 @@ Talking of this, I am sending you that masterpiece, and I intrust it to your car
 
 And keep your brave and generous friendship for me. I press your hand, poet in marble.
 
-### Letter 102: Victor Hugo → Emile Deschanel
+### Letter 101: Victor Hugo → Emile Deschanel
 
 #### X.
 
@@ -1963,7 +1961,7 @@ And keep your brave and generous friendship for me. I press your hand, poet in m
 
 <span class="small-caps">Marine Terrace</span>, *Sunday, 28th May*, [1854].
 
-Now you are happy, dear gentle poet ; and, although the rain and the wind are descending on my head, although the mist has spread a gray covering over the sky and the sea, although in my garden, which is invaded by my neighbor's poultry-yard, I see only geese and not a single bird, although these horrible geese are at this very moment engaged in rooting up and eating seven shillings' worth of French beans which I sowed last week, in the midst of all this unpleasantness and all these calamities I feel your happiness bringing me warmth and smiling at me from a distance, and my heart is full of joy.
+Now you are happy, dear gentle poet ; and, although the rain and the wind are descending on my head, although the mist has spread a gray covering over the sky and the sea, although in my garden, which is invaded by my neighbor’s poultry-yard, I see only geese and not a single bird, although these horrible geese are at this very moment engaged in rooting up and eating seven shillings’ worth of French beans which I sowed last week, in the midst of all this unpleasantness and all these calamities I feel your happiness bringing me warmth and smiling at me from a distance, and my heart is full of joy.
 
 As soon as you have received and read this letter, take your charming wife on your knee and say to her: Somewhere in the world, in a remote spot, far away from here, there lives a sort of morose old creature, a dreamer of dreams, a dealer of blows to the right and to the left, an owl who is the sworn enemy of counterfeit eagles; this gentleman thanks you, madam.— Your wife will say: And for what? You will reply: For my happiness.
 
@@ -1973,13 +1971,13 @@ Your letter, dear poet, reached us that very Tuesday, the 23d. I said to myself:
 
 It is very nice of you to have remembered me when you were finishing your course of lectures. They will be resumed in the Grande Place. How I should like to be at No. 16 again! But alas! Napoleon the Little has driven me out of Brussels. Up to now this is his only exploit. And who knows if I shall not be one of those who will drive him out of Paris?
 
-I will conclude with this pleasant idea and with a kiss on both cheeks, *i. e.*, one on yours and one on Mme Deschanel's.
+I will conclude with this pleasant idea and with a kiss on both cheeks, *i. e.*, one on yours and one on Mme Deschanel’s.
 
 V. H.
 
 Make haste, make haste with the little promised Deschanel!
 
-### Letter 103: Victor Hugo → Alexandre Dumas
+### Letter 102: Victor Hugo → Alexandre Dumas
 
 #### XI.
 
@@ -1995,7 +1993,7 @@ I thank you for dedicating your drama *La Conscience* to me. My solitude had som
 
 Dear comrade in action, great and glorious colleague, I embrace you.
 
-### Letter 104: Victor Hugo → Mme. de Girardin
+### Letter 103: Victor Hugo → Mme. de Girardin
 
 #### XII.
 
@@ -2009,7 +2007,7 @@ The year 1855 has had a daybreak for us, — your letter. It came full of radian
 
 I am therefore in no hurry, I am sad; it pains me to wait, but I wait, and I find that waiting is good. What preoccupies me, I say it once more, is the enormous revolutionary continuation which God is now bringing on the stage behind the Bonaparte screen; I kick holes in this screen, but I do not wish God to remove it before the appointed time. You are right, however, the end is visible even now: 1855 can have no other issue than 1812; Balaklava is the same as Beresina; the little N. will fall like the great one in Russia. Only the Restoration will be called Revolution. Your name is Madame de Staël as well as Madame de Girardin; you are not Delphine for nothing, and, with the charming indifference of a heavenly luminary, you shed your rays upon the cesspool.
 
-You have all the success that you wish for; yesterday in Molière's house, to-day in M. Scribe's.[^fn-p0141-1] It suits you to raise vaudeville to the rank of comedy, and you do it, and Paris applauds, and Jersey recommends Guyot to pocket a good round sum in author's dues, which will perhaps bring the muse to this Carpentras of the ocean. For you half promise it to us; do not forget this detail, I beg. In the mean while our Carpentras gives balls, at which your flowers produce a great effect. Your bouquet and my daughter danced together, the one wearing the other, and quite astonished the English, whose taste for pleasure has not yet been destroyed by the Crimea. I am told that Paris is not so frolicsome, and I can understand it. Disgrace is even sadder than misfortune.
+You have all the success that you wish for; yesterday in Molière’s house, to-day in M. Scribe’s.[^fn-p0141-1] It suits you to raise vaudeville to the rank of comedy, and you do it, and Paris applauds, and Jersey recommends Guyot to pocket a good round sum in author’s dues, which will perhaps bring the muse to this Carpentras of the ocean. For you half promise it to us; do not forget this detail, I beg. In the mean while our Carpentras gives balls, at which your flowers produce a great effect. Your bouquet and my daughter danced together, the one wearing the other, and quite astonished the English, whose taste for pleasure has not yet been destroyed by the Crimea. I am told that Paris is not so frolicsome, and I can understand it. Disgrace is even sadder than misfortune.
 
 For the rest, a belief in the speedy fall of M. B. is in the air; I hear it from all sides. Charles said just now as he was smoking his cigar: “*1855 sera une année œuvée.*”[^fn-p0142-1]
 
@@ -2021,7 +2019,7 @@ The tables[^fn-p0142-3] do in fact tell us some surprising things. How I should 
 
 The tables enjoin on us silence and secrecy. You will therefore find nothing from them in the *Contemplations*, with the exception of two details, of great importance, it is true, for which I have *asked permission* (I underline these words), and which I will indicate by a note.
 
-### Letter 105: Victor Hugo → Emile Deschanel
+### Letter 104: Victor Hugo → Emile Deschanel
 
 #### XIII.
 
@@ -2033,7 +2031,7 @@ I am working almost night and day, I am sailing in a sea of poetry, I am faint w
 
 Your reproaches are just, charming, and unjust. I think of you very often. On Wednesday evenings I fancy that I have a little more leisure than on others; and then my flesh says to my spirit, How stupid you are! it is too far to go to his lecture this evening.
 
-You are my neighbor, however; you are now splendidly lodged in the Grande Place where I made my nest for seven months, between the lofty belfry full of memories of the Duke of Alba and the inkstand out of which issued *Napoléon le Petit.* Do you remember? You used to come in the mornings; Charras sat in one corner, Lamoricière in another, smoking Charles's pipe; Charles and Hetzel on the sofa which served me for a bed; and with the sunshine streaming into my broad window, I read you a page or two of the book. What hearty shakes of the hand we gave each other afterwards!
+You are my neighbor, however; you are now splendidly lodged in the Grande Place where I made my nest for seven months, between the lofty belfry full of memories of the Duke of Alba and the inkstand out of which issued *Napoléon le Petit.* Do you remember? You used to come in the mornings; Charras sat in one corner, Lamoricière in another, smoking Charles’s pipe; Charles and Hetzel on the sofa which served me for a bed; and with the sunshine streaming into my broad window, I read you a page or two of the book. What hearty shakes of the hand we gave each other afterwards!
 
 Now all has assumed other colors, rosy for you, sombre for me. You are married to success, to happiness, to a charming wife, to an enamored public, to applause, to smiles; *I* have wedded the sea, the hurricane, a vast sandy shore, sadness, and the starry canopy of heaven.
 
@@ -2045,7 +2043,7 @@ V. H.
 
 Tell my excellent friend Hetzel that I am rowing hard in his direction. The *Contemplations* will be an exceptional book. If ever there was a mirror of the soul, it will be this.
 
-### Letter 106: Victor Hugo → Mlle. Marie Hugo
+### Letter 105: Victor Hugo → Mlle. Marie Hugo
 
 #### XIV.
 
@@ -2061,7 +2059,7 @@ Dear child, so you are about to accomplish the solemn act of leaving the world. 
 
 I should have liked to see you once more on that last day for family meetings of which you tell me. God does not permit us this happiness; He has his ways. Let us be resigned. I will send the angel whom I have above to visit you. All that you are doing for your brother is good; I recognize in it your devoted, noble heart. Dear child, you and I are in the sweet and austere path of renunciation; we are nearer to each other than you imagine. Your serenity comes to me as a reflection of my own. Love, believe, pray; be blessed.
 
-### Letter 107: Victor Hugo → Michelet
+### Letter 106: Victor Hugo → Michelet
 
 #### XV.
 
@@ -2069,7 +2067,7 @@ I should have liked to see you once more on that last day for family meetings of
 
 <span class="small-caps">Marine Terrace,</span> 24*th July,* 1855.
 
-You have received the same blow as I have. Today death pays a sudden visit to your house as it did to mine twelve years ago. You have lost your child, your daughter, your darling, and you are in tears. I shed the same tears as you, and that is all that I can offer to your sorrow. O great mind, you are now bleeding from the heart. It is only the heart which really bleeds. All other sufferings are nothing in comparison. To lose one's child is real misfortune. There is no such desolation or exile in life as this.
+You have received the same blow as I have. Today death pays a sudden visit to your house as it did to mine twelve years ago. You have lost your child, your daughter, your darling, and you are in tears. I shed the same tears as you, and that is all that I can offer to your sorrow. O great mind, you are now bleeding from the heart. It is only the heart which really bleeds. All other sufferings are nothing in comparison. To lose one’s child is real misfortune. There is no such desolation or exile in life as this.
 
 I say nothing to a soul like yours. You, who will be one of the founders of the earthly kingdom, you cannot doubt of the heavenly kingdom. I believe in God because I believe in man. The acorn proves to me the oak, the ray the star ; that is your symbol, and mine. We shall meet those who are dear to us hereafter ; your daughter is now by the side of mine ; henceforth these angels smile on us and illumine us ; and even without your knowing it there are more gleams of light within you. This brightness comes from death. Dear and glorious fighter of the human fight, poor father, I embrace you.
 
@@ -2077,7 +2075,7 @@ I say nothing to a soul like yours. You, who will be one of the founders of the 
 
 I have just read some admirable pages of yours. But is this a time to speak to you of glory ? Yes, for your glory is “a soldier of God,” and is ever in attendance on human thought. Let your labors, which are your crown, be your consolation.
 
-### Letter 108: Victor Hugo → George Sand
+### Letter 107: Victor Hugo → George Sand
 
 #### XVI.
 
@@ -2085,9 +2083,9 @@ I have just read some admirable pages of yours. But is this a time to speak to y
 
 *4th August,* 1855.
 
-I hear that a calamity has befallen you. You have lost a little child. You are suffering. Will you allow one who admires you and loves you to take your hand in his and to tell you that you have all his sympathy? Your grief is mine, for the same reason that makes your success my happiness. Great soul, I suffer in you. I believe in angels; I have some in heaven, I have some on earth. Your little darling is now a sweet winged soul, hovering o'er your illustrious head. There is no death. All is life, love, light, or waiting for the light. I offer you my tender respect. I regard you with sincere affection.
+I hear that a calamity has befallen you. You have lost a little child. You are suffering. Will you allow one who admires you and loves you to take your hand in his and to tell you that you have all his sympathy? Your grief is mine, for the same reason that makes your success my happiness. Great soul, I suffer in you. I believe in angels; I have some in heaven, I have some on earth. Your little darling is now a sweet winged soul, hovering o’er your illustrious head. There is no death. All is life, love, light, or waiting for the light. I offer you my tender respect. I regard you with sincere affection.
 
-### Letter 109: Victor Hugo → Mme. Victor Hugo
+### Letter 108: Victor Hugo → Mme. Victor Hugo
 
 #### XVII.
 
@@ -2105,7 +2103,7 @@ The consul with a white tie on (the Laurent of this place) was present when I la
 
 It seems that the local authorities have said that we shall be unmolested here, provided we do not create any difficulties. We are looked on as malefactors. But volcanoes are not to be extinguished with pails of water.
 
-### Letter 110: Victor Hugo → Thomas Gregson / Joseph Cowen
+### Letter 109: Victor Hugo → Thomas Gregson / Joseph Cowen
 
 #### XVIII.
 
@@ -2115,13 +2113,13 @@ It seems that the local authorities have said that we shall be unmolested here, 
 
 Dear fellow-countrymen of the great fatherland of Europe, I have received from the hands of our brave co-religionist Harney the communication which you have been so good as to address to me on behalf of your committee and of the meeting held at Newcastle. I thank you, as well as your friends, for it, in my own name and in that of my fellow-combatants and fellow-exiles.
 
-It was impossible that the expulsion from Jersey, that this proscription of the proscribed, should not excite public indignation in England. England is a great and generous nation, which throbs with all the living forces of progress; she understands that liberty means light. But what has just been done in Jersey is a night attack; it is an invasion of darkness; it is an armed assault by despotism on the old free Constitution of Great Britain; it is a *coup d'état* insolently launched by the Empire in the heart of England. The expulsion was carried out on the 2d of November; that is an anachronism, it should have taken place on the 2d of December.
+It was impossible that the expulsion from Jersey, that this proscription of the proscribed, should not excite public indignation in England. England is a great and generous nation, which throbs with all the living forces of progress; she understands that liberty means light. But what has just been done in Jersey is a night attack; it is an invasion of darkness; it is an armed assault by despotism on the old free Constitution of Great Britain; it is a *coup d’état* insolently launched by the Empire in the heart of England. The expulsion was carried out on the 2d of November; that is an anachronism, it should have taken place on the 2d of December.
 
 Pray tell my friends of the committee, and your friends of the meeting, how much we were touched by their noble and energetic manifestation. Such acts may serve as a warning and a check to those of your rulers who are perhaps, at this moment, meditating a fresh attack on the old honor of England, through the shameful Alien Bill.
 
 Demonstrations like yours, like those which have just taken place in London, like those which are in preparation at Glasgow, consecrate, draw closer, and cement, not the idle, spurious, baneful, effete alliance between the present English cabinet and the Bonapartist empire, but the true, necessary, eternal alliance between the free people of England and the free people of France.
 
-### Letter 111: Victor Hugo → Franz Stevens
+### Letter 110: Victor Hugo → Franz Stevens
 
 #### XIX.
 
@@ -2143,7 +2141,7 @@ I write this to you somewhat promiscuously, somewhat at random. Try to realize t
 
 It is from this never-ending contemplation that I arise to write to you. Therefore take my letter as it is, take my thoughts as they come, — somewhat disconnected, somewhat disarranged by all this gigantic oscillation of the infinite. What is fixed and steadfast is the soul in presence of God, and conscience in presence of truth; and also — and I will end by this — the profound sympathy with which young men like you inspire me.
 
-### Letter 112: Victor Hugo → Villemain
+### Letter 111: Victor Hugo → Villemain
 
 #### XX.
 
@@ -2157,7 +2155,7 @@ But you, too, have wept; you, too, have suffered; you, too, are bleeding. Hence 
 
 Dear friend, I often think of you. Exile has not only detached me from France, it has almost detached me from the earth; and there are moments when I feel as if I were dead, and when I seem to be already living the great sublime life beyond the tomb. It is then that my thoughts revert to all those whom I have loved in this world below. . . .
 
-### Letter 113: Victor Hugo → Louis Boulanger
+### Letter 112: Victor Hugo → Louis Boulanger
 
 #### XXI.
 
@@ -2171,7 +2169,7 @@ You are happy now; you say so in your letter. I feel it and I love you.
 
 You have read that book, and you know my feelings by it. I know yours by the way you speak to me of it. I should now like to make the acquaintance of your wife; I am sure she is noble and charming. In my eyes you shine as it were in a soft halo; you seem to me to have kept your youth. And I, from the depths of the vast darkening twilight which enfolds me, send you and her, dear Louis, my fondest and tenderest greeting.
 
-### Letter 114: Victor Hugo → Barthélemy Enfantin
+### Letter 113: Victor Hugo → Barthélemy Enfantin
 
 #### XXII.
 
@@ -2189,7 +2187,7 @@ In those two books, *Dieu* and *La Fin de Satan*, you may be sure that I shall n
 
 Alas ! I am of very little account, but my heart is filled with deep love for liberty, which is man, and for truth, which is God. You have this twofold love as well as I; it is the life of your lofty mind; and it is a pleasure to me to greet you as a friend.
 
-### Letter 115: Victor Hugo → George Sand
+### Letter 114: Victor Hugo → George Sand
 
 #### XXIII.
 
@@ -2201,7 +2199,7 @@ Guernsey should be called Tibur, Ferney, or Port Royal, to be able to send a fit
 
 <span class="small-caps">Victor Hugo.</span>
 
-### Letter 116: Victor Hugo → George Sand
+### Letter 115: Victor Hugo → George Sand
 
 #### XXIV.
 
@@ -2221,7 +2219,7 @@ One thing pleases me, and that is that my book *Dieu* (three parts finished) ant
 
 You are an *esprit*; consequently I say to you familiarly, Thanks. And you are a woman, which gives me the right to kneel before you and respectfully to kiss your hand.
 
-### Letter 117: Victor Hugo → George Sand
+### Letter 116: Victor Hugo → George Sand
 
 #### XXV.
 
@@ -2231,7 +2229,7 @@ You are an *esprit*; consequently I say to you familiarly, Thanks. And you are a
 
 It is a joy to me to think that your great mind turns now and again towards mine; and when I find my name in your noble articles, it seems as if they were open letters from you to me. I should think myself an ungrateful being if I did not reply to them. However, you do not need thanks or applause. In this age, when almost every one is more or less insincere, you have the proud, simple bearing of a genuine character. In my solitude this communion of our souls, I may almost say of our hearts, makes me silently and profoundly happy. I feel as if I were linked to you in the contemplation of truth and the acceptance of sorrow; and I hail your serene and impressive testimony in favor of progress. Whoever despairs of man despairs of God, — that is to say, does not believe in Him. And all religions in the present day are atheistical; all curse the light, — that is to say, the very dawn of the heavenly countenance. *You* have faith because you are great. I thank you, I admire you, and, allow me to add, I love you.
 
-### Letter 118: Victor Hugo → Students of Paris
+### Letter 117: Victor Hugo → Students of Paris
 
 #### XXVI.
 
@@ -2245,7 +2243,7 @@ The eyes of the future rest on such as you. Among the signatures to the valuable
 
 I greet you all as I would my brothers or my children.
 
-### Letter 119: Victor Hugo → Edmond About
+### Letter 118: Victor Hugo → Edmond About
 
 #### XXVII.
 
@@ -2261,7 +2259,7 @@ Despise all that is not true, great, just, and beautiful. Your nature is an enli
 
 Take courage, then. You are entering bravely and successfully into the future.
 
-### Letter 120: Victor Hugo → Alexandre Dumas
+### Letter 119: Victor Hugo → Alexandre Dumas
 
 #### XXVIII.
 
@@ -2279,7 +2277,7 @@ But pray come here; you know you promised to do so. Come and receive the greetin
 
 Your brother.
 
-### Letter 121: Victor Hugo → George Sand
+### Letter 120: Victor Hugo → George Sand
 
 #### XXIX.
 
@@ -2293,7 +2291,7 @@ I look on *Daniella* as a profound study of all the aspects of the heart. It is 
 
 So accept my homage with that of the rest. My house is nearly finished, and humbly hopes to receive you ; and I respectfully kiss your hand.
 
-### Letter 122: Victor Hugo → Arsène Houssaye
+### Letter 121: Victor Hugo → Arsène Houssaye
 
 #### XXX.
 
@@ -2305,7 +2303,7 @@ Your letter, my dear poet, has just reached me through our Brussels friend. It t
 
 Take courage; you have all the great consolations of poetry and art, and who should hope more than the poet? *Hecho de esperar*, as Calderon says.
 
-### Letter 123: Victor Hugo → George Sand
+### Letter 122: Victor Hugo → George Sand
 
 #### XXXI.
 
@@ -2319,7 +2317,7 @@ I have just been reading *Les beaux messieurs de Bois-Doré*, and every time I r
 
 My house is still but a hovel; it has been taken possession of by worthy Guernsey workmen, who, believing that I am grand, think themselves justified in making a little money out of “the rich French gentleman,” and in prolonging the work and the profit. I imagine, however, that it will be finished one day; and that then, perhaps, in some time or other, you will take a fancy to come to it, and consecrate a small corner of it by your presence and your memory. What do you say to that illusion? What a treasure illusions are! I love them, but I love realities still more, and a woman like you is a glorious reality in an age. Write, console, instruct, continue your grand work; live amongst us with the indulgent serenity of great affronted souls.
 
-### Letter 124: Victor Hugo → Jules Simon
+### Letter 123: Victor Hugo → Jules Simon
 
 #### XXXII.
 
@@ -2331,9 +2329,9 @@ Your fine book *La Liberté* has been a long time in reaching me, and I have spe
 
 It is almost a code that you have written; from one end to the other there is a genuine breath of legislation.
 
-It has often happened to me in reading your works to feel the kind of surprise and delight that one experiences on finding one's own thoughts admirably expressed by another person. Your chapter on property, in particular, is one of the profoundest and most telling parts of your book. It is a great gift, and you possess it, to be able to enforce irrefutable theories by a captivating style. These two volumes, in which history is so powerfully appealed to in support of philosophy and facts in support of ideals, will rank as a great work. You have selected the right moment for defending liberty; there is no better time than the darkness for glorifying the light.
+It has often happened to me in reading your works to feel the kind of surprise and delight that one experiences on finding one’s own thoughts admirably expressed by another person. Your chapter on property, in particular, is one of the profoundest and most telling parts of your book. It is a great gift, and you possess it, to be able to enforce irrefutable theories by a captivating style. These two volumes, in which history is so powerfully appealed to in support of philosophy and facts in support of ideals, will rank as a great work. You have selected the right moment for defending liberty; there is no better time than the darkness for glorifying the light.
 
-### Letter 125: Victor Hugo → Adèle Hugo
+### Letter 124: Victor Hugo → Adèle Hugo
 
 #### XXXIII.
 
@@ -2345,13 +2343,13 @@ You are wrong, dear child; a smile and a kiss from you are more precious to me t
 
 However, if you both return in good health, I shall think that all is for the best. But you have chosen a bad time for your trip; I hear on all sides that London is infected and poisoned by the Thames in the summer; the papers are full of horrid details of the cleansing process which has been necessarily suspended. So make haste and get out of that fever-den.
 
-All is well at Hauteville. Charles is resting, Lux[^fn-p0164-1] reflecting, Toto[^fn-p0164-2] grinding away, Chougna[^fn-p0164-3] meditating, I am working, the garden perfumes the air. I assure you we have roses coming into bloom which look as if they would outlast the Palmerston Ministry, and that we too have a first-rate concert, *gratis*, of waves, of breezes, and of birds. Beethoven's is the only music I could listen to after that which I have here.
+All is well at Hauteville. Charles is resting, Lux[^fn-p0164-1] reflecting, Toto[^fn-p0164-2] grinding away, Chougna[^fn-p0164-3] meditating, I am working, the garden perfumes the air. I assure you we have roses coming into bloom which look as if they would outlast the Palmerston Ministry, and that we too have a first-rate concert, *gratis*, of waves, of breezes, and of birds. Beethoven’s is the only music I could listen to after that which I have here.
 
 I hope, dear child, that you too will get to like it some day, and that, with your fine feeling for melody and harmony, you will not always be insensible to the great symphony of God.
 
 My garden is the dress circle at that opera. Come back to it, my beloved daughter, with your dear mother, as soon as possible. I embrace you both tenderly.
 
-### Letter 126: Victor Hugo → George Sand
+### Letter 125: Victor Hugo → George Sand
 
 #### XXXIV.
 
@@ -2367,7 +2365,7 @@ As I am writing to you, I will not conclude without inclosing some lines which I
 
 When will you come to illumine my darkness?— Dear and great mind, I love and venerate you.
 
-### Letter 127: Victor Hugo → Villemain
+### Letter 126: Victor Hugo → Villemain
 
 #### XXXV.
 
@@ -2387,7 +2385,7 @@ Your book is one of those which gently produces a change of ecstasy. Instead of 
 
 I press your two hands in mine, my illustrious friend.
 
-### Letter 128: Victor Hugo → Alexandre Dumas
+### Letter 127: Victor Hugo → Alexandre Dumas
 
 #### XXXVI.
 
@@ -2403,11 +2401,11 @@ And he, on his side, manages to be original, while remaining your son; he is you
 
 I also, *anch’ io,* have sons who make me happy (and, I add in a whisper, proud, for we fathers are obliged to be modest about our children), and it is as a proud father that I congratulate you, the glorious one. But let this be said discreetly and between ourselves.
 
-So you are starting. If I were Horace, how I would sing to Virgil's ship! You are going to the land of the sun, to Italy, to Greece, to Egypt; you will sail on sapphire waters, you will behold the smiling sea. *I* remain in the gloomy one. My Ocean envies your Mediterranean. Go, be radiant, be great, and come back. *Te referent fluctus!*
+So you are starting. If I were Horace, how I would sing to Virgil’s ship! You are going to the land of the sun, to Italy, to Greece, to Egypt; you will sail on sapphire waters, you will behold the smiling sea. *I* remain in the gloomy one. My Ocean envies your Mediterranean. Go, be radiant, be great, and come back. *Te referent fluctus!*
 
 Your friend.
 
-### Letter 129: Victor Hugo → George Sand
+### Letter 128: Victor Hugo → George Sand
 
 #### XXXVII.
 
@@ -2417,13 +2415,13 @@ Your friend.
 
 I thank you for your delightful and grand words. You speak to me of the *Légende des siècles* in terms of which Homer would be proud. I am pleased that this book has arrested your bright steadfast gaze for a few moments.
 
-Just now I am overwhelmed with grief. They have killed John Brown. The murder took place on *the* 2*d of December.* The promised respite was an infamous device for lulling popular indignation. And it is a republic which has done this! What sinister folly it is to be an owner of men; and see what it leads to! Here is a free nation putting to death a liberator! Alas! my heart is indeed sad. The crimes of kings one can understand: a king's crime has nothing abnormal about it; but crimes committed by a people are intolerable to the thinker.
+Just now I am overwhelmed with grief. They have killed John Brown. The murder took place on *the* 2*d of December.* The promised respite was an infamous device for lulling popular indignation. And it is a republic which has done this! What sinister folly it is to be an owner of men; and see what it leads to! Here is a free nation putting to death a liberator! Alas! my heart is indeed sad. The crimes of kings one can understand: a king’s crime has nothing abnormal about it; but crimes committed by a people are intolerable to the thinker.
 
 I am reading your admirable letter over again with delight and consolation. You too have your trials. For me, who often gaze at you, they enhance the sweet and lofty calm of your countenance.
 
 I respect and admire you.
 
-### Letter 130: Victor Hugo → Henri de Lacretelle
+### Letter 129: Victor Hugo → Henri de Lacretelle
 
 #### XXXVIII.
 
@@ -2437,7 +2435,7 @@ You have all the great and serious interests of poetry and art; your noble mind 
 
 Courage, dear poet. I press your hand tenderly.
 
-### Letter 131: Victor Hugo → Thécel
+### Letter 130: Victor Hugo → Thécel
 
 #### XXXIX.
 
@@ -2445,7 +2443,7 @@ Courage, dear poet. I press your hand tenderly.
 
 *February*, 1860.
 
-I have just read a delightful article of yours, brilliant and serious at the same time, on George Sand's tales of rural life. I commend you heartily, and I thank you for having praised George Sand, especially at the present moment. There is an unsatisfactory tendency just now to disparage her great reputation and eminent talents. The first symptoms of this somewhat virulent epidemic appeared several years ago.
+I have just read a delightful article of yours, brilliant and serious at the same time, on George Sand’s tales of rural life. I commend you heartily, and I thank you for having praised George Sand, especially at the present moment. There is an unsatisfactory tendency just now to disparage her great reputation and eminent talents. The first symptoms of this somewhat virulent epidemic appeared several years ago.
 
 True, no one understands and admits more readily than I do the lofty and serious criticism to which Æschylus, Isaiah, Dante, and Shakespeare themselves have to submit, and which has the same rights over the spots in Homer as the astronomer has over the spots on the sun; but the fierceness of literary hatreds, the rancor of men against a woman, and even assize court rhetoric directed against a high-minded and illustrious writer, these I do resent; they surprise and offend me deeply.
 
@@ -2453,7 +2451,7 @@ George Sand is a luminous heart, a beautiful character, a generous combatant on 
 
 For my part, I have never felt more disposed to honor George Sand than now when she is being insulted.
 
-### Letter 132: Victor Hugo → Champfleury
+### Letter 131: Victor Hugo → Champfleury
 
 #### XL.
 
@@ -2471,7 +2469,7 @@ As long ago as 1830 I said, rejecting all appellations which are transitory and 
 
 The novel is almost a conquest of modern art; the novel is one of the forces of progress and one of the resources of human genius in this great nineteenth century; and you, by the precision as well as the elevation of your mind, are one of the masters of it.
 
-### Letter 133: Victor Hugo → M. Heurtelou
+### Letter 132: Victor Hugo → M. Heurtelou
 
 #### XLI.
 
@@ -2491,7 +2489,7 @@ Joint responsibility is no longer possible. The burden of such a crime cannot be
 
 Your brother.
 
-### Letter 134: Victor Hugo → Members of the Committee for erecting a monument to Ribeyrolles
+### Letter 133: Victor Hugo → Members of the Committee for erecting a monument to Ribeyrolles
 
 #### XLII.
 
@@ -2527,14 +2525,14 @@ I greet you and I am your brother.
 
 > **[verse_insert: À Charles Ribeyrolles]**
 >
-> Il accepta l'exil ; il aima les souffrances ;  
+> Il accepta l’exil ; il aima les souffrances ;  
 > Intrépide, il voulut toutes les délivrances ;  
 > Il servit tous les droits par toutes les vertus ;  
-> Car l'idée est un glaive et l'âme est une force,  
+> Car l’idée est un glaive et l’âme est une force,  
 > Et la plume de Wilberforce  
 > Sort du même fourreau que le fer de Brutus.
 
-### Letter 135: Victor Hugo → M. Chenay
+### Letter 134: Victor Hugo → M. Chenay
 
 #### XLIII.
 
@@ -2546,31 +2544,31 @@ I greet you and I am your brother.
 
 John Brown is a hero and a martyr. His death was a crime. His gibbet is a cross. You remember that I wrote at the foot of the drawing : *Pro Christo, sicut Christus.*
 
-When in December, 1859, I predicted to America with deep sorrow the rupture of the Union as a consequence of the murder of John Brown, I did not think that the event would follow so quickly on my words. At the present moment all that was in John Brown's scaffold is issuing from it ; the latent fatalities of a year ago are now visible, and from henceforth the rupture of the American Union, a great calamity, is to be dreaded; but the abolition of slavery, an immense step in advance, to be hoped for.
+When in December, 1859, I predicted to America with deep sorrow the rupture of the Union as a consequence of the murder of John Brown, I did not think that the event would follow so quickly on my words. At the present moment all that was in John Brown’s scaffold is issuing from it ; the latent fatalities of a year ago are now visible, and from henceforth the rupture of the American Union, a great calamity, is to be dreaded; but the abolition of slavery, an immense step in advance, to be hoped for.
 
 Let us then once more call the attention of all to the gibbet of Charlestown, as a lesson, and as the point of departure of these grave events.
 
 My drawing, which your fine talent has reproduced with such striking fidelity, has no value but in its name of *John Brown,* a name which must be continually repeated, — to the republicans of America, to remind them of their duty, to the slaves, to summon them to freedom.
 
-### Letter 136: Victor Hugo → M. Crémieux
+### Letter 135: Victor Hugo → M. Crémieux
 
 #### XLIV.
 
 #### *To* M. <span class="small-caps">Crémieux.</span>
 
-<span class="small-caps">Braine-l'Allen,</span> 28*th May,* 1861.
+<span class="small-caps">Braine-l’Allen,</span> 28*th May,* 1861.
 
 <span class="small-caps">Dear Friend,</span> — I have received your letter of the 25th of March; *but it did not reach me till to-day, the 28th of May.* On the 25th of March, I left Guernsey, being unwell and in search of change of air; for the last two months I have been moving from one town to another, enjoying the pleasures of convalescence, and it is only to-day that I had the joy of reading your kind and charming letter. It touches me deeply. You are not only a man of eloquence and power, you are a good man. *Vir bonus* . . . and all the rest of the definition. I can hardly express to you how dear you are to me, how fond we all are of you. I, your client, and my son Charles, your other client, are always talking of you. No one is more eloquent than you; no one has a loftier soul. This is natural, however; it is the soul which inspires the voice.
 
 I am quite well again. I shall return to my rock very soon. If ever some good star were to bring you there, oh, my dear visitor, how glad I should be to receive you in my poor abode! It would be a red-letter day for all the refugees, and you would gladden our exile as you console the fatherland.
 
-Lay at your daughter's feet the autograph she is good enough to ask for. I was a long time thinking over a phrase to write at the foot of this portrait, which should express everything of which Mademoiselle Crémieux is entitled to be proud, and at last I found it. Here it is :—
+Lay at your daughter’s feet the autograph she is good enough to ask for. I was a long time thinking over a phrase to write at the foot of this portrait, which should express everything of which Mademoiselle Crémieux is entitled to be proud, and at last I found it. Here it is :—
 
 > *To the daughter of Crémieux.*
 
 > I press your hand, my noble and generous friend.
 
-### Letter 137: Victor Hugo → Giuseppe Palmeri / Luigi Porta / Saverio Friscia
+### Letter 136: Victor Hugo → Giuseppe Palmeri / Luigi Porta / Saverio Friscia
 
 #### XLV.
 
@@ -2592,7 +2590,7 @@ A time will come when frontiers will cease to exist. All wars will disappear in 
 
 Pending the realization of these sublime changes of the future, continue, persevere, advance; let all men of intelligence and feeling do the duty of the moment; let each nation demand its unity, the necessary contribution of each people to the great federal compact of the future; let a lofty political philosophy inspire and transform diplomacy itself; let whoever mutilates or diminishes a people be outlawed by humanity. Let us all be fellow-countrymen in progress, and let us all repeat, from the European as well as from the Italian point of view: Italy must have Venice and Rome, for without Venice and Rome there can be no Italy, and without Italy there can be no Europe.
 
-### Letter 138: Victor Hugo → Emile de Girardin
+### Letter 137: Victor Hugo → Emile de Girardin
 
 #### XLVI.
 
@@ -2608,7 +2606,7 @@ When the day comes for you to be free, your grand logic will burst forth in all 
 
 All the same, I am glad to have a talk with you. You are in my eyes one of the great servants of progress, of truth, of logic, and of liberty ; our differences are only reasons why we should try to understand each other thoroughly.
 
-### Letter 139: Victor Hugo → George Sand
+### Letter 138: Victor Hugo → George Sand
 
 #### XLVII.
 
@@ -2618,7 +2616,7 @@ All the same, I am glad to have a talk with you. You are in my eyes one of the g
 
 Where are you ? Where will this letter find you ? At Nohant or in Paris ? Do you sometimes think of a distant friend whom you have never seen, and who is sincerely and deeply attached to you ? All the good, great, and beautiful things that you have done for all in this age — you, a woman, with your tenderness, you, a sage, with your love — make me one of your debtors, and amid the immensities which surround me, ocean, sky, stars, nature, humanity, storms, revolutions, I call to you and I think of you, and my spirit says to yours : Come.
 
-I am overwhelmed with work and business, and in this predicament, with which you are familiar, when one has not a moment to one's self, a letter to write seems an aggravation ; but it is a rest to write to you.
+I am overwhelmed with work and business, and in this predicament, with which you are familiar, when one has not a moment to one’s self, a letter to write seems an aggravation ; but it is a rest to write to you.
 
 Your glory is one of those which shine with mild rays. The contemplation of a light such as yours is a joy to the soul.
 
@@ -2628,7 +2626,7 @@ It seems to me that, if you liked, you are prophet enough to make the mountain c
 
 I kiss your hand, and I thank it and congratulate it on having written so many beautiful works.
 
-### Letter 140: Victor Hugo → George Sand
+### Letter 139: Victor Hugo → George Sand
 
 #### XLVIII.
 
@@ -2642,7 +2640,7 @@ Evidently one of us is wrong. Is it you ? Is it I ? As your outspokenness encour
 
 I had dreamed that you, the great George Sand, would understand my heart as I understand yours. At any rate, living a solitary life, face to face with my intention and alone with my conscience, I am sure, if not of my achievement, at all events of my purpose ; I am sure of my heart, which is the slave of justice, of the ideal, of reason, of all that is great, generous, beautiful, and true, of yourself.
 
-### Letter 141: Victor Hugo → George Sand
+### Letter 140: Victor Hugo → George Sand
 
 #### XLIX.
 
@@ -2656,7 +2654,7 @@ Do not be afraid of my becoming too much of a Christian. I believe in Christ as 
 
 Let us change the subject to you. Now you are happy into the bargain. Your son, who has something of your genius, is going to be married. Be successful in Paris and happy at Nohant. Live in an atmosphere of glory; that is a fitting lot for you. I kiss your hands, and I thank you for your adorable letters. I perceive that I am in love with you. Luckily I am an old man!
 
-### Letter 142: Victor Hugo → Lamartine
+### Letter 141: Victor Hugo → Lamartine
 
 #### L.
 
@@ -2680,7 +2678,7 @@ Your old friend,
 
 <span class="small-caps">Victor Hugo.</span>
 
-### Letter 143: Victor Hugo → Octave Lacroix
+### Letter 142: Victor Hugo → Octave Lacroix
 
 #### LI.
 
@@ -2694,11 +2692,11 @@ After having, like you, fought against the Second of December, I was banished fr
 
 I live near the sea in a house built sixty years ago by an English privateer and called Hauteville House. I, a representative of the people and an exiled soldier of the French Republic, pay *droit de poulage* every year to the Queen of England, sovereign lady of the Channel Islands, as Duchess of Normandy and my feudal suzerain. This is one of the curious results of exile.
 
-I live a retired life here, with my wife, my daughter, and my two sons, Charles and François. A few exiles have joined me, and we make a family party. Every Tuesday I give a dinner to fifteen little children, chosen from among the most poverty-stricken of the island, and my family and I wait on them; I try by this means to give this feudal country an idea of equality and fraternity. Every now and then a friend crosses the sea and pays me a visit. These are our gala-days. I have some dogs, some birds, some flowers. I hope next year to have a small carriage and a horse. My pecuniary circumstances, which had been brought to a very low ebb by the *coup d'état*, have been somewhat improved by my book *Les Misérables*. I get up early, I go to bed early, I work all day, I walk by the sea, I have a sort of natural armchair in a rock for writing at a beautiful spot called Firmain Bay; I do not read the seven hundred and forty articles published against me during the last three months (and counted by my publishers) in the Catholic newspapers of Belgium, Italy, Austria, and Spain. I am very fond of the worthy, hard-working little people among whom I live, and I think they are rather fond of me, too. I do not smoke, I eat roast beef like an Englishman, and I drink beer like a German; which does not prevent the *España*, a clerical newspaper of Madrid, from asserting that Victor Hugo does not exist, and that the real author of *Les Misérables* is called Satan.
+I live a retired life here, with my wife, my daughter, and my two sons, Charles and François. A few exiles have joined me, and we make a family party. Every Tuesday I give a dinner to fifteen little children, chosen from among the most poverty-stricken of the island, and my family and I wait on them; I try by this means to give this feudal country an idea of equality and fraternity. Every now and then a friend crosses the sea and pays me a visit. These are our gala-days. I have some dogs, some birds, some flowers. I hope next year to have a small carriage and a horse. My pecuniary circumstances, which had been brought to a very low ebb by the *coup d’état*, have been somewhat improved by my book *Les Misérables*. I get up early, I go to bed early, I work all day, I walk by the sea, I have a sort of natural armchair in a rock for writing at a beautiful spot called Firmain Bay; I do not read the seven hundred and forty articles published against me during the last three months (and counted by my publishers) in the Catholic newspapers of Belgium, Italy, Austria, and Spain. I am very fond of the worthy, hard-working little people among whom I live, and I think they are rather fond of me, too. I do not smoke, I eat roast beef like an Englishman, and I drink beer like a German; which does not prevent the *España*, a clerical newspaper of Madrid, from asserting that Victor Hugo does not exist, and that the real author of *Les Misérables* is called Satan.
 
 Here, dear sir, you have nearly all the details for which you ask me. Allow me to complete them by a cordial shake of the hand.
 
-### Letter 144: Victor Hugo → Paul de Saint-Victor
+### Letter 143: Victor Hugo → Paul de Saint-Victor
 
 #### LII.
 
@@ -2718,7 +2716,7 @@ You forgive me, do you not?
 
 Dear and great thinker, I press your hand.
 
-### Letter 145: Victor Hugo → Michelet
+### Letter 144: Victor Hugo → Michelet
 
 #### LIII.
 
@@ -2732,7 +2730,7 @@ I love everything in it: the lifelike style, which suffers with the martyr; the 
 
 The hermit thanks you for having sent him this tender, deep, and poignant book. He is a melancholy dreamer, often sadly overwhelmed by the contemplation and the haunting thought of all the suffering in the world; but when his hand feels the pressure of yours, a ray of light seems to pass before his eyes.
 
-### Letter 146: Victor Hugo → Emile de Girardin
+### Letter 145: Victor Hugo → Emile de Girardin
 
 #### LIV.
 
@@ -2744,9 +2742,9 @@ The noise made by you people who are still in the world reaches my solitude late
 
 I learn that at a banquet of the *Presse* you had the splendid courage to evoke the absent, and that, in a toast of the noblest eloquence, you associated my name with that of liberty.
 
-Liberty will not return under the present régime. It is afraid of her, and it is right; liberty has a good memory, and no cohabitation is possible between her and this government, born of sudden crime, the *coup d'état,* and upheld by a continuous crime, despotism. I do not share your hopes, and on the other hand my hopes might seem illusions to you; but we are agreed, you and I, in our devotion to progress and to that irreducible liberty, the vanquished of to-day, the victor of to-morrow.
+Liberty will not return under the present régime. It is afraid of her, and it is right; liberty has a good memory, and no cohabitation is possible between her and this government, born of sudden crime, the *coup d’état,* and upheld by a continuous crime, despotism. I do not share your hopes, and on the other hand my hopes might seem illusions to you; but we are agreed, you and I, in our devotion to progress and to that irreducible liberty, the vanquished of to-day, the victor of to-morrow.
 
-### Letter 147: Victor Hugo → Members of the Democratic Club of Pisa
+### Letter 146: Victor Hugo → Members of the Democratic Club of Pisa
 
 #### LV.
 
@@ -2760,7 +2758,7 @@ This very day, Friday the 3d of April, it is eighteen hundred and sixty-three ye
 
 Since the Popes harden their hearts, since they despise Jerusalem, since they usurp Rome, Italy too will harden her heart. Italy will resume possession of Rome, as a matter of right and duty. She will resume possession of Rome, as she will resume possession of Venice. The Pope, like the Cæsar, is a foreign sovereign.
 
-### Letter 148: Victor Hugo → Lamartine
+### Letter 147: Victor Hugo → Lamartine
 
 #### <span class="small-caps">LVI.</span>
 
@@ -2774,7 +2772,7 @@ Your lofty spirit sees beyond the horizon ; you have a distinct vision of the fu
 
 She is still your companion ; invisible, but present. You have lost the wife, but not the soul. Dear friend, let us live in the dead.
 
-### Letter 149: Victor Hugo → George Sand
+### Letter 148: Victor Hugo → George Sand
 
 #### LVII.
 
@@ -2782,11 +2780,11 @@ She is still your companion ; invisible, but present. You have lost the wife, bu
 
 <span class="small-caps">Trèves</span>, 26*th August*, 1863.
 
-Forgive this dreadful hotel paper. I am traveling, and I write to you on the first table that comes handy. I am at Trèves, surrounded by all kinds of beautiful things, and how is it possible not to think of you ? I have read the noble, charming, and cordial article which you have written on Mme. Victor Hugo's book.[^fn-p0190-1] It seems to me that henceforth the book is by you both; you countersign it, you magnify it by your glory. That is an illusion of the heart. Allow me to indulge in it.
+Forgive this dreadful hotel paper. I am traveling, and I write to you on the first table that comes handy. I am at Trèves, surrounded by all kinds of beautiful things, and how is it possible not to think of you ? I have read the noble, charming, and cordial article which you have written on Mme. Victor Hugo’s book.[^fn-p0190-1] It seems to me that henceforth the book is by you both; you countersign it, you magnify it by your glory. That is an illusion of the heart. Allow me to indulge in it.
 
 You do not know how much I admire you. I take every opportunity of telling you so, and I thank you for giving me this one. There was, and perhaps there still is, something or other between you and me. But it has disappeared, or will disappear. The main thing for me is that I love you and understand you. You have a unique and exalted glory. You are the great woman of your age.
 
-### Letter 150: Victor Hugo → Minister of the Republic of Colombia
+### Letter 149: Victor Hugo → Minister of the Republic of Colombia
 
 #### LVIII.
 
@@ -2802,7 +2800,7 @@ You send me, on behalf of your free republic, a copy of your constitution. Your 
 
 Transmit, dear sir, my acknowledgments to your noble and free fellow-citizens, and receive the assurance of my high consideration.
 
-### Letter 151: Garibaldi → Victor Hugo
+### Letter 150: Garibaldi → Victor Hugo
 
 #### LIX.
 
@@ -2820,7 +2818,7 @@ Your friend for life,
 
 <span class="small-caps">Garibaldi.</span>
 
-### Letter 152: Victor Hugo → General Garibaldi
+### Letter 151: Victor Hugo → General Garibaldi
 
 #### LX.
 
@@ -2838,7 +2836,7 @@ Dear friend, I press your illustrious hand.
 
 <span class="small-caps">Victor Hugo.</span>
 
-### Letter 153: Victor Hugo → George Sand
+### Letter 152: Victor Hugo → George Sand
 
 #### LXI.
 
@@ -2850,7 +2848,7 @@ I hear that you have returned to Nohant. That is where my applause likes to go i
 
 My pleasures are but few; your success is one of them, and one of the best. You give our age an opportunity for being just. I thank you for being great and I thank you for being admired. In a gloomy period such as ours, your glory is a consolation.
 
-### Letter 154: Victor Hugo → Louis Blanc
+### Letter 153: Victor Hugo → Louis Blanc
 
 #### LXII.
 
@@ -2868,7 +2866,7 @@ If you think that my book does not prevent me from subscribing, you can at once 
 
 My friendship asks permission to abide by the decision of yours.
 
-### Letter 155: Victor Hugo → General Garibaldi
+### Letter 154: Victor Hugo → General Garibaldi
 
 #### <span class="small-caps">LXIII.</span>
 
@@ -2882,7 +2880,7 @@ The English people presents a noble spectacle at this moment. Be the guest of En
 
 The truth is that these cheers are a precursor of the deliverance.
 
-### Letter 156: Victor Hugo → Charles Hugo
+### Letter 155: Victor Hugo → Charles Hugo
 
 #### XIV.
 
@@ -2892,13 +2890,13 @@ The truth is that these cheers are a precursor of the deliverance.
 
 Your letter does not reply to the cry which came from the depths of my heart: Return !
 
-We all miss you here, and I more than any one, as you are well aware. But I used the word "return" in every sense. I did not mean only return by the railway, I meant return by the heart; do not put an end only to the material separation which has so long parted us, put an end to the mental separation as well. You have caused me great pain, my poor dear child, but I forgive you because I love you, and when one loves, there is one thing which is impossible, and that is not to forgive.
+We all miss you here, and I more than any one, as you are well aware. But I used the word “return” in every sense. I did not mean only return by the railway, I meant return by the heart; do not put an end only to the material separation which has so long parted us, put an end to the mental separation as well. You have caused me great pain, my poor dear child, but I forgive you because I love you, and when one loves, there is one thing which is impossible, and that is not to forgive.
 
 Yes, my whole heart turns toward you and longs for yours. Return! return! Alas! while you are suffering at a distance, we are suffering too; you know my last tortures; that does not prevent me from being torn asunder by yours. You see, I was right; everything is happening as I predicted.
 
 Ah, my God! to think of you so far away, so sad! What a crowd of troubles all at once! Return! return! I can say and think nothing else.
 
-### Letter 157: Victor Hugo → Mr. Tennant
+### Letter 156: Victor Hugo → Mr. Tennant
 
 #### LXV.
 
@@ -2922,7 +2920,7 @@ I am more radical than you, as you are aware. You deal tenderly with parasitism;
 
 In the mean while I content myself with all the excellent, just, true, and cordial things for the people in your book. The people suffers; let us love it. I do not say this to you, the founder of towns; I say it to every one. Let us love each other. One day in a sentence, I forget where, I had written the word *aimer*; the compositor put *aider.* I accepted this misprint. Let us love each other, and let us help each other. Let the rich love and help the poor; let the poor love and help the rich. All have need of all.
 
-### Letter 158: Victor Hugo → George Sand
+### Letter 157: Victor Hugo → George Sand
 
 #### LXVI.
 
@@ -2946,7 +2944,7 @@ I close my letter in order to read yours again. I am told that there are people 
 
 I kneel before you and I kiss your hands.
 
-### Letter 159: Victor Hugo → Alexandre Dumas
+### Letter 158: Victor Hugo → Alexandre Dumas
 
 #### <span class="small-caps">LXVII.</span>
 
@@ -2958,7 +2956,7 @@ I kneel before you and I kiss your hands.
 
 A glorious incident for you, altogether, and honorable for me, and one on which I congratulate our old friendship.
 
-### Letter 160: Victor Hugo → George Sand
+### Letter 159: Victor Hugo → George Sand
 
 #### <span class="small-caps">LXVIII.</span>
 
@@ -2968,7 +2966,7 @@ A glorious incident for you, altogether, and honorable for me, and one on which 
 
 I have been away and traveling about all the summer. I am passing through Brussels for the marriage of my son Charles, and am on the way back to my rock in mid ocean. Paul Meurice has been speaking to me of you, and I feel the need of writing to you. Will you allow me to tell you that I am devotedly attached to you? There are moments in life when sympathy, deeper and tenderer than ever, mingles with the admiration inspired by a great mind. That is the feeling which I send you; that is the sort of respect which I lay at your feet.
 
-### Letter 161: Victor Hugo → Théodore de Banville
+### Letter 160: Victor Hugo → Théodore de Banville
 
 #### LXIX.
 
@@ -2986,7 +2984,7 @@ I saw in the papers that I had been away from Guernsey *two months;* it should h
 
 Yes, dear Banville, you are one of the fountain-heads of poetry in our time; and that is a glory, for never has a great epoch had a more lofty poetry. In that firmament, which is often dark but always profound, you will rank among the stars of the first magnitude. You are an Aldebaran of art.
 
-### Letter 162: Victor Hugo → George Sand
+### Letter 161: Victor Hugo → George Sand
 
 #### LXX.
 
@@ -2996,7 +2994,7 @@ Yes, dear Banville, you are one of the fountain-heads of poetry in our time; and
 
 You have just written me an admirable letter in the *Avenir national.* This article repays me for my book.[^fn-p0202-1] You are one of the great minds of France and of the world, and, what is the most beautiful thing in existence, a mind made up of heart. It is the heart, the large heart, which speaks in all that you utter, *urbi et orbi.* Having every tenderness, you have the right to promulgate every truth. There is something sublime and touching in witnessing the reappearance, in our century of doubt and strife, of the priestess in the imposing figure of George Sand. At their best, your ideas are heroic, because they are inspired by goodness. Hence your power. What you say of life, of death, of the grave, of the great gamut of souls on the lyre of the infinite, of the never-ending ascents, of the radiant transfigurations, — all this, which you bring before our eyes and into our thoughts, is true and pure, courageous to say, necessary to hear. A few minds, in our day, obtain notoriety by means of negation ; affirmation is left to the great souls. You have the right to the Yes. Use it. Use it for yourself and for all. God has one proof among men, — genius. You exist, therefore He exists. I look on a profession of affirmation as a service rendered to the human race, and when it is written by you, it has a double light, glory added to truth. You are sad, O consoler ! That enhances your greatness. Permit me to tell you that I am deeply moved.
 
-### Letter 163: Victor Hugo → Paul de Saint-Victor
+### Letter 162: Victor Hugo → Paul de Saint-Victor
 
 #### LXXI.
 
@@ -3012,7 +3010,7 @@ This law is found in nature as well as in art. It breaks forth in the sun and is
 
 You, in this age which is too much inclined toward matter, are a dispenser of the ideal. You render us the immense service of making us understand the soul of the universe, demonstrated by the masterpieces of art as well as by the marvels of the creation. You are one of the luminaries of the true and the beautiful. Every time that my name drops from your pen, I fancy that I hear a rustle of glory.
 
-### Letter 164: Victor Hugo → Gonfaloniere of Florence
+### Letter 163: Victor Hugo → Gonfaloniere of Florence
 
 #### LXXII.
 
@@ -3024,7 +3022,7 @@ You, in this age which is too much inclined toward matter, are a dispenser of th
 
 To receive from the Gonfaloniere of Florence, in the name of Italy, the jubilee medal of Dante, is an immense honor, and I am deeply touched by it. In your eyes my name is synonymous with France, and you say as much in grand terms. Yes, in me, as in all Frenchmen, there is something of the spirit of France, and this spirit of France is in favor of enlightenment, progress, peace, and liberty, and this spirit of France desires the greatness of all peoples, and this spirit of France has a sister in the spirit of Italy.
 
-### Letter 165: Victor Hugo → Mme. Rattazzi
+### Letter 164: Victor Hugo → Mme. Rattazzi
 
 #### LXXIII.
 
@@ -3036,7 +3034,7 @@ Alas! madam, I appeal to your noble and charming heart and to your generous mind
 
 <span class="small-caps">Victor Hugo.</span>
 
-### Letter 166: Victor Hugo → Henri de Pène
+### Letter 165: Victor Hugo → Henri de Pène
 
 #### LXXIV.
 
@@ -3052,7 +3050,7 @@ You will understand my reasons for declining your superb and handsomely made off
 
 My warmest thanks for your cordial proposal. Allow me to put something of the future in the greeting which I send you.
 
-### Letter 167: Paul de Saint-Victor
+### Letter 166: Paul de Saint-Victor
 
 #### LXXV.
 
@@ -3070,7 +3068,7 @@ Bear in mind that you are one of the props of the solitary poet. A page written 
 
 I seem to see my two poles marked out by you in your two articles on *Les chansons des rues et des bois* and *Les travailleurs de la mer*. Nothing escapes your powerful mind. You illumine the whole length and breadth of a work, and your star, after having lighted up the summit, reappears in the depths below.
 
-### Letter 168: Louis Boulanger
+### Letter 167: Louis Boulanger
 
 #### LXXVI.
 
@@ -3080,9 +3078,9 @@ I seem to see my two poles marked out by you in your two articles on *Les chanso
 
 I am not absent, dear Louis, since I still keep my place in your heart.
 
-Your letter charms and moves me ; there is a flavor of our youth in it. You still keep that youth. A little child should have a young father, and your child is six years old. This dawning life blends sweetly with your own, and you have the radiance of it. Be happy. I constantly have before me, in my poor exile's abode, several powerful and striking works signed *Louis Boulanger*. I look at them and I meditate. Where are the roses of last year ? You are still my beloved painter, the companion that I miss, one of those sweet brothers of the beginning, still more precious and more dear at the end.
+Your letter charms and moves me ; there is a flavor of our youth in it. You still keep that youth. A little child should have a young father, and your child is six years old. This dawning life blends sweetly with your own, and you have the radiance of it. Be happy. I constantly have before me, in my poor exile’s abode, several powerful and striking works signed *Louis Boulanger*. I look at them and I meditate. Where are the roses of last year ? You are still my beloved painter, the companion that I miss, one of those sweet brothers of the beginning, still more precious and more dear at the end.
 
-### Letter 169: Marc Fournier
+### Letter 168: Marc Fournier
 
 #### <span class="small-caps">lxxvii.</span>
 
@@ -3096,7 +3094,7 @@ If, at that time, you are still good enough to remember me, we shall be able to 
 
 Accept, my dear and worthy colleague, with the expression of my *present* regret, the assurance of my warm regard.
 
-### Letter 170: M. Cuvillier-Fleury
+### Letter 169: M. Cuvillier-Fleury
 
 #### <span class="small-caps">lxxviii.</span>
 
@@ -3110,7 +3108,7 @@ There are, and I regret it, many points of disagreement between us; but we are a
 
 Conscience, liberty; all the dignity of life resides in those two words. We can, therefore, in the Academy and everywhere else, exchange a cordial shake of the hand.
 
-### Letter 171: M. Lacaussade
+### Letter 170: M. Lacaussade
 
 #### <span class="small-caps">LXXIX.</span>
 
@@ -3128,7 +3126,7 @@ Thus, in the name of Boileau they polish Horace, and in the name of Racine they 
 
 Continue your great work on the lines of the ideal. I thank you for myself, and I applaud you for all.
 
-### Letter 172: Michelet
+### Letter 171: Michelet
 
 #### LXXX.
 
@@ -3140,7 +3138,7 @@ Continue your great work on the lines of the ideal. I thank you for myself, and 
 
 I thank you; I am only a witness of the nineteenth century. I will say this for myself, that I understand all the works of this great age, in which your place is such an exalted one. The sympathy which I feel for my time, and for the men of my time, constitutes all my pride and almost all my joy. Dear historian, dear philosopher, I press your hand, and I hail your luminous spirit.
 
-### Letter 173: Théodore de Banville
+### Letter 172: Théodore de Banville
 
 #### LXXXI.
 
@@ -3150,7 +3148,7 @@ I thank you; I am only a witness of the nineteenth century. I will say this for 
 
 I have just read *Gringoire.* You have written an exquisite work, intensely sad and intensely gay, like all true comedy. It is the sob of the poet mingling with the laugh of the philosopher. It is human destiny emphasized by ideal art. Your Louis XI. makes one shudder and smile; and what a charming figure of a woman between that spectre, the king, and that shadow, the poet! Your two ballads are beautiful and touching. I thank you, dear poet, for all the services which you render to the ideal. Go on giving me the pleasure of seeing you succeed. Thanks for my name side by side with yours.
 
-### Letter 174: Théodore de Banville
+### Letter 173: Théodore de Banville
 
 #### LXXXII.
 
@@ -3160,11 +3158,11 @@ I have just read *Gringoire.* You have written an exquisite work, intensely sad 
 
 Oh, my dear poet, what beautiful things, and what charming things! Not a page but sparkles; not a word which does not sing and think, for to sing is to think. The Hymn is the Word. I have it, your book, this *living water, so dear to the heart of the wretched.* I drink of it, for I have suffered, and my mouth is dry. I am thirsty. Honor to you, poets, —*irrigui fontes!*
 
-You yourself are one of the purest and most exquisite of these springs; your drops of water are pearls, and your pearls are tears, and your tears are my joy. Of such stuff is the poet. It is with his grief that he consoles. One touches one's wound and is healed. The grand poetry of the nineteenth century, daughter of the Revolution and of eternal liberty, encircles your head with one of its finest wreaths.
+You yourself are one of the purest and most exquisite of these springs; your drops of water are pearls, and your pearls are tears, and your tears are my joy. Of such stuff is the poet. It is with his grief that he consoles. One touches one’s wound and is healed. The grand poetry of the nineteenth century, daughter of the Revolution and of eternal liberty, encircles your head with one of its finest wreaths.
 
 I embrace you, O sweet poet of poets, O ideal exile, friend of the Dantes and the Homers. You have *every fault* of the swan; you sing as he does, but you will not die.
 
-### Letter 175: George Sand
+### Letter 174: George Sand
 
 #### LXXXIII.
 
@@ -3176,7 +3174,7 @@ The echo of your fame still reaches me, although having become a chronic recluse
 
 I offer you my humble tribute of admiration.
 
-### Letter 176: François Coppée
+### Letter 175: François Coppée
 
 #### LXXXIV.<br />*To* <span class="small-caps">François Coppée.</span>
 
@@ -3188,7 +3186,7 @@ We shall talk of you, of your fine book *Le reliquaire*, of art, of the ideal, o
 
 You will all three come, will you not, and dine with me at Brussels on the 15th ?
 
-### Letter 177: Mme. Chenay
+### Letter 176: Mme. Chenay
 
 #### LXXXV.<br />*To* <span class="small-caps">Mme. Chenay.</span>[^fn-p0213-1]
 
@@ -3198,7 +3196,7 @@ We received your letters safely, dear Julie. Just now my wife can neither read n
 
 We shall be in Brussels about the 10th of September, and, if the equinox does not object too strongly, I hope to be in Guernsey by the end of September, if not earlier. It is high time for me to set to work again. We are all well here. As for me, my nightly spasms have been troubling me a little again, but I do not mention them to my family, as it would make them anxious, and there is no cause for anxiety. A little timely friction makes the symptoms disappear. I send you love from all who are mentioned in your letters, plus a pretty little smile from Master George. Victor is at Spa. I kiss you on both your cheeks, dear Julie.
 
-### Letter 178: Tuus ex imo. → Paul de Saint-Victor
+### Letter 177: Tuus ex imo. → Paul de Saint-Victor
 
 #### LXXXVI.
 
@@ -3216,7 +3214,7 @@ The occasional mention of my name by your noble pen gives me the illusion of glo
 
 *Tuus ex imo.*
 
-### Letter 179: Mme. Octave Giraud
+### Letter 178: Mme. Octave Giraud
 
 #### LXXXVII.
 
@@ -3252,7 +3250,7 @@ He took this book in hand; he almost completed it. A short respite from death, a
 
 Such as it is, his work is considerable. The fragments which have been published in the newspapers, and which are known to all, have placed the history and the writer on a high pedestal. This poignant story has the pathetic interest of a drama. There is no more painful struggle, no more tragic contest. The whole question at issue between the white man and the black man is there. M. Giraud gives it to us with the corroborating proofs. It is the brief against slavery made up and almost completed. Now let us decide the case. The sentence has been pronounced, we may say, by the conscience of the world, and slavery is condemned, and slavery is dead.
 
-### Letter 180: Albert Caise
+### Letter 179: Albert Caise
 
 #### LXXXVIII.
 
@@ -3270,7 +3268,7 @@ The Hugos from whom I am descended are, I believe, a younger and possibly illegi
 
 In other words, I am not a Tangroville, I am a Tangrouille. I have no objection. If I could choose my forbears, I would rather have a hard-working cobbler for an ancestor than a lazy king.
 
-### Letter 181: George Sand
+### Letter 180: George Sand
 
 #### LXXXIX.
 
@@ -3282,7 +3280,7 @@ Yes, I suffer; yes, I hope. Your child has been restored to you, mine will retur
 
 Thanks.
 
-### Letter 182: Committee for erecting a Monument to Mickiewicz
+### Letter 181: Committee for erecting a Monument to Mickiewicz
 
 #### XC.
 
@@ -3304,7 +3302,7 @@ One day the United Peoples of Europe will say to Poland: Arise! and his great so
 
 Yes, Poland, that sublime spirit, lies there with the poet. Hail to Mickiewicz! Hail to the noble sleeper who will awake! He hears me, I know it, and he understands me. He and I are two absent ones. If, in my isolation and in my gloom, I have no crown to bestow in the name of glory, I have the right to fraternize with a spirit in the name of misfortune. I am not the voice of France, but I am the cry of exile.
 
-### Letter 183: Champfleury
+### Letter 182: Champfleury
 
 #### XCI.
 
@@ -3316,11 +3314,11 @@ Yes, Poland, that sublime spirit, lies there with the poet. Hail to Mickiewicz! 
 
 Wanderers and absentees miss a great deal. Living in Guernsey, traveling to Brussels, crossing the sea twice, all this accounts for my not reading your *Belle Paule,* which was published in May, until July.
 
-I come to the point at once. I like the book. I like it because it is true and profound, because it despises petty artifices, because it goes straight to the great goal of art, the creation of types by means of observation and intuition, because it is written in a charming style, because it is dedicated to me and composed for all, an extension which doubles the honor of the dedication. Yes, for all. A day will come when, thanks to the universal character of education, thanks to the advent of broad daylight in men's minds, works of art will be essentially popular. The people has at bottom a refined taste. It likes poets, it demands the ideal, it prefers a heavenly luminary to a Chinese lantern. Writers of your stamp have a lofty function to discharge towards it. Vulgar is not the same as popular. And not being vulgar is a reason for being popular. There is a fine apprehension and a stern will in the people. That is also the basis of the artist. So continue. Success supplies the inducement, talent creates the obligation.
+I come to the point at once. I like the book. I like it because it is true and profound, because it despises petty artifices, because it goes straight to the great goal of art, the creation of types by means of observation and intuition, because it is written in a charming style, because it is dedicated to me and composed for all, an extension which doubles the honor of the dedication. Yes, for all. A day will come when, thanks to the universal character of education, thanks to the advent of broad daylight in men’s minds, works of art will be essentially popular. The people has at bottom a refined taste. It likes poets, it demands the ideal, it prefers a heavenly luminary to a Chinese lantern. Writers of your stamp have a lofty function to discharge towards it. Vulgar is not the same as popular. And not being vulgar is a reason for being popular. There is a fine apprehension and a stern will in the people. That is also the basis of the artist. So continue. Success supplies the inducement, talent creates the obligation.
 
 Your story is life and truth from one end to the other. It is what you have observed, what you have seen; it is real; at the same time, nature is everywhere set off by art; hence, a book!
 
-### Letter 184: M. Chassagnac
+### Letter 183: M. Chassagnac
 
 #### XCII.
 
@@ -3336,7 +3334,7 @@ In the mean while, not being able to associate with the princes whom you admit, 
 
 I thank you for having informed me of the great and serious step in advance which you have just taken; the admission of black men among you is the beginning of equality, which the exclusion of princes will complete.
 
-### Letter 185: Revolutionary Committee of Porto Rico
+### Letter 184: Revolutionary Committee of Porto Rico
 
 #### XCIII.
 
@@ -3348,7 +3346,7 @@ The Republic of Porto Rico has fought bravely for its liberty. The revolutionary
 
 The liberty of the world is made up of the liberty of each people.
 
-### Letter 186: Alfred Sirven
+### Letter 185: Alfred Sirven
 
 #### XCIV.
 
@@ -3364,7 +3362,7 @@ A prison can be very large. A flat thing, on which a soldier walks about, descri
 
 Later on, I heard about the interior of Sainte-Pélagie from two old friends of mine, Béranger and Lamennais. Béranger wrote to me shortly before his death: “I began with imprisonment, and you end with exile.” And I replied to him: “All is for the best! Let us hope! The future is a dawn.”
 
-### Letter 187: Théodore de Banville
+### Letter 186: Théodore de Banville
 
 #### XCV.
 
@@ -3385,7 +3383,7 @@ Who on earth could have told you that I never put the names of my friends in my 
 
 Is there no chance of your coming to see my ocean? Just now it is terrible, but sublime. If you are not afraid of its wrath, come and spend a month or two with me. You will have a poor lodging, but will be well taken care of.
 
-### Letter 188: Alfred Asseline
+### Letter 187: Alfred Asseline
 
 #### XCVI.
 
@@ -3397,15 +3395,15 @@ Is there no chance of your coming to see my ocean? Just now it is terrible, but 
 
 It is probable that in packing the trousers they dropped the little case, which was in the fob. Do have a good search made.
 
-But the case alone is not enough for me; we want your wife and you. Can't you manage to come to Guernsey for a time? Unfortunately I have no suitable apartment for Mme. Asseline, but a place at table morning and evening, *castaneæ molles*, this is what I offer you.
+But the case alone is not enough for me; we want your wife and you. Can’t you manage to come to Guernsey for a time? Unfortunately I have no suitable apartment for Mme. Asseline, but a place at table morning and evening, *castaneæ molles*, this is what I offer you.
 
 Give my respects to your wife into the bargain, and be jealous.
 
 12 <span class="small-caps">p. m.</span> *Latest news.* — As I was about to close this letter the post arrived, and a little box with a stamp is brought me; it is the case! I open it and am lost in admiration. Nothing could be more charming. It is a perfect gem. It is historical and fanciful. Thanks, dear poet, for this pretty thing.
 
-*Very latest.* — A lot of people in my house for the poor children's Christmas entertainment. A number of charming women. Your delightful case has been handed round. Universal admiration. Strange to say, it has not been stolen.
+*Very latest.* — A lot of people in my house for the poor children’s Christmas entertainment. A number of charming women. Your delightful case has been handed round. Universal admiration. Strange to say, it has not been stolen.
 
-### Letter 189: François Coppée
+### Letter 188: François Coppée
 
 #### XCVII.
 
@@ -3419,7 +3417,7 @@ Power of the poet! Here are the private soldier and the nursemaid transfigured. 
 
 Will you forward the inclosed to M. Paul Verlaine, your friend and mine?
 
-### Letter 190: Théophile Gautier
+### Letter 189: Théophile Gautier
 
 #### XCVIII.
 
@@ -3435,7 +3433,7 @@ What was said of Petrarch will be said of you.
 
 Where your criticism casts its seed, the laurel will spring up.
 
-### Letter 191: Mme. Chenay
+### Letter 190: Mme. Chenay
 
 #### <span class="small-caps">xcix.</span>
 
@@ -3449,7 +3447,7 @@ On the 24th she was in perfect health, she was driving about Brussels with us in
 
 I send you my fond love, my dearest sister, as do all of us. Alas! your tears will flow as well as ours.
 
-### Letter 192: Auguste Vacquerie
+### Letter 191: Auguste Vacquerie
 
 #### <span class="small-caps">c.</span>
 
@@ -3457,11 +3455,11 @@ I send you my fond love, my dearest sister, as do all of us. Alas! your tears wi
 
 1*st September,* 1868.
 
-You are admirable as you always are, and you have done everything well. Thank your family, which so many pleasing and painful points of contact have made mine as well. I have had five sleepless nights; my eyes are all sore. Meurice's exquisite letter has relieved them by making my tears flow. All that you mention shall be done. Glory will soon be yours; that will console me. I am deeply attached to you.
+You are admirable as you always are, and you have done everything well. Thank your family, which so many pleasing and painful points of contact have made mine as well. I have had five sleepless nights; my eyes are all sore. Meurice’s exquisite letter has relieved them by making my tears flow. All that you mention shall be done. Glory will soon be yours; that will console me. I am deeply attached to you.
 
 As soon as you have received this letter, go and press your lips to the three graves for me.
 
-### Letter 193: Paul Meurice
+### Letter 192: Paul Meurice
 
 #### CI.
 
@@ -3471,7 +3469,7 @@ As soon as you have received this letter, go and press your lips to the three gr
 
 Meurice, my gentle and noble friend, I have read your touching farewell to the dear lost one, and my tears break forth afresh. They had stopped and were choking me. You make me weep. Thanks.
 
-### Letter 194: Victor Pavie
+### Letter 193: Victor Pavie
 
 #### CII.
 
@@ -3481,7 +3479,7 @@ Meurice, my gentle and noble friend, I have read your touching farewell to the d
 
 I am broken-hearted ; I feel that you still love me a little ; I hear your voice as the voice of my past and of my youth, a sweet and solemn appeal. I am old. I shall soon go to join the great soul which has just departed.
 
-### Letter 195: Théodore de Banville
+### Letter 194: Théodore de Banville
 
 #### CIII.
 
@@ -3493,7 +3491,7 @@ I am broken-hearted ; I feel that you still love me a little ; I hear your voice
 
 You know how to give fitting and lofty consolation. I suffer, and your message makes me feel that I am loved, and that I still live.
 
-### Letter 196: G. Margin
+### Letter 195: G. Margin
 
 #### CIV.
 
@@ -3524,7 +3522,7 @@ All this is confidential and does not require publicity, for nothing in this lit
 
 One word more. Your correspondent is right if he meant that I *had* an income of 78,000 francs (and even more) out of the receipts from my plays; this is perfectly true, only my plays are not acted now. All this between ourselves.
 
-### Letter 197: François Morand
+### Letter 196: François Morand
 
 #### CV.
 
@@ -3532,12 +3530,12 @@ One word more. Your correspondent is right if he meant that I *had* an income of
 
 <span class="small-caps">Hauteville House</span>, 22*d November*, 1868.
 
-I answer your question, dear sir, for you are witty, learned, and charming (I refer here to literature only). No, I did not know *L'Arlequin* of Le Sage, and I have been delighted to make acquaintance with it through you. The resemblances which you point out to me are very real. The result for me is the inward satisfaction, because my conscience confirms it, of having fortuitously used the same expressions as the great writer who created *Gil Blas.*
+I answer your question, dear sir, for you are witty, learned, and charming (I refer here to literature only). No, I did not know *L’Arlequin* of Le Sage, and I have been delighted to make acquaintance with it through you. The resemblances which you point out to me are very real. The result for me is the inward satisfaction, because my conscience confirms it, of having fortuitously used the same expressions as the great writer who created *Gil Blas.*
 
 May I tell you of another coincidence of which I was still more proud? It was in 1823. Lamennais, who had been my confessor (which of us two *perverted* the other?), came to see me one morning. I was writing some lines which I had just composed. Lamennais looked over my shoulder and read the following:
 
 > “Ephémère histrion qui sait son rôle à peine,  
-> Chaque homme ivre d'audace ou palpitant d'effroi,  
+> Chaque homme ivre d’audace ou palpitant d’effroi,  
 > Sous le sayon du pâtre ou la robe du roi,  
 > Vient passer, à son tour, son heure sur la scène.”
 
@@ -3553,23 +3551,23 @@ Do you want my word of honor about this? I give it to you. If you knew me well, 
 
 And I press your hand, and I thank you for having made me acquainted with Le Sage’s *Sérendib* and *L’Arlequin.* In politics, I would take exception to you; but in literary matters I accept you, my most amiable judge, my courteous colleague.
 
-### Letter 198: M. d'Alton-Shée
+### Letter 197: M. d'Alton-Shée
 
 #### CVI.
 
-#### *To* M. <span class="small-caps">d'Alton-Shée.</span>
+#### *To* M. <span class="small-caps">d’Alton-Shée.</span>
 
 <span class="small-caps">Hauteville House,</span> *8th December,* 1868.
 
-I look on your Memoirs, my dear d'Alton, as messages from your noble mind. Once more thanks, and once more bravo to these hearty and sturdy pages.
+I look on your Memoirs, my dear d’Alton, as messages from your noble mind. Once more thanks, and once more bravo to these hearty and sturdy pages.
 
-On the fortifications of Paris my view is as follows: *I would not have built them, but I would not destroy them.* They should not be pulled down till the morrow of the day when Europe will be proclaimed a republic in its parliament, sitting in the meeting-place of the Federation of Paris. Then all barriers will fall and all hearts will open. You, my dear d'Alton, will belong to that parliament; I, too, perhaps, — if I am not dead.
+On the fortifications of Paris my view is as follows: *I would not have built them, but I would not destroy them.* They should not be pulled down till the morrow of the day when Europe will be proclaimed a republic in its parliament, sitting in the meeting-place of the Federation of Paris. Then all barriers will fall and all hearts will open. You, my dear d’Alton, will belong to that parliament; I, too, perhaps, — if I am not dead.
 
-I have a long-standing and deep sympathy with you. You are a citizen with a gentleman's pride and a nobleman's dignity. Your mind is lofty because it is free. You are fraternal with all, and in your old age, if need be, paternal. You commend yourself to my exile. You and I are the only two republican peers. I feel as if you were a sort of brother to me. I am your senior in age only; for you had understood and wished for the Republic before me. My belated logic reached it some time after yours. Armand Carrel had a good deal to do with this delay. If it were worth while to make a reproach out of it, the responsibility would lie with him.
+I have a long-standing and deep sympathy with you. You are a citizen with a gentleman’s pride and a nobleman’s dignity. Your mind is lofty because it is free. You are fraternal with all, and in your old age, if need be, paternal. You commend yourself to my exile. You and I are the only two republican peers. I feel as if you were a sort of brother to me. I am your senior in age only; for you had understood and wished for the Republic before me. My belated logic reached it some time after yours. Armand Carrel had a good deal to do with this delay. If it were worth while to make a reproach out of it, the responsibility would lie with him.
 
 I reply to your question. I heard of my appointment to the peerage on *the 16th of April,* 1845. Twenty years before, to a day, I had heard, almost in the same way, that I was decorated. I note this only because Lamartine and I were made members of the Legion of Honor on the same day (16th of April, 1825), no one else being appointed at the time.
 
-### Letter 199: Jules Claretie
+### Letter 198: Jules Claretie
 
 #### CVII.
 
@@ -3577,21 +3575,21 @@ I reply to your question. I heard of my appointment to the peerage on *the 16th 
 
 *31st December,* 1868.
 
-. . . It is *el Puente de los Contrabandistas.* I saw it in the Pyrenees, when I was a child. The Smugglers' Bridge was a terrible thing. It was used as a bridge by smugglers and as a gallows by justice. They were hung to the beams. That did not prevent them from continuing to pass over it. The bridge was also described as follows: —
+. . . It is *el Puente de los Contrabandistas.* I saw it in the Pyrenees, when I was a child. The Smugglers’ Bridge was a terrible thing. It was used as a bridge by smugglers and as a gallows by justice. They were hung to the beams. That did not prevent them from continuing to pass over it. The bridge was also described as follows: —
 
 > <span class="small-caps">On marche dessus,  
 > On danse dessous.</span>
 
-I quoted, in the *Dernier jour d'un condamné,* the melancholy lines: —
+I quoted, in the *Dernier jour d’un condamné,* the melancholy lines: —
 
 > “ Je lui ferai donner la danse  
-> Où il n'y a pas de plancher.”
+> Où il n’y a pas de plancher.”
 
 This dismal dance is what I am sending you. Forgive me. It is repulsive, but useful. The executioners must have their work brought under their noses. So let us show up the horrors of the past.
 
 The present is not much more attractive. But what a Morrow you will have, you who are young! *I* shall be dead.
 
-### Letter 200: Mme. Rattazzi
+### Letter 199: Mme. Rattazzi
 
 #### CVIII.
 
@@ -3617,7 +3615,7 @@ To hide myself, to creep into France, even for the purpose of seeing you, of obe
 
 I keep your letter indelibly engraven on my heart. I was away when it arrived, and I have just found it on my return, and I write to you in deep emotion, for I fancy that it is your angelic soul which has just exhaled from the flower to which I have pressed my lips.
 
-### Letter 201: M. Coellopoulo
+### Letter 200: M. Coellopoulo
 
 #### CIX.
 
@@ -3633,7 +3631,7 @@ I am but a single voice, stubborn, but lost in the triumphal tumult of reigning 
 
 I belong to Greece as much as to France. I am ready to give my stanzas for Greece like Tyrtæus, and my blood like Byron. Your sacred country has my deepest love. I think of Athens as one thinks of the sun.
 
-### Letter 202: François Coppée
+### Letter 201: François Coppée
 
 #### CX.
 
@@ -3647,7 +3645,7 @@ You have harmoniously brought the moon into the landscape and melancholy into th
 
 To write a work like this is admirable; to achieve such a success is perfect. Our generous youth has understood you. You are a priest of the true and great art; the rising generation applauds you, and I cry out to you, Thanks! and to them, Bravo!
 
-### Letter 203: Mme. Cessiat de Lamartine
+### Letter 202: Mme. Cessiat de Lamartine
 
 #### CXI.
 
@@ -3657,7 +3655,7 @@ To write a work like this is admirable; to achieve such a success is perfect. Ou
 
 Since the year 1821 I have been warmly attached to Lamartine. This friendship of fifty years now undergoes the momentary eclipse of death. I did not like, just at first, to intrude on your sorrow with my sympathy; but at the present moment you will allow me, will you not, to communicate to you — to you who were connected with him by blood, who loved him and were loved by him — my profound grief. Every form of glory, from popularity to immortality, belongs to Lamartine, luminous poet, powerful and immortal orator. He seems dead to us, he is not really so. Lamartine has not ceased to give forth his light. Henceforth he shines with a twofold radiance: in our literature as a genius, and in the great unknown life as a star.
 
-### Letter 204: Victorien Sardou
+### Letter 203: Victorien Sardou
 
 #### CXII.
 
@@ -3669,7 +3667,7 @@ Since the year 1821 I have been warmly attached to Lamartine. This friendship of
 
 Your triumphant work, *Patrie,* rekindles lofty sentiments and proud thoughts, and you, at any rate, are entitled to say to the spectators whose republicanism you have just reinvigorated: *Plaudite cives!*
 
-### Letter 205: Mme. Chenay
+### Letter 204: Mme. Chenay
 
 #### CXIII.
 
@@ -3683,7 +3681,7 @@ You may prepare for that occasion the various triumphal arches you have in stock
 
 I hope the wind will go down. The crossing from Ostend, very good for the first four hours, was awful at the end. I kiss you on your two nice cheeks.
 
-### Letter 206: Victor Hugo → Swinburne
+### Letter 205: Victor Hugo → Swinburne
 
 #### CXIV.
 
@@ -3700,7 +3698,7 @@ Thanks, *ex imo corde*, for your splendid article on my book.[^fn-p0239-1] What 
 
 <span class="small-caps">Victor Hugo.</span>
 
-### Letter 207: L. Hugonnet
+### Letter 206: L. Hugonnet
 
 #### CXV.
 
@@ -3714,7 +3712,7 @@ When the Republic returns, justice will return. The real light of France will sh
 
 You are a young and noble mind. Your generation, somewhat belated, will end by doing great things, in which you will share. I congratulate you beforehand. *I* shall be dead. I shall bequeath to you all my spirit.
 
-### Letter 208: François Coppée
+### Letter 207: François Coppée
 
 #### CXVI.
 
@@ -3730,7 +3728,7 @@ Go on with your great successes; you will end, I hope, by turning altogether, li
 
 As for beauty, you know where to find it.
 
-### Letter 209: Henri Rochefort
+### Letter 208: Henri Rochefort
 
 #### <span class="small-caps">CXVII.</span>
 
@@ -3744,7 +3742,7 @@ You are now in prison; I congratulate the Revolution. Your popularity is as unbo
 
 I am, as ever, your sincere friend, and I press your hand, dear prisoner, dear conqueror.
 
-### Letter 210: Edgar Quinet
+### Letter 209: Edgar Quinet
 
 #### <span class="small-caps">CXVIII.</span>
 
@@ -3756,7 +3754,7 @@ Old age is the age of adding up, for thoughts as well as for years, for the mind
 
 This mysterious rejuvenation, of which, like you, I am aware, this doubling of the moral and intellectual forces while the material force is sinking, this growth in decay, what a magnificent proof it is of the soul! The enfeebled cerebral matter gives forth a more vigorous thought. Of the two beings, the one organic, the other essential, which make up the man, the first crumbles away, the second breaks its bonds. The mind sees the grave and feels the spring. It creates up to the last moment—sublime promise of the great unknown life which it is about to enter. Its span augments. The process resembles an unfolding of the wings.
 
-### Letter 211: Victor Hugo → Paul Verlaine
+### Letter 210: Victor Hugo → Paul Verlaine
 
 #### CXIX.
 
@@ -3774,19 +3772,19 @@ What a number of delicate and ingenious things in that pretty little book, *Les 
 
 <span class="small-caps">Victor Hugo.</span>
 
-### Letter 212: M. d'Alton-Shée
+### Letter 211: M. d'Alton-Shée
 
 #### CXX.
 
-#### *To* <span class="small-caps">M. d'Alton-Shée.</span>
+#### *To* <span class="small-caps">M. d’Alton-Shée.</span>
 
 <span class="small-caps">Hauteville House</span>, 2*d August*, 1870.
 
-<span class="small-caps">My dear d'Alton</span>, — I quite agree with you. A solution must be found. At a given moment civilization, with revolution for its mouthpiece, must stop the combatants. I wish to see France have the Rhine, because it is necessary to form, both materially and intellectually, as strong a French group as possible, to make head against the German group in the parliament of the United States of Europe, and impose the French language on the European federation.
+<span class="small-caps">My dear d’Alton</span>, — I quite agree with you. A solution must be found. At a given moment civilization, with revolution for its mouthpiece, must stop the combatants. I wish to see France have the Rhine, because it is necessary to form, both materially and intellectually, as strong a French group as possible, to make head against the German group in the parliament of the United States of Europe, and impose the French language on the European federation.
 
 The United States of Europe speaking German would mean a delay of three hundred years. A delay, that is to say, a step backward. When I see you, I will develop this idea. But nothing through Bonaparte! nothing from this frightful war!
 
-### Letter 213: Paul Meurice
+### Letter 212: Paul Meurice
 
 #### CXXI.
 
@@ -3794,7 +3792,7 @@ The United States of Europe speaking German would mean a delay of three hundred 
 
 <span class="small-caps">Brussels</span>, 19*th August*, 1870.
 
-<span class="small-caps">Dear Meurice</span>, — I am sending you this telegram: “I am returning as a national guard of Paris. I shall arrive on the 21st of August.” But I am told that you will not get it, so I write to you as well. Your letter arrived at Guernsey after I had left, and reached me here to-day at two o'clock. We went at once, Charles and I, to the Foreign Office. I declared that I did not recognize the French Empire, that I submitted, by constraint and under compulsion, to the abusive formality of the passport, and I gave my name. Thereupon they sent for the minister, who was not at the office. His immediate substitute, with a rosette in his buttonhole, came instead, was very polite, and asked my leave to *begin by saluting the great poet of the century.* I replied with courtesy to the man of the world, and I repeated my protest with firmness to the official by calling on him to deliver me a passport.
+<span class="small-caps">Dear Meurice</span>, — I am sending you this telegram: “I am returning as a national guard of Paris. I shall arrive on the 21st of August.” But I am told that you will not get it, so I write to you as well. Your letter arrived at Guernsey after I had left, and reached me here to-day at two o’clock. We went at once, Charles and I, to the Foreign Office. I declared that I did not recognize the French Empire, that I submitted, by constraint and under compulsion, to the abusive formality of the passport, and I gave my name. Thereupon they sent for the minister, who was not at the office. His immediate substitute, with a rosette in his buttonhole, came instead, was very polite, and asked my leave to *begin by saluting the great poet of the century.* I replied with courtesy to the man of the world, and I repeated my protest with firmness to the official by calling on him to deliver me a passport.
 
 He hesitated. I said: I wish to be nothing more in France than one of the national guard. He bowed. Charles said: And so do I. He promised us passports, but asked my permission not to send them till this evening. That is how matters stand.
 
@@ -3802,9 +3800,9 @@ You approve of what I have done, do you not? I want to return to France, to retu
 
 All this without prejudice to my duty in other respects. I want no share of power, but I want my full share of danger.
 
-My gentle and intrepid friend, what happiness to do one's duty by your side!
+My gentle and intrepid friend, what happiness to do one’s duty by your side!
 
-### Letter 214: Paul Meurice
+### Letter 213: Paul Meurice
 
 #### CXXII.
 
@@ -3814,13 +3812,13 @@ My gentle and intrepid friend, what happiness to do one's duty by your side!
 
 <span class="small-caps">Dear Meurice,</span> —
 
-We are on the lookout; the refugees are conferring together; the situation, which was clear, is becoming obscure. No news from outside. The two marshals, MacMahon and Bazaine, jealous, perhaps, of one another, looking for and not finding each other, and MacMahon putting the emperor back into the saddle. As for the Prussians, hesitating advance, slow progress; fear of the trap laid for them; to sum up, nothing decisive as yet. In France, unsatisfactory symptoms; the Empress reappearing on the scene; the Right raising their heads; Baroche, Rouher, and Persigny back again; Trochu ridiculed by the Bonapartist papers, and losing prestige. Probable jealousy, too, in that quarter; Palikao hates Trochu. The Republican papers are not coming out again. A *coup d'état* is even talked of as probable.
+We are on the lookout; the refugees are conferring together; the situation, which was clear, is becoming obscure. No news from outside. The two marshals, MacMahon and Bazaine, jealous, perhaps, of one another, looking for and not finding each other, and MacMahon putting the emperor back into the saddle. As for the Prussians, hesitating advance, slow progress; fear of the trap laid for them; to sum up, nothing decisive as yet. In France, unsatisfactory symptoms; the Empress reappearing on the scene; the Right raising their heads; Baroche, Rouher, and Persigny back again; Trochu ridiculed by the Bonapartist papers, and losing prestige. Probable jealousy, too, in that quarter; Palikao hates Trochu. The Republican papers are not coming out again. A *coup d’état* is even talked of as probable.
 
 It is evident that a decisive battle, victory or defeat, Jena or Rosbach, will clear the ground. France is entitled to victory; the Empire ought to fall. Which will God choose?
 
-I shall not make up my mind until the situation clears. In case of a Rosbach, I shall go to Paris at once, for the danger may be great, and I feel that I belong alike to Europe and to Paris. To protect Paris with a living rampart will be the duty of all. In case of a Bonapartist victory and a *coup d'état,* I shall gather my family around me at Hauteville House; that is to say, that I offer you as well as Auguste hospitality there. In the mean while . . . we wait.
+I shall not make up my mind until the situation clears. In case of a Rosbach, I shall go to Paris at once, for the danger may be great, and I feel that I belong alike to Europe and to Paris. To protect Paris with a living rampart will be the duty of all. In case of a Bonapartist victory and a *coup d’état,* I shall gather my family around me at Hauteville House; that is to say, that I offer you as well as Auguste hospitality there. In the mean while . . . we wait.
 
-### Letter 215: V. → Paul Meurice
+### Letter 214: V. → Paul Meurice
 
 #### CXXIII.
 
@@ -3847,7 +3845,7 @@ Charles, Claretie, and Frédéric are just starting for Virton. Fighting is goin
 [^fn-p0135-1]: (1) *Les Châtiments.*
 [^fn-p0136-1]: (1) The beer drunk at the Aigle.
 [^fn-p0138-1]: (1) *Les Châtiments.*
-[^fn-p0141-1]: (1) *La joie fait peur*, at the *Comédie Française*, and *Le chapeau d'un horloger*, at the *Gymnase*.
+[^fn-p0141-1]: (1) *La joie fait peur*, at the *Comédie Française*, and *Le chapeau d’un horloger*, at the *Gymnase*.
 [^fn-p0142-1]: (1) Literally, a year with eggs: a year big with promise for the future.
 [^fn-p0142-2]: (2) The volume of poetry which Victor Hugo was then writing.
 [^fn-p0142-3]: (3) Table-turning, which Mme. de Girardin had introduced into Jersey, and which was greatly interesting the inmates of Marine Terrace just at this time.
@@ -3855,9 +3853,9 @@ Charles, Claretie, and Frédéric are just starting for Virton. Fighting is goin
 [^fn-p0147-1]: (1) Victor Hugo, having been expelled from Jersey for siding with the other refugees, had sought shelter in Guernsey, and preceded his family there.
 [^fn-p0152-1]: (1) Two pieces in the *Contemplations.*
 [^fn-p0156-1]: (1) George Sand had written several articles on the *Contemplations*.
-[^fn-p0164-1]: (1) Charles Hugo's dog.
+[^fn-p0164-1]: (1) Charles Hugo’s dog.
 [^fn-p0164-2]: (2) François Hugo.
-[^fn-p0164-3]: (3) Victor Hugo's dog.
+[^fn-p0164-3]: (3) Victor Hugo’s dog.
 [^fn-p0165-1]: (1) The amnesty proposal of 1859, rejected by a number of exiles with Victor Hugo at their head.
 [^fn-p0167-1]: (1) Alluding to the performance of *Le père prodigue.*
 [^fn-p0175-1]: (1) Victor Hugo had made a large and splendid drawing representing John Brown on the gallows, with the inscription, *Pro Christo, sicut Christus.*
@@ -3869,9 +3867,9 @@ Charles, Claretie, and Frédéric are just starting for Virton. Fighting is goin
 [^fn-p0193-2]: (2) The committee formed in England for erecting a statue to Shakespeare.
 [^fn-p0194-1]: (1) Garibaldi was then in London receiving a triumphal reception from the English.
 [^fn-p0202-1]: (1) *Les chansons des rues et des bois.*
-[^fn-p0206-1]: (1) Saint-Victor's article on *Les travailleurs de la mer.*
+[^fn-p0206-1]: (1) Saint-Victor’s article on *Les travailleurs de la mer.*
 [^fn-p0208-1]: (1) *Torquemada.*
-[^fn-p0213-1]: (1) Mme. Victor Hugo's sister.
+[^fn-p0213-1]: (1) Mme. Victor Hugo’s sister.
 [^fn-p0218-1]: (1) M. Albert Caise had published a genealogy of Victor Hugo, in which he assigned him the arms of the Hugos of Lorraine. An anonymous writer discussed this in the *Figaro*, asking where Hugo, Bishop of Ptolemais, was to be placed in the genealogy.
 [^fn-p0219-1]: (1) After the death of Charles Hugo’s first child.
 [^fn-p0223-1]: (1) In reply to a request for information about the prison of Sainte-Pélagie.
@@ -3880,7 +3878,7 @@ Charles, Claretie, and Frédéric are just starting for Virton. Fighting is goin
     That struts and frets his hour upon the stage.”
 [^fn-p0233-1]: (1) Sending him a drawing.
 [^fn-p0237-1]: (1) On the death of Lamartine.
-[^fn-p0239-1]: (1) *L'homme qui rit.*
+[^fn-p0239-1]: (1) *L’homme qui rit.*
 [^fn-p0246-1]: (1) Victor Hugo left Brussels for Paris on the 5th of September, just after the Republic had been proclaimed.
 
 ## IV. After the Fall of the Empire. 1870-1882.
@@ -3889,7 +3887,7 @@ Charles, Claretie, and Frédéric are just starting for Virton. Fighting is goin
 
 * * *
 
-### Letter 216: Victor Hugo → General Trochu
+### Letter 215: Victor Hugo → General Trochu
 
 #### I.<br />*To* <span class="small-caps">General Trochu.</span>
 
@@ -3901,7 +3899,7 @@ Faithfully yours,
 
 <span class="small-caps">Victor Hugo.</span>
 
-### Letter 217: Paul Meurice
+### Letter 216: Paul Meurice
 
 #### II.<br />*To* <span class="small-caps">Paul Meurice.</span>
 
@@ -3909,7 +3907,7 @@ Faithfully yours,
 
 <span class="small-caps">Dear Meurice,</span> — This is my first spare moment, and I devote it to you, to Mme. Meurice, and to Auguste Vacquerie. Ah, how I miss you all! My heart misses you, my conscience misses you, my mind misses you. Never have I felt the want of you so much as just now when you are no longer with me.
 
-I am not sure if this letter will reach you. The vagaries of the Prussians are as difficult to foresee as to set bounds to. Here we are at last. A trying journey. Victor has written and told you about it. We arrived on the 14th at two o'clock; no rooms to be had; all the hotels full. At ten o'clock at night we did not know where we should sleep. At last we have a roof over our heads, and even kindly hosts.
+I am not sure if this letter will reach you. The vagaries of the Prussians are as difficult to foresee as to set bounds to. Here we are at last. A trying journey. Victor has written and told you about it. We arrived on the 14th at two o’clock; no rooms to be had; all the hotels full. At ten o’clock at night we did not know where we should sleep. At last we have a roof over our heads, and even kindly hosts.
 
 Now, between you and me, the situation is frightful. The Chamber is beyond belief; we are a minority of 50 to 700. It is 1815 added to 1851 (alas! the same figures, with a slight change in their order). They began by refusing to listen to Garibaldi, who took his departure. We think — Louis Blanc, Schoelcher, and I — that we, too, shall come to that at last.
 
@@ -3925,7 +3923,7 @@ This view is shared by the meeting of the Left, which includes Louis Blanc, Scho
 
 This morning the president of the national club of Bordeaux came to place its rooms at my disposal. The sympathy with me in the town is very great. I am popular in the street and unpopular in the Assembly. Good. And I embrace you.
 
-### Letter 218: Prefect → Paul Meurice
+### Letter 217: Prefect → Paul Meurice
 
 #### III.
 
@@ -3935,7 +3933,7 @@ This morning the president of the national club of Bordeaux came to place its ro
 
 M. Victor Hugo sends you the following telegram : *Terrible calamity. Charles died this evening, the* 13*th. Apoplectic seizure. Victor must return immediately.*
 
-### Letter 219: Paul Meurice / Auguste Vacquerie
+### Letter 218: Paul Meurice / Auguste Vacquerie
 
 #### IV.
 
@@ -3943,9 +3941,9 @@ M. Victor Hugo sends you the following telegram : *Terrible calamity. Charles di
 
 14*th March,* 1871.
 
-<span class="small-caps">Dear Friends,</span>—I cannot see, my eyes are full of tears as I write ; I can hear Alice's sobs. My heart is shattered. Charles is dead.
+<span class="small-caps">Dear Friends,</span>—I cannot see, my eyes are full of tears as I write ; I can hear Alice’s sobs. My heart is shattered. Charles is dead.
 
-Yesterday morning we had breakfasted cheerfully together with Louis Blanc and Victor. I was giving a farewell dinner at eight o'clock that evening to several friends in the Lanta restaurant. Charles took a cab to drive there, giving orders to stop at a café which he mentioned. He was alone in the cab. On reaching the café the driver opened the door of the cab and found Charles dead. He had been seized with a sudden congestion followed by hemorrhage. The poor corpse was brought back to us, and I covered it with kisses.
+Yesterday morning we had breakfasted cheerfully together with Louis Blanc and Victor. I was giving a farewell dinner at eight o’clock that evening to several friends in the Lanta restaurant. Charles took a cab to drive there, giving orders to stop at a café which he mentioned. He was alone in the cab. On reaching the café the driver opened the door of the cab and found Charles dead. He had been seized with a sudden congestion followed by hemorrhage. The poor corpse was brought back to us, and I covered it with kisses.
 
 For some weeks Charles had not been well. The bronchitis which he caught doing duty as artilleryman during the siege of Paris had become worse. We meant to go to Arcachon to set him up. He would have drunk pine water. We were looking forward to spending a week or two together there. All this has come to an end.
 
@@ -3955,7 +3953,7 @@ I sent you a telegram. By the time these few lines reach you, I imagine Victor w
 
 Love me.
 
-### Letter 220: Paul Meurice
+### Letter 219: Paul Meurice
 
 #### V.
 
@@ -3965,7 +3963,7 @@ Love me.
 
 Your letter! your liberty! We had a flash of delight. All our little circle suddenly beamed with joy in our deep mourning for ourselves and for the fatherland. Oh! yes, come quick. We have so much to talk about. Victor is on an excursion, but will come back for you. We shall all be together again, at Vianden, where every step I take reminds me of you; the exile could think of nothing but the prisoner. What happiness to see you again!
 
-I have been hard at work. It has all increased in a sinister fashion. I think it will make up a volume. *Paris combattant* is now inadequate. The book will be called *L'année terrible.* It will begin with *Turba,* and, after going through the fall of the empire and the story of the two sieges, will end with the present catastrophe, out of which I shall bring a prophecy of light.
+I have been hard at work. It has all increased in a sinister fashion. I think it will make up a volume. *Paris combattant* is now inadequate. The book will be called *L’année terrible.* It will begin with *Turba,* and, after going through the fall of the empire and the story of the two sieges, will end with the present catastrophe, out of which I shall bring a prophecy of light.
 
 Yes, we think it would be well to publish the *Rappel* again at once. Come, my dear and tender counselor. *Veni, spiritus!* Mme. Meurice has behaved admirably; of course she has! My humblest respects to her. How delighted I shall be to see her! All of us here embrace you with effusion. Great mind, large heart, gentle brother and kind master, I love you.
 
@@ -3973,7 +3971,7 @@ Yes, I did right in protesting, and I stopped the cowardly retreat of the Belgia
 
 I embrace you over and over again. Come!
 
-### Letter 221: Monsieur de Ségur
+### Letter 220: Monsieur de Ségur
 
 #### VI.
 
@@ -3995,7 +3993,7 @@ Then follow two pages in the same strain on Ledru-Rollin, who is called “an ol
 
 I shall not waste my time in telling you, sir, that in the ten lines quoted above there are as many lies as there are words. You know it already. I confine myself to noticing a literary criticism in the passage, the epithet “infamous” applied to *Les Misérables*.  In *Les Misérables* there is a bishop who is good, sincere, humble, brotherly, endowed with wit as well as kindness, and who unites every virtue to his sacred office. I suppose that is why *Les Misérables* is an infamous book. From which it must be inferred that *Les Misérables* would be an admirable book if the bishop were a malignant slanderer, an insulter, a tasteless and vulgar writer, a low scribbler of the basest kind, a circulator of police-court scandal, a croziered and mitred liar.  Would the second bishop be more true to life than the first?  This question concerns you, sir. You are a better judge of bishops than I am.
 
-### Letter 222: Duke Albert de Broglie
+### Letter 221: Duke Albert de Broglie
 
 #### VII.
 
@@ -4013,7 +4011,7 @@ The day when France hears that the grave has opened to receive this brilliant an
 
 A writer is concerned, and an original and uncommon one. You are a Minister and an Academician; your two duties agree here and assist one another. You would share the responsibility of the catastrophe which is foreseen and foretold; you can and you ought to interfere; you would honor yourself by taking this generous initiative, and, apart from all political opinions and passions, in the name of letters, to which you and I belong, I ask you, my dear colleague, to protect M. Henri Rochefort at this critical moment, and to prevent a departure which would mean his death.
 
-### Letter 223: Jules Claretie
+### Letter 222: Jules Claretie
 
 #### VIII.
 
@@ -4029,7 +4027,7 @@ The words underlined were recently written by me, and have made all the absoluti
 
 Go on. You have a brave heart as well as a charming mind. You have courage and talent; that is to say, the ladder for mounting to the attack, and the sword for forcing your way into the fortress.
 
-### Letter 224: George Sand
+### Letter 223: George Sand
 
 #### IX.
 
@@ -4039,7 +4037,7 @@ Go on. You have a brave heart as well as a charming mind. You have courage and t
 
 I am overwhelmed, but not prostrated. Your words stir my heart. You are like an elder sister to me. Those who have suffered know how to console. You prove it, you who are so strong and so gentle.
 
-### Letter 225: Alphonse Karr
+### Letter 224: Alphonse Karr
 
 #### X.
 
@@ -4055,7 +4053,7 @@ What you style “politics” has always appeared somewhat vague to me. For my p
 
 Dear old friend, great sorrows are the meeting-place of kind hearts. My hand presses yours.
 
-### Letter 226: Victor Hugo → Mlle. Louise Bertin
+### Letter 225: Victor Hugo → Mlle. Louise Bertin
 
 #### XI.
 
@@ -4069,7 +4067,7 @@ Receive the assurance of my respect.
 
 <span class="small-caps">Victor Hugo.</span>
 
-### Letter 227: George Sand
+### Letter 226: George Sand
 
 #### XII.
 
@@ -4083,7 +4081,7 @@ As a creator of masterpieces, you are the first among women; you have this uniqu
 
 Your books are of the kind which give light and warmth; just now we are threatened with an unaccountable increase of darkness; radiance such as yours is necessary; you set a good example. I love our age and I feel that it has need of light. I thank you for being such a lofty soul.
 
-### Letter 228: Committee for erecting a Statue to Lamartine
+### Letter 227: Committee for erecting a Statue to Lamartine
 
 #### XIII.
 
@@ -4093,7 +4091,7 @@ Your books are of the kind which give light and warmth; just now we are threaten
 
 France witnessed the appearance of a great poet in 1820, and of a great citizen in 1848. This poet, this citizen, this great man is Lamartine. I subscribe to his statue.
 
-### Letter 229: Freemasons of Lyons
+### Letter 228: Freemasons of Lyons
 
 #### XIV.
 
@@ -4109,7 +4107,7 @@ Governments, which are all monarchical at the present moment, have brought us, t
 
 The innumerable questions which rise tragically around us are all, at bottom, the same question. It would seem as if a mysterious need of reciprocal pardon were in the air. One is tempted to exclaim: Let us forgive one another. To forgive is to love. Governments which wage war, and governments which do not pardon, are all guilty of the same crime; want of clemency is a form of war, battles are executions. To make peace is to show mercy to mothers; to show mercy is to make peace among men. Let us not weary, then, of holding high aloft this double standard amid the wrath and the tumult: Republic abroad! amnesty at home!
 
-### Letter 230: Leconte de Lisle
+### Letter 229: Leconte de Lisle
 
 #### XV.
 
@@ -4119,7 +4117,7 @@ The innumerable questions which rise tragically around us are all, at bottom, th
 
 <span class="small-caps">My eminent and dear Colleague</span>, — I have voted for you three times, I would have done so ten times. Continue your noble labors, and publish your lofty works, which are one of the glories of our age. In the presence of men like you, an Academy, and especially the French Academy, should think of this: that they have no need of it, and that it cannot do without them.
 
-### Letter 231: Alfred Tennyson
+### Letter 230: Alfred Tennyson
 
 #### XVI.
 
@@ -4131,7 +4129,7 @@ I read your splendid lines with emotion. It is a reflection of glory that you se
 
 France and England are a single nation to me, as truth and liberty are a single light. I believe in the human unity as I believe in the divine unity.
 
-### Letter 232: Members of the Free and Unsectarian Congress of Education
+### Letter 231: Members of the Free and Unsectarian Congress of Education
 
 #### XVII.
 
@@ -4153,7 +4151,7 @@ Citizens, the period for the dissolution of the old world has arrived. The ancie
 
 The Republic is the future!
 
-### Letter 233: Emperor of Austria
+### Letter 232: Emperor of Austria
 
 #### XVIII.
 
@@ -4170,5 +4168,5 @@ Let him sign this pardon; it will be a great act.
 ### Notes
 
 [^fn-p0257-1]: (1) After the death of François-Victor Hugo.
-[^fn-p0259-1]: (1) Of Victor Hugo's four children three, Léopoldine, Charles, and François-Victor, were dead, and the fourth, Adèle, had gone out of her mind.
+[^fn-p0259-1]: (1) Of Victor Hugo’s four children three, Léopoldine, Charles, and François-Victor, were dead, and the fourth, Adèle, had gone out of her mind.
 [^fn-p0261-1]: (1) Tennyson had published a sonnet to Victor Hugo in the *Nineteenth Century.*

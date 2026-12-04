@@ -1,11 +1,13 @@
 {{ define "main" }}
 {{ partial "header.html" . }}
-{{- $books := partial "books.html" . -}}
+{{- $allBooks := partial "books.html" . -}}
+{{- $books := where $allBooks "Params.collection" "ne" "historical-diaries" -}}
+{{- $diaries := where $allBooks "Params.collection" "historical-diaries" -}}
 {{- $letters := 0 -}}{{- range $books }}{{ $letters = add $letters (int .Params.counts.letters) }}{{ end -}}
 <main id="main">
 <section class="wrap page-title" aria-labelledby="title">
 <h1 id="title">{{ .Title }}</h1>
-<p>{{ .Params.intro }} {{ len $books }} volumes, {{ lang.FormatNumber 0 $letters }} letters.</p>
+<p>{{ .Params.intro }} {{ len $books }} volumes, {{ lang.FormatNumber 0 $letters }} letters.{{ if gt (len $diaries) 0 }} Looking for journals? <a class="u" href="{{ "/diaries/" | relURL }}">See {{ len $diaries }} historical diaries</a>.{{ end }}</p>
 </section>
 {{- range $books.GroupByParam "collection" }}
 <section class="wrap cols-sec shelf" aria-labelledby="shelf-{{ .Key }}">

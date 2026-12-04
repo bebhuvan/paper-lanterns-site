@@ -2,7 +2,7 @@
 
 - **Author / Editor**: M. K. Gandhi
 - **Year**: 1949
-- **Letters**: 391
+- **Letters**: 392
 - **Pages**: 406
 
 ## Frontmatter
@@ -219,7 +219,7 @@ I knew you were feeling the separation. You will get over it because it has got 
 With love,
 
 Deolali,  
-15-5-'26
+15-5-’26
 
 Yours,  
 बापु
@@ -260,7 +260,7 @@ Your two letters came into my hands the same day. I am glad you wrote so fully. 
 With love,
 
 Wardha,  
-9-12-'26
+9-12-’26
 
 <span class="small-caps">BAPU</span>
 
@@ -377,7 +377,7 @@ Delhi.
 
 #### **10**
 
--12-'26
+-12-’26
 
 चि. मीरां,
 
@@ -385,7 +385,7 @@ I have two more letters from you. Yes, you may go to Haradwar[^fn-p0028-1] as so
 
 Your letter about the assassination[^fn-p0028-3] makes me sad. . . . . . . . . .
 
-Did you go to Swamiji's house ?
+Did you go to Swamiji’s house ?
 
 With love,
 
@@ -488,7 +488,7 @@ Tulsi Meher[^fn-p0032-1] is with me. We are very near Nepal as you must know. Yo
 
 It was quite like you to have gone in an ekka to the Government House. You have done your duty by the friends.[^fn-p0032-2]
 
-You will walk out into the jungles about you with the young men there. They must have told you that the choice of the spot was Shraddhanandji's. The whole of the Gurukul conception was his.
+You will walk out into the jungles about you with the young men there. They must have told you that the choice of the spot was Shraddhanandji’s. The whole of the Gurukul conception was his.
 
 Today we are in Bettiah — the place where I was longest when I was working for the people.
 
@@ -507,7 +507,7 @@ Yours,
 BAPU
 
 Bettiah,  
-24-1-'27
+24-1-’27
 
 ### Letter 15: Bapu → मीरां / Mirabai
 
@@ -626,7 +626,7 @@ Bapu
 
 #### **19**
 
-14-3-'27
+14-3-’27
 
 चि. मीरां,
 
@@ -805,13 +805,13 @@ I am getting on famously. For the last two days, I have been taking walks both m
 
 We leave Amboli today and leave Belgaum tomorrow if all goes well. Nandi Hills, Mysore, will be the address for the next two months.
 
-I shall not leave this place without much regret. The spot itself is delightful. But what has attached one to this place is the exceptional character of the Chief. From all the accounts received by me he appears to be an ideal Chief. He draws a fixed sum from the State revenue for his personal expenses. He mixes freely with his people. He has visited every one of his 125 villages. He lives an abstemious life and his wife is worthy of him. I have met him often and his frank and easy manners have pleased me. Hence it is that I like this place so much. But we can't do always the things we like. We shall be leaving inside of a few hours.
+I shall not leave this place without much regret. The spot itself is delightful. But what has attached one to this place is the exceptional character of the Chief. From all the accounts received by me he appears to be an ideal Chief. He draws a fixed sum from the State revenue for his personal expenses. He mixes freely with his people. He has visited every one of his 125 villages. He lives an abstemious life and his wife is worthy of him. I have met him often and his frank and easy manners have pleased me. Hence it is that I like this place so much. But we can’t do always the things we like. We shall be leaving inside of a few hours.
 
 I expect a report of the new Charkha . . .
 
 With love,
 
-18-4-'27
+18-4-’27
 
 <span class="small-caps">Bapu</span>
 
@@ -843,7 +843,7 @@ God be with you.
 With love,
 
 Nandi Hills (Mysore),  
-25-4-'27
+25-4-’27
 
 Bapu
 
@@ -982,7 +982,7 @@ Yours,
 
 Bapu
 
-7-5-'27
+7-5-’27
 
 Shrimati Mirabai,  
 Rewari.
@@ -1012,7 +1012,7 @@ With love,
 Bapu
 
 Sunday,  
-8-5-'27
+8-5-’27
 
 Shrimati Mirabai,  
 Bhagwadbhakti Ashram,  
@@ -1039,7 +1039,7 @@ Yours,
 Bapu
 
 Monday,  
-9-5-'27
+9-5-’27
 
 Shrimati Mirabai,  
 Bhagwadbhakti Ashram,  
@@ -1086,7 +1086,7 @@ The common kitchen is daily improving. Shankaran has proved an ideal chief and c
 With love,
 
 Nandi Hills,  
-16-5-'27
+16-5-’27
 
 Yours,  
 Bapu
@@ -1131,7 +1131,7 @@ You did well in not entering into the comparative merits of respective parties, 
 
 * * *
 
-Of course, our formula has been Hindi first, everything else after. . . . . . . There are innumerable things you can do usefully wherever you are placed. And the test of the possession of the religious sense really consists in one’s being able to pick out the ‘rightest thing out of many things which are all ‘right’ more or less. This is the meaning of a verse in the *Bhagawad Gita* which says: ‘Better even to die doing one’s duty, however lowly it may be, than doing some other's, however grand it may be'. And so, I have myself not a shadow of doubt that you will be entitled to pass by many things which you can easily do, if the one thing for which you have left Sabarmati has at all to be sacrificed or neglected. And, if there or at any other place, you become an unwelcome visitor because of your insistence upon that one thing, that is sufficient warning for you to leave the place. And when you feel that imperative call, you will simply not listen to any other suggestion. But that burning overpowering desire must come from within. I must not goad, I *will* not goad. I shall be entirely satisfied with what progress you can make, no matter how slow it is. You will do your Hindi in the way that you think is best, and if you find that it is more conducive to your peace of mind to have several other occupations side by side with Hindi, you will take them up. Do not therefore please continuously think of what I would like, but do what you think you can easily, without impairing your health, of both body and mind; and in the execution of your plan, when you want my assistance or advice, you shall fall back upon it immediately. . . . . . . . . .
+Of course, our formula has been Hindi first, everything else after. . . . . . . There are innumerable things you can do usefully wherever you are placed. And the test of the possession of the religious sense really consists in one’s being able to pick out the ‘rightest thing out of many things which are all ‘right’ more or less. This is the meaning of a verse in the *Bhagawad Gita* which says: ‘Better even to die doing one’s duty, however lowly it may be, than doing some other’s, however grand it may be’. And so, I have myself not a shadow of doubt that you will be entitled to pass by many things which you can easily do, if the one thing for which you have left Sabarmati has at all to be sacrificed or neglected. And, if there or at any other place, you become an unwelcome visitor because of your insistence upon that one thing, that is sufficient warning for you to leave the place. And when you feel that imperative call, you will simply not listen to any other suggestion. But that burning overpowering desire must come from within. I must not goad, I *will* not goad. I shall be entirely satisfied with what progress you can make, no matter how slow it is. You will do your Hindi in the way that you think is best, and if you find that it is more conducive to your peace of mind to have several other occupations side by side with Hindi, you will take them up. Do not therefore please continuously think of what I would like, but do what you think you can easily, without impairing your health, of both body and mind; and in the execution of your plan, when you want my assistance or advice, you shall fall back upon it immediately. . . . . . . . . .
 
 With love,
 
@@ -1198,13 +1198,13 @@ Sabarmati.
 
 चि. मीरां,
 
-I have your letter after the wire. You must have received my usual weekly letter. I sent also a postcard to Wardha, but that was merely to tell you that I had sent the main letter to Sabarmati. I am glad you decided to stay on and to get the doctor's report. If we knew all the laws of nature or having known, had the power to obey them in thought, word and deed, we would be God Himself and not need to do anything at all. As it is, we hardly know the laws and have little power to obey them. Hence disease and all its effects. It is, therefore, enough for us to realize that every illness is but a breach of some unknown law of nature and to strive to know the laws and pray for power to obey. Heart prayer, therefore, whilst we are ill, is both work and medicine.
+I have your letter after the wire. You must have received my usual weekly letter. I sent also a postcard to Wardha, but that was merely to tell you that I had sent the main letter to Sabarmati. I am glad you decided to stay on and to get the doctor’s report. If we knew all the laws of nature or having known, had the power to obey them in thought, word and deed, we would be God Himself and not need to do anything at all. As it is, we hardly know the laws and have little power to obey them. Hence disease and all its effects. It is, therefore, enough for us to realize that every illness is but a breach of some unknown law of nature and to strive to know the laws and pray for power to obey. Heart prayer, therefore, whilst we are ill, is both work and medicine.
 
-I went through another day's strain yesterday and stood it extremely well, better even than last Sunday. I am in no hurry to have your Hindi letters.
+I went through another day’s strain yesterday and stood it extremely well, better even than last Sunday. I am in no hurry to have your Hindi letters.
 
 With love,
 
-9-7-'27
+9-7-’27
 
 Bapu
 
@@ -1213,7 +1213,7 @@ Bapu
 #### **42**
 
 Kumara Park,  
-Bangalore, 17th July '27
+Bangalore, 17th July ’27
 
 चि मीरां,
 
@@ -1249,7 +1249,7 @@ With love,
 
 I am quite well.
 
-18-7-'27
+18-7-’27
 
 Bapu
 
@@ -1294,7 +1294,7 @@ Unless you think otherwise, send this to mother.
 
 With love,
 
-12-9-'27
+12-9-’27
 
 Bapu
 
@@ -1312,7 +1312,7 @@ Kalbadevi Road, Bombay.
 
 I could not restrain myself from sending you a love message on reaching here. I felt very sad after letting you go. I have been very severe with you, but I could not do otherwise. I had to perform an operation and I steadied myself for it. Now let us hope all would go on smoothly, and that all the weakness is gone.
 
-I have your two missing letters just now, but of that later. I am writing this against the posting time. You won't worry about me on any account whatsoever.
+I have your two missing letters just now, but of that later. I am writing this against the posting time. You won’t worry about me on any account whatsoever.
 
 With love,
 
@@ -1358,7 +1358,7 @@ Surendraji suggests that you should cook separately. If that is necessary, you w
 
 With love,
 
-2nd Oct. '27
+2nd Oct. ’27
 
 Bapu
 
@@ -1377,7 +1377,7 @@ This is from Tuticorin. I had expected something from you here. I have news from
 
 Love,
 
-6-10-'27
+6-10-’27
 
 Bapu
 
@@ -1396,7 +1396,7 @@ Yes, you may take up the dairy work or whatever you like. How about your food ? 
 
 With love,
 
-8-10-'27
+8-10-’27
 
 Bapu
 
@@ -1414,7 +1414,7 @@ It is very likely that there will be another interruption and I shall have to go
 
 Love,
 
-24-10-'27
+24-10-’27
 
 Bapu
 
@@ -1553,7 +1553,7 @@ Dictated
 
 Satyagraha Ashram  
 Sabarmati,  
-31-10-'28
+31-10-’28
 
 चि. मीरां,
 
@@ -1702,7 +1702,7 @@ I am keeping well bearing the strain without difficulty. Of course, non-milk die
 
 Love,
 
-7-2-'29
+7-2-’29
 
 Bapu
 
@@ -1724,7 +1724,7 @@ No time to give you more just now. Your letters continue to be good and informin
 Love ,
 
 Larkhana,  
-9-2-'29
+9-2-’29
 
 Bapu
 
@@ -1747,7 +1747,7 @@ Devadas has borne the grief wonderfully. Ba and Kanti are still here. Probably t
 
 Love,
 
-18-2-'29
+18-2-’29
 
 Bapu
 
@@ -1850,7 +1850,7 @@ Unrevised
 
 चि० मीरां,
 
-Today is the silence day and I am writing under the shadow of the fort where one of India's greatest of sons, Tilak, was buried alive. Lalaji[^fn-p0095-1] too was buried in the Mandalay fort for years.[^fn-p0095-2] Though then I am writing this on the silence day, I was unable to catch the post. I was too sleepy towards post time. But I gave you a letter by the mail that left on Saturday. This letter will leave by the same mail that will take me to Calcutta.
+Today is the silence day and I am writing under the shadow of the fort where one of India’s greatest of sons, Tilak, was buried alive. Lalaji[^fn-p0095-1] too was buried in the Mandalay fort for years.[^fn-p0095-2] Though then I am writing this on the silence day, I was unable to catch the post. I was too sleepy towards post time. But I gave you a letter by the mail that left on Saturday. This letter will leave by the same mail that will take me to Calcutta.
 
 Today is the day for receiving the Indian post in Rangoon. If there is any from you, I should get it at Rangoon on Wednesday, when I reach there.
 
@@ -1867,7 +1867,7 @@ No more now as I must be off to a meeting.
 Love,
 
 Mandalay,  
-18-3-'29
+18-3-’29
 
 Yours,
 
@@ -1940,11 +1940,11 @@ Bihar.
 Dictated
 
 Sabarmati,  
-3-4-'29
+3-4-’29
 
 चि० मीरां,
 
-I have your further letters. I am glad you are having all the patients coming to you for help. You know what to do. This I write to put you on the right track about drugs. Even castor oil and liquorice powder are expensive things for Indian villages. There are indigenous drugs which you should use instead of liquorice powder made in England or Germany. You should use liquorice itself. It is quite effective and obtainable in every village. You get it in the form of a stick and get the gummy substance from the stick. A tola of this has simply to be mixed with a little warm milk and administered at the time of retiring to bed or better still, at 4 o'clock in the morning, and patients get a clean motion. This is cheap. It can be administered in water also. Then there are the *Sena* leaves, cheaper even than liquorice, obtainable everywhere. You can give *Sena* leaves in powdered form or as an infusion. You can get hold of physicians who are somewhat honest and good, and get through their aid, these very simple drugs. There is only one thing which, I fear, you will have to keep, and that is quinine for malarial cases. But all this is by the way. I don't want to tax you unnecessarily, and you may not wish to distract your attention by having to give your time to a study of these drugs, however superficial that study may be. You will, therefore, use your own judgement, and do what you may consider is feasible.
+I have your further letters. I am glad you are having all the patients coming to you for help. You know what to do. This I write to put you on the right track about drugs. Even castor oil and liquorice powder are expensive things for Indian villages. There are indigenous drugs which you should use instead of liquorice powder made in England or Germany. You should use liquorice itself. It is quite effective and obtainable in every village. You get it in the form of a stick and get the gummy substance from the stick. A tola of this has simply to be mixed with a little warm milk and administered at the time of retiring to bed or better still, at 4 o’clock in the morning, and patients get a clean motion. This is cheap. It can be administered in water also. Then there are the *Sena* leaves, cheaper even than liquorice, obtainable everywhere. You can give *Sena* leaves in powdered form or as an infusion. You can get hold of physicians who are somewhat honest and good, and get through their aid, these very simple drugs. There is only one thing which, I fear, you will have to keep, and that is quinine for malarial cases. But all this is by the way. I don’t want to tax you unnecessarily, and you may not wish to distract your attention by having to give your time to a study of these drugs, however superficial that study may be. You will, therefore, use your own judgement, and do what you may consider is feasible.
 
 Love,
 
@@ -1987,7 +1987,7 @@ Bihar.
 
 #### 74
 
-8-4-'29
+8-4-’29
 
 चि० मीरां,
 
@@ -2043,7 +2043,7 @@ I have your letter. As there is no wire, I take it that the slight increase was 
 
 Love
 
-10-4-'29
+10-4-’29
 
 Bapu
 
@@ -2060,7 +2060,7 @@ I constantly think of you. This leanness of body won’t do. You must have enoug
 
 Love,
 
-12-4-'29
+12-4-’29
 
 Bapu
 
@@ -2177,7 +2177,7 @@ I have your letter and your wire. It distresses me to have to send you ‘no’ 
 Love,
 
 5-30 A. M.  
-5-5-'29
+5-5-’29
 
 Bapu
 
@@ -2267,7 +2267,7 @@ Love,
 Bapu
 
 Sabarmati,  
-26-11-'29
+26-11-’29
 
 Shrimati Mirabai,  
 Khadi Bhandar,  
@@ -2333,7 +2333,7 @@ I am feeling sleepy now.
 Love,
 
 Trelsa,  
-25-3-'30
+25-3-’30
 
 Bapu
 
@@ -2369,7 +2369,7 @@ I am sending you a cutting regarding yourself.
 
 Love,
 
-21-4-'30
+21-4-’30
 
 Bapu
 
@@ -2385,7 +2385,7 @@ I have your letter only just now with the post that brings me the news about Mah
 
 * * *
 
-I am conceiving the last move that must compel decisive action. But it is all in God's hands.
+I am conceiving the last move that must compel decisive action. But it is all in God’s hands.
 
 Love,
 
@@ -2428,7 +2428,7 @@ The prison officials are all kind and attentive.
 Love,
 
 Yeravda,  
-12-5-'30
+12-5-’30
 
 Bapu
 
@@ -2606,7 +2606,7 @@ I am putting in more time for the translation of the *bhajans*. I have finished 
 Love,
 
 Y. M.  
-20-7-'30
+20-7-’30
 
 Bapu
 
@@ -2620,7 +2620,7 @@ I have your letter. I am sticking to your wheel. It is now causing less strain. 
 
 In translating the hymns for you I am giving myself much joy. Have I not expressed my love oftener in storms than in gentle soothing showers of affection ? The memory of these storms adds to the pleasure of this exclusive translation for you. But it is a long affair. I did the 10th hymn today. The verses took me a long time. The hymns I am doing one per day. And I have still nearly 170 to do ! There is, therefore, not much likelihood of my reaching the *Gita* just yet.
 
-Your fever is disturbing. You are still sensitive to changes. Do please take care of yourself and don't hesitate to travel 2nd if you find it at all necessary. I am looking forward to this week's letter.
+Your fever is disturbing. You are still sensitive to changes. Do please take care of yourself and don’t hesitate to travel 2nd if you find it at all necessary. I am looking forward to this week’s letter.
 
 Love,
 
@@ -2649,7 +2649,7 @@ Love,
 Bapu
 
 Y. M.  
-4-8-'30
+4-8-’30
 
 ### Letter 105: Bapu → मीरां
 
@@ -2741,7 +2741,7 @@ I hope you have had some rest somewhere. Do not rush.
 Love,
 
 Y. M.  
-7-9-'30
+7-9-’30
 
 Bapu
 
@@ -2805,11 +2805,11 @@ Bapu
 
 चि० मोरां,
 
-I am writing this after taking silence. Have just seen your portrait in a group published in the *Times Illustrated Weekly*. You are spinning on the *takli* and looking fit. Then I saw in the columns of the *Bombay Chronicle* that you were in the women's procession and spoke at their meeting. So you are again near my lodgings and probably this will be in your hands at the Ashram.
+I am writing this after taking silence. Have just seen your portrait in a group published in the *Times Illustrated Weekly*. You are spinning on the *takli* and looking fit. Then I saw in the columns of the *Bombay Chronicle* that you were in the women’s procession and spoke at their meeting. So you are again near my lodgings and probably this will be in your hands at the Ashram.
 
 . . . . . . . . Where did you stay whilst in Madras ?
 
-Last week, Kaka having been given my wheel, I thought I would finish my quota on yours. I tried hard but I could not make it work. The spindle won't turn. Whether the resin was ineffective or what the cause was, I could not divine. But there it was refusing to turn. Then I thought of the Gandiv of Surat. I found it to be an extraordinarily effective thing. For the last two days I have been finishing the whole of my quota on it and that in very good time and without the slightest fatigue. It has captivated me and I want you to try it. It is essentially a poor man's wheel. The inventor is no mechanic. How it has come to him, I do not know. But every part of it, in my opinion, shows solicitude for the starving. It costs Rs. 1½ but it can be made for only 8 annas, I am sure. It is the lightest wheel going in India. It requires the least attention. It occupies the smallest space of all the wheels I know. A little child can work at it. Thousands of these wheels can be manufactured in a day if the discs and spindles are kept in stock. Its mechanism is simplicity personified. You naturally draw a fine thread. The very first I drew was over 30 counts. And I fancy that it can compete with any in giving speed. It admits of certain improvements, which can be made without adding a pice to the cost. I have made two and this reduces the cost. The original has noisy wooden holders. I have discarded them and put on coir rope picked up from rubbish. I have broken up the jingling glass bars on the spindle and wound a few turns of yarn to hold the spindle in position. This has made it absolutely noiseless. Such is the opinion of a new convert, who has tried it only for the last four days. It may, therefore, need modification. But it is undoubtedly a case for believers to give it a fair trial. I am writing to the inventor suggesting certain improvements and am writing to Keshu too to examine, try, and if my preliminary observation is at all sound, to improve it. There are other merits I must not describe, as I have many more letters yet to write. If you can think of the reason that has prevented the spindle on your wheel from turning, please tell me.
+Last week, Kaka having been given my wheel, I thought I would finish my quota on yours. I tried hard but I could not make it work. The spindle won’t turn. Whether the resin was ineffective or what the cause was, I could not divine. But there it was refusing to turn. Then I thought of the Gandiv of Surat. I found it to be an extraordinarily effective thing. For the last two days I have been finishing the whole of my quota on it and that in very good time and without the slightest fatigue. It has captivated me and I want you to try it. It is essentially a poor man’s wheel. The inventor is no mechanic. How it has come to him, I do not know. But every part of it, in my opinion, shows solicitude for the starving. It costs Rs. 1½ but it can be made for only 8 annas, I am sure. It is the lightest wheel going in India. It requires the least attention. It occupies the smallest space of all the wheels I know. A little child can work at it. Thousands of these wheels can be manufactured in a day if the discs and spindles are kept in stock. Its mechanism is simplicity personified. You naturally draw a fine thread. The very first I drew was over 30 counts. And I fancy that it can compete with any in giving speed. It admits of certain improvements, which can be made without adding a pice to the cost. I have made two and this reduces the cost. The original has noisy wooden holders. I have discarded them and put on coir rope picked up from rubbish. I have broken up the jingling glass bars on the spindle and wound a few turns of yarn to hold the spindle in position. This has made it absolutely noiseless. Such is the opinion of a new convert, who has tried it only for the last four days. It may, therefore, need modification. But it is undoubtedly a case for believers to give it a fair trial. I am writing to the inventor suggesting certain improvements and am writing to Keshu too to examine, try, and if my preliminary observation is at all sound, to improve it. There are other merits I must not describe, as I have many more letters yet to write. If you can think of the reason that has prevented the spindle on your wheel from turning, please tell me.
 
 * * *
 
@@ -2818,7 +2818,7 @@ Both of us are keeping excellent health. My weight, if anything, shows a slight 
 Love,
 
 Y. M.  
-5-10-'30
+5-10-’30
 
 Bapu
 
@@ -2855,7 +2855,7 @@ The Gandiv[^fn-p0139-1] still gives me joy and satisfaction. Nothing has yet bro
 Love,
 
 Y. M.  
-19-10-'30
+19-10-’30
 
 Bapu
 
@@ -2874,7 +2874,7 @@ I am glad you are not going to tour just now. You should build up your body anew
 Love,
 
 Y. M.  
-26-10-'30
+26-10-’30
 
 Bapu
 
@@ -2949,7 +2949,7 @@ Bapu
 
 चि० मीरां,
 
-It was bad to have got fever again. But I suppose it is no use fretting over it. There is undoubtedly poison in your system. It upsets it on the slightest pretext. Wherever possible, trace the cause and avoid it in future. If it is rest that is needed and 'if you cannot take it at the Ashram, take it where you think you can get it. You may even go to Vijapur where Chhaganlal is or some such quiet place. Even a week’s change may set you up.
+It was bad to have got fever again. But I suppose it is no use fretting over it. There is undoubtedly poison in your system. It upsets it on the slightest pretext. Wherever possible, trace the cause and avoid it in future. If it is rest that is needed and ‘if you cannot take it at the Ashram, take it where you think you can get it. You may even go to Vijapur where Chhaganlal is or some such quiet place. Even a week’s change may set you up.
 
 You will be pleased to hear that I have set the Bihar wheel going. I followed your instructions and it went. The holders required attention. . . . Another good piece of news. For the last three days, I have been trying one of the *taklis* you left here. It is giving me more satisfaction than the one I have made and on which I was working. The mouth[^fn-p0144-1] of mine is wretchedly made. Yours is much better. I read today the translation of my summary of the first chapter of the *Gita*. I can trace your hand in it. The sense has been fairly preserved.
 
@@ -2965,7 +2965,7 @@ Bapu
 
 चि० मीरां,
 
-This is time after the morning prayer 29-11-'30. It is fairly cold. But I do a little writing after the prayer and before walking out on the bugle of 5-30.
+This is time after the morning prayer 29-11-’30. It is fairly cold. But I do a little writing after the prayer and before walking out on the bugle of 5-30.
 
 I am glad you were better when you wrote your letter. We can only learn really in everything as in the matter of health keeping by making repeated mistakes and profiting by them. This is an introduction to my confession rather than a warning to you. Last Thursday I suddenly developed a bad stomach-ache. I could have avoided it but stupidly did not. As you know, I have been lately living on curds. They agreed very well though the bowels could be moved only by the enema. But as you saw, the weight was going up and I was otherwise fit. So I continued the curds and then too the thick part. That induced further constipation despite the enema. That was sufficient warning to stop at least curds or better still all food for a day. I would not and suffered for the day. I voluntarily brought out what I had eaten and in a few hours the pain subsided. Nothing but raisin water the next day and I was quite fit though at once lost 3 lb. in weight. It is ever thus with me. My weight beyond 95 is evidently an uncertain quantity, probably made up of poisonous matter. I determined too to get rid of the constipation if it was at all possible, so I have continued the stopping of curds. (Here is the bugle and I stop for the time being). To resume at 8 p. m. And I am now taking cooked leaves and tomatoes and dates or raisins. The bowels have moved naturally, strength has been maintained and the weight has suffered no further reduction. Yesterday I added sweet potatoes and today 12 almonds. No one need be alarmed at this change. If I feel weak or lose weight steadily, I shall at once revert to milk and shall feel all the better for the milk fast. If, on the other hand, the change agrees, it will be a source of additional joy. Therefore, you should all rejoice over the change. If it works, it is well. It is well also if it does not. I shall take no risks.
 
@@ -2991,7 +2991,7 @@ The Ashram post received last evening brings your disturbing letter. It does not
 
 Love,
 
-4-12-'30
+4-12-’30
 
 Bapu
 
@@ -3066,7 +3066,7 @@ I am sorry that the very first verse needed correcting. The more I think, the mo
 Love,
 
 Y. M.  
-20-12-'30
+20-12-’30
 
 Bapu
 
@@ -3182,11 +3182,11 @@ Bapu
 
 It is again Wednesday morning after prayer. If I am fortunate like last week, I may get the post about 8 a. m. today. But it gives me pleasure to copy out the verses (this time they will be two) for you before I commence the weekly batch of letters. Here then are 6th and 7th verses with the notes made at the time :
 
-- 6. 'O God with a curved mouth and big body, refulgent like ten million suns, keep me ever free from harm whilst doing beneficient acts.'
-Note : This is addressed to God represented by the mystic letter ॐ pronounced 'OM'; mark its curved mouth and big body. Its mystic splendour has been sung by the *Upanishads*.
+- 6. ‘O God with a curved mouth and big body, refulgent like ten million suns, keep me ever free from harm whilst doing beneficient acts.’
+Note : This is addressed to God represented by the mystic letter ॐ pronounced ‘OM’; mark its curved mouth and big body. Its mystic splendour has been sung by the *Upanishads*.
 
-- 7. '*Guru* (teacher) is Brahma, he is Vishnu, he is Mahadeo, he is the great *Brahman* itself. I bow to that *guru*.'
-Note : This refers of course to the spiritual teacher. This is not a mechanical or artificial relationship. The teacher is not all this in reality, but he is all that to the disciple who finds his full satisfaction in him and imputes perfection to him, who gave him a living faith in a living God. Such a *guru* is a rarity at least nowadays. The best thing, therefore, is to think of God Himself as one's *guru* or await the Light in faith.
+- 7. ‘*Guru* (teacher) is Brahma, he is Vishnu, he is Mahadeo, he is the great *Brahman* itself. I bow to that *guru*.’
+Note : This refers of course to the spiritual teacher. This is not a mechanical or artificial relationship. The teacher is not all this in reality, but he is all that to the disciple who finds his full satisfaction in him and imputes perfection to him, who gave him a living faith in a living God. Such a *guru* is a rarity at least nowadays. The best thing, therefore, is to think of God Himself as one’s *guru* or await the Light in faith.
 
 No further comment beyond the notes seems necessary.
 
@@ -3196,9 +3196,9 @@ The decision as to further translation is made. For my own satisfaction, I must 
 
 ### Letter 131: Bapu
 
-25-1-'31
+25-1-’31
 
-I have your letter from Sind. The rendering of the 2nd chapter is excellent. There are two corrections I would suggest. Instead of 'notion' I should have 'weakness' at page 1 and at page 7 instead of 'followers of *Vedas*' I should have 'the *Vedic* literalists'. The second correction is vital, not so the first. The followers of the *Gita* are also followers of the *Vedas*. But these follow the spirit. The literalists, as the very name implies, follow the letter. I do not know whether I was to return the notes you have sent. I shall not re-read your letter, but am preserving the notes till I hear further from you. They are no longer required for immediate publication, though this one is good enough any day for publication, subject to the vital correction. What you say about rebirth is sound. It is nature’s kindness that we do not remember past births. Where is the good either of knowing in detail the numberless births we have gone through ? Life would be a burden if we carried such a tremendous load of memories. A wise man deliberately forgets many things, even as a lawyer forgets the cases and their details as soon as they are disposed of. Yes, ‘death is but a sleep and a forgetting’. My health is quite good. Energy sometimes astonishes me. I fancy that I could not negotiate two hours’ continuous standing at the *takli* whilst I was at the Ashram. I was weighed on Thursday and I was 98 lb., a gain of 2½ lb. in one week. It is an achievement. I am, have been for the past five days, on vegetables, brown bread, almonds (paste), dates and sour limes. Dates I take principally in the morning. Brown bread is well toasted. I have not felt the need of milk or curds, if I did, I should take either. You will thus see that there is no cause whatsoever for anxiety. It may be that I may need a dose of milk or curds periodically. If I do, I shall take it, as I may take medicine.
+I have your letter from Sind. The rendering of the 2nd chapter is excellent. There are two corrections I would suggest. Instead of ‘notion’ I should have ‘weakness’ at page 1 and at page 7 instead of ‘followers of *Vedas*’ I should have ‘the *Vedic* literalists’. The second correction is vital, not so the first. The followers of the *Gita* are also followers of the *Vedas*. But these follow the spirit. The literalists, as the very name implies, follow the letter. I do not know whether I was to return the notes you have sent. I shall not re-read your letter, but am preserving the notes till I hear further from you. They are no longer required for immediate publication, though this one is good enough any day for publication, subject to the vital correction. What you say about rebirth is sound. It is nature’s kindness that we do not remember past births. Where is the good either of knowing in detail the numberless births we have gone through ? Life would be a burden if we carried such a tremendous load of memories. A wise man deliberately forgets many things, even as a lawyer forgets the cases and their details as soon as they are disposed of. Yes, ‘death is but a sleep and a forgetting’. My health is quite good. Energy sometimes astonishes me. I fancy that I could not negotiate two hours’ continuous standing at the *takli* whilst I was at the Ashram. I was weighed on Thursday and I was 98 lb., a gain of 2½ lb. in one week. It is an achievement. I am, have been for the past five days, on vegetables, brown bread, almonds (paste), dates and sour limes. Dates I take principally in the morning. Brown bread is well toasted. I have not felt the need of milk or curds, if I did, I should take either. You will thus see that there is no cause whatsoever for anxiety. It may be that I may need a dose of milk or curds periodically. If I do, I shall take it, as I may take medicine.
 
 Love,
 
@@ -3255,7 +3255,7 @@ I have all your letters. Mother is slowly going. It will be well if the end come
 Love,
 
 Borsad,  
-6-7-'31
+6-7-’31
 
 Bapu
 
@@ -3331,7 +3331,7 @@ You must not fret over the separation. Hope Father Elwin is all right.
 Love,
 
 Surat,  
-24-7-'31
+24-7-’31
 
 Bapu
 
@@ -3371,7 +3371,7 @@ I see that your winged companions[^fn-p0173-1] are multiplying. Perhaps they are
 Love,
 
 On the train,  
-27-7-'31
+27-7-’31
 
 Bapu
 
@@ -3413,7 +3413,7 @@ Where are the Privats ? How are they keeping in health ? My love to them. Let th
 Love,
 
 Y. C. P.,  
-12-1-'32
+12-1-’32
 
 Bapu
 
@@ -3527,7 +3527,7 @@ Love from us both.
 Bapu
 
 Y. M.,  
-11-2-'32
+11-2-’32
 
 ### Letter 148: Bapu → मीरां
 
@@ -3579,7 +3579,7 @@ Bapu
 
 चि. मीरां,
 
-Just as I was sending the enclosed I got your two precious letters. I therefore suspended the despatch for writing this. You now know why I could not write, but then we are prisoners. We may not expect the regularity that independent people can create for themselves. But there is nothing to grumble at in these delays which must be regarded as inevitable. Henceforth, let us hope, things will move on without interruption. But whenever the unexpected hitch of any kind occurs, do not be anxious, but say, 'we are prisoners'.
+Just as I was sending the enclosed I got your two precious letters. I therefore suspended the despatch for writing this. You now know why I could not write, but then we are prisoners. We may not expect the regularity that independent people can create for themselves. But there is nothing to grumble at in these delays which must be regarded as inevitable. Henceforth, let us hope, things will move on without interruption. But whenever the unexpected hitch of any kind occurs, do not be anxious, but say, ‘we are prisoners’.
 
 I am glad you have put on weight. For your height and breadth, you can easily carry 132 lb. But the heat is bad. It is good to have dropped salt. You might even drop milk and butter for two or three days and you will feel cool.
 
@@ -3587,7 +3587,7 @@ I am glad you are growing fond of reading. Get someone to procure for you full t
 
 For Hindi, you should procure *Balaramayana*. As you now know the story, you will have no difficulty in following it in Hindi.
 
-I had a copy of Lord Irwin's letter[^fn-p0186-1] before too.
+I had a copy of Lord Irwin’s letter[^fn-p0186-1] before too.
 
 I too have no news of Rolland. But I do not worry. Such interruptions are a legitimate part of the business.
 
@@ -3596,7 +3596,7 @@ I must stop for the day as I am anxious for this letter to leave here today.
 Love from us all.
 
 Y. M.,  
-26-3-'32
+26-3-’32
 
 Bapu
 
@@ -3694,7 +3694,7 @@ Perhaps we shall meet soon.[^fn-p0193-1]
 Love from us all.
 
 Y. M.,  
-6-5-'32
+6-5-’32
 
 Bapu
 
@@ -3846,7 +3846,7 @@ Your letter came in today. Yes, the left arm is in splints. The passers-by who d
 
 * * *
 
-What may be regarded as a final answer has been received about you. The Government say, they are informed that you were directing the movement before imprisonment and therefore, you could not see me. I have combated that statement and have said that you were under instructions not to take part in C. D. movement and that you were confining yourself to the *khadi* work and sending reports to friends[^fn-p0203-1]! If I have erred, please correct me and I shall have no hesitation in correcting myself. I don't know whether anything will result from my letter. Anyway, I am regarding the reply as a final decision and have accordingly asked N.[^fn-p0203-2] not to send anybody. I stopped interviews last week in anticipation.
+What may be regarded as a final answer has been received about you. The Government say, they are informed that you were directing the movement before imprisonment and therefore, you could not see me. I have combated that statement and have said that you were under instructions not to take part in C. D. movement and that you were confining yourself to the *khadi* work and sending reports to friends[^fn-p0203-1]! If I have erred, please correct me and I shall have no hesitation in correcting myself. I don’t know whether anything will result from my letter. Anyway, I am regarding the reply as a final decision and have accordingly asked N.[^fn-p0203-2] not to send anybody. I stopped interviews last week in anticipation.
 
 You should rejoice in this additional trial and be thankful that we can write to each other. But we should rejoice even if that stops. Nothing happens without divine permission. And how can we grieve over what He permits?
 
@@ -3855,7 +3855,7 @@ You should rejoice in this additional trial and be thankful that we can write to
 Love from us all.
 
 Y. M.,  
-8-6-'32
+8-6-’32
 
 Bapu
 
@@ -3917,7 +3917,7 @@ I hope you are not overworking yourself.
 Love from us all.
 
 Y. M.,  
-22-6-'32
+22-6-’32
 
 Bapu
 
@@ -3997,7 +3997,7 @@ I do not know when you will get this letter. The disturbance of my correspondenc
 Love,
 
 Y. M.,  
-21-7-'32
+21-7-’32
 
 Bapu
 
@@ -4011,12 +4011,12 @@ Postcard
 
 चि० मीरां,
 
-Your post cards are a great relief. I cannot understand why fever persists. I hope you have been using the mosquito net regularly. The incoming letters are again being received in good time. There is much delay about outgoing letters. I am still in correspondence with Government. You will not worry if you don't hear from me, or hear late.
+Your post cards are a great relief. I cannot understand why fever persists. I hope you have been using the mosquito net regularly. The incoming letters are again being received in good time. There is much delay about outgoing letters. I am still in correspondence with Government. You will not worry if you don’t hear from me, or hear late.
 
 Love,
 
 Y. M.,  
-26-7-'32
+26-7-’32
 
 Bapu
 
@@ -4033,7 +4033,7 @@ It is a great consolation to me that you are giving me daily reports of your hea
 Love,
 
 Y. M.,  
-27-7-'32
+27-7-’32
 
 Bapu
 
@@ -4077,7 +4077,7 @@ For the past week I have replaced *chapatis* with bananas of which I take 4 dail
 Love from us all.
 
 Y. M.,  
-7-8-'32
+7-8-’32
 
 Bapu
 
@@ -4094,7 +4094,7 @@ So you are again in your den.[^fn-p0214-1] I hope you will regain your lost stre
 Love from us all. God be with you.
 
 Y. M.,  
-19-8-'32
+19-8-’32
 
 Bapu
 
@@ -4302,7 +4302,7 @@ I hope you are all quite composed now. The fast was really nothing compared to t
 Love to you and Kisan.
 
 Y. M.,  
-29-9-'32
+29-9-’32
 
 Bapu
 
@@ -4415,7 +4415,7 @@ Devadas was here yesterday. He is much better. Pyarelal obstinately refuses to t
 
 If Kisan is there love to you both.
 
-26-10-'32
+26-10-’32
 
 Bapu
 
@@ -4463,7 +4463,7 @@ I am glad Kisan is still with you. Let her be most rigid about your pronunciatio
 
 We are all well and all send you both love.
 
-9-11-'32
+9-11-’32
 
 Bapu
 
@@ -4487,7 +4487,7 @@ For me I have still progress to report. Another increase of 1½ lb., total 103½
 
 We are all well and send you both a cartload of love.
 
-17-11-'32
+17-11-’32
 
 Bapu
 
@@ -4514,7 +4514,7 @@ Proper cold weather seems to have set in here now.
 Love from us all.
 
 Y. C. P.  
-24-11-'32
+24-11-’32
 
 Bapu
 
@@ -4543,7 +4543,7 @@ I must stop now. It is past 5-30 a. m. I must go to the “library” and then t
 Love from us all,
 
 Y. M.,  
-1-12-'32
+1-12-’32
 
 Bapu
 
@@ -4560,7 +4560,7 @@ God is our only rock. Fast begun Saturday, broke yesterday, took milk morning. N
 Love,
 
 Y. M.,  
-5-12-'32
+5-12-’32
 
 Bapu
 
@@ -4576,7 +4576,7 @@ You are not to be affected by the little fast which began on Saturday and ended 
 
 Love,
 
-5-12-'32
+5-12-’32
 
 Bapu
 
@@ -4667,7 +4667,7 @@ It is just 5-30 a. m.
 Love from all,
 
 Y. M.,  
-22-12-'32
+22-12-’32
 
 Bapu
 
@@ -4685,7 +4685,7 @@ It is a wrong thing to rehearse a calamity[^fn-p0243-1] (i. e. an event believed
 
 Nirvan is utter extinction of all egoism, self. Its positive aspect is capable of being experienced but incapable of being described. But we know from inference that it is something vastly superior to any bliss that we can possibly experience on this earth.
 
-Dr. Gour's book you can keep longer if you need.
+Dr. Gour’s book you can keep longer if you need.
 
 Saltless diet continues without producing any effect on the elbow. Great pressure of work has led to reduction of milk and that has reduced the weight temporarily to 102. No cause for anxiety.
 
@@ -4695,7 +4695,7 @@ Love,
 
 Bapu
 
-(Undated, probably 29-12-'32, post mark 30-12-'32)
+(Undated, probably 29-12-’32, post mark 30-12-’32)
 
 M.
 
@@ -4705,7 +4705,7 @@ M.
 
 चि. मीरां,
 
-Herewith is my copy of An Optimist's Calendar for you. The idea is not mine but Vallabhbhai's. The author, as you will see, has sent twelve copies. I asked Vallabhbhai whether he thought it worth distribution and, if yes, to suggest names. He gave some names to which the addition of your name came simultaneously through our lips.
+Herewith is my copy of An Optimist’s Calendar for you. The idea is not mine but Vallabhbhai’s. The author, as you will see, has sent twelve copies. I asked Vallabhbhai whether he thought it worth distribution and, if yes, to suggest names. He gave some names to which the addition of your name came simultaneously through our lips.
 
 Your longest letters are brief for me. You need never think of sparing me when you are writing to me. Indeed I *want* your long letters when you can give them to me without effort. I wish I could give you equally long letters. But I am not a good letter writer. And just now I can’t give you long letters even when I could write them, if I had the time. I must be content with giving you about 30 minutes near about the Thursday morning prayer time.
 
@@ -4744,7 +4744,7 @@ You need not return the enclosed letters and the cards.
 Love from us all,
 
 Y. M., Now 5 a. m.  
-13-1-'33
+13-1-’33
 
 Bapu
 
@@ -4806,7 +4806,7 @@ Bapu
 
 After morning prayer Thursday, 2nd February. Though I have not received your weekly letter as usual, I must commune with you as I do every Thursday morning.
 
-There is one pound increase in weight to report this week. The saltless continues. The articles have become stereotyped — paupau, 20 dates, four oranges, two sour limes, four dessert spoonfulls honey, one lb. goat's milk, one dessert spoonful almond paste. Honey I take twice with hot water and ten grains of soda bicarb. Milk in the morning and almond paste in the evening. There is a variation between the paste and ½ lb. milk. This gives you an accurate idea of my food. I began yesterday to take unboiled fresh milk. They say that unboiled milk if fresh and clean is any day preferable to and more digestible than boiled milk. I shall watch the effect of the experiment.
+There is one pound increase in weight to report this week. The saltless continues. The articles have become stereotyped — paupau, 20 dates, four oranges, two sour limes, four dessert spoonfulls honey, one lb. goat’s milk, one dessert spoonful almond paste. Honey I take twice with hot water and ten grains of soda bicarb. Milk in the morning and almond paste in the evening. There is a variation between the paste and ½ lb. milk. This gives you an accurate idea of my food. I began yesterday to take unboiled fresh milk. They say that unboiled milk if fresh and clean is any day preferable to and more digestible than boiled milk. I shall watch the effect of the experiment.
 
 Rajaji tells me that Devadas has discovered himself a most polished and effective speaker. He has just finished his tour in the South for untouchability work.
 
@@ -4814,11 +4814,11 @@ We are all well.
 
 Love,
 
-2-2-'33
+2-2-’33
 
 Bapu
 
-Herewith Devadas's speech in Hindi and its translation. It is an extraordinary performance.
+Herewith Devadas’s speech in Hindi and its translation. It is an extraordinary performance.
 
 P. S.
 
@@ -4826,7 +4826,7 @@ After all I have your weekly letter but not the intermediate as yet. I have not 
 
 God keep you.
 
-2-2-'33
+2-2-’33
 
 Bapu
 
@@ -4848,7 +4848,7 @@ What you say about Devadas is true. His must prove a very happy marriage. Lakshm
 
 I am, we are all, just now, very busy over the forthcoming *Harijan*. I have a very good editor and an equally good manager. The press belongs to the Servants of India Society with which I enjoy what may be called spiritual relations. I have therefore not to worry about the details of management. God is great and compassionate, if He is also terrible. Love from us all. It is now 5-15 a. m.
 
-9-2-'33
+9-2-’33
 
 Bapu
 
@@ -4862,7 +4862,7 @@ I begin this at 3-15 a. m. on Friday. It seems that now I shall get your weekly 
 
 The extra note that I thought I might have to write I did not and could not have written without extraordinary effort.
 
-I gather from your letter that you are not locked up for the night. You must take the fullest advantage of that liberty. The best food you want is the freshest air all day and all night. Therefore you should work out of doors during the day, if, as I learn, you have many *neem* trees in your yard. You should sleep all night directly under the sky — not even the shade of the trees — dew or no dew. The most direct contact with the stars is absolutely essential. Dew causes no mischief so long as you are well covered from toe to neck and the head also if necessary and so long as your lips are tightly closed and you are sure that you are breathing only through the nose. To ensure this, at the time of retiring, you should take a few deep breaths through the nose whilst you are lying flat on your back with legs fully stretched. You should set apart certain fixed times, say five minutes each time, for taking these breaths. Then you will acquire the habit of always breathing through the nose. Those who, without practice, think that they naturally breathe through the nose, are not always right. They don't know when they breathe through the mouth. Unfortunately in the majority of cases correct breathing is an acquired habit. Tuberculosis is an impossibility with one who takes freshest air, drinks pure water, eats properly the proper quantity of the proper food and has proper exercise.
+I gather from your letter that you are not locked up for the night. You must take the fullest advantage of that liberty. The best food you want is the freshest air all day and all night. Therefore you should work out of doors during the day, if, as I learn, you have many *neem* trees in your yard. You should sleep all night directly under the sky — not even the shade of the trees — dew or no dew. The most direct contact with the stars is absolutely essential. Dew causes no mischief so long as you are well covered from toe to neck and the head also if necessary and so long as your lips are tightly closed and you are sure that you are breathing only through the nose. To ensure this, at the time of retiring, you should take a few deep breaths through the nose whilst you are lying flat on your back with legs fully stretched. You should set apart certain fixed times, say five minutes each time, for taking these breaths. Then you will acquire the habit of always breathing through the nose. Those who, without practice, think that they naturally breathe through the nose, are not always right. They don’t know when they breathe through the mouth. Unfortunately in the majority of cases correct breathing is an acquired habit. Tuberculosis is an impossibility with one who takes freshest air, drinks pure water, eats properly the proper quantity of the proper food and has proper exercise.
 
 I have thanked the Government for removing you from Arthur Road. They have done it promptly and well. It is true that I had definitely asked for transfer to Yeravda. But they must have their good reasons for not transferring you here. Sabarmati is undoubtedly the next best, knowing you as I do—Sabarmati should be the best if you realized that though my body dwells in Yeravda, my spirit is to be found in Sabarmati. The body without the spirit is like the Taj without Shahjahan — a tomb.
 
@@ -4877,7 +4877,7 @@ My weight and food continue as usual and so also the elbows.
 With love from us all,
 
 Y. M.,  
-17-2-'33
+17-2-’33
 
 Bapu
 
@@ -5018,7 +5018,7 @@ Bapu
 
 चि. मीरां,
 
-So you could secure the permission to send me that loving wire. I did not even try. I thought it was better that you suffered in silence than that I should secure special permission to send you a soothing message. Later I shall hope to have the permission to send you and some others daily messages. we have to rein in the animal passion and change it into celestial passion. Read here v. 64 ch 11 of the Gita The burden of the divine song is not "fly from battle but face it without attachment." Therefore you and I and every one of us have to stand un moved in the midst of all kinds of men + women. There is no physical seclusion except temporarily for some. The Ashram is all right where it is but we must branch out for larger growth. But that would be a natural evolution coming in its own time.
+So you could secure the permission to send me that loving wire. I did not even try. I thought it was better that you suffered in silence than that I should secure special permission to send you a soothing message. Later I shall hope to have the permission to send you and some others daily messages. we have to rein in the animal passion and change it into celestial passion. Read here v. 64 ch 11 of the Gita The burden of the divine song is not “fly from battle but face it without attachment.” Therefore you and I and every one of us have to stand un moved in the midst of all kinds of men + women. There is no physical seclusion except temporarily for some. The Ashram is all right where it is but we must branch out for larger growth. But that would be a natural evolution coming in its own time.
 
 Love from us all
 
@@ -5026,7 +5026,7 @@ Love from us all
 
 Bapu
 
-( Last passage from the letter of 27-4-'33 written with the left hand. )
+( Last passage from the letter of 27-4-’33 written with the left hand. )
 
 You have understood the sacred necessity of the step.[^fn-p0270-1] Ba has responded magnificently. Her courage has been a source of the greatest strength to me.
 
@@ -5130,7 +5130,7 @@ So you have no Ba to look after or to keep company. God is trying you through an
 
 Love,
 
-14-5-'33
+14-5-’33
 
 Bapu
 
@@ -5142,7 +5142,7 @@ You are showing wonderful bravery. There is no true bravery to be had apart from
 
 Love,
 
-21-5-'33
+21-5-’33
 
 Bapu
 
@@ -5184,7 +5184,7 @@ This recurrence of fever disturbs me. You ought to learn real self-control. It d
 Love,
 
 Poona,  
-5-6-'33
+5-6-’33
 
 Bapu
 
@@ -5260,7 +5260,7 @@ Bapu
 #### **220**
 
 Poona,  
-29-6-'33
+29-6-’33
 
 चि. मीरां,
 
@@ -5329,7 +5329,7 @@ Bapu
 #### **223**
 
 Ashram, Sabarmati,  
-30-7-'33.
+30-7-’33.
 
 चि. मीरां,
 
@@ -5337,7 +5337,7 @@ I am writing this at the Ashram. It is now 8.45 p. m. I hope you were not overex
 
 Now that the Ashram is disbanded you will fall back upon Ranchhodbhai for your needs. I have spoken to him.
 
-I must not write more as I have little time at my disposal and my fingers won't give me much more work for the night.
+I must not write more as I have little time at my disposal and my fingers won’t give me much more work for the night.
 
 Love,
 
@@ -5347,7 +5347,7 @@ Bapu
 
 #### **224**
 
-[ Here again between the last letter and this comes a big gap filled with many events. The very next day after Bapu had been to see me in Sabarmati Jail he was arrested in the evening and sent to Yeravda Jail in order to prevent his intended march to the village of Ras which was to have commenced the following day. The former facilities for serving the Harijans while in jail were this time withheld and, consequently, Bapu commenced fasting. The Government was adamant and Bapu's health was such, owing to the previous twentyone days' fast, that his staying power was greatly reduced and his condition rapidly deteriorated. My year's imprisonment was just coming to an end. The Superintendent of the Sabarmati jail was very sympathetic and did the best he could which was to release me an hour or two before my term was up, to enable me to catch the early morning train for Poona. I went straight from the jail to the station and all through the journey heard people discussing Bapu’s condition and saying he was dying. When I reached Parnakuti I found Ba and others ringing their hands and saying, “Bapu will not survive.” Ba who had been allowed to see him said, that morning he had refused to take any more water, had distributed his few little belongings amongst his attendants and was preparing for the end. Though I had no grounds beyond instinct to go upon I could only say, ‘I feel Bapu can not be going to die.’ That morning Andrews had gone to the jail in the hope of a last moment agreement. We waited in suspense. News came that the Government was releasing Bapu, and in a short while an ambulance conveyed Bapu, accompanied by Andrews, to Parnakuti. Bapu was carried out on a stretcher. Never before or after have I seen Bapu, look so bad as he did then, with the eyes sunk and all colour gone from his face; but even so the spirit remained buoyant. Now followed a period of long convalescence and then the all-India Harijan tour. I accompanied Bapu throughout the whole of the Central and South Indian part of the tour. By the time we had come North again as far as Bombay, an inner urge came to me that I should go to England and speak of Bapu and his message to the people, specially of the working classes. I went straight to Bapu and told him. He said I should go, and within 5 days I was on a ship and sailing to Europe. The following letter is the first Bapu wrote to me after my departure.]
+[ Here again between the last letter and this comes a big gap filled with many events. The very next day after Bapu had been to see me in Sabarmati Jail he was arrested in the evening and sent to Yeravda Jail in order to prevent his intended march to the village of Ras which was to have commenced the following day. The former facilities for serving the Harijans while in jail were this time withheld and, consequently, Bapu commenced fasting. The Government was adamant and Bapu’s health was such, owing to the previous twentyone days’ fast, that his staying power was greatly reduced and his condition rapidly deteriorated. My year’s imprisonment was just coming to an end. The Superintendent of the Sabarmati jail was very sympathetic and did the best he could which was to release me an hour or two before my term was up, to enable me to catch the early morning train for Poona. I went straight from the jail to the station and all through the journey heard people discussing Bapu’s condition and saying he was dying. When I reached Parnakuti I found Ba and others ringing their hands and saying, “Bapu will not survive.” Ba who had been allowed to see him said, that morning he had refused to take any more water, had distributed his few little belongings amongst his attendants and was preparing for the end. Though I had no grounds beyond instinct to go upon I could only say, ‘I feel Bapu can not be going to die.’ That morning Andrews had gone to the jail in the hope of a last moment agreement. We waited in suspense. News came that the Government was releasing Bapu, and in a short while an ambulance conveyed Bapu, accompanied by Andrews, to Parnakuti. Bapu was carried out on a stretcher. Never before or after have I seen Bapu, look so bad as he did then, with the eyes sunk and all colour gone from his face; but even so the spirit remained buoyant. Now followed a period of long convalescence and then the all-India Harijan tour. I accompanied Bapu throughout the whole of the Central and South Indian part of the tour. By the time we had come North again as far as Bombay, an inner urge came to me that I should go to England and speak of Bapu and his message to the people, specially of the working classes. I went straight to Bapu and told him. He said I should go, and within 5 days I was on a ship and sailing to Europe. The following letter is the first Bapu wrote to me after my departure.]
 
 चि० मीरां,
 
@@ -5359,7 +5359,7 @@ I hope your things came in quite in time.
 
 Love,
 
-20-6-'34
+20-6-’34
 
 Bapu
 
@@ -5371,7 +5371,7 @@ Bapu
 
 I have your letter and p. c. God be with you. I am in the midst of appointments without break. God be with you. Love from us all.
 
-22-6-'34
+22-6-’34
 
 Bapu
 
@@ -5383,7 +5383,7 @@ Bapu
 
 Nothing more beyond sending you a cart-load of love. . . . . . .
 
-29-6-'34
+29-6-’34
 
 Bapu
 
@@ -5400,7 +5400,7 @@ I have several statements about prison treatment. But I have not been able to ex
 Love,
 
 Ajmer,  
-5-7-'34
+5-7-’34
 
 Bapu
 
@@ -5414,7 +5414,7 @@ You will understand the coming fast. The incident calls for the penance because 
 
 Love to all,
 
-10-7-'34
+10-7-’34
 
 Bapu
 
@@ -5436,7 +5436,7 @@ I am keeping quite well. The fatigue is there. But that is inevitable.
 
 Love,
 
-12-7-'34
+12-7-’34
 
 Bapu
 
@@ -5456,7 +5456,7 @@ The coming fast must not disturb you. You will be surprised to learn that the ne
 
 Love,
 
-19-7-'34
+19-7-’34
 
 Bapu
 
@@ -5465,7 +5465,7 @@ Bapu
 #### **231**
 
 On the train,  
-25-7-'34
+25-7-’34
 
 चि. मीरां,
 
@@ -5483,7 +5483,7 @@ Bapu
 
 This is being written with the vegetable in the one hand and pen in the other. The mailing time is near. So I can only send you love.
 
-26-7-'34
+26-7-’34
 
 Bapu
 
@@ -5623,7 +5623,7 @@ Shrimati Mirabehn,
 
 चि. मीरां,
 
-This is my last letter to you whilst you are in the West. The train taking me to Bombay is jolting. You will put yourself in communication with Khan Sahib's daughter and bring her with you if she is at all willing to come.[^fn-p0295-1] I do not know what is going to happen to Kamalani. You will buy the ticket for Khan Sahib's daughter. He has paid in the money here and Ambalal's firm is being instructed to pay you more money that may be required for the passage.
+This is my last letter to you whilst you are in the West. The train taking me to Bombay is jolting. You will put yourself in communication with Khan Sahib’s daughter and bring her with you if she is at all willing to come.[^fn-p0295-1] I do not know what is going to happen to Kamalani. You will buy the ticket for Khan Sahib’s daughter. He has paid in the money here and Ambalal’s firm is being instructed to pay you more money that may be required for the passage.
 
 Do not be at all disturbed over the events here. Every thing is for the sake of good.
 
@@ -5666,7 +5666,7 @@ Sardar has arranged a very light programme for me.
 Love,
 
 Borsad  
-26-5-'35
+26-5-’35
 
 Bapu
 
@@ -5745,7 +5745,7 @@ Your letter relieved me of all anxiety. I hope you will be able to keep the prom
 Love,
 
 Ahmedabad,  
-8-2-'36
+8-2-’36
 
 Bapu
 
@@ -5753,17 +5753,17 @@ Bapu
 
 #### **247**
 
-[ A tremendous struggle was going on within myself. My greatest longing was to live in a village with Bapu. To get into the villages had been my desire ever since the days of Sabarmati, but I had always been torn between the longing for the countryside and the longing to be with Bapu. Now I had hoped that the time had come when the two longings could be fulfilled. The situation however became very painful. If living in Segaon was to mean perpetual separation from Bapu, my health and nerves would not be able to endure it. Already my health was giving way under the strain which was seriously aggravated by other people telling me that if I did not stay permanently in Segaon, Bapu's blood pressure would get worse. When Bapu became aware of the fact that my nerves were giving out, he said, if I could not live in Segaon he would himself go there. But then he would go there on the same terms as he had contemplated for Sindi, i. e., to live alone without any of his old workers, and I must go to a neighbouring village. This nearly broke my heart, but somehow I managed to carry on, and when Bapu finally decided to come and live in Segaon, I buried my sorrow in the joy of preparing for him his cottage and cowshed. For myself I built a little cottage a mile away on the ridge above Varoda village, and within a week of Bapu coming to live in Segaon I departed for the hut on the hill where I lived alone with my little horse as my companion. Other workers, however, did not leave Segaon and Bapu was never able to achieve his object of being alone; but on the contrary his cottage became so overcrowded that after a time there was no room left for Bapu himself. ]
+[ A tremendous struggle was going on within myself. My greatest longing was to live in a village with Bapu. To get into the villages had been my desire ever since the days of Sabarmati, but I had always been torn between the longing for the countryside and the longing to be with Bapu. Now I had hoped that the time had come when the two longings could be fulfilled. The situation however became very painful. If living in Segaon was to mean perpetual separation from Bapu, my health and nerves would not be able to endure it. Already my health was giving way under the strain which was seriously aggravated by other people telling me that if I did not stay permanently in Segaon, Bapu’s blood pressure would get worse. When Bapu became aware of the fact that my nerves were giving out, he said, if I could not live in Segaon he would himself go there. But then he would go there on the same terms as he had contemplated for Sindi, i. e., to live alone without any of his old workers, and I must go to a neighbouring village. This nearly broke my heart, but somehow I managed to carry on, and when Bapu finally decided to come and live in Segaon, I buried my sorrow in the joy of preparing for him his cottage and cowshed. For myself I built a little cottage a mile away on the ridge above Varoda village, and within a week of Bapu coming to live in Segaon I departed for the hut on the hill where I lived alone with my little horse as my companion. Other workers, however, did not leave Segaon and Bapu was never able to achieve his object of being alone; but on the contrary his cottage became so overcrowded that after a time there was no room left for Bapu himself. ]
 
 चि. मीरां,
 
-I see you dread going to Segaon. Don't if you do not have the urge. You know the verse in the *Gita* निग्रहः किं करिष्यति ? What will compulsion avail? This is compulsion against oneself. Resistance up to a point is a duty. It becomes compulsion when the urge and the joy is lacking. All resistance is good and obligatory so long as it gives us strength. But when one is exhausted with every effort, be sure it is compulsion which must be avoided. The evil with you is that you have compelled yourself against your will to do certain things. This is an untruth. Therefore do not go to Segaon unless you feel you must and will be miserable if you did not go.
+I see you dread going to Segaon. Don’t if you do not have the urge. You know the verse in the *Gita* निग्रहः किं करिष्यति ? What will compulsion avail? This is compulsion against oneself. Resistance up to a point is a duty. It becomes compulsion when the urge and the joy is lacking. All resistance is good and obligatory so long as it gives us strength. But when one is exhausted with every effort, be sure it is compulsion which must be avoided. The evil with you is that you have compelled yourself against your will to do certain things. This is an untruth. Therefore do not go to Segaon unless you feel you must and will be miserable if you did not go.
 
 Is this quite clear? Kanti and Kanu are looking after me with great diligence and care.
 
 Love,
 
-13-2-'36
+13-2-’36
 
 Bapu
 
@@ -5778,7 +5778,7 @@ I have your letter. I do not think you have quoted me correctly. But that does n
 Love,
 
 Ahmedabad,  
-14-2-'36
+14-2-’36
 
 Bapu
 
@@ -5798,7 +5798,7 @@ Of course every intimate contact with the real villagers in their villages gives
 
 Love,
 
-14-3-'36
+14-3-’36
 
 Bapu
 
@@ -5879,7 +5879,7 @@ Yes, I envy you your life just now. My mind is in the villages though the body t
 Love,
 
 Allahabad,  
-5-4-'36
+5-4-’36
 
 Bapu
 
@@ -5897,7 +5897,7 @@ It is a great joy to me that in Sejila you have found a faithful and intelligent
 
 Love,
 
-13-4-'36
+13-4-’36
 
 Bapu
 
@@ -5915,7 +5915,7 @@ More when we meet.
 
 Love,
 
-21-4-'36
+21-4-’36
 
 Bapu
 
@@ -5931,7 +5931,7 @@ If it is possible the boiling pot will accompany the messenger. If not, it will 
 
 Love,
 
-27-4-'36
+27-4-’36
 
 Bapu
 
@@ -5978,7 +5978,7 @@ I hope you got the rammers.
 
 Love,
 
-8-5-'36
+8-5-’36
 
 Bapu
 
@@ -5990,7 +5990,7 @@ Bapu
 
 I have your letter. Yes, it is very delightful here. My personal love wishes you were here to share with us the quiet and isolation of this beautiful hill; my impersonal love tells me you are better off where you are, for it is the post of duty. . . . . . . . .
 
-Dr. Ansari's death was a great shock to me. I have hardly got over it yet. I feel the want of his presence in so many things.
+Dr. Ansari’s death was a great shock to me. I have hardly got over it yet. I feel the want of his presence in so many things.
 
 I am glad you are making good progress with the hut. I understand what you say about the road. You will do what is the best. I have implicit faith in your judgment in these matters.
 
@@ -6001,7 +6001,7 @@ I hope by the time this reaches you, the land in Varoda[^fn-p0311-1] will have b
 Love,
 
 Nandi Hill,  
-14-5-'36
+14-5-’36
 
 Bapu
 
@@ -6013,7 +6013,7 @@ Bapu
 
 I hope you got my letters from Nandi.
 
-Yes, Dr. Ansari's death is a great personal loss. Both birth and death are great mysteries. If death is not a prelude to another life, the intermediate period is a cruel mockery. We must learn the art of never grieving over death, no matter when and to whom it comes. I suppose that we shall do when we have really learnt to be utterly indifferent to our own, and the indifference will come when we are every moment conscious of having done the task to which we are called. But how shall we know the task? By knowing God's will. How shall we know the will? By prayer and right living. Indeed prayer should mean right living. There is a *bhajan* we sing every day before the *Ramayana* commences whose refrain is “Prayer has been never known to have failed anybody. Prayer means being one with God.”
+Yes, Dr. Ansari’s death is a great personal loss. Both birth and death are great mysteries. If death is not a prelude to another life, the intermediate period is a cruel mockery. We must learn the art of never grieving over death, no matter when and to whom it comes. I suppose that we shall do when we have really learnt to be utterly indifferent to our own, and the indifference will come when we are every moment conscious of having done the task to which we are called. But how shall we know the task? By knowing God’s will. How shall we know the will? By prayer and right living. Indeed prayer should mean right living. There is a *bhajan* we sing every day before the *Ramayana* commences whose refrain is “Prayer has been never known to have failed anybody. Prayer means being one with God.”
 
 I am glad you are making progress with the buildings. Rs. 300 for the land and building in Varoda should prove enough for the time being at any rate. I wish you would be able to squeeze in the fence. There need be no paid labour for it. Balwantsingh and Munnalal should be able under your direction to put it up. The material should cost practically nothing. Fence and some shade is the chief thing. . . . . . .
 
@@ -6022,7 +6022,7 @@ I am glad you are making progress with the buildings. Rs. 300 for the land and b
 Love,
 
 Nandi Hill,  
-18-5-'36
+18-5-’36
 
 Bapu
 
@@ -6039,7 +6039,7 @@ My heart is with you though my body is here. I had expected a word from you but 
 Love,
 
 Nandi Hill,  
-22-5-'36
+22-5-’36
 
 Bapu
 
@@ -6057,7 +6057,7 @@ I would like you not to incur the expense of having partitions made. I would lik
 
 Love,
 
-24-5-'36
+24-5-’36
 
 Bapu
 
@@ -6253,7 +6253,7 @@ If there is no satisfactory clearance, why not castor oil or epsom salt? If you 
 
 Love,
 
-30-6-'36
+30-6-’36
 
 Bapu
 
@@ -6267,7 +6267,7 @@ Yours is a good report. It is raining here. I am going to try to come on 5th. 6t
 
 Love,
 
-1-7-'36
+1-7-’36
 
 Bapu
 
@@ -6277,11 +6277,11 @@ Bapu
 
 चि. मीरां,
 
-No one understands what message the bearer has brought. Lilawati is too careless to understand. I can't speak[^fn-p0321-1]. Munnalal is half dead. B. threatens to follow suit. In these circumstances, it is better to write out what you want. This has become a confused household instead of a hermitage it was expected to be. Such has been my fate! I must find my hermitage from within.
+No one understands what message the bearer has brought. Lilawati is too careless to understand. I can’t speak[^fn-p0321-1]. Munnalal is half dead. B. threatens to follow suit. In these circumstances, it is better to write out what you want. This has become a confused household instead of a hermitage it was expected to be. Such has been my fate! I must find my hermitage from within.
 
 Love,
 
-20-7-'36
+20-7-’36
 
 Bapu
 
@@ -6393,7 +6393,7 @@ I do not mind Harijans working in the kitchen. Of course the attitude towards th
 
 Love,
 
-20-1-'37
+20-1-’37
 
 Bapu
 
@@ -6485,7 +6485,7 @@ Balwantsingh has a mania for building. The cowshed is complete, but the huge yar
 Love,
 
 Segaon, Wardha,  
-21-6-'37
+21-6-’37
 
 Bapu
 
@@ -6512,7 +6512,7 @@ My goat is giving very little milk. So we have to procure a goat too. Thus the f
 Love,
 
 Segaon, Wardha,  
-29-6-'37
+29-6-’37
 
 Bapu
 
@@ -6574,7 +6574,7 @@ Bapu
 
 चि. मीरां,
 
-I have your disturbing letter. You need not stop there even till 24th if your mind is not there. It is distinctly harmful for you to be there, if you can't be happy there, but will stay there because it is a duty imposed from without. You have tried that again and again and failed each time. Therefore you must follow your will, no matter where it leads you to. You will learn only by making mistakes, if mistakes there must be, through following your will. . . .   . . .   . . . So far as I am concerned come in reply to this letter. I shan't feel unhappy. On the contrary I shall feel happy in the thought that you would exercise unrestricted freedom.[^fn-p0330-1]
+I have your disturbing letter. You need not stop there even till 24th if your mind is not there. It is distinctly harmful for you to be there, if you can’t be happy there, but will stay there because it is a duty imposed from without. You have tried that again and again and failed each time. Therefore you must follow your will, no matter where it leads you to. You will learn only by making mistakes, if mistakes there must be, through following your will. . . .   . . .   . . . So far as I am concerned come in reply to this letter. I shan’t feel unhappy. On the contrary I shall feel happy in the thought that you would exercise unrestricted freedom.[^fn-p0330-1]
 
 Love,
 
@@ -6595,13 +6595,13 @@ Page 318
 #### 294
 
 Calcutta,  
-22-3-'38
+22-3-’38
 
 चि. मीरां,
 
 I stupidly did not bring the ink-pot and Kanu is not quite as thoughtful and solicitous as you. So I can only give you a pencil letter.
 
-The bath has been most useful.[^fn-p0333-1] That it might not have been with me but for your watchfulness was due to Kanu's thoughtlessness. He is still shaping.
+The bath has been most useful.[^fn-p0333-1] That it might not have been with me but for your watchfulness was due to Kanu’s thoughtlessness. He is still shaping.
 
 I am really keeping extraordinarily well. I have hazarded an experiment for the love of a good man. That has disturbed the b. p. but I hope that it will come under control today. Sushila must describe the experiment if she will.
 
@@ -6703,7 +6703,7 @@ We have just arrived in Utmanzai.
 Love,
 
 Utmanzai,  
-9-10-'38
+9-10-’38
 
 Bapu
 
@@ -6713,7 +6713,7 @@ Bapu
 
 चि. मीरां,
 
-Your draft letter to Dr. B.[^fn-p0336-1] is perfect. I can't alter a word. I have filled in the blank.
+Your draft letter to Dr. B.[^fn-p0336-1] is perfect. I can’t alter a word. I have filled in the blank.
 
 Ba is still ailing in Delhi though D.[^fn-p0336-2] says she is on the mend.
 
@@ -6807,7 +6807,7 @@ I have at last your letter from Peshawar. I am quite well. B. P. is in order. Th
 #### 306
 
 Segaon, Wardha,  
-27-12-'38
+27-12-’38
 
 चि. मीरां,
 
@@ -6903,7 +6903,7 @@ The rest from Sushila.
 
 Love,
 
-13-2-'39 (env.)
+13-2-’39 (env.)
 
 Bapu
 
@@ -6912,7 +6912,7 @@ Bapu
 #### **312**
 
 Viramgam,  
-27-2-'39
+27-2-’39
 
 चि. मीरां,
 
@@ -6985,7 +6985,7 @@ I hope you have bravely borne the fast which has enriched me perhaps more than t
 Love,
 
 Rajkot,  
-8-3-'39
+8-3-’39
 
 Bapu
 
@@ -7278,7 +7278,7 @@ Your *khadi* has now come. If you gave me instructions about it, I have forgotte
 Postcard
 
 Sevagram,  
-20-10-'40
+20-10-’40
 
 चि मीरां,
 
@@ -7301,7 +7301,7 @@ P[^fn-p0354-1]
 Postcard
 
 Sevagram,  
-11-11-'40
+11-11-’40
 
 चि मीरां,
 
@@ -7318,7 +7318,7 @@ Bapu
 Postcard
 
 Sevagram, Wardha,  
-2-12-'40
+2-12-’40
 
 चि. मीरां,
 
@@ -7335,7 +7335,7 @@ Bapu
 Postcard
 
 Sevagram,  
-4-12-'40
+4-12-’40
 
 चि. मीरां,
 
@@ -7354,7 +7354,7 @@ Put alum 6 gr. to a gallon of water. Let the water stand overnight. In the morni
 #### **338**
 
 Sevagram,  
-20-12-'40
+20-12-’40
 
 चि. मीरां,
 
@@ -7490,7 +7490,7 @@ Bapu
 [ I had returned from Chorwad and was living in a cottage by a well in a newly planted *bagicha*, about half a mile from Sevagram.]
 
 Monday,  
-23-6-'41
+23-6-’41
 
 चि. मीरां,
 
@@ -7505,7 +7505,7 @@ Bapu
 #### 347
 
 Sevagram,  
-1-7-'41
+1-7-’41
 
 चि. मीरां,
 
@@ -7519,7 +7519,7 @@ Bapu
 
 #### 348
 
-12-7-'41
+12-7-’41
 
 चि. मीरां,
 
@@ -7672,6 +7672,8 @@ Bapu
 
 After the passing of Bapu’s original draft resolution in modified form at Allahabad, I returned straight to Sevagram with Rajendrababu, Dr. Prafulla Ghosh and Shankarrao Deo. We placed before Bapu the resolution and asked him for marching orders, which he gave in clear and decisive tones, sending each person to his province. To me he said, “I give you the choice of three undertakings : (1) To go to Madras and plead with Rajaji, (2) To go to Delhi and reason with the Viceroy and other high British officers, (3) To go to Orissa and help to prepare the masses for non-violent non-co-operative resistance to the probable Japanese invasion of the east coast. Without a moment’s hesitation, I chose the third, and was, therefore, now in Orissa. ]
 
+### Letter 361: Bapu
+
 #### Postcard
 
 Sevagram,  
@@ -7685,7 +7687,7 @@ Love,
 
 Bapu
 
-### Letter 361: Bapu → मीरां
+### Letter 362: Bapu → मीरां
 
 #### **358**
 
@@ -7740,7 +7742,7 @@ prisoner the lightly wounded of their enemy, but the rest would probably be left
 
 Mira
 
-### Letter 362: Bapu → मीरां
+### Letter 363: Bapu → मीरां
 
 #### **359**
 
@@ -7748,11 +7750,11 @@ Mira
 
 Sevagram,  
 Via Wardha, C. P.  
-31-5-'42
+31-5-’42
 
 चि. मीरां,
 
-I have your very complete and illuminating letter. The report of the interview is perfect, your answers were straight, unequivocal and courageous. I have no criticism to make. I can only say, 'Go on as you are doing.' I can quite clearly see that you have gone to the right place at the right time. I therefore need do nothing more than come straight to your questions which are all good and relevant.
+I have your very complete and illuminating letter. The report of the interview is perfect, your answers were straight, unequivocal and courageous. I have no criticism to make. I can only say, ‘Go on as you are doing.’ I can quite clearly see that you have gone to the right place at the right time. I therefore need do nothing more than come straight to your questions which are all good and relevant.
 
 1. I think we must tell the people what they should do. They will act according to their capacity. If we begin to judge their capacity and give directions accordingly our directions will be halting and even compromising which we should never do. You will therefore read my instructions in that light. Remember that our attitude is that of complete non-co-operation with Japanese army, therefore we may not help them in any way, nor may we profit by any dealings with them. Therefore we cannot sell anything to them. If people are not able to face the Japanese army, they will do as armed soldiers do, i. e., retire when they are overwhelmed. And if they do so the question of having any dealings with Japanese does not and should not arise. If, however, the people have not the courage to resist Japanese unto death and not the courage and capacity to evacuate the portion invaded by the Japanese, they will do the best they can in the light of instructions. One thing they should never do — to yield willing submission to the Japanese. That will be a cowardly act, and unworthy of freedom-loving people. They must not escape from one fire only to fall into another and probably more terrible. Their attitude therefore must always be of resistance to the Japanese. No question, therefore, arises of accepting British currency notes or Japanese coins. They will, handle nothing from Japanese hands. So far as dealings with our own people are concerned they will either resort to barter or make use of such British currency that they have, in the hope that the National Government that may take the place of British Government will take up from the people all the British currency in accordance with its capacity.
 
@@ -7770,7 +7772,7 @@ Love,
 
 Bapu
 
-### Letter 363: Bapu → मीरां
+### Letter 364: Bapu → मीरां
 
 #### **360**
 
@@ -7793,11 +7795,13 @@ Love,
 
 Bapu
 
-### Letter 364: Bapu → मीरां
+### Letter 365: Bapu → मीरां
 
 #### **361**
 
-[ Two unforgettable years passed between the last letter and this. From Delhi I joined Bapu in Bombay in August 1942. On August 9th, Bapu, Mahadev and myself were arrested in Birla House at 5 a. m. We three, the whole of the Working Committee and all the leading Congressmen and workers of Bombay were taken off in a special train. All but the members of the Working Committee, who, except for Mrs. Naidu, were taken on to Ahmednagar Fort, were detrained at a small station outside Poona. Bapu, Mrs. Naidu, Mahadev and myself were taken away in a car to the Aga Khan's Palace. The rest were taken to Yeravda jail. On the third day, Ba and Sushila joined us in the Aga Khan's Palace. The Palace had been surrounded with a huge barbed wire fence which, in turn, was guarded day and night by large numbers of armed police. Fateful and terrible events followed one another from the first days to the last of our incarceration. Within five days of our arrival, Mahadev died of heart failure. (Pyarelal was now sent by Government to join us.) Six months later, Bapu undertook his twentyone days’ fast which brought him to the brink of death. Not long after the fast, Mrs. Naidu became dangerously ill with malaria, and was released in a precarious condition. Ba’s health now began to fail and after a long, and most painful illness, she died in February, 1944. Shortly, after this, Bapu himself had a very severe attack of malaria which completely broke down his health. Finally the Government released Bapu and the rest of us in June of that year.]
+[ Two unforgettable years passed between the last letter and this. From Delhi I joined Bapu in Bombay in August 1942. On August 9th, Bapu, Mahadev and myself were arrested in Birla House at 5 a. m. We three, the whole of the Working Committee and all the leading Congressmen and workers of Bombay were taken off in a special train. All but the members of the Working Committee, who, except for Mrs. Naidu, were taken on to Ahmednagar Fort, were detrained at a small station outside Poona. Bapu, Mrs. Naidu, Mahadev and myself were taken away in a car to the Aga Khan’s Palace. The rest were taken to Yeravda jail. On the third day, Ba and Sushila joined us in the Aga Khan’s Palace. The Palace had been surrounded with a huge barbed wire fence which, in turn, was guarded day and night by large numbers of armed police. Fateful and terrible events followed one another from the first days to the last of our incarceration. Within five days of our arrival, Mahadev died of heart failure. (Pyarelal was now sent by Government to join us.) Six months later, Bapu undertook his twentyone days’ fast which brought him to the brink of death. Not long after the fast, Mrs. Naidu became dangerously ill with malaria, and was released in a precarious condition. Ba’s health now began to fail and after a long, and most painful illness, she died in February, 1944. Shortly, after this, Bapu himself had a very severe attack of malaria which completely broke down his health. Finally the Government released Bapu and the rest of us in June of that year.]
+
+### Letter 366: Bapu
 
 #### Postcard
 
@@ -7813,7 +7817,7 @@ Love,
 
 Bapu
 
-### Letter 365: Bapu → मीरां
+### Letter 367: Bapu → मीरां
 
 #### **362**
 
@@ -7822,11 +7826,11 @@ Bombay,
 
 चि. मीरां,
 
-I have your letter from Rewari. Devadas has given me your messages. He adds that your body has become dilapidated. I fear I have to take the blame for it in part, if not wholly. How I wish I could also take the credit of repairing it. Why not take a course at Dinsha's or under Shiv Sharma ? Both are here at present. . . . . . . . . .
+I have your letter from Rewari. Devadas has given me your messages. He adds that your body has become dilapidated. I fear I have to take the blame for it in part, if not wholly. How I wish I could also take the credit of repairing it. Why not take a course at Dinsha’s or under Shiv Sharma ? Both are here at present. . . . . . . . . .
 
-Tell me how the cows were saved from the butcher's hand. I would plead with you to put your body in order before you take up the serious responsibility of building and running an Ashram.
+Tell me how the cows were saved from the butcher’s hand. I would plead with you to put your body in order before you take up the serious responsibility of building and running an Ashram.
 
-My talks[^fn-p0377-1] are dragging on. God alone knows the end of them. There is one good thing. I am bearing the strain well. I am keeping fit. . . . . . . It is good too that we are within a stone's throw of each other.
+My talks[^fn-p0377-1] are dragging on. God alone knows the end of them. There is one good thing. I am bearing the strain well. I am keeping fit. . . . . . . It is good too that we are within a stone’s throw of each other.
 
 Today is the silence day which I am devoting to clearing arrears.
 
@@ -7834,12 +7838,12 @@ Love,
 
 Bapu
 
-### Letter 366: Bapu → मीरां
+### Letter 368: Bapu → मीरां
 
 #### **363**
 
 Sevagram,  
-3-12-'44
+3-12-’44
 
 चि. मीरां,
 
@@ -7849,12 +7853,12 @@ Love,
 
 Bapu
 
-### Letter 367: Bapu → मीरां
+### Letter 369: Bapu → मीरां
 
 #### **364**
 
 Sevagram,  
-18-1-'45
+18-1-’45
 
 चि. मीरां,
 
@@ -7868,14 +7872,14 @@ Love,
 
 Bapu
 
-### Letter 368: Bapu → मीरां
+### Letter 370: Bapu → मीरां
 
 #### **365**
 
 Postcard
 
 Sevagram,  
-27-2-'45
+27-2-’45
 
 चि. मीरां,
 
@@ -7885,14 +7889,14 @@ Love,
 
 Bapu
 
-### Letter 369: बापुके आशीर्वाद → मीरां
+### Letter 371: बापुके आशीर्वाद → मीरां
 
 #### **366**
 
 Postcard
 
 Sevagram,  
-25-3-'45
+25-3-’45
 
 चि. मीरां,
 
@@ -7902,14 +7906,14 @@ Love,
 
 बापुके आशीर्वाद
 
-### Letter 370: Bapu → मीरां
+### Letter 372: Bapu → मीरां
 
 #### **367**
 
 Postcard
 
 Bombay,  
-7-4-'45
+7-4-’45
 
 चि. मीरां,
 
@@ -7919,7 +7923,7 @@ Love,
 
 Bapu
 
-### Letter 371: Bapu → मीरां
+### Letter 373: Bapu → मीरां
 
 #### **368**
 
@@ -7936,7 +7940,7 @@ Love,
 
 Bapu
 
-### Letter 372: Bapu → मीरां
+### Letter 374: Bapu → मीरां
 
 #### **369**
 
@@ -7953,14 +7957,14 @@ Love,
 
 Bapu
 
-### Letter 373: Bapu → मीरां
+### Letter 375: Bapu → मीरां
 
 #### **370**
 
 Postcard
 
 Poona,  
-9-10-'45
+9-10-’45
 
 चि. मीरां,
 
@@ -7970,12 +7974,12 @@ Love,
 
 Bapu
 
-### Letter 374: Bapu → मीरां
+### Letter 376: Bapu → मीरां
 
 #### **371**
 
 Poona,  
-29-10-'45
+29-10-’45
 
 चि. मीरां,
 
@@ -7989,7 +7993,7 @@ Love,
 
 Bapu
 
-### Letter 375: Bapu → मीरां
+### Letter 377: Bapu → मीरां
 
 #### **372**
 
@@ -8007,7 +8011,7 @@ Love,
 
 Bapu
 
-### Letter 376: Bapu → Miraben
+### Letter 378: Bapu → Miraben
 
 #### **373**
 
@@ -8019,7 +8023,7 @@ No chance Delhi. You may come to Poona any date after March twentieth.
 
 Bapu
 
-### Letter 377: Bapu → Miraben
+### Letter 379: Bapu → Miraben
 
 #### **374**
 
@@ -8031,7 +8035,7 @@ No chance. Come Delhi when I go there.
 
 Bapu
 
-### Letter 378: Bapu → मीरां
+### Letter 380: Bapu → मीरां
 
 #### **375**
 
@@ -8050,7 +8054,7 @@ Love,
 
 Bapu
 
-### Letter 379: Bapu → Mira
+### Letter 381: Bapu → Mira
 
 #### **376**
 
@@ -8071,7 +8075,7 @@ Love,
 
 Bapu
 
-### Letter 380: बापु → Mira
+### Letter 382: बापु → Mira
 
 #### 377
 
@@ -8091,7 +8095,7 @@ I am glad that the Spirit moved me to this place. Let us see what is in store.
 
 बापुके आशीर्वाद
 
-### Letter 381: बापु → Mira
+### Letter 383: बापु → Mira
 
 #### **378**
 
@@ -8103,13 +8107,13 @@ Noakhali District,
 
 Your letter dated 18th November reached me only yesterday. You know I am in a more inaccessible place than you are in. The distance is not too great but there is no cart road even. When the overflow canal water dries up, as it will in about ten days, all but walking to and fro will be out of place. The post is taken by runners as it was in Kathiawad only a few years ago and is in some places even now.
 
-Don't worry about me. Put your faith and trust in God. I am in His safe keeping. He will make or mar me. For Him it will be all making, never marring.
+Don’t worry about me. Put your faith and trust in God. I am in His safe keeping. He will make or mar me. For Him it will be all making, never marring.
 
-Newspapers do not come here regularly. When they do come, they come behind time and what does come is local newspapers. Therefore, one does not know what appears in the Press. My prescription is “Don't believe what appears in the Press”, and remember that no news is good news. Do you know that A. G. Balfour, when he was Prime Minister, used to boast that he never read newspapers and lost nothing.
+Newspapers do not come here regularly. When they do come, they come behind time and what does come is local newspapers. Therefore, one does not know what appears in the Press. My prescription is “Don’t believe what appears in the Press”, and remember that no news is good news. Do you know that A. G. Balfour, when he was Prime Minister, used to boast that he never read newspapers and lost nothing.
 
 Then I suppose you know that all my companions are distributed in different villages. Pyarelal sees me often, but he is not with me. He is in a village by himself assisted by a Bengali interpreter. I have Parashuram with me and therefore am able to dictate. The original idea was that I should take and want no assistance except a Bengali interpreter. Parashuram always helped Pyarelal but here he could not be placed by himself in a village. He was naturally anxious to be with me directly but he could not when I had all other assistance and was doing another class of work. Now that he is here, in addition to looking after me personally, he does my shorthand work, which enables me to go through what I had not expected or bargained for. And the Bengali assistant is a Professor who has for years made a deep study of my writings. Therefore, I have got most desirable assistance, but that assistance cannot cope with newspapers. Hence my outside work has been reduced to a minimum.
 
-The work here is new, very pleasant, equally taxing. My *ahimsa* is on its trial. More of this another time. This is only to relieve you of all anxiety on my behalf. I am now taking or trying to take the usual diet but it may take sometime after the twenty-one days' denial[^fn-p0386-1] to get used to it. I am progressing towards normal strength as quickly as I can. I dare not be in a hurry.
+The work here is new, very pleasant, equally taxing. My *ahimsa* is on its trial. More of this another time. This is only to relieve you of all anxiety on my behalf. I am now taking or trying to take the usual diet but it may take sometime after the twenty-one days’ denial[^fn-p0386-1] to get used to it. I am progressing towards normal strength as quickly as I can. I dare not be in a hurry.
 
 Now I see you resumed the thread you left on the 18th November, on 22nd. Your problems are extraordinary but they are all of your own making. Therefore, you can, as you must, reduce them to a manageable degree. You will not find the man or the men by searching. He or they will come to you if God wants you to do the type of work for which you want the man. I will therefore say, wait on Him and do what you can without vexing the soul. . . . The Ashram is purely your own original idea. If the present site is not suitable for you, you should make what use you can of it. Personally, I would say, give up the idea of Ashram life except for your own person. Then you won’t feel cramped and you can expand as high and as broad as the universe. You know that as Ashram I disbanded Sabarmati and it became a Harijan institution. The original was Satyagraha Ashram. That is gone for ever. Do not therefore ever think of handing over to anybody else the Ashram of your conception. Have in the present place married men or bachelors or whoever serves efficiently the activities you may take up. Otherwise, you will break down in health in spite of the most ideal weather you can have. Remember that in all I have said in the foregoing I have made the fullest allowance for your conception of the Ashram and because I have done so, I have advised you to restrict the Ashram ideal to yourself, taking as your co-workers as many capable persons as you can get so long as their presence or manners do not jar on you or interfere with your own growth.[^fn-p0387-1]
 
@@ -8119,7 +8123,7 @@ This I have dictated before going out for my walk, i. e., as soon after 7-30 in 
 
 बापुके आशीर्वाद
 
-### Letter 382: Mira
+### Letter 384: Bapu → Mira
 
 #### **379**
 
@@ -8131,7 +8135,7 @@ Camp: Chandipur,
 
 चि. मीरां,
 
-Your registered letter is in front of me. The news will be given to you by Parashuram together with this letter. I simply dictate to say that the position you adumbrate is the correct thing. Everything depends upon one’s purity in thought, word and deed, using the word “purity” in its widest sense. Then there may be no cause for even so much as a headache. Only get hold of this fundamental fact. We often loosely use the word “purity” and excuse all sorts of lapses. Do not even worry how I am faring or what I am doing here. If I succeed in emptying myself utterly, God will possess me. Then I know that everything will come true, but it is a serious question when I shall have reduced myself to zero. Think of “I” and “O” in juxtaposition and you have the whole problem of life in two signs. In this process you have helped me considerably for, though at a distance, you seem
+Your registered letter is in front of me. The news will be given to you by Parashuram together with this letter. I simply dictate to say that the position you adumbrate is the correct thing. Everything depends upon one’s purity in thought, word and deed, using the word “purity” in its widest sense. Then there may be no cause for even so much as a headache. Only get hold of this fundamental fact. We often loosely use the word “purity” and excuse all sorts of lapses. Do not even worry how I am faring or what I am doing here. If I succeed in emptying myself utterly, God will possess me. Then I know that everything will come true, but it is a serious question when I shall have reduced myself to zero. Think of “I” and “O” in juxtaposition and you have the whole problem of life in two signs. In this process you have helped me considerably for, though at a distance, you seem to be doing your duty to the fullest extent possible in your field of work.
 
 *[Illustration, p. 382]*
 
@@ -8139,17 +8143,13 @@ During my last days with Bapu in Delhi
 
 (Bapu is here seen coming out of Birla House on his way to visit a refugee camp.)
 
-### Letter 383: Bapu
-
-to be doing your duty to the fullest extent possible in your field of work.
-
 This was dictated four days ago when I was resting in bed. But it remained untyped. Meantime your another letter and samples of *khadi* have been received. Have you any *khadi* to spare for sale ? I make this inquiry for the sake of the refugees. Do not overdo things. Do not overwork. Be careful for nothing. The pilgrimage on foot commences tomorrow. There may be then no letter to you. A bulletin will be sent to you. This I am scribbling in the early morning. “Blessed are they that expect nothing”.
 
 Love,
 
 Bapu
 
-### Letter 384: Bapu → Mira Behn
+### Letter 385: Bapu → Mira Behn
 
 #### **380**
 
@@ -8168,29 +8168,29 @@ Shrimati Mira Behn,
 P. O. Rishikesh,  
 Dist. Dehra Dun.
 
-### Letter 385: Bapu → Mira
+### Letter 386: Bapu → Mira
 
 #### **381**
 
 Calcutta,  
-29-5-'47  
+29-5-’47  
 2-50 a. m.
 
 चि. मीरां,
 
 I had your two letters yesterday. I am glad you are better.
 
-Your 55 years is as nothing for a disciplined life. But you are careful for nothing. But of this when we meet and can talk "outside business".
+Your 55 years is as nothing for a disciplined life. But you are careful for nothing. But of this when we meet and can talk “outside business”.
 
 My movement has become uncertain.
 
-You will know from the papers where I am the next day. "Look at the sparrows", they do not know what they will do the next moment. Let us literally live from moment to moment.
+You will know from the papers where I am the next day. “Look at the sparrows”, they do not know what they will do the next moment. Let us literally live from moment to moment.
 
 Love,
 
 Bapu
 
-### Letter 386: Bapu → Mira
+### Letter 387: Bapu → Mira
 
 #### **382**
 
@@ -8213,7 +8213,7 @@ Love,
 
 Bapu
 
-### Letter 387: बापु → Mira
+### Letter 388: बापु → Mira
 
 #### **383**
 
@@ -8230,7 +8230,7 @@ I have your two wires and two letters giving me a vivid description of your expe
 
 बापुके आशीर्वाद
 
-### Letter 388: Bapu → Mira Behn
+### Letter 389: Bapu → Mira Behn
 
 #### **384**
 
@@ -8265,7 +8265,7 @@ Shri Mira Behn,
 Birla House,  
 New Delhi.
 
-### Letter 389: Mira
+### Letter 390: Mira
 
 #### 385
 
@@ -8275,7 +8275,7 @@ I had come to Delhi to get my heart examined. Within a few days I went down with
 
 Birla House,  
 New Delhi,  
-16-1-'48
+16-1-’48
 
 चि. मीरां,
 
@@ -8291,7 +8291,7 @@ Your describing the Ashram as “Pashulok”[^fn-p0397-2] is a magnificent idea.
 
 Don’t rush here because I am fasting. The *yagna*, as I have called it, demands that everyone, wherever he or she is, should perform his or her duty. If an appreciable number do this, I must survive the ordeal. Trust God and be where you are. . . .  . . .[^fn-p0398-1]
 
-### Letter 390: Bapu → Mira
+### Letter 391: Bapu → Mira
 
 #### **386**
 
@@ -8308,7 +8308,7 @@ Love,
 
 Bapu
 
-### Letter 391: Bapu → Mira
+### Letter 392: Bapu → Mira
 
 ૨૬-૧-૪૮  
 ન. દિ.
@@ -8407,7 +8407,7 @@ Below I give the article I wrote for the Press a few days later : ]
 [^fn-p0190-1]: (*) Ashram children.
 [^fn-p0192-1]: (*) The spinning wheel with two spindles which are propelled by a foot pedal. As Bapu used only one spindle, one of his arms could, therefore, be given complete rest.
 [^fn-p0192-2]: (†) Mrs. Sarojini Naidu had been arrested and brought to the Arthur Road jail. We had but a few fleeting days together as she was transferred to the women’s jail in the Yeravda Central Prison.
-[^fn-p0193-1]: (‡) My three months' sentence was drawing to a close.
+[^fn-p0193-1]: (‡) My three months’ sentence was drawing to a close.
 [^fn-p0194-1]: (*) After my release, the Government took it into its head to refuse to let me see Bapu. I was refused admission at the jail gate when a small party of us went to see Bapu.
 [^fn-p0195-1]: (*) Hindu-Muslim riots were in full swing at the time of my release.
 [^fn-p0195-2]: (†) Bapu refers to the shock of being refused admission at the gate.
@@ -8423,7 +8423,7 @@ Below I give the article I wrote for the Press a few days later : ]
 [^fn-p0209-2]: (†) Within a day or two of my arrival at Banaras from Chapra, I went down with a severe attack of malaria.
 [^fn-p0212-1]: (*) Shivaprasad Babu’s old servant prepared me a special concoction of *tulsi* leaves, one or two *parijat* leaves, black pepper and mishri, which induced perspiration and relieved the fever.
 [^fn-p0213-1]: (*) For reading when and if I should go to jail.
-[^fn-p0214-1]: (*) After finishing the tour, I returned to Bombay, thus breaking the notice to quit Bombay, which had just now been reinforced at Ahmedabad, as I passed through there, by a further notice telling me never to enter Bombay again. I was arrested on the platform as the train entered the station, and after a week under trial, was sentenced to one year's imprisonment.
+[^fn-p0214-1]: (*) After finishing the tour, I returned to Bombay, thus breaking the notice to quit Bombay, which had just now been reinforced at Ahmedabad, as I passed through there, by a further notice telling me never to enter Bombay again. I was arrested on the platform as the train entered the station, and after a week under trial, was sentenced to one year’s imprisonment.
 [^fn-p0217-1]: (*) छोहारा.
 [^fn-p0218-1]: (*) On 20-9-’32 Bapu commenced a fast unto death on account of the Communal Award of Ramsay MacDonald, then British Premier.
 [^fn-p0222-1]: (*) Bapu had received a Government communique which satisfied him.
@@ -8433,7 +8433,7 @@ Below I give the article I wrote for the Press a few days later : ]
 [^fn-p0237-1]: (*) *Ba and the others had gone to South India for Harijan work.
 [^fn-p0238-1]: (*) Appasaheb Patwardhan, then a prisoner, had requested the jail authorities to allot him scavenging work in jail. They refused his request on the ground that he was a Brahman and not a Bhangi. He then resorted to fasting. Bapu, hearing of it, commenced a sympathetic fast and by the next day the authorities had yielded.
 [^fn-p0241-1]: (*) I cannot remember now exactly what my theory was, Spiritual truths come to one imperceptibly but surely so long as the search is unrelenting. Today I know instinctively the truth that fear means lack of faith in God.
-[^fn-p0243-1]: (*) The teaching of this letter as likewise that of 5-1-'33 and 19-1-'33 has been one of the things that sank deep into my being and by now it has become a habit with me immediately to check my mind the moment it begins speculating and picturing. Cessation of mental imaginings of what might come to pass, either good or bad, is an essential condition to inner peace.
+[^fn-p0243-1]: (*) The teaching of this letter as likewise that of 5-1-’33 and 19-1-’33 has been one of the things that sank deep into my being and by now it has become a habit with me immediately to check my mind the moment it begins speculating and picturing. Cessation of mental imaginings of what might come to pass, either good or bad, is an essential condition to inner peace.
 [^fn-p0244-1]: (*) Bapu had announced his intention of fasting from January 2, 1933, in sympathy with Kalappan for getting the Guruvayur temple opened to Harijans. But the fast was averted as a result of a referendum in which people voted overwhelmingly in favour of temple-entry.
 [^fn-p0245-1]: (*) It took a little time for the name Harijan to be accepted universally.
 [^fn-p0246-1]: (*) Madeleine Rolland.
@@ -8446,7 +8446,7 @@ Below I give the article I wrote for the Press a few days later : ]
 [^fn-p0275-1]: (*) In the letter reporting the progress of the fast which accompanied this, the following is written by Mathuradas: “ The lines at the back Bapu penned at about 2 p.m. on Friday. He wrote them without using specs, and hence that incomplete sentence.”
 [^fn-p0275-2]: (‡) The Government had released Ba to enable her to go to Bapu.
 [^fn-p0285-1]: (*) Bapu had come to see me at the Sabarmati jail.
-[^fn-p0288-1]: (*) At Bapu's meeting at Ajmer there had been a clash between the sympathizers and a group of Sanatanists, led by Pandit Lalanath, who had dogged Bapu's steps during the Harijan tour, creating disturbances by anti-demonstrations of various kinds. On this occasion they had staged one of their black flag demonstrations, and Pandit Lalanath had got injured in the ensuing scuffle, which occurred before Bapu had reached the meeting. When Bapu heard what had happened he announced his decision to do penance for the breach of non-violence by undertaking a week's fast.
+[^fn-p0288-1]: (*) At Bapu’s meeting at Ajmer there had been a clash between the sympathizers and a group of Sanatanists, led by Pandit Lalanath, who had dogged Bapu’s steps during the Harijan tour, creating disturbances by anti-demonstrations of various kinds. On this occasion they had staged one of their black flag demonstrations, and Pandit Lalanath had got injured in the ensuing scuffle, which occurred before Bapu had reached the meeting. When Bapu heard what had happened he announced his decision to do penance for the breach of non-violence by undertaking a week’s fast.
 [^fn-p0292-1]: (*) The ‘oval Italian face’ refers to my aunt who, though English, has that type of countenance.
 [^fn-p0293-1]: (*) This meant waiting another month which I utilized for going to America, even though it meant only two weeks there.
 [^fn-p0294-1]: (*) Bapu had just heard of my decision to go to America.
@@ -8578,7 +8578,7 @@ On page 175, line 6, read *Correspondees* for *Correspondenees.*
   & Way of Life
 - To Women
 - Selections from Gandhi
-- Gandhi's Challenge to  
+- Gandhi’s Challenge to  
   Christianity
 - The Gita According to  
   Gandhi

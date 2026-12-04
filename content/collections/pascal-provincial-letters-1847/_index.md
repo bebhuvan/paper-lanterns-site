@@ -30,7 +30,7 @@
  },
  "provenance_tier": "community",
  "quality": {
-  "score": 84.0,
+  "score": 92.0,
   "out_of": 100.0,
   "pillars": [
    {
@@ -40,7 +40,7 @@
    },
    {
     "key": "structure",
-    "score": 17.0,
+    "score": 25.0,
     "out_of": 25.0
    },
    {
@@ -59,14 +59,14 @@
     "out_of": 10.0
    }
   ],
-  "flagged": 7,
+  "flagged": 4,
   "blockers": 0
  },
  "proof": {
   "total_pages": 570,
   "p1_proofed": 0,
   "verified": 0,
-  "machine_reread": 24
+  "machine_reread": 29
  },
  "page_kinds": "fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff.LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.iiiiiiiiii",
  "page_runs": [
@@ -157,7 +157,7 @@
    "format": "epub",
    "file": "pascal-provincial-letters-1847.epub",
    "bytes": 427687,
-   "sha256": "d5375b3b0b0cdcee01fea854dc0a40ab4d9e2c3a5af4138e3e01e45a0cd7061d"
+   "sha256": "1eb080c0e967d41d03dd514fb1dd05fd44d11a9aad88b476b7b8f96ef61fa9e1"
   },
   {
    "format": "markdown",
@@ -175,8 +175,8 @@
  "scan_base": "https://archive.org/download/provincialletter00pasc_1/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:31:05Z",
-  "source_ast_sha256": "d6fa1924c7f3f8e8ec92c06b0f16d5f7a3f52008531cd04571812ced75710116",
+  "compiled_at": "2026-11-30T14:22:12Z",
+  "source_ast_sha256": "01c4c162b0fe366eee0cd97f6cc2582c7c66a488512dd9c31b619397ebb9a83f",
   "hugo_renderer_version": "1.0.0"
  }
 }

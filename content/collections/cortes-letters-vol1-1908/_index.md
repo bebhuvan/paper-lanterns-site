@@ -29,7 +29,7 @@
  },
  "provenance_tier": "community",
  "quality": {
-  "score": 82.0,
+  "score": 90.0,
   "out_of": 100.0,
   "pillars": [
    {
@@ -39,7 +39,7 @@
    },
    {
     "key": "structure",
-    "score": 17.0,
+    "score": 25.0,
     "out_of": 25.0
    },
    {
@@ -58,14 +58,14 @@
     "out_of": 10.0
    }
   ],
-  "flagged": 7,
+  "flagged": 5,
   "blockers": 0
  },
  "proof": {
   "total_pages": 382,
   "p1_proofed": 0,
   "verified": 0,
-  "machine_reread": 25
+  "machine_reread": 28
  },
  "page_kinds": "fffffffffffffffffff.nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnLLLLLnnnnnnn.nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.nnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL.aaaaaaaaaannLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
  "page_runs": [
@@ -210,7 +210,7 @@
    "format": "epub",
    "file": "cortes-letters-vol1-1908.epub",
    "bytes": 361986,
-   "sha256": "d2dfa4ceae760d49534dc4b1a309694de96d292e77469a64ab3dca221751552e"
+   "sha256": "d0b1ba2a862d3b71a439ca822cc7a2f4a46aacac3598b06dcc517a780d72d119"
   },
   {
    "format": "markdown",
@@ -228,8 +228,8 @@
  "scan_base": "https://archive.org/download/lettersofcorts01cortuoft/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-batch-v1",
-  "compiled_at": "2026-11-28T12:55:44Z",
-  "source_ast_sha256": "6fc562e3f452ecf254289450ac390e21ec6f0ace18978360e1de72b1c79636d5",
+  "compiled_at": "2026-11-30T14:21:46Z",
+  "source_ast_sha256": "e69cf167cfa3a3210e747a964482a5f28d142369d1a048d535993a94ef6614e8",
   "hugo_renderer_version": "1.0.0"
  }
 }

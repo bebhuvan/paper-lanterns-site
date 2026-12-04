@@ -29,7 +29,7 @@
  },
  "provenance_tier": "community",
  "quality": {
-  "score": 77.0,
+  "score": 87.5,
   "out_of": 100.0,
   "pillars": [
    {
@@ -39,12 +39,12 @@
    },
    {
     "key": "structure",
-    "score": 16.0,
+    "score": 25.0,
     "out_of": 25.0
    },
    {
     "key": "notes",
-    "score": 16.0,
+    "score": 17.5,
     "out_of": 20.0
    },
    {
@@ -58,7 +58,7 @@
     "out_of": 10.0
    }
   ],
-  "flagged": 19,
+  "flagged": 15,
   "blockers": 0
  },
  "proof": {
@@ -171,7 +171,7 @@
    "label": "APPENDIX.",
    "kind": "appendix",
    "start": 338,
-   "end": 367
+   "end": 366
   },
   {
    "label": "INDEX",
@@ -197,27 +197,27 @@
   {
    "format": "epub",
    "file": "eic-letters-received-vol-6-1617b.epub",
-   "bytes": 461342,
-   "sha256": "8b030596a9fb9ba1a7586cfc82018d9648e41cdffb52e670a238449540502ca5"
+   "bytes": 461405,
+   "sha256": "ede9e0529ee196a11d6ca60464aa8effeea78246c9c2a657f9e52c5edb0b0dee"
   },
   {
    "format": "markdown",
    "file": "eic-letters-received-vol-6-1617b.md",
-   "bytes": 868575,
-   "sha256": "86ffc5595b80cbff77d71bc079ecc45c4a3e3bd903b6ac9595c9b46fa876d217"
+   "bytes": 868695,
+   "sha256": "3737c7a0eb82fc0e47f34319eadd6945ba3789619632f314416e4add5349b968"
   },
   {
    "format": "tei",
    "file": "eic-letters-received-vol-6-1617b.tei.xml",
-   "bytes": 1070839,
-   "sha256": "4e92a4e883d3b0efe150a5032883d2bea615e94c3e08bc4f09de2274ac3873e5"
+   "bytes": 1071166,
+   "sha256": "526e9c73adbb1c76222c8491700ecf1a85a38f966aa763d484bcba4f7fb7e03e"
   }
  ],
  "scan_base": "https://archive.org/download/lettersreceivedb06east/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:29:59Z",
-  "source_ast_sha256": "1a8a9210f3932507bf6fb43585001f2dee3eaf6ea11192811fe4f816c87645bc",
+  "compiled_at": "2026-11-30T14:00:22Z",
+  "source_ast_sha256": "b1f86fc7fb18e146fd3e3f6271bfde9aa0b9c31a4a5652e7549a04566c1b94df",
   "hugo_renderer_version": "1.0.0"
  }
 }

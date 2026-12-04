@@ -1296,3 +1296,56 @@ html[data-theme="night"] .book-hero.era-c20 { --c-bg: #172423; --c-ink: #d9e8e5;
 .j-more .s { font-size: 19px; font-style: italic; color: var(--ink-2); }
 @media (hover: hover) { .j-more a:hover .t { color: var(--lamp); } }
 @media (min-width: 761px) { .j-more { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; } .j-more .r { grid-column: 2; text-align: right; } .journal-post { padding-bottom: 128px; } }
+
+/* Diary cover variant: stitched pocket-journal cloth binding, ruled entry-density ledger SVG, and ribbon bookmark. */
+.cover.is-diary {
+  padding-left: 15.5%;
+  background-image:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.42) 0, rgba(0, 0, 0, 0.28) 6%, rgba(255, 255, 255, 0.09) 6.8%, rgba(0, 0, 0, 0.16) 8.4%, transparent 11%),
+    radial-gradient(85% 50% at 55% 28%, rgba(244, 211, 148, 0.14), transparent 72%),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03), rgba(0, 0, 0, 0.24)),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.018) 0 1px, transparent 1px 4px);
+}
+.cover.is-diary.era-c19a { --c-bg: #2c241d; --c-acc: #d9c29c; }
+.cover.is-diary.era-c19b { --c-bg: #31251e; --c-acc: #dcc5a1; }
+.cover.is-diary::after {
+  inset: 4.5% 4.5% 4.5% 9.5%;
+  border-style: double;
+  border-width: 3px;
+  box-shadow: none;
+}
+.cover.is-diary > :not(.cover-diary-ledger):not(.diary-ribbon) { position: relative; z-index: 1; flex-shrink: 0; }
+.cover-diary-ledger { display: block; flex: 1 1 0; min-height: 24px; width: 100%; margin: 4% 0 7%; overflow: visible; }
+.cover-diary-ledger .rule-line { stroke: var(--c-acc); stroke-width: 0.4; opacity: 0.28; }
+.cover-diary-ledger .base-line { stroke: var(--c-acc); stroke-width: 0.7; opacity: 0.75; }
+.cover-diary-ledger .rivet { fill: var(--c-acc); }
+.cover-diary-ledger .bar-fill { fill: var(--c-glow); opacity: 0.68; }
+.cover-diary-ledger .bar-dot { fill: var(--c-acc); opacity: 0.85; }
+.cover-diary-ledger .bar.lit .bar-fill, .cover-diary-ledger .bar.lit .bar-dot { fill: var(--lamp-cover); opacity: 1; }
+.cover .diary-ribbon {
+  position: absolute; bottom: 0; right: 11%; width: 7%; height: 6.5%; z-index: 2; pointer-events: none;
+  background: var(--lamp-cover); opacity: 0.88;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 68%, 0 100%);
+}
+
+/* Archive notice banner on retired curated sections (essays, lectures, speeches). */
+.archive-notice {
+  margin: 18px 0 16px; padding: 14px 18px;
+  border-left: 2px solid var(--lamp);
+  background: var(--wash);
+  font-size: 16px; line-height: 1.55; color: var(--ink-2);
+}
+.archive-notice p { margin: 0; }
+
+/* Patron dedication page (/prayag-verma-collection/). */
+.patron-head .kicker { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--lamp); }
+.patron-grid { display: grid; gap: 36px; align-items: start; }
+@media (min-width: 820px) {
+  .patron-grid:not(.no-portrait) { grid-template-columns: minmax(0, 1.25fr) minmax(280px, 380px); gap: 56px; align-items: center; }
+}
+.patron-prose p { margin: 0 0 1em; max-width: 64ch; font-size: 19px; line-height: 1.62; color: var(--ink-2); }
+.patron-meta { margin: 1.2em 0 0; font-size: 15px; color: var(--ink-3); }
+.patron-meta a { white-space: nowrap; }
+.patron-portrait { margin: 0 auto; width: min(100%, 380px); padding: 12px; border: 1px solid var(--rule); background: var(--wash); }
+.patron-portrait img { display: block; width: 100%; height: auto; }
+.patron-portrait figcaption { margin-top: 10px; font-size: 14px; font-style: italic; color: var(--ink-3); text-align: center; }

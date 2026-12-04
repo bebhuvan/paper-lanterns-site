@@ -3,6 +3,19 @@
   "also": [],
   "credits": [
    {
+    "book_id": "goethe-zelter",
+    "role": "tr."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "A. D. Coleridge",
+  "slug": "a-d-coleridge"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "old-love-letters-1883",
     "role": "ed."
    }
@@ -46,6 +59,7 @@
   ],
   "letters": {
    "fifty-famous-letters-1930": 2,
+   "john-hay-life-letters-vol1-1915": 1,
    "nineteenth-century-letters-1919": 3,
    "selected-english-letters-1914": 1
   },
@@ -87,6 +101,23 @@
   "letters": {},
   "name": "Alciphron",
   "slug": "alciphron"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "carlyle-welsh-love-letters-vol1-1909",
+    "role": "ed."
+   },
+   {
+    "book_id": "carlyle-welsh-love-letters-vol2-1909",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Alexander Carlyle",
+  "slug": "alexander-carlyle"
  },
  {
   "also": [],
@@ -319,6 +350,21 @@
   "also": [],
   "credits": [
    {
+    "book_id": "caroline-fox-journals-1882",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "caroline-fox-journals-1882": 606
+  },
+  "name": "Caroline Fox",
+  "slug": "caroline-fox"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "nietzsche-wagner-1921",
     "role": "tr."
    }
@@ -350,9 +396,62 @@
    "/letters/darwin-huxley-1859",
    "/letters/darwin-wallace-1858"
   ],
-  "letters": {},
+  "letters": {
+   "emma-darwin-letters-vol1-1915": 2,
+   "emma-darwin-letters-vol2-1915": 67
+  },
   "name": "Charles Darwin",
   "slug": "charles-darwin"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "ruskin-norton-letters-1904",
+    "role": "ed."
+   },
+   {
+    "book_id": "ruskin-norton-letters-vol2-1904",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Charles Eliot Norton",
+  "slug": "charles-eliot-norton"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "lyell-life-letters-vol1-1881",
+    "role": "ed. Katharine Murray Lyell"
+   },
+   {
+    "book_id": "lyell-life-letters-vol2-1881",
+    "role": "ed. Katharine Murray Lyell"
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "lyell-life-letters-vol1-1881": 168,
+   "lyell-life-letters-vol2-1881": 244
+  },
+  "name": "Charles Lyell",
+  "slug": "charles-lyell"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "john-constable-letters-1845",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Charles Robert Leslie",
+  "slug": "charles-robert-leslie"
  },
  {
   "also": [
@@ -376,6 +475,21 @@
   "also": [],
   "credits": [
    {
+    "book_id": "christina-rossetti-family-letters-1908",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "christina-rossetti-family-letters-1908": 218
+  },
+  "name": "Christina Georgina Rossetti",
+  "slug": "christina-georgina-rossetti"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "selected-english-letters-1914",
     "role": "ed."
    }
@@ -384,6 +498,19 @@
   "letters": {},
   "name": "Claude M. Fuess",
   "slug": "claude-m-fuess"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "lespinasse-letters-1909",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Comte de Guibert",
+  "slug": "comte-de-guibert"
  },
  {
   "also": [],
@@ -407,6 +534,19 @@
   "letters": {},
   "name": "Dadabhai Naoroji",
   "slug": "dadabhai-naoroji"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "william-allingham-diary-1907",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Dollie Radford",
+  "slug": "dollie-radford"
  },
  {
   "also": [],
@@ -487,6 +627,32 @@
   },
   "name": "Edgar Allan Poe",
   "slug": "edgar-allan-poe"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "gideon-welles-diary-vol1-1911",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Edgar T. Welles",
+  "slug": "edgar-t-welles"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "ralegh-letters-vol2-1868",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Edward Edwards",
+  "slug": "edward-edwards"
  },
  {
   "also": [],
@@ -711,6 +877,23 @@
   "also": [],
   "credits": [
    {
+    "book_id": "joseph-conrad-life-letters-vol1-1927",
+    "role": "ed."
+   },
+   {
+    "book_id": "joseph-conrad-life-letters-vol2-1927",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "G. Jean-Aubry",
+  "slug": "g-jean-aubry"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "faraday-schoenbein-1899",
     "role": "ed."
    }
@@ -764,6 +947,34 @@
   },
   "name": "George Washington",
   "slug": "george-washington"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "gideon-welles-diary-vol1-1911",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "gideon-welles-diary-vol1-1911": 354
+  },
+  "name": "Gideon Welles",
+  "slug": "gideon-welles"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "nelson-last-diary-1917",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Gilbert Hudson",
+  "slug": "gilbert-hudson"
  },
  {
   "also": [],
@@ -885,6 +1096,19 @@
  },
  {
   "also": [],
+  "credits": [
+   {
+    "book_id": "william-allingham-diary-1907",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Helen Allingham",
+  "slug": "helen-allingham"
+ },
+ {
+  "also": [],
   "credits": [],
   "curated": [
    "/letters/keller-bell-1900"
@@ -905,12 +1129,45 @@
  },
  {
   "also": [],
-  "credits": [],
+  "credits": [
+   {
+    "book_id": "emma-darwin-letters-vol1-1915",
+    "role": "ed."
+   },
+   {
+    "book_id": "emma-darwin-letters-vol2-1915",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Henrietta Litchfield",
+  "slug": "henrietta-litchfield"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "thoreau-journal-vol1-1906",
+    "role": ""
+   },
+   {
+    "book_id": "thoreau-journal-vol2-1906",
+    "role": ""
+   },
+   {
+    "book_id": "thoreau-journal-vol3-1906",
+    "role": ""
+   }
+  ],
   "curated": [
    "/essays/thoreau-walking-1862"
   ],
   "letters": {
-   "selected-english-letters-1914": 1
+   "selected-english-letters-1914": 1,
+   "thoreau-journal-vol1-1906": 421,
+   "thoreau-journal-vol2-1906": 180,
+   "thoreau-journal-vol3-1906": 186
   },
   "name": "Henry David Thoreau",
   "slug": "henry-david-thoreau"
@@ -966,7 +1223,52 @@
   "also": [],
   "credits": [
    {
+    "book_id": "emerson-furness-lifelong-friendship-1910",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Horace Howard Furness",
+  "slug": "horace-howard-furness"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "caroline-fox-journals-1882",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Horace N. Pym",
+  "slug": "horace-n-pym"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "nelson-last-diary-1917",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "nelson-last-diary-1917": 49
+  },
+  "name": "Horatio, Viscount Nelson",
+  "slug": "horatio-viscount-nelson"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "mill-letters-vol1-1910",
+    "role": "ed."
+   },
+   {
+    "book_id": "mill-letters-vol2-1910",
     "role": "ed."
    }
   ],
@@ -974,6 +1276,19 @@
   "letters": {},
   "name": "Hugh S. R. Elliot",
   "slug": "hugh-s-r-elliot"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "dalhousie-private-letters-1910",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "J. G. A. Baird",
+  "slug": "j-g-a-baird"
  },
  {
   "also": [
@@ -1024,6 +1339,19 @@
   "also": [],
   "credits": [
    {
+    "book_id": "dalhousie-private-letters-1910",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "James Andrew Broun-Ramsay, 1st Marquess of Dalhousie",
+  "slug": "james-andrew-broun-ramsay-1st-marquess-of-dalhousie"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "literature-in-letters-1870",
     "role": "ed."
    }
@@ -1063,6 +1391,25 @@
   "also": [],
   "credits": [
    {
+    "book_id": "carlyle-welsh-love-letters-vol1-1909",
+    "role": ""
+   },
+   {
+    "book_id": "carlyle-welsh-love-letters-vol2-1909",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "carlyle-welsh-love-letters-vol1-1909": 1
+  },
+  "name": "Jane Baillie Welsh",
+  "slug": "jane-baillie-welsh"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "nehru-father-daughter-letters-1929",
     "role": ""
    }
@@ -1090,6 +1437,21 @@
   },
   "name": "Jeremy Bentham",
   "slug": "jeremy-bentham"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "goethe-zelter",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "goethe-zelter": 233
+  },
+  "name": "Johann Wolfgang von Goethe",
+  "slug": "johann-wolfgang-von-goethe"
  },
  {
   "also": [],
@@ -1128,6 +1490,26 @@
  },
  {
   "also": [],
+  "credits": [
+   {
+    "book_id": "john-hay-life-letters-vol1-1915",
+    "role": ""
+   },
+   {
+    "book_id": "john-hay-life-letters-vol2-1915",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "john-hay-life-letters-vol1-1915": 38,
+   "john-hay-life-letters-vol2-1915": 168
+  },
+  "name": "John Hay",
+  "slug": "john-hay"
+ },
+ {
+  "also": [],
   "credits": [],
   "curated": [
    "/letters/keats-brawne-1819",
@@ -1161,16 +1543,77 @@
   "also": [],
   "credits": [
    {
-    "book_id": "mill-letters-vol1-1910",
+    "book_id": "ruskin-norton-letters-1904",
+    "role": ""
+   },
+   {
+    "book_id": "ruskin-norton-letters-vol2-1904",
     "role": ""
    }
   ],
   "curated": [],
   "letters": {
-   "mill-letters-vol1-1910": 23
+   "nineteenth-century-letters-1919": 1,
+   "ruskin-norton-letters-1904": 36,
+   "ruskin-norton-letters-vol2-1904": 8,
+   "selected-english-letters-1914": 1
+  },
+  "name": "John Ruskin",
+  "slug": "john-ruskin"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "mill-letters-vol1-1910",
+    "role": ""
+   },
+   {
+    "book_id": "mill-letters-vol2-1910",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "caroline-fox-journals-1882": 15,
+   "mill-letters-vol1-1910": 23,
+   "mill-letters-vol2-1910": 64
   },
   "name": "John Stuart Mill",
   "slug": "john-stuart-mill"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "gideon-welles-diary-vol1-1911",
+    "role": "intro."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "John T. Morse, Jr.",
+  "slug": "john-t-morse-jr"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "joseph-conrad-life-letters-vol1-1927",
+    "role": ""
+   },
+   {
+    "book_id": "joseph-conrad-life-letters-vol2-1927",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "joseph-conrad-life-letters-vol1-1927": 162,
+   "joseph-conrad-life-letters-vol2-1927": 120
+  },
+  "name": "Joseph Conrad",
+  "slug": "joseph-conrad"
  },
  {
   "also": [],
@@ -1181,9 +1624,27 @@
    }
   ],
   "curated": [],
-  "letters": {},
+  "letters": {
+   "hooker-life-letters-vol1-1918": 91,
+   "hooker-life-letters-vol2-1918": 203
+  },
   "name": "Joseph Dalton Hooker",
   "slug": "joseph-dalton-hooker"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "julia-maitland-letters-madras-1846",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "julia-maitland-letters-madras-1846": 27
+  },
+  "name": "Julia Maitland",
+  "slug": "julia-maitland"
  },
  {
   "also": [
@@ -1206,6 +1667,21 @@
  },
  {
   "also": [],
+  "credits": [
+   {
+    "book_id": "lespinasse-letters-1909",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "lespinasse-letters-1909": 120
+  },
+  "name": "Julie de Lespinasse",
+  "slug": "julie-de-lespinasse"
+ },
+ {
+  "also": [],
   "credits": [],
   "curated": [
    "/letters/marx-jenny-1843"
@@ -1213,6 +1689,19 @@
   "letters": {},
   "name": "Karl Marx",
   "slug": "karl-marx"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "lespinasse-letters-1909",
+    "role": "tr."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Katharine Prescott Wormeley",
+  "slug": "katharine-prescott-wormeley"
  },
  {
   "also": [],
@@ -1231,6 +1720,19 @@
   "also": [],
   "credits": [
    {
+    "book_id": "fugger-news-letters-second-series-1926",
+    "role": "tr."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "L. S. R. Byrne",
+  "slug": "l-s-r-byrne"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "hammurabi-letters-1900",
     "role": "tr. & ed."
    }
@@ -1239,6 +1741,19 @@
   "letters": {},
   "name": "L. W. King",
   "slug": "l-w-king"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "lady-wilson-letters-india-1911",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Lady Anne Campbell Macleod Wilson",
+  "slug": "lady-anne-campbell-macleod-wilson"
  },
  {
   "also": [],
@@ -1266,11 +1781,28 @@
    "/letters/tolstoy-hindu-1908"
   ],
   "letters": {
-   "dostoevsky-family-friends-1914": 2,
+   "dostoevsky-family-friends-1914": 1,
    "tolstoy-essays-letters-1903": 3
   },
   "name": "Leo Tolstoy",
   "slug": "leo-tolstoy"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "hooker-life-letters-vol1-1918",
+    "role": ""
+   },
+   {
+    "book_id": "hooker-life-letters-vol2-1918",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Leonard Huxley",
+  "slug": "leonard-huxley"
  },
  {
   "also": [],
@@ -1561,11 +2093,23 @@
  },
  {
   "also": [],
-  "credits": [],
+  "credits": [
+   {
+    "book_id": "napoleon-corsican-diary-1910",
+    "role": ""
+   },
+   {
+    "book_id": "napoleon-joseph-vol1",
+    "role": ""
+   }
+  ],
   "curated": [
    "/letters/napoleon-josephine-1796"
   ],
-  "letters": {},
+  "letters": {
+   "napoleon-corsican-diary-1910": 1659,
+   "napoleon-joseph-vol1": 450
+  },
   "name": "Napoleon Bonaparte",
   "slug": "napoleon-bonaparte"
  },
@@ -1804,11 +2348,23 @@
  },
  {
   "also": [],
-  "credits": [],
+  "credits": [
+   {
+    "book_id": "emerson-furness-lifelong-friendship-1910",
+    "role": ""
+   },
+   {
+    "book_id": "emerson-journals-vol1-1909",
+    "role": ""
+   }
+  ],
   "curated": [
    "/letters/emerson-whitman-1855"
   ],
-  "letters": {},
+  "letters": {
+   "emerson-furness-lifelong-friendship-1910": 56,
+   "emerson-journals-vol1-1909": 134
+  },
   "name": "Ralph Waldo Emerson",
   "slug": "ralph-waldo-emerson"
  },
@@ -1893,6 +2449,21 @@
   "also": [],
   "credits": [
    {
+    "book_id": "rc-dutt-open-letters-curzon-1900",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "rc-dutt-open-letters-curzon-1900": 8
+  },
+  "name": "Romesh Chunder Dutt",
+  "slug": "romesh-chunder-dutt"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "voltaire-in-his-letters-1919",
     "role": "Evelyn Beatrice Hall"
    }
@@ -1937,6 +2508,21 @@
   },
   "name": "Saint Augustine of Hippo",
   "slug": "saint-augustine-of-hippo"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "sarah-conger-letters-china-1909",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "sarah-conger-letters-china-1909": 80
+  },
+  "name": "Sarah Pike Conger",
+  "slug": "sarah-pike-conger"
  },
  {
   "also": [],
@@ -2000,6 +2586,21 @@
  },
  {
   "also": [],
+  "credits": [
+   {
+    "book_id": "ralegh-letters-vol2-1868",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "ralegh-letters-vol2-1868": 157
+  },
+  "name": "Sir Walter Ralegh",
+  "slug": "sir-walter-ralegh"
+ },
+ {
+  "also": [],
   "credits": [],
   "curated": [
    "/letters/nivedita-macleod-1900"
@@ -2052,6 +2653,19 @@
   "also": [],
   "credits": [
    {
+    "book_id": "warren-hastings-letters-wife-1905",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Sydney C. Grier",
+  "slug": "sydney-c-grier"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "synesius-letters-1926",
     "role": ""
    }
@@ -2069,9 +2683,32 @@
   "curated": [
    "/letters/roosevelt-kermit-1903"
   ],
-  "letters": {},
+  "letters": {
+   "john-hay-life-letters-vol2-1915": 3
+  },
   "name": "Theodore Roosevelt",
   "slug": "theodore-roosevelt"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "carlyle-welsh-love-letters-vol1-1909",
+    "role": ""
+   },
+   {
+    "book_id": "carlyle-welsh-love-letters-vol2-1909",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "carlyle-welsh-love-letters-vol1-1909": 11,
+   "nineteenth-century-letters-1919": 2,
+   "selected-english-letters-1914": 1
+  },
+  "name": "Thomas Carlyle",
+  "slug": "thomas-carlyle"
  },
  {
   "also": [],
@@ -2132,7 +2769,7 @@
   ],
   "curated": [],
   "letters": {
-   "toru-dutt-life-letters-1921": 66
+   "toru-dutt-life-letters-1921": 65
   },
   "name": "Toru Dutt",
   "slug": "toru-dutt"
@@ -2157,6 +2794,19 @@
   },
   "name": "Victor Hugo",
   "slug": "victor-hugo"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "fugger-news-letters-second-series-1926",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Victor von Klarwill",
+  "slug": "victor-von-klarwill"
  },
  {
   "also": [],
@@ -2185,7 +2835,8 @@
   "curated": [],
   "letters": {
    "fifty-famous-letters-1930": 2,
-   "voltaire-in-his-letters-1919": 30
+   "lespinasse-letters-1909": 1,
+   "voltaire-in-his-letters-1919": 29
   },
   "name": "Voltaire",
   "slug": "voltaire"
@@ -2233,6 +2884,52 @@
   "also": [],
   "credits": [
    {
+    "book_id": "warren-hastings-letters-wife-1905",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "old-love-letters-1883": 1,
+   "warren-hastings-letters-wife-1905": 16
+  },
+  "name": "Warren Hastings",
+  "slug": "warren-hastings"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "william-allingham-diary-1907",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "william-allingham-diary-1907": 763
+  },
+  "name": "William Allingham",
+  "slug": "william-allingham"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "william-blake-letters-1906",
+    "role": "ed. Archibald G. B. Russell"
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "william-blake-letters-1906": 61
+  },
+  "name": "William Blake",
+  "slug": "william-blake"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "eic-letters-received-vol-2-1613-1615",
     "role": "ed."
    },
@@ -2257,6 +2954,36 @@
   "letters": {},
   "name": "William Foster",
   "slug": "william-foster"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "emerson-furness-lifelong-friendship-1910",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "emerson-furness-lifelong-friendship-1910": 34
+  },
+  "name": "William Henry Furness",
+  "slug": "william-henry-furness"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "russell-diary-india-vol1-1860",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "russell-diary-india-vol1-1860": 110
+  },
+  "name": "William Howard Russell",
+  "slug": "william-howard-russell"
  },
  {
   "also": [],
@@ -2302,14 +3029,37 @@
   "also": [],
   "credits": [
    {
+    "book_id": "christina-rossetti-family-letters-1908",
+    "role": "ed."
+   },
+   {
     "book_id": "percy-shelley-hogg-letters-1897",
     "role": "ed."
    }
   ],
   "curated": [],
-  "letters": {},
+  "letters": {
+   "christina-rossetti-family-letters-1908": 2
+  },
   "name": "William Michael Rossetti",
   "slug": "william-michael-rossetti"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "john-hay-life-letters-vol1-1915",
+    "role": "ed."
+   },
+   {
+    "book_id": "john-hay-life-letters-vol2-1915",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "William Roscoe Thayer",
+  "slug": "william-roscoe-thayer"
  },
  {
   "also": [],

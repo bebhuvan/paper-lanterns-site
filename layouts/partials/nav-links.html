@@ -1,8 +1,8 @@
 {{- /* Seven destinations; the logo is the way home and search has its own icon beside the menu. */ -}}
 {{- $here := . -}}
-<a href="{{ "/collections/" | relURL }}"{{ if or (eq $here.Section "collections") (eq $here.Section "sets") }} aria-current="page"{{ end }}>Collections</a>
+<a href="{{ "/collections/" | relURL }}"{{ if or (and (eq $here.Section "collections") (ne $here.Params.collection "historical-diaries")) (eq $here.Section "sets") }} aria-current="page"{{ end }}>Collections</a>
+<a href="{{ "/diaries/" | relURL }}"{{ if or (eq $here.Section "diaries") (eq $here.Params.collection "historical-diaries") }} aria-current="page"{{ end }}>Diaries</a>
 <a href="{{ "/letters/" | relURL }}"{{ if eq $here.Section "letters" }} aria-current="page"{{ end }}>Letters</a>
-<a href="{{ "/essays/" | relURL }}"{{ if in (slice "essays" "lectures" "speeches") $here.Section }} aria-current="page"{{ end }}>Essays</a>
 <a href="{{ "/people/" | relURL }}"{{ if eq $here.Section "people" }} aria-current="page"{{ end }}>People</a>
 <a href="{{ "/explore/" | relURL }}"{{ if eq $here.Section "explore" }} aria-current="page"{{ end }}>Explore</a>
 <a href="{{ "/journal/" | relURL }}"{{ if eq $here.Section "journal" }} aria-current="page"{{ end }}>Journal</a>

@@ -124,7 +124,7 @@ All the affection he had lavished upon his father and brothers, as the older gen
 
 Michelangelo was one whose goodness of heart came perilously near to being soured by adversity, and he ended by becoming something of a fatalist. In his earlier years he had been content to think that “ God did not create us so that He might abandon us afterwards ” : a few years later he finds it difficult to bow to the Divine Will—“ I would to God that things which are not displeasing to Him were not displeasing to me.” The full stream of his pessimism is met in his later letters to Lionardo : “ I would remind thee that to be getting on in Florence is to be going backwards.” And when Lionardo’s children die one by one in early childhood he shows no surprise : God never intended his family to increase and multiply ; there was never wont to be more than one heir at a time.
 
-His ambition in life, apart from art, was the resuscitation of his family, which he always believed to be descended from the Counts of Canossa ; and to fulfil this object there was no hardship too severe for him to face. While living in such a miserable condition that he had to share his bed with three workmen he yet contrived to send money to his father and brothers in Florence, and even when he describes himself as being at hand-grips with poverty, or compelled to convert a valuable piece of stuff given him by the nephew he had himself enriched into bread to save himself from starvation, he never thinks of asking those he has benefited to return any portion of his gifts. While Leonardo lives in Florence as a gentleman Michelangelo lives poorly in Rome: his living arrangements are “exceedingly bad,” he says, and before he can give hospitality to his nephew he will have to engage a servant, otherwise he will be obliged to go into the kitchen and cook the meals himself. This, and his solitary habits—“I live in a miserable fashion, caring neither for life nor for honours . . . I suffer excessive hardships, assailed by a thousand anxieties”—had their effect upon his constitution, and when he became a martyr to renal and urinary calculi he confesses to his nephew that it is “the result of incessant discomfort and continued neglect of health.” He does not regret it. He is the self-appointed drone of the family, since none of his brothers are capable of assisting him. He sends them money, he chides them for their want of gratitude; but he sends them more money, nevertheless, and more again so that they may buy a house of honourable appearance, because “an honourable house standing within the city will be a great credit to us . . . for after all we are citizens and descended from very noble ancestors.” What grieves him at the moment is the poor spirit of Gismondo, who has settled down as a farmer at Settignano. One might think it a sign of grace that Gismondo should settle down at all after his wild youth, but Michelangelo wished him to return to Florence and enjoy the honours he cared not to accept for himself. “I do not wish to tell thee the miserable state in which I found our family when I began to work for it first; a whole book would not suffice for my story, and I never received anything in return save ingratitude.”
+His ambition in life, apart from art, was the resuscitation of his family, which he always believed to be descended from the Counts of Canossa ; and to fulfil this object there was no hardship too severe for him to face. While living in such a miserable condition that he had to share his bed with three workmen he yet contrived to send money to his father and brothers in Florence, and even when he describes himself as being at hand-grips with poverty, or compelled to convert a valuable piece of stuff given him by the nephew he had himself enriched into bread to save himself from starvation, he never thinks of asking those he has benefited to return any portion of his gifts. While Lionardo lives in Florence as a gentleman Michelangelo lives poorly in Rome: his living arrangements are “exceedingly bad,” he says, and before he can give hospitality to his nephew he will have to engage a servant, otherwise he will be obliged to go into the kitchen and cook the meals himself. This, and his solitary habits—“I live in a miserable fashion, caring neither for life nor for honours . . . I suffer excessive hardships, assailed by a thousand anxieties”—had their effect upon his constitution, and when he became a martyr to renal and urinary calculi he confesses to his nephew that it is “the result of incessant discomfort and continued neglect of health.” He does not regret it. He is the self-appointed drone of the family, since none of his brothers are capable of assisting him. He sends them money, he chides them for their want of gratitude; but he sends them more money, nevertheless, and more again so that they may buy a house of honourable appearance, because “an honourable house standing within the city will be a great credit to us . . . for after all we are citizens and descended from very noble ancestors.” What grieves him at the moment is the poor spirit of Gismondo, who has settled down as a farmer at Settignano. One might think it a sign of grace that Gismondo should settle down at all after his wild youth, but Michelangelo wished him to return to Florence and enjoy the honours he cared not to accept for himself. “I do not wish to tell thee the miserable state in which I found our family when I began to work for it first; a whole book would not suffice for my story, and I never received anything in return save ingratitude.”
 
 Beside the members of his family, Michelangelo found another outlet for his generosity in numerous acts of charity. “When thou hearest of some case of extreme poverty in the house of a noble citizen . . . I should be glad if thou wouldst inform me thereof, because I would like to help them for the good of my soul.” As was perhaps natural in a more believing age than the present, these acts of piety increase with increasing years, though Michelangelo was always ready to help the needy. Lionardo became his almoner in Florence, and does not appear to have been an over willing one since he is told that the money thus distributed will not diminish his own portion and therefore he need not begrudge it. Then, too, he tells us himself that he made a rich man of Francesco degli Amadori—the faithful Urbino—and we have evidence enough to warrant the assumption that he took personal charge of the widow and orphans when Urbino died. He was, indeed, generous almost to a fault, and while the pleasure he experiences at the arrival of any little present is apparent, it is always tinged with the regret that others should spend their money on him, forgetting that he had himself given them the money. “I have received the . . . shirts, there were eight of them and they are very beautiful. . . . It troubles me, however, to think that I am depriving thee of them, because I have quite enough of my own.”
 
@@ -259,7 +259,7 @@ PIETÀ
 
 And I, Iacopo Gallo, do promise the Most Reverend Monsignore, that the said Michelangelo will complete the said work within one year, and that it shall be more beautiful than any work in marble to be seen in Rome to-day, and such that no master of our own time shall be able to produce a better. And I do promise the aforesaid Michelangelo on the other hand, that the Most Reverend Cardinal will observe the conditions of payment as herein set forth in writing. And in token of good faith I, Iacopo Gallo, have drawn up the present agreement with my own hand the year month and day aforesaid. Furthermore be it understood that all previous agreements between the parties drawn up by my hand, or rather, by the hand of the aforesaid Michelangelo are by this present declared null and void, and only this present agreement shall have effect.
 
-The said Most Reverend Cardinal gave to me, Iacopo Gallo, one hundred gold ducats of the chamber in gold (*ducati d'oro in oro di Camera*) some time ago, and on the aforesaid day as above set forth I received from him a further sum of fifty gold ducats in Papal gold.
+The said Most Reverend Cardinal gave to me, Iacopo Gallo, one hundred gold ducats of the chamber in gold (*ducati d’oro in oro di Camera*) some time ago, and on the aforesaid day as above set forth I received from him a further sum of fifty gold ducats in Papal gold.
 
 *Ita est* <span class="small-caps">Ioannes, Cardinalis S. Dyonisii</span>.  
 *Idem* Iacobus Gallus, *manu proprio*.
@@ -338,7 +338,7 @@ As to Giovansimone’s coming here, I do not advise him to come yet, for I live 
 <span class="small-caps">Michelagniolo</span>,  
     Sculptor, in Bolognia.
 
-The figure mentioned in this letter is the colossal bronze statue of Julius, as already noted. The Lapo and Lodovico here mentioned come in for some scathing criticism in a later letter. Lapo d'Antonio di Lapo was born in 1465 and died about 1526. In 1505 he carved the tomb of Antonio da Terranova, Spedalingo di Santa Maria Nuova. Lodovico di Guglielmo del Buono was born in 1458, and had learnt the goldsmith's art under Antonio del Pollaiuolo. He was a master of the art of casting, and held a post as superintendent of artillery to the Florentine Republic.
+The figure mentioned in this letter is the colossal bronze statue of Julius, as already noted. The Lapo and Lodovico here mentioned come in for some scathing criticism in a later letter. Lapo d’Antonio di Lapo was born in 1465 and died about 1526. In 1505 he carved the tomb of Antonio da Terranova, Spedalingo di Santa Maria Nuova. Lodovico di Guglielmo del Buono was born in 1458, and had learnt the goldsmith’s art under Antonio del Pollaiuolo. He was a master of the art of casting, and held a post as superintendent of artillery to the Florentine Republic.
 
 ### Letter 7: Michelagniolo di Lodovico Buonarroti → Buonarroto di Lodovico di Buonarrota Simoni
 
@@ -349,7 +349,7 @@ in Florence. To be delivered at the shop of
 Lorenzo Strozzi, Arte della Lana, opposite to the  
 Apothecary, della Palla, near the Porta Rossa.
 
-<span class="small-caps">Buonarroto</span>,—Some days ago I received a letter from thee, from which I learn that Lodovico has arranged with Francesco about Mona Zanobia's farm. Thou tellest me also that Giovansimone has begun to attend the same shop as thyself, and that he wants to come here to Bologna. I have not replied before because I have not had time until to-day.
+<span class="small-caps">Buonarroto</span>,—Some days ago I received a letter from thee, from which I learn that Lodovico has arranged with Francesco about Mona Zanobia’s farm. Thou tellest me also that Giovansimone has begun to attend the same shop as thyself, and that he wants to come here to Bologna. I have not replied before because I have not had time until to-day.
 
 With regard to the above-mentioned farm, thou sayest that Lodovico has entered into an agreement, and that he is going to write to me on the subject. Please understand that if he has written to me I have never received any letter which deals with the matter; please tell him this, therefore, so that he may not be surprised at receiving no reply to his letter, if he has written one.
 
@@ -476,7 +476,7 @@ From Bologna, March 6th, 1507.
 
 #### *To Buonarroto di Lodovico Buonarroti,*<br />in Florence.
 
-<span class="small-caps">Buonarroto</span>,—I did not reply to thy letter or to Piero Aldobrandini's because I had decided not to write until I had received the said Piero's dagger. It is now two months ago that I entrusted this work to a man who has the reputation of being he most skilful master to be found in his particular craft, and although he has kept me waiting until now I did not wish to have it made by anyone else, nor to annul the agreement: wherefore, the aforesaid Piero has some excuse if he considers I have treated him badly, but I could not do otherwise.
+<span class="small-caps">Buonarroto</span>,—I did not reply to thy letter or to Piero Aldobrandini’s because I had decided not to write until I had received the said Piero’s dagger. It is now two months ago that I entrusted this work to a man who has the reputation of being he most skilful master to be found in his particular craft, and although he has kept me waiting until now I did not wish to have it made by anyone else, nor to annul the agreement: wherefore, the aforesaid Piero has some excuse if he considers I have treated him badly, but I could not do otherwise.
 
 Now I have got the dagger back again, or rather, I have got it; but only this morning, and with much difficulty, for my lad Piero had been obliged to go for it so many times that he was ready to beat the maker over the head with it. Please note that the gold-beater, Chiaro di Bartolomeo, will be the bearer of this and that he will also bring the dagger. See that Chiaro is paid what is due for bringing it, and give it to Piero. If it does not please him, tell him to send me word, and I will have another one made ; and tell him also that since the Court came here every craftsman and all the arts have risen to great dignity and esteem, wherefore he must not marvel if I have so long delayed sending it, for I, too, have had much to think of. This one workman alone has more on his hands since the Court was here than the whole of Bologna had previously. I have no time for writing. I wrote to Lodovico saying I had received his letters and telling him how I had been deceived, as he will now be able to understand.
 
@@ -1316,7 +1316,7 @@ in Florence.
 
 <span class="small-caps">Buonarroto</span>,—I wish to learn from thee whether Iacopo Salviati has been able to get anything settled with the Consuls of the Arte della Lana, in pursuance of that resolution as he promised. If he has not, beg him to do so for my sake : and if he is disinclined to do as he promised, let me know, so that I may leave this place, for I have undertaken a task that will make a poor man of me, since it is not turning out as I expected. Nevertheless, if they are prepared to keep their bargain with me, I am ready to go on with it, despite the very great expense and annoyance, and despite the uncertainty.
 
-With regard to the road here, tell Iacopo that I will do all *sua Magnificenzia* wishes and will carry out all his commands : tell him he will never be deceived in me, because in such affairs as these I do not seek my own advantage but the welfare of my patrons and my country. If I begged the Pope and the Cardinal to give me full control over this road I only did so in order that I might be able to give orders that it should be laid out in such a direction as would strike the best veins of marble. The best localities are not known to everybody. I did not ask for this contract to make money out of it ; I do not entertain such ideas—indeed, I beg *sua Magnificenzia*, Iacopo, to place the matter in Maestro Donato's ([^fn-p0155-1]) hands, for he is well skilled in similar works and I am sure he is trustworthy. At the same time I should like to have control over the course it should follow and over its construction, for I know where the finest marble is to be found and how best to get it carted down; thereby, as I believe, reducing the cost for whoever is going to pay for the work. Repeat all I have said, therefore, to the aforesaid Iacopo and commend me to *sua Magnificenzia*, begging him to send a letter of recommendation to his agents at Pisa so that they may assist me in finding barges to bring my marble from Carrara. I went to Gienova [Genoa] and took four barges down to the place of embarkation so as to load them. Then the Carraresi tampered with the owners of the said barges, and endeavoured to surround me with obstacles, so that I have concluded nothing, and expect to go to-day to Pisa to charter other barges. Commend me [to Salviati] therefore, as I have asked, and write to me. On the 2nd of April.
+With regard to the road here, tell Iacopo that I will do all *sua Magnificenzia* wishes and will carry out all his commands : tell him he will never be deceived in me, because in such affairs as these I do not seek my own advantage but the welfare of my patrons and my country. If I begged the Pope and the Cardinal to give me full control over this road I only did so in order that I might be able to give orders that it should be laid out in such a direction as would strike the best veins of marble. The best localities are not known to everybody. I did not ask for this contract to make money out of it ; I do not entertain such ideas—indeed, I beg *sua Magnificenzia*, Iacopo, to place the matter in Maestro Donato’s ([^fn-p0155-1]) hands, for he is well skilled in similar works and I am sure he is trustworthy. At the same time I should like to have control over the course it should follow and over its construction, for I know where the finest marble is to be found and how best to get it carted down; thereby, as I believe, reducing the cost for whoever is going to pay for the work. Repeat all I have said, therefore, to the aforesaid Iacopo and commend me to *sua Magnificenzia*, begging him to send a letter of recommendation to his agents at Pisa so that they may assist me in finding barges to bring my marble from Carrara. I went to Gienova [Genoa] and took four barges down to the place of embarkation so as to load them. Then the Carraresi tampered with the owners of the said barges, and endeavoured to surround me with obstacles, so that I have concluded nothing, and expect to go to-day to Pisa to charter other barges. Commend me [to Salviati] therefore, as I have asked, and write to me. On the 2nd of April.
 
 <span class="small-caps">Michelagniolo,</span>  
     in Pietra Santa.
@@ -1671,7 +1671,7 @@ THE OLD SACRISTY OF THE CAPPELLA MEDICI
 
 though I do not know much about it. At the end of this coming week His Holiness might send Maestro Giovanni da Udine, if he should wish the work to be done now ; I shall be quite ready for him.
 
-During this week four of the columns in the recess have been put up, while another was already in position. The niches are not so well forward : however, I think it will be entirely finished in four months' time. The ceiling could be begun at once, but the lime-wood for it is not yet in the proper condition. We shall do our best to let it be as well seasoned as possible.
+During this week four of the columns in the recess have been put up, while another was already in position. The niches are not so well forward : however, I think it will be entirely finished in four months’ time. The ceiling could be begun at once, but the lime-wood for it is not yet in the proper condition. We shall do our best to let it be as well seasoned as possible.
 
 I am working as fast as I can, and within a fortnight I shall begin work upon the other Captain ; [^fn-p0201-1] after that the only important works remaining to be done will be the four Rivers. The four figures on the sarcophagi, the four figures on the ground—which are the Rivers—the two Captains, and the Madonna which is to be placed over the tomb at the head of the sacristy—these are the figures I should like to carve myself. Six of them are already begun and I am confident that I can finish them in due time, and a part of the others also, which are less important. There is nothing more to tell : commend me to Giovanni Spina and beg him to write to Figiovanni : beg him also not to take away the carters and send them to Pescia, because we should be left without stone. More than this, ask him not to make the stone-cutters discontented by saying to them in a kindly way: “These people seem to have but little mercy on you, to make you work until the evening in these days when it is dark at the second hour.”
 
@@ -1883,7 +1883,7 @@ L<span class="small-caps">IONARDO</span>,—I have received thy letter and with 
 M<span class="small-caps">ICHELAGNIOLO</span>,  
     in Rome.
 
-The Michele in this letter is Michele di Niccolò Guicciardini, who married Francesca, Buonarroto's daughter, in 1537. By way of dowry Michelangelo gave her the farm of Capiteto, at Pozzolatico, but subsequently bought it back for the sum of seven hundred ducats.
+The Michele in this letter is Michele di Niccolò Guicciardini, who married Francesca, Buonarroto’s daughter, in 1537. By way of dowry Michelangelo gave her the farm of Capiteto, at Pozzolatico, but subsequently bought it back for the sum of seven hundred ducats.
 
 ### Letter 97: Michelagniolo → Giovan Simone
 
@@ -1941,11 +1941,11 @@ From Rome, on the XX. day of January, in the year XLII.
 
 <span class="small-caps">Michelagniolo Buonarroti.</span>
 
-### Letter 101: MICHELAGNIOLO → Leonardo di Buonarroto
+### Letter 101: MICHELAGNIOLO → Lionardo di Buonarroto
 
 From Rome, February 4th, 1542.
 
-*To Leonardo di Buonarroto.*
+*To Lionardo di Buonarroto.*
 
 <span class="small-caps">Lionardo</span>,—Thou writest that thou hast decided not to come and that thou wilt keep the fifty crowns until I send the other fifty so as to put all of it into the shop together. I will send the money to thee immediately, but first of all I wish to hear the opinions of Giovan Simone and of Gismondo, as I would like them to be made parties to this investment in the shop so that it may be done properly, as I have already said, by them and with their consent, for they are my brothers. I shall therefore write to them about it. Tell them they are to let me know what they advise, and I shall not fail thee in the fulfilment of my promise.
 
@@ -2164,11 +2164,11 @@ Your Ladyship’s servant,
 <span class="small-caps">Michelagniolo Buonarroti,</span>  
     in Rome.
 
-### Letter 114: Michelagniolo Buonarroti → Leonardo Buonarroti
+### Letter 114: Michelagniolo Buonarroti → Lionardo Buonarroti
 
 From Rome, January 9th, 1546.
 
-#### *To my very dear as a son Leonardo Buonarroti,*<br />in Florence.
+#### *To my very dear as a son Lionardo Buonarroti,*<br />in Florence.
 
 <span class="small-caps">Lionardo,</span>—I have this day, January 9th, 1545, handed the sum of six hundred gold crowns in gold to Messer Luigi del Riccio here in Rome, and he will have them paid in Florence to complete the sum of a thousand crowns I promised thee. Go, therefore, to Piero di Gino Capponi, and the money will be paid to thee. Give him a receipt for so many crowns paid here, as I have already explained.
 
@@ -2220,11 +2220,11 @@ Your most Christian Majesty’s
 
 <span class="small-caps">Michelagniolo Buonarroti.</span>
 
-### Letter 117: Michelagniolo Buonarroti → Leonardo di Buonarroto Simoni
+### Letter 117: Michelagniolo Buonarroti → Lionardo di Buonarroto Simoni
 
 From Rome, April 29th, [1546].
 
-*To Leonardo di Buonarroto Simoni,*  
+*To Lionardo di Buonarroto Simoni,*  
 in Florence.
 
 <span class="small-caps">Lionardo,</span>—I do not care over much about that house in the Via de’ Martelli because I do not think it is the sort of street we ought to live in. The one belonging to the *Arte della Lana*, in Via de’ Servi ye might buy, if it has sufficient rooms and is otherwise suitable, but first see that it is not encumbered in any way. Let me know how much money is still required and I will have it sent you without delay. But have a care that ye be not cheated into buying, for the news that ye are on the lookout for a house may result in fictitious compulsory sales. It seems to me ye ought to see it first, that is to say, examine the premises thoroughly, and then find out the price. If ye find this is exorbitant then leave the house for anyone who may want it: money is not to be picked up in the street. However, I will send you the requisite money, as I have already said, leaving you entirely free to buy the house or to leave it alone as ye think best. I have nothing more to add. Let me know what ye do in the matter.
@@ -2236,13 +2236,13 @@ On the 29th day of April.
 <span class="small-caps">Michelagniolo Buonarroti</span>,  
     in Rome.
 
-### Letter 118: Michelangelo → Leonardo di Buonarroto Simoni
+### Letter 118: Michelangelo → Lionardo di Buonarroto Simoni
 
 From Rome, [June 5th, 1546].
 
-#### *To Leonardo di Buonarroto Simoni*,<br />in Florence.
+#### *To Lionardo di Buonarroto Simoni*,<br />in Florence.
 
-<span class="small-caps">Leonardo</span>,—I have had the note of the power of attorney copied out just as it reached me. I have authorised thee to act as my representative, and I send thee herewith the authorisation. Have it examined for thyself, and if it is sufficient for thy purpose, it is sufficient for mine—I have other things to think of besides powers of attorney. Do not write to me again: every time one of thy letters arrives I get an attack of the fever because of the trouble I have to read it! I cannot think where thou has learnt to write. I believe that if thou hadst to write to the greatest donkey in the world thou wouldst write with more care than thou dost to me. Therefore, do not add another to the troubles I have already, for I have enough to content me. Ye will have the power of attorney, so that ye can have it seen into and examined for yourselves; if ye neglect this the loss will be your own.
+<span class="small-caps">Lionardo</span>,—I have had the note of the power of attorney copied out just as it reached me. I have authorised thee to act as my representative, and I send thee herewith the authorisation. Have it examined for thyself, and if it is sufficient for thy purpose, it is sufficient for mine—I have other things to think of besides powers of attorney. Do not write to me again: every time one of thy letters arrives I get an attack of the fever because of the trouble I have to read it! I cannot think where thou has learnt to write. I believe that if thou hadst to write to the greatest donkey in the world thou wouldst write with more care than thou dost to me. Therefore, do not add another to the troubles I have already, for I have enough to content me. Ye will have the power of attorney, so that ye can have it seen into and examined for yourselves; if ye neglect this the loss will be your own.
 
 <span class="small-caps">Michelangelo</span>,  
     in Rome.
@@ -2254,7 +2254,7 @@ From Rome, [September 4th, 1546].
 *To Lionardo di Buonarroto Simoni*,  
 in Florence.
 
-<span class="small-caps">Lionardo</span>,—Thou hast written me a whole treatise about a small matter, and that only annoys me. As to the money, as to the money (*de' danari, de' danari*) thou writest about, consult among yourselves and spend it on what ye most need. I have nothing more to add and no time for writing.
+<span class="small-caps">Lionardo</span>,—Thou hast written me a whole treatise about a small matter, and that only annoys me. As to the money, as to the money (*de’ danari, de’ danari*) thou writest about, consult among yourselves and spend it on what ye most need. I have nothing more to add and no time for writing.
 
 <span class="small-caps">Michelagniolo</span>,  
     in Rome.
@@ -2474,22 +2474,22 @@ On the 12th day of May, 1548.
 <span class="small-caps">Michelagniolo Buonarroti</span>,  
     in Rome.
 
-### Letter 136: Michelagniolo → Leonardo di Buonarroto Simoni
+### Letter 136: Michelagniolo → Lionardo di Buonarroto Simoni
 
 From Rome, [June . . ., 1548].
 
-#### *To Leonardo di Buonarroto Simoni*,<br />in Florence.
+#### *To Lionardo di Buonarroto Simoni*,<br />in Florence.
 
 <span class="small-caps">Lionardo</span>,—I have received a load of Trebbiano, which was exceedingly welcome: nevertheless I repeat that thou art not again to send me anything unless I write, and then I will send the money to pay for what I require. As to the shop I shall be pleased if thou wilt let me know how the matter goes. I have nothing more to add. Commend me to Guicciardino and to Francesca, also to Messer Giovan Francesco.
 
 <span class="small-caps">Michelagniolo</span>,  
     in Rome.
 
-### Letter 137: Michelagniolo → Leonardo di Buonarroto Simoni
+### Letter 137: Michelagniolo → Lionardo di Buonarroto Simoni
 
 From Rome, August 10th, 1548.
 
-#### *To Leonardo di Buonarroto Simoni*,<br />in Florence.
+#### *To Lionardo di Buonarroto Simoni*,<br />in Florence.
 
 <span class="small-caps">Lionardo</span>,—Thou hast written to me saying ye have a farm under consideration valued at 1,300 florins, outside the Porta al Prato. If it be a good thing I think ye ought to secure it at all costs, provided there be no doubts as to the ownership and we be not involved in lawsuits to follow. Have a care that it be not situated where the floods of the Arno can damage it. If thou shouldst hear of any large property for sale, about ten or fifteen miles from Florence,—I mean something costing about three or four thousand crowns—I should like to buy it so that I could secure the revenue myself: for as I have lost the Porto I am now in the position of having to find a source of income that cannot be taken from me, and I would much rather that it were near Florence than anywhere else. I have written to thee of this matter so that when thou hearest of some good thing that is going for about the price I have mentioned thou mayest send me news of it quietly. There is nothing to add. Salute everybody in the house in my name, and commend me to Messer Giovan Francesco.
 
@@ -2513,11 +2513,11 @@ I have nothing to add. Commend me to Messer Giovan Francesco.
 <span class="small-caps">Michelagniolo Buonarroti</span>,  
 in Rome.
 
-### Letter 139: Michelagniolo Buonarroti → Leonardo di Buonarroto Simoni
+### Letter 139: Michelagniolo Buonarroti → Lionardo di Buonarroto Simoni
 
 From Rome, January 18th, 1549.
 
-#### *To Leonardo di Buonarroto Simoni,*<br />in Florence.
+#### *To Lionardo di Buonarroto Simoni,*<br />in Florence.
 
 <span class="small-caps">Lionardo</span>,—The house mentioned in thy letter is, I think thou saidst, the one belonging to the da Gagliano who, as thou sayest, used to live in the Via del Cocomero, on the right-hand side going towards San Marco, near the corner of the Piazza di San Niccolò. If this is the one I know nothing about it. However, go and see it ; if the situation satisfies thee and the house is convenient, take it, but before all things make sure that the title is valid and satisfy thyself that the house is suited to our rank. As to thy marriage, I hear that the two damsels mentioned in my letter are already married. Thou must comfort thyself with the thought that neither was intended for thee : and thou must leave thy future in God’s hands and have faith that He will provide the proper wife for thee. I am an old man, as ye know, and as every hour may be my last and I have yet a little capital—although it is nothing much—I do not wish to lose it, for I got it only as the result of hard work. I have been considering, therefore, whether the money would not be safe in Santa Maria Nuova at Florence until I could decide what to do with it, and so that I could make use of it in case of illness or any other necessity. If it were there it could not be taken from me. Discuss the matter with Gismondo and let me have your opinion.
 
@@ -2563,11 +2563,11 @@ On the 21st day of February, 1549.
 M<span class="small-caps">ICHELAGNIOLO</span> B<span class="small-caps">UONARROTI</span>,  
     in Rome.
 
-### Letter 142: Michelagniolo Buonarroti → Leonardo di Buonarroto Simoni
+### Letter 142: Michelagniolo Buonarroti → Lionardo di Buonarroto Simoni
 
 From Rome, March 15th, 1549.
 
-#### *To Leonardo di Buonarroto Simoni,*<br />in Florence.
+#### *To Lionardo di Buonarroto Simoni,*<br />in Florence.
 
 <span class="small-caps">LIONARDO</span>,—I need not tell thee over again what I have already said in my last letter. As to this dysuria I am suffering from, I have since been very ill on account of it, groaning in pain night and day without sleep and without respite of any kind. According to what the doctors say, they think I am suffering from calculus. As yet they are not sure, but in the meantime I am being treated for that complaint and am encouraged to be hopeful about the result. Nevertheless, old as I am and suffering from so cruel a malady, I must not be too sanguine about their effecting a cure. I have been advised to try the Baths at Viterbo, but it will be impossible to go there until the beginning of May : meanwhile I am filling in the time as best I may, and perhaps I shall be fortunate enough to find the trouble grow less, or to find a good remedy for it. I have much need of God’s assistance at the moment. Tell Francesca, therefore, to intercede for me; and tell her that if she could know how ill I have been she would readily discover that she is not without companions in trouble. In all other respects I am pretty much as I was at thirty years. This illness has crept upon me as the result of incessant discomfort and continued neglect of my health. Patience! Perhaps it will turn out better than I suppose, with God’s help: and if it end otherwise I will let thee know about it. Unless I write to thee myself do not be disturbed by anything thou mayst hear from others. If I am suffering from calculus the doctors tell me the disease is in a very early stage and therefore a small matter; and for this reason, as I have already said, they are very hopeful about it.
 
@@ -2595,11 +2595,11 @@ On the 23rd day of March, 1549.
 
 With regard to the almsgiving, the fifty crowns were employed to enable a daughter of Niccolò Cerretani to enter the Convent of Santa Verdiana, in Florence.
 
-### Letter 144: Michelagniolo Buonarroti → Leonardo di Buonarroto Simoni
+### Letter 144: Michelagniolo Buonarroti → Lionardo di Buonarroto Simoni
 
 From Rome, April 5th, 1549.
 
-#### *To Leonardo di Buonarroto Simoni,*<br />in Florence.
+#### *To Lionardo di Buonarroto Simoni,*<br />in Florence.
 
 <span class="small-caps">Lionardo,</span>—Last week I sent a sum of fifty gold crowns in gold by Urbino to Bettino, who will have the money paid to thee in Florence. I suppose thou wilt already have received it ere this and wilt have done as I said, either on behalf of the Cerretani or someone else, wherever there is the greatest need. Let me know what thou hast done. As to putting my affairs in order as I said in my letter, all I wished to say was that it seemed advisable for me to make a will, if only because I am old and ill. The will is to be after this manner: I leave to Gismondo and to thee all I have, under the following conditions, that Gismondo my brother and thou my nephew are to have an equal interest in all I possess, and that neither shall be able to deal with any portion of it without the consent of the other. Whenever ye are ready to have this drawn up in proper form by a notary I shall be ready to ratify it.
 
@@ -2832,9 +2832,9 @@ On the last day of February, 1551.
 
 From Rome, March 7th, 1551.
 
-### Letter 159: MICHELAGNIOLO → Leonardo di Buonarroto Simoni
+### Letter 159: MICHELAGNIOLO → Lionardo di Buonarroto Simoni
 
-#### *To Leonardo di Buonarroto Simoni,*<br />in Florence.
+#### *To Lionardo di Buonarroto Simoni,*<br />in Florence.
 
 <span class="small-caps">Lionardo</span>,—I have received the pears, that is to say, 97 *bronche*, since that is what ye call them. There is no occasion for me to say more about them. As to the question of thy marriage, I wrote to thee last Saturday expressing my views—that is to say, thou art not to consider the dowry side of the transaction but to seek only for gentle blood, noble birth, a proper bringing up and a healthy body. I cannot say anything more as to whom especially thou shouldest choose, for I know as much about them as a man who has never been in Florence. Somebody spoke to me to-day about a girl belonging to the Alessandri family, but I obtained no precise information concerning her. If I hear any more I will tell thee in my next letter.
 
@@ -2998,7 +2998,7 @@ From Rome, April 22nd, 1553.
 
 #### *To Lionardo di Buonarroto Simoni,*<br />in Florence.
 
-<span class="small-caps">Lionardo</span>,—I learn from thy last letter that the renewed negotiations in connection with Donato Ridolfi's daughter have ended satisfactorily, thanks be to God. I pray that by His grace the marriage may be concluded. With regard to the security for the dowry, I have had the power of attorney drawn up in thy name and am sending it with this letter so that thou canst secure the dowry, 1,500 ducats at seven *lire* the ducat as mentioned by thee, by making it a charge upon whatever portion of my property seemeth to thee most suitable. I have spoken with Messer Lorenzo Ridolfi, and I greeted him in the proper form as well as I was able. I have no more to add at the moment. Thou wilt let me know how the affair proceeds, and I will try and think of some present to send her according to custom.
+<span class="small-caps">Lionardo</span>,—I learn from thy last letter that the renewed negotiations in connection with Donato Ridolfi’s daughter have ended satisfactorily, thanks be to God. I pray that by His grace the marriage may be concluded. With regard to the security for the dowry, I have had the power of attorney drawn up in thy name and am sending it with this letter so that thou canst secure the dowry, 1,500 ducats at seven *lire* the ducat as mentioned by thee, by making it a charge upon whatever portion of my property seemeth to thee most suitable. I have spoken with Messer Lorenzo Ridolfi, and I greeted him in the proper form as well as I was able. I have no more to add at the moment. Thou wilt let me know how the affair proceeds, and I will try and think of some present to send her according to custom.
 
 On the 22nd day of April, 1553.
 
@@ -3026,7 +3026,7 @@ From Rome, May 20th, 1553.
 
 #### *To Lionardo di Buonarroto Simoni,*<br />in Florence.
 
-<span class="small-caps">Lionardo</span>,—From thy last letter I learn that thou hast taken thy wife home and art well pleased with her : also, thou greetest me in her name and sayest that thou hast not as yet given security for the dowry. Thy satisfaction is a source of very great pleasure to me and I think we ought to thank God unceasingly with all our powers. As to securing the dowry, since thou hast not already done this hold thy hand and keep thine eyes open, for trouble always arises from these money matters. I do not understand much about it, but I should suppose all these things ought to have been settled before the bride went to thy house. As to thy greetings in her name, thank her on my behalf and make her a suitable reply by word of mouth, for I should not know how to make one in writing. I should like it to be realised that she is the wife of one of my brother's children, however, but hitherto I was not able to give any proofs because Urbino had not then returned. He came back two days ago, and I shall now be able to demonstrate the relationship. I have been told that a fine string of valuable pearls would be a suitable gift. I have accordingly instructed a friend of Urbino, a jeweller, to find me one and I hope he will be successful : but do not tell her anything about it for the present. If thou wouldst rather I gave her something else, let me know. I have nothing to add. Take care of thine own life ; be considerate and thoughtful, for there are always more widows left in the world than widowers.
+<span class="small-caps">Lionardo</span>,—From thy last letter I learn that thou hast taken thy wife home and art well pleased with her : also, thou greetest me in her name and sayest that thou hast not as yet given security for the dowry. Thy satisfaction is a source of very great pleasure to me and I think we ought to thank God unceasingly with all our powers. As to securing the dowry, since thou hast not already done this hold thy hand and keep thine eyes open, for trouble always arises from these money matters. I do not understand much about it, but I should suppose all these things ought to have been settled before the bride went to thy house. As to thy greetings in her name, thank her on my behalf and make her a suitable reply by word of mouth, for I should not know how to make one in writing. I should like it to be realised that she is the wife of one of my brother’s children, however, but hitherto I was not able to give any proofs because Urbino had not then returned. He came back two days ago, and I shall now be able to demonstrate the relationship. I have been told that a fine string of valuable pearls would be a suitable gift. I have accordingly instructed a friend of Urbino, a jeweller, to find me one and I hope he will be successful : but do not tell her anything about it for the present. If thou wouldst rather I gave her something else, let me know. I have nothing to add. Take care of thine own life ; be considerate and thoughtful, for there are always more widows left in the world than widowers.
 
 On the 20th of May, 1553.
 
@@ -3135,7 +3135,7 @@ in Rome.
 
 *Photo Anderson*
 
-FRESCO OF S. PETER'S CHURCH  
+FRESCO OF S. PETER’S CHURCH  
 *As designed by Michelangelo, in the Biblioteca of the Vatican*
 
 ### Letter 179: Michelagniolo Buonarroti → Giorgio Vasari
@@ -3164,11 +3164,11 @@ Cepperello tells Urbino that he is going to Florence and that the woman who had 
 <span class="small-caps">Michelagniolo Buonarroti</span>,  
     in Rome.
 
-### Letter 181: Michelagniolo Buonarroti → Leonardo di Buonarroto Simoni
+### Letter 181: Michelagniolo Buonarroti → Lionardo di Buonarroto Simoni
 
 From Rome, September 28th, 1555.
 
-#### *To Leonardo di Buonarroto Simoni*,<br />in Florence.
+#### *To Lionardo di Buonarroto Simoni*,<br />in Florence.
 
 <span class="small-caps">Lionardo</span>,—I learn from thy last letter that the Duke [of Florence, Cosimo de’ Medici] has been to see the two models for the façade of San Lorenzo, and that his Lordship has asked for them. I tell thee, thou shouldst have sent them immediately to any place his Lordship desired without writing to me about it first; and thou art to do this with anything we possess, if there is anything of ours he may care to have.
 
@@ -3244,7 +3244,7 @@ From Rome, June 22nd, 1555.
 
 #### *To my dear Messer Giorgio Vasari,*<br />in Florence.
 
-<span class="small-caps">Messer Giorgio, dear friend,</span>—One evening lately I received a visit from a very sensible and worthy young man, that is to say Messer Lionardo [Marinozzi], the Duke's chamberlain, who with much love and affection made me the same offers on behalf of the Duke as I had received in your last letter. I gave him the same answer as I gave you, that is to say I told him to thank the Duke in my name for his generous offers and to express my gratitude in the most suitable words he could find. I told him also to crave permission from His Lordship for me to continue my work at St. Peter’s until I had carried it to such a condition that it could not be altered and given a different form : and I said that if I left it before it had reached that stage I should bring great disaster upon the structure, and at the same time be responsible for a great outrage and a great iniquity. I beg of you, for the love of God and of Saint Peter, to entreat the Duke to permit this ; and commend me to His Lordship. Messer Giorgio, I know you are aware from the manner in which I write that I have reached the twenty-fourth hour of my day, and that no project arises in my brain which hath not the figure of Death graven upon it. God grant that I may keep him waiting for a year or two more.
+<span class="small-caps">Messer Giorgio, dear friend,</span>—One evening lately I received a visit from a very sensible and worthy young man, that is to say Messer Lionardo [Marinozzi], the Duke’s chamberlain, who with much love and affection made me the same offers on behalf of the Duke as I had received in your last letter. I gave him the same answer as I gave you, that is to say I told him to thank the Duke in my name for his generous offers and to express my gratitude in the most suitable words he could find. I told him also to crave permission from His Lordship for me to continue my work at St. Peter’s until I had carried it to such a condition that it could not be altered and given a different form : and I said that if I left it before it had reached that stage I should bring great disaster upon the structure, and at the same time be responsible for a great outrage and a great iniquity. I beg of you, for the love of God and of Saint Peter, to entreat the Duke to permit this ; and commend me to His Lordship. Messer Giorgio, I know you are aware from the manner in which I write that I have reached the twenty-fourth hour of my day, and that no project arises in my brain which hath not the figure of Death graven upon it. God grant that I may keep him waiting for a year or two more.
 
 On the 22nd day of June, 1555.
 
@@ -3280,11 +3280,11 @@ The 23rd day of February, 1556.
 Your <span class="small-caps">Michelagniolo Buonarroti</span>,  
     in Rome.
 
-### Letter 189: Michelagniolo Buonarroti → Leonardo di Buonarroto Simoni
+### Letter 189: Michelagniolo Buonarroti → Lionardo di Buonarroto Simoni
 
 From Rome, March 7th, 1556.
 
-#### *To Leonardo di Buonarroto Simoni,*<br />in Florence.
+#### *To Lionardo di Buonarroto Simoni,*<br />in Florence.
 
 <span class="small-caps">Lionardo</span>,—I learn from thy letter that thou hast arrived safely, which gave me very great pleasure—the more so as thou hast found Cassandra and the others well. I am in the same state as when thou wert here ; and as to getting back what belongs to me, so far I have got nothing but words. I shall keep as quiet as possible and watch the course of events.
 
@@ -3572,11 +3572,11 @@ in Rome.
 
 [P.S.]—Tell Ammannato about this, and commend me to him.
 
-### Letter 207: Michelagniolo Buonarroti → Leonardo di Buonarroto Simoni
+### Letter 207: Michelagniolo Buonarroti → Lionardo di Buonarroto Simoni
 
 From Rome, March [15th], 1560.
 
-#### *To Leonardo di Buonarroto Simoni,*<br />in Florence.
+#### *To Lionardo di Buonarroto Simoni,*<br />in Florence.
 
 <span class="small-caps">Lionardo</span>,—I did not reply to thy last letter because I had no time : I now tell thee I was glad to hear about the baby girl, because as we are alone in the world it would be a good thing if we could contract an advantageous alliance with some other family. Keep this matter ever in thy mind, for when that time comes I shall no longer be here. I have written telling thee to come to Rome; as I have already said, I will let thee know when thou art to set out. I may add that the greatest of all my worries in Rome is the answering of letters.
 
@@ -3712,7 +3712,7 @@ With this short note the letters of Michelangelo come to an end, at least so far
 [^fn-p0136-1]: (*) If Milanesi is correct in ascribing this letter to the year 1516, Michelangelo evidently changed his mind with regard to Pietro d’Urbano, as we find him later on not only in the artist’s service, but treated with the utmost confidence.
 [^fn-p0140-1]: (*) For the façade of San Lorenzo.
 [^fn-p0140-2]: (†) Cardinal Giulio de’ Medici, afterwards Pope Clement VII.
-[^fn-p0141-1]: (*) With Leonardo di Cagione and Giandomenico di Marchiò.
+[^fn-p0141-1]: (*) With Lionardo di Cagione and Giandomenico di Marchiò.
 [^fn-p0142-1]: (*) Pier Fantini was a doctor who not only gave “professional attendance ” without charging his patients any fee, but also supplied ointments and other medicaments for nothing.
 [^fn-p0145-1]: (*) The tomb of Julius.
 [^fn-p0152-1]: (*) That is to say, the opening of the new quarries which threatened the monopoly of the Carraresi.
@@ -3727,23 +3727,23 @@ With this short note the letters of Michelangelo come to an end, at least so far
 [^fn-p0170-1]: (*) “Av(v)iamento.” This word cannot refer to a “road,” as some translators have supposed. The artist evidently refers to the opening of the quarries themselves, and it is clear from his letters of April 2nd and 18th, 1518, that the road from Seravezza to the sea was being constructed by order of the Consoli dell’ Arte della Lana and the Overseers of Santa Maria del Fiore.
 [^fn-p0174-1]: (*) Stefano di Tommaso, originally an illuminator of manuscripts or miniature painter, but subsequently acting as an architect. He carried out the actual construction of the Sacristy in San Lorenzo.
 [^fn-p0178-1]: (*) Leo X. died on December 1st, 1521, and was succeeded by Adrian VI., who died September 14th, 1523. Clement VII.—the Cardinal de’ Medici so frequently mentioned in these letters—was the next Pope. It would seem that the Pope here referred to was Adrian VI.
-[^fn-p0181-1]: (*) The cartoon for the Battle of Pisa. In 1503 Piero Soderini, *gonfaloniere* of Florence, commissioned Michelangelo and Leonardo da Vinci to paint each of them one-half of the Sala Grande of the Palazzo Vecchio. The statues of the twelve apostles were commissioned on April 24th, 1503. Only one of these figures was even begun, the St. Matthew, which consists of a hazy outline now preserved in the Accademia delle Belle Arti at Florence.
+[^fn-p0181-1]: (*) The cartoon for the Battle of Pisa. In 1503 Piero Soderini, *gonfaloniere* of Florence, commissioned Michelangelo and Lionardo da Vinci to paint each of them one-half of the Sala Grande of the Palazzo Vecchio. The statues of the twelve apostles were commissioned on April 24th, 1503. Only one of these figures was even begun, the St. Matthew, which consists of a hazy outline now preserved in the Accademia delle Belle Arti at Florence.
 [^fn-p0184-1]: (*) Atalante di Manetto Migliorotti.
 [^fn-p0185-1]: (*) Cardinal Lionardo Grosso Della Rovere, nephew of Julius II. The contract here referred to was made on July 8th, 1516, and stipulated that the tomb was to be made according to a new design within a period of nine years. Michelangelo was to receive 16,500 ducats, this sum including the 3,500 already received.
 [^fn-p0188-1]: (*) With respect to the tomb of Julius.
 [^fn-p0189-1]: (*) The Rector of the Guild of Judges and Notaries.
-[^fn-p0194-1]: (*) The Tombs of Pius II. and Pius III. were at that time in St. Peter's, but have since been removed to the church of Sant' Andrea della Valle.
+[^fn-p0194-1]: (*) The Tombs of Pius II. and Pius III. were at that time in St. Peter’s, but have since been removed to the church of Sant’ Andrea della Valle.
 [^fn-p0201-1]: (*) These Captains are, of course, the famous seated figures which are placed above the tombs in the Sacristy of San Lorenzo.
 [^fn-p0205-1]: (*) Bartolommea della Casa. The widow of Bernardo Mini here mentioned was the mother of Antonio Mini, Michelangelo’s chief assistant at this time.
 [^fn-p0205-2]: (†) The *barile* was equal in value to a *giulio*.
 [^fn-p0209-1]: (*) The *staio* was equal to about a bushel ; the *moggio* represented a rather smaller quantity.
 [^fn-p0213-1]: (*) As a fine for his desertion in 1529.
 [^fn-p0216-1]: (*) Francesca, the daughter of Buonarroto, who, as we have seen, was placed by Michelangelo in the convent at Boldrone at her father’s death.
-[^fn-p0225-1]: (*) Francesco degli Amadori, of Urbino Michelangelo's faithful servant and friend for twenty-five years.
+[^fn-p0225-1]: (*) Francesco degli Amadori, of Urbino Michelangelo’s faithful servant and friend for twenty-five years.
 [^fn-p0244-1]: (*) The marble, that is, which lay in Michelangelo’s house in the Via Mozzi in Florence.
 [^fn-p0245-1]: (*) A proposed bust of Cosimo de’ Medici, Duke of Florence.
 [^fn-p0248-1]: (*) Lionardo’s brother-in-law, as already noted.
-[^fn-p0253-1]: (*) (<sup>*</sup>) Alessandro Vellutello. His *Comento alla Divina Commedia* was published in Venice in 1544, by Marcolini.
+[^fn-p0253-1]: (*) Alessandro Vellutello. His *Comento alla Divina Commedia* was published in Venice in 1544, by Marcolini.
 [^fn-p0255-1]: (*) “Non per averle in casa, ma per essere io in casa loro.”
 [^fn-p0257-1]: (*) Michelangelo had been ill, and the letter from this point is continued by Luigi del Riccio. He was nursed in the Palace of the Strozzi, and it was chiefly due to Riccio’s care that he recovered, although the news of his death had already been sent to Florence.
 [^fn-p0277-1]: (*) Thus repeated in the original.
@@ -3755,14 +3755,14 @@ With this short note the letters of Michelangelo come to an end, at least so far
 [^fn-p0334-1]: (*) See pp. 260, 262, 281.
 [^fn-p0334-2]: (†) The Laurenziana, in Florence.
 [^fn-p0345-1]: (*) Bastiano Malenotti of San Gimignano, who entered Michelangelo’s service in place of the lately deceased Francesco da Urbino.
-[^fn-p0347-1]: (*) (<sup>*</sup>) Lionardo Marinozzi of Ancona. He was Cosimo de’ Medici’s Chamberlain, as already noted.
+[^fn-p0347-1]: (*) Lionardo Marinozzi of Ancona. He was Cosimo de’ Medici’s Chamberlain, as already noted.
 [^fn-p0348-1]: (*) This is the model now preserved in the *Archivio della Fabbrica di San Pietro*.
 [^fn-p0349-1]: (*) The little son of Urbino, Michelangelo’s god-child.
 [^fn-p0351-1]: (*) *I.e.*, Lionardo is to go to Rome if Michelangelo does not go to Florence.
 [^fn-p0352-1]: (*) See the Letter to Lionardo Buonarroti, dated February 13th, 1557, p. 299.
 [^fn-p0355-1]: (*) Realdo Colombo, a celebrated doctor of the day.
 [^fn-p0364-1]: (*) Bartolomeo Ammannato married Laura, the daughter of Giovanni Antonio Battiferro.
-[^fn-p0366-1]: (*) (<sup>*</sup>) *All’ Illustrissimo e reverendissimo signore et patrone colendissimo il signor Cardinale di Carpi.* This magnificent form of address must surely have been intended ironically by Michelangelo.
+[^fn-p0366-1]: (*) *All’ Illustrissimo e reverendissimo signore et patrone colendissimo il signor Cardinale di Carpi.* This magnificent form of address must surely have been intended ironically by Michelangelo.
 [^fn-p0369-1]: (*) The fifteen statues which, in 1501, Michelangelo undertook to carve for the Piccolomini Chapel in the Cathedral at Siena,
 
 ## INDEX

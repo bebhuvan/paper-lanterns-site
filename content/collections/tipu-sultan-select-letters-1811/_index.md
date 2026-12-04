@@ -22,19 +22,19 @@
  "language": "en",
  "text_direction": "ltr",
  "counts": {
-  "letters": 436,
+  "letters": 438,
   "notes": 1300,
   "pages": 670,
   "dated_letters": 49
  },
  "provenance_tier": "community",
  "quality": {
-  "score": 74.0,
+  "score": 87.5,
   "out_of": 100.0,
   "pillars": [
    {
     "key": "text",
-    "score": 15.0,
+    "score": 20.0,
     "out_of": 30.0
    },
    {
@@ -44,7 +44,7 @@
    },
    {
     "key": "notes",
-    "score": 9.0,
+    "score": 17.5,
     "out_of": 20.0
    },
    {
@@ -58,14 +58,14 @@
     "out_of": 10.0
    }
   ],
-  "flagged": 196,
+  "flagged": 80,
   "blockers": 0
  },
  "proof": {
   "total_pages": 670,
   "p1_proofed": 0,
   "verified": 0,
-  "machine_reread": 53
+  "machine_reread": 56
  },
  "page_kinds": "ffffffffLLLffffffffffffffffffffffffffffffffffffffffffffffff.LLnnnLLLnnLLLLLLLnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnLLnnnLLLLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnLLLLLLLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnLLnLLLLLLLLLLLnLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnnnnnLLnnnnaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaiiiiiiiiii",
  "page_runs": [
@@ -257,7 +257,7 @@
    "label": "SELECT LETTERS, &c. &c",
    "kind": "epistolary_part",
    "start": 61,
-   "end": 551
+   "end": 550
   },
   {
    "label": "APPENDIX",
@@ -297,7 +297,7 @@
   ]
  ],
  "periods": [],
- "unperiodised_count": 436,
+ "unperiodised_count": 438,
  "frontispiece": {},
  "title_page": {
   "page": 7,
@@ -307,27 +307,27 @@
   {
    "format": "epub",
    "file": "tipu-sultan-select-letters-1811.epub",
-   "bytes": 655145,
-   "sha256": "0c3c7ea45466d0f68c262d9cef5ed26d538568f93356b0f7b78df1dcef965378"
+   "bytes": 654056,
+   "sha256": "35f3cb0865c35644a55005a74d207b165affbcf42c8c1e069d26baf0d819e494"
   },
   {
    "format": "markdown",
    "file": "tipu-sultan-select-letters-1811.md",
-   "bytes": 1406928,
-   "sha256": "b92b872bbb7238ab05f51bb360a62d813af6bc9ad20c4b51eafad3861b1470f8"
+   "bytes": 1405724,
+   "sha256": "e42c8aba90e2f22b8cf924c6bc9910ed50d77920cb63891074388e6369670f82"
   },
   {
    "format": "tei",
    "file": "tipu-sultan-select-letters-1811.tei.xml",
-   "bytes": 2050703,
-   "sha256": "e26e1afce25915c4531d26115a66aaeb9ee6793bfa6dd3f9d5e02a41f2108f05"
+   "bytes": 2049968,
+   "sha256": "012c46586acb96b807fdf781fa7b6e756a717127b903d3deb16b460789e153f0"
   }
  ],
  "scan_base": "https://archive.org/download/selectlettersoft00tipu/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-v1",
-  "compiled_at": "2026-11-28T16:32:18Z",
-  "source_ast_sha256": "8a589f75dc85183b4962fb33ee2756afb725985ffc7cb78b7b82e69157532fb5",
+  "compiled_at": "2026-12-02T06:52:40Z",
+  "source_ast_sha256": "cf93836a429c674c034c952ed89f278aa735140a49bcbe92fa5bfd103947b841",
   "hugo_renderer_version": "1.0.0"
  }
 }

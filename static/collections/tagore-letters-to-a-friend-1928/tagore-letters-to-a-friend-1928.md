@@ -2,7 +2,7 @@
 
 - **Author / Editor**: Rabindranath Tagore, C. F. Andrews (ed.)
 - **Year**: 1928
-- **Letters**: 115
+- **Letters**: 114
 - **Pages**: 212
 
 ## Front Matter
@@ -41,11 +41,11 @@ UNWIN BROTHERS, LTD., WOKING</span>
 
 It is a pleasure to me to thank Mr. Ramananda Chatterjee, editor of the *Modern Review*, and Mr. S. Ganesan, publisher, Madras, for permission to use the letters included in this volume, which have already appeared in India. I would also thank Messrs. Macmillan for leave to quote in full the poem on page 52, and Mr. Kelk for his kind help in proof correction.
 
-With the Poet's sanction, this volume has been dedicated to the memory of my own dear friend and fellow-worker at Santiniketan, William Winstanley Pearson. He accompanied me on journeys undertaken with Rabindranath Tagore in different parts of the world, and also was my companion when I travelled with him alone to South Africa, Australia, New Zealand and Fiji. He was with the Poet in Europe and America at the time when many of these letters were written, and is often referred to in them. His death, owing to a railway accident in Italy in 1923—just when he was at the height of his powers of service and love—has made the fellowship between East and West, for which Santiniketan stands, doubly sacred to us all. He had two homes, one in Manchester and one at Santiniketan, both of them very dear to him. In each his memory is still fresh after the lapse of years.
+With the Poet’s sanction, this volume has been dedicated to the memory of my own dear friend and fellow-worker at Santiniketan, William Winstanley Pearson. He accompanied me on journeys undertaken with Rabindranath Tagore in different parts of the world, and also was my companion when I travelled with him alone to South Africa, Australia, New Zealand and Fiji. He was with the Poet in Europe and America at the time when many of these letters were written, and is often referred to in them. His death, owing to a railway accident in Italy in 1923—just when he was at the height of his powers of service and love—has made the fellowship between East and West, for which Santiniketan stands, doubly sacred to us all. He had two homes, one in Manchester and one at Santiniketan, both of them very dear to him. In each his memory is still fresh after the lapse of years.
 
-Any profit from this book will be devoted to the Pearson Memorial Hospital at Santiniketan, which is open to our neighbours, the Santal aboriginals, as well as to the members of the Asram. Willie Pearson's great joy at Santiniketan was to visit these Santal villagers along with the boys of the Asram. He built a school and a well for them and did other acts of service. There could be no more suitable way of preserving his memory than such a hospital.
+Any profit from this book will be devoted to the Pearson Memorial Hospital at Santiniketan, which is open to our neighbours, the Santal aboriginals, as well as to the members of the Asram. Willie Pearson’s great joy at Santiniketan was to visit these Santal villagers along with the boys of the Asram. He built a school and a well for them and did other acts of service. There could be no more suitable way of preserving his memory than such a hospital.
 
-In conclusion, my special thanks are due to Muirhead Bone and Mukul Dey for their kindness in allowing me to use their drypoint etchings, and to William Rothenstein for the facsimile of the Poet's handwriting. They all shared with me the friendship of Willie Pearson, to whose memory this book is dedicated.
+In conclusion, my special thanks are due to Muirhead Bone and Mukul Dey for their kindness in allowing me to use their drypoint etchings, and to William Rothenstein for the facsimile of the Poet’s handwriting. They all shared with me the friendship of Willie Pearson, to whose memory this book is dedicated.
 
 C. F. <span class="small-caps">Andrews</span>
 
@@ -94,7 +94,7 @@ INDEX    194
 
 **<span class="small-caps">Facing Page</span>**
 
-<span class="small-caps">Facsimile of Tagore's Mss.</span> 32
+<span class="small-caps">Facsimile of Tagore’s Mss.</span> 32
 
 <span class="small-caps">Etching of Rabindranath Tagore</span> 80  
 *From the drypoint by Mukul Dey*
@@ -114,7 +114,7 @@ In Bengal it was the shock of the Western civilization that startled the East in
 
 ### II
 
-Early in the nineteenth century the burning question in Bengal was whether the spread of the English language should be encouraged or not. Macaulay's famous minute, written in 1835, fixed the English tongue as the medium for higher education. “Never on earth,” writes Sir John Seeley, “was a more momentous question discussed.” The phrase is an arresting one, and appears a palpable exaggeration until we understand the issues involved, not only for Bengal, but for every country in the East.
+Early in the nineteenth century the burning question in Bengal was whether the spread of the English language should be encouraged or not. Macaulay’s famous minute, written in 1835, fixed the English tongue as the medium for higher education. “Never on earth,” writes Sir John Seeley, “was a more momentous question discussed.” The phrase is an arresting one, and appears a palpable exaggeration until we understand the issues involved, not only for Bengal, but for every country in the East.
 
 Macaulay won the victory. Nevertheless, some of his premises were unsound and his conclusions inaccurate. He poured contempt on the Sanskrit Classics; he treated Bengali literature as useless. In expressing these opinions he committed egregious blunders. Yet, strangely enough, in spite of his narrow outlook, his practical insight was not immediately at fault. The hour for the indigenous revival had not yet come. A full shock from without was needed, and the study of English gave the shock required.
 
@@ -122,7 +122,7 @@ But the new life which first appeared was not altogether healthy. It led immedia
 
 #### III
 
-The one outstanding personality, whose presence saved Bengal at this crisis, was the great Raja Ram Mohun Roy. Towering above his contemporaries, solitary and majestic, this extraordinary genius seems to have measured accurately the force of every new current as it flowed quickly past, and to have steered his own course with an almost unerring precision. As practical as Macaulay, he was no mere opportunist. He was a true prophet, and had the prophet's sacred fire of enthusiasm. On the literary side he was one of the most ardent promoters of the new Western learning, and eagerly helped forward Macaulay's programme. But the best energies of his marvellously full life were directed to re-create in the heart of the Bengali people that true reverence for the Indian past which should lead to a revival of their own Sanskrit Classics. Above all, he did not despise his Bengali mother-tongue, but brought it back into full literary use.
+The one outstanding personality, whose presence saved Bengal at this crisis, was the great Raja Ram Mohun Roy. Towering above his contemporaries, solitary and majestic, this extraordinary genius seems to have measured accurately the force of every new current as it flowed quickly past, and to have steered his own course with an almost unerring precision. As practical as Macaulay, he was no mere opportunist. He was a true prophet, and had the prophet’s sacred fire of enthusiasm. On the literary side he was one of the most ardent promoters of the new Western learning, and eagerly helped forward Macaulay’s programme. But the best energies of his marvellously full life were directed to re-create in the heart of the Bengali people that true reverence for the Indian past which should lead to a revival of their own Sanskrit Classics. Above all, he did not despise his Bengali mother-tongue, but brought it back into full literary use.
 
 ### IV
 
@@ -136,7 +136,7 @@ By the middle of the nineteenth century, owing to these initial movements, a cre
 
 #### V
 
-This Bengal Renaissance bears on its surface the marks of conflict between the new Western learning and the revived Sanskrit Classics. Toru Dutt, the fairest and frailest flower among the writers, composed her songs only in English; but the fragrance of the Sanskrit past pervades all her works and makes them a national possession. Michael Dutt began by writing English verse; but he abandoned this, while his literary powers were still at their height, and composed his later poems in a wonderfully sonorous and majestic Bengali metre. He has been called the Milton of the Bengal revival. Bankim's novels carry back the mind at every turn to the romance writers in the West. We can almost feel behind them the zest with which young Bengal explored their new-found treasures.
+This Bengal Renaissance bears on its surface the marks of conflict between the new Western learning and the revived Sanskrit Classics. Toru Dutt, the fairest and frailest flower among the writers, composed her songs only in English; but the fragrance of the Sanskrit past pervades all her works and makes them a national possession. Michael Dutt began by writing English verse; but he abandoned this, while his literary powers were still at their height, and composed his later poems in a wonderfully sonorous and majestic Bengali metre. He has been called the Milton of the Bengal revival. Bankim’s novels carry back the mind at every turn to the romance writers in the West. We can almost feel behind them the zest with which young Bengal explored their new-found treasures.
 
 But the strength of the period consisted in this, that the writers, amid all their passionate and devoted study of English, remained true to the ancient Indian ideal. They remembered the rock from whence they were hewn. They did not despise their own birthright. Not only the language, but also the subjects, of this new literature were brought more in touch with the people. The village life of Bengal, which had tended to fall into the background, gained a new appreciation. The mediæval as well as the classical times were laid under contribution for subject-matter. The commanding ideal at last rose up before the minds of men, to build a truly national literature and art out of the living stones of indigenous poetry, music and song.
 
@@ -178,7 +178,7 @@ He was lodging in the upper room of a house just outside the entrance to South K
 
 He first told me about his father—how all the household became still and hushed when he was present in the house, as if anxious not to disturb his meditations.
 
-He spoke to me, also, about his mother, who had died when he was quite young. As he saw her face for the last time on earth, calm and beautiful in death, it awakened in him no childish terror, nor even wonder; all seemed so peaceful and natural. It was only later, as he grew older, that he learnt Death's inner meaning.
+He spoke to me, also, about his mother, who had died when he was quite young. As he saw her face for the last time on earth, calm and beautiful in death, it awakened in him no childish terror, nor even wonder; all seemed so peaceful and natural. It was only later, as he grew older, that he learnt Death’s inner meaning.
 
 The account he gave me of his own life in early childhood was as follows:—
 
@@ -216,7 +216,7 @@ But when I reached the Himalayas the vision all departed. That was my mistake. I
 
 The volume of lyrics called *Morning Songs* was the direct outcome of this time of ecstatic early vision. There is a romantic longing to know intimately the secret of the beauty of the world. But as yet he had not the deep-laid basis of practical experience whereon to build. His first lyrics, therefore, are mainly in the realm of imagination, and not closely related to common human experience.
 
-But outer circumstances, as well as his own inner spirit, prevented the young writer from remaining too long in that enchanted garden of the soul. His father, seeing his son's remarkable genius, very wisely insisted that he should leave Calcutta and go down to the banks of the Ganges in order to supervise there the family estate. This work brought him into closest touch with the village life of Bengal. He had to deal each day with the practical affairs of men, and to understand and appreciate the elemental hopes and fears of mankind, stripped of all convention. To his own good fortune, also, as a poet, his joy in communing with Nature found at the same time its fullest and freest expression. During pauses in his active business life he would live all alone on the sand-flats of the Ganges, moving up and down from village to village in his boat.
+But outer circumstances, as well as his own inner spirit, prevented the young writer from remaining too long in that enchanted garden of the soul. His father, seeing his son’s remarkable genius, very wisely insisted that he should leave Calcutta and go down to the banks of the Ganges in order to supervise there the family estate. This work brought him into closest touch with the village life of Bengal. He had to deal each day with the practical affairs of men, and to understand and appreciate the elemental hopes and fears of mankind, stripped of all convention. To his own good fortune, also, as a poet, his joy in communing with Nature found at the same time its fullest and freest expression. During pauses in his active business life he would live all alone on the sand-flats of the Ganges, moving up and down from village to village in his boat.
 
 > Sometimes (he told me) I would pass many months absolutely alone without speaking, till my own voice grew thin and weak through lack of use. I used to write from my boat the stories of the village life which I had witnessed in the course of my work, and put into written words the incidents and conversations which I had heard. This was my “short-story” period; and some think these stories better than the lyrics which I had written before.
 
@@ -224,7 +224,7 @@ It was during this long residence at Shileida that the deepest love for Bengal, 
 
 ### V
 
-Rabindranath Tagore dated the next stage in his literary life from the time when he went to Santiniketan Asram from Shileida. He left his father's estate; and there seemed to come to him the strongest impression that a new period of adventure was about to arrive in his life. He anticipated some change, for which these quiet unbroken years in the country had been a preparation. Slowly there came to him the clear call to give up his life more wholly for his country. He first went to Calcutta in order to found a school, and afterwards to Santiniketan with the same object. On his arrival at Santiniketan, to take up this new work, he was handicapped for want of funds. “I sold my books,” he said to me pathetically.
+Rabindranath Tagore dated the next stage in his literary life from the time when he went to Santiniketan Asram from Shileida. He left his father’s estate; and there seemed to come to him the strongest impression that a new period of adventure was about to arrive in his life. He anticipated some change, for which these quiet unbroken years in the country had been a preparation. Slowly there came to him the clear call to give up his life more wholly for his country. He first went to Calcutta in order to found a school, and afterwards to Santiniketan with the same object. On his arrival at Santiniketan, to take up this new work, he was handicapped for want of funds. “I sold my books,” he said to me pathetically.
 
 > I sold all my books, my copyrights, everything I had, in order to carry on the school. I cannot possibly tell you what a struggle it was, and what difficulties I had to go through. At first the object in view was purely patriotic, but later on it grew more spiritual. Then, in the very midst of all these outer difficulties and trials, there came the greatest change of all, the true *Varsha Sesha,*[^fn-p0031-1] the change in my own inner life.
 
@@ -248,7 +248,7 @@ In another letter, which he wrote earlier to me, dealing with the meeting of the
 
 > This meeting of the races affords the greatest of all problems that men have ever been asked to solve. It is, I believe, the one question of the present age, and we must be prepared to go through the martyrdom of suffering and humiliation till the victory of God in man is achieved.
 
-Since *Gitanjali* was written, Rabindranath Tagore has been facing, day by day, these larger international questions and casting aside altogether that narrower nationalism which for one period in his life had affected his own songs. He has attempted, also, to comprehend the inner harmony of his own life's work and to read its deeper meaning. The stage of philosophy has been reached by the Poet. Yet his lyrical powers seem in no way to be diminished. The fountain of song is still sending forth new streams.
+Since *Gitanjali* was written, Rabindranath Tagore has been facing, day by day, these larger international questions and casting aside altogether that narrower nationalism which for one period in his life had affected his own songs. He has attempted, also, to comprehend the inner harmony of his own life’s work and to read its deeper meaning. The stage of philosophy has been reached by the Poet. Yet his lyrical powers seem in no way to be diminished. The fountain of song is still sending forth new streams.
 
 #### VII
 
@@ -271,7 +271,7 @@ No, you are no mere picture!
 
 Rabindranath Tagore
 
-Facsimile of the poet's hand writing
+Facsimile of the poet’s hand writing
 
 ### A LIST OF INDIAN PLACES, WORDS,<br />AND PHRASES WITH THEIR MEANING
 
@@ -349,7 +349,7 @@ Long before any news reached us about the World War that was impending, and befo
 > Life sits in the chariot crowned by Death.  
 > Bring out your tribute to him of all that you have.
 
-Looking back now on that period, when humanity was suddenly torn in pieces by internecine war, it seems certain to me that the Poet's highly sensitive nature had made him feel dimly beforehand the tragedy which was about to happen. In no other way can I account for his intense mental suffering.
+Looking back now on that period, when humanity was suddenly torn in pieces by internecine war, it seems certain to me that the Poet’s highly sensitive nature had made him feel dimly beforehand the tragedy which was about to happen. In no other way can I account for his intense mental suffering.
 
 ### Letter 1: Rabindranath Tagore
 
@@ -357,7 +357,7 @@ Looking back now on that period, when humanity was suddenly torn in pieces by in
 
 I am so glad to know that you are now in Santiniketan. It is impossible to describe to you my longing to join you there. The time has come at last when I must leave England; for I find that my work here in the West is getting the better of me. It is taking up too much of my attention and assuming more importance than it actually possesses. Therefore I must, without delay, go back to that obscurity where all living seeds find their true soil for germination.
 
-This morning I am going to take a motor-ride to Rothenstein's country house, and if I delay any longer I may not have time to write to my other correspondents by this mail, so I must close this letter.
+This morning I am going to take a motor-ride to Rothenstein’s country house, and if I delay any longer I may not have time to write to my other correspondents by this mail, so I must close this letter.
 
 ### Letter 2: Rabindranath Tagore
 
@@ -402,13 +402,13 @@ To try to benefit others, and yet not to have enough of oneself to give others, 
 
 <span class="small-caps">Santiniketan</span>, *May 10th*, 1914
 
-When are you coming to stay with me in the Hills? I am afraid you are passing through a great deal of worry, and you are in need of a good rest. I won't let you work during this vacation. We must have no particular plans for our holidays. Let us agree to waste them utterly, until laziness proves to be a burden to us. Just for a month or so we can afford to be no longer useful members of society. The cultivation of usefulness produces an enormous amount of failure, simply because in our avidity we sow seeds too closely.
+When are you coming to stay with me in the Hills? I am afraid you are passing through a great deal of worry, and you are in need of a good rest. I won’t let you work during this vacation. We must have no particular plans for our holidays. Let us agree to waste them utterly, until laziness proves to be a burden to us. Just for a month or so we can afford to be no longer useful members of society. The cultivation of usefulness produces an enormous amount of failure, simply because in our avidity we sow seeds too closely.
 
 ### Letter 7: Rabindranath Tagore
 
 <span class="small-caps">Ramgarh</span>, *May 14th*, 1914
 
-Here I feel that I have come to the place that I needed most in all the world. I hated to be disloyal to the plains of Bengal, where the earth lies so meek and unobtrusive, leaving the sky to the undisputed dominion of all the horizons. But happily the poet's heart is inconstant; it is easily won; and to-day I am already bending my knees to Father Himalaya asking pardon for keeping aloof for so long in blind distrust.
+Here I feel that I have come to the place that I needed most in all the world. I hated to be disloyal to the plains of Bengal, where the earth lies so meek and unobtrusive, leaving the sky to the undisputed dominion of all the horizons. But happily the poet’s heart is inconstant; it is easily won; and to-day I am already bending my knees to Father Himalaya asking pardon for keeping aloof for so long in blind distrust.
 
 The hills all round seem to me like an emerald vessel brimming over with peace and sunshine. The solitude is like a flower spreading its petals of beauty and keeping its honey of wisdom at the core of its heart. My life is full. It is no longer broken and fragmentary.
 
@@ -424,7 +424,7 @@ I have found myself since I came here, and I am filled with the wonder that the 
 
 <span class="small-caps">Ramgarh</span>, *May 17th*, 1914
 
-To-day is my father's birthday anniversary. We have just had our morning prayer, and my mind is full. It is a stormy morning, dark and threatening, with an occasional burst of pallid light. It seems like the symbol of a spiritual new birth. I have been experiencing the feeling of a great expectation, although it has also its elements of very great suffering. To be born naked in the heart of the eternal Truth; to be able to feel with my entire being the life-throb of the universal heart—that is the cry of my soul. I tell you all this, so that you may understand what I am passing through and may help me when the occasion arrives.
+To-day is my father’s birthday anniversary. We have just had our morning prayer, and my mind is full. It is a stormy morning, dark and threatening, with an occasional burst of pallid light. It seems like the symbol of a spiritual new birth. I have been experiencing the feeling of a great expectation, although it has also its elements of very great suffering. To be born naked in the heart of the eternal Truth; to be able to feel with my entire being the life-throb of the universal heart—that is the cry of my soul. I tell you all this, so that you may understand what I am passing through and may help me when the occasion arrives.
 
 Do take care of yourself and get well, so as to be fit to fight your own battle with renewed strength and hope.
 
@@ -468,7 +468,7 @@ I had been struggling, during these last few days, in a world where shadows held
 
 To-day I feel as sound as these mountain oaks, ready to store my share of light from the sky and joyfully try my strength with the storm when it comes. Again I feel that I must have all my interests alive, grow on all sides, and enter into various relations with the world, keeping my body and mind fully awake.
 
-Harmony is difficult when one's own nature is complicated; when the strings in the *vina* are numerous and each one claims its right to be tuned.
+Harmony is difficult when one’s own nature is complicated; when the strings in the *vina* are numerous and each one claims its right to be tuned.
 
 But I know life is simple, however complex the organism may be; and everything goes to pieces when the living truth of the central simplicity is lost.
 
@@ -530,7 +530,7 @@ Our school is a living body. The smallest of us must feel that all its problems 
 
 Critics and detectives are naturally suspicious. They scent allegories and bombs where there are no ‘such abominations. It is difficult to convince them of our innocence.
 
-With regard to the criticism of my play, *The King of the Dark Chamber*, that you mention in your letter, the human soul has its inner drama, which is just the same as anything else that concerns Man, and Sudarshana is not more an abstraction than Lady Macbeth, who might be described as an allegory representing the criminal ambition in man's nature. However, it does not matter what things are, according to the rules of the critics. They are what they are, and therefore difficult of classification.
+With regard to the criticism of my play, *The King of the Dark Chamber*, that you mention in your letter, the human soul has its inner drama, which is just the same as anything else that concerns Man, and Sudarshana is not more an abstraction than Lady Macbeth, who might be described as an allegory representing the criminal ambition in man’s nature. However, it does not matter what things are, according to the rules of the critics. They are what they are, and therefore difficult of classification.
 
 Ramgarh is said to be not unfavourable for wintering; and this it is that has induced me to try to go there for quiet during the next few months till it becomes decently warm and comfortable. But it is a secret of mine, and you must not let it out. Whatever may happen, I must remain beyond the reach of correspondence. I need to be entirely alone. By going to an inaccessible region, I shall escape anniversary meetings, addresses and conferences, and other evils that the flesh is *not* heir to, but which, all the same, fasten upon it without ceremony. It is wicked of me to be away when you are returning to the Asram after your illness; but I feel that you will have a better opportunity of coming closer to the boys and teachers if I am not there, and that will compensate you for my absence.
 
@@ -546,7 +546,7 @@ Our boys have no right to choose this form of self-sacrifice—just as they are 
 
 <span class="small-caps">Allahabad</span>, *December 18th*, 1914
 
-I feel happy to imagine you lost in the sunny blue and the silent green of our Asram, and I am glad that we have had our talk together before you left. I know from my own experience that our Asram will give you the peaceful detachment of mind needed so much for bringing oneself face to face with one's own inner being and the deeper reality of the world.
+I feel happy to imagine you lost in the sunny blue and the silent green of our Asram, and I am glad that we have had our talk together before you left. I know from my own experience that our Asram will give you the peaceful detachment of mind needed so much for bringing oneself face to face with one’s own inner being and the deeper reality of the world.
 
 You must have recognized by this time that I have something elusive in me, which eludes myself not less than others. Because of this element in my nature, I have to keep my environments free and open, fully to make room in my life for the Undreamt-of who is expected every moment. Believe me, I have a strong human sympathy, yet I can never enter into such relations with others as may impede the current of my life, which flows through the darkness of solitude beyond my ken. I can love, but I have not that which is termed by phrenologists “adhesiveness”; or to be more accurate, I have a force acting in me, jealous of all attachments, a force that ever tries to win me for itself, for its own hidden purpose.
 
@@ -587,7 +587,7 @@ When they had struck thee and thou wert pained, it
     “Take thy sword, O my Lover, and judge them!”  
 Ah, but thy justice was vigilant.
 
-A mother's tears were shed on their insolence; the imperishable faith of a lover hid their spears of rebellion in its own wounds.  
+A mother’s tears were shed on their insolence; the imperishable faith of a lover hid their spears of rebellion in its own wounds.  
 Thy judgement was in the mute pain of sleepless love; in the blush of the chaste; in the tears of the night of the desolate; in the pale morning light of forgiveness.
 
 O Terrible, they in their reckless greed climbed thy gate at night, breaking into thy storehouse to rob thee.  
@@ -606,7 +606,7 @@ I could feel from your last letters, hastily written, that you were depressed. Y
 
 <span class="small-caps">Calcutta</span>, *January 29th*, 1915
 
-I don't like to frighten you with news of my ill-health, but it must be given to justify my absence from the Asram. I feel that I am on the brink of a breakdown. Therefore I must take flight to the solitude of the Padma. I need rest and the nursing of Nature.
+I don’t like to frighten you with news of my ill-health, but it must be given to justify my absence from the Asram. I feel that I am on the brink of a breakdown. Therefore I must take flight to the solitude of the Padma. I need rest and the nursing of Nature.
 
 If you ever have a relapse of your illness, do not despair. Try not to fret, or to strain, but to give yourself up to sleep. We must not force ourselves to be too conscious, even of God—our spirit cannot bear it. Depression comes very often from repletion. Our subconscious nature must have sufficient time to store up what our conscious nature requires.
 
@@ -614,7 +614,7 @@ If you ever have a relapse of your illness, do not despair. Try not to fret, or 
 
 <span class="small-caps">Calcutta</span>, *January 31st*, 1915
 
-I hear that you are really ill. This won't do. Come to Calcutta. Consult some doctor; and if he recommends, come to Shileida, where I am going to-morrow morning. I dare not go to Bolpur. I have reached such a sublime depth of tiredness, that it has conferred a dignity on my selfish isolation; and I don't feel the least ashamed of my flight from all responsibilities. I must be alone, with all my heart and soul.
+I hear that you are really ill. This won’t do. Come to Calcutta. Consult some doctor; and if he recommends, come to Shileida, where I am going to-morrow morning. I dare not go to Bolpur. I have reached such a sublime depth of tiredness, that it has conferred a dignity on my selfish isolation; and I don’t feel the least ashamed of my flight from all responsibilities. I must be alone, with all my heart and soul.
 
 But you must not delay. We are very anxious about you, and we cannot let you break down completely.
 
@@ -622,7 +622,7 @@ But you must not delay. We are very anxious about you, and we cannot let you bre
 
 <span class="small-caps">Shileida</span>, *February 1st*, 1915
 
-You are right. I had been suffering from a time of deep depression and weariness. But I am sane and sound again, and willing to live another hundred years, if critics would spare me. At that time I was physically tired; therefore the least hurt assumed a proportion that was perfectly absurd. However, I am glad that there is still the child in me, who has its weakness for the sweets of human approbation. I must not feel myself too far above my critics. I don't want my seat on the daïs; let me sit on the same bench with my own audience and try to listen as they do. I am quite willing to know the healthy feeling of disappointment when they don't approve of my things; and when I say “I don't care!” let nobody believe me.
+You are right. I had been suffering from a time of deep depression and weariness. But I am sane and sound again, and willing to live another hundred years, if critics would spare me. At that time I was physically tired; therefore the least hurt assumed a proportion that was perfectly absurd. However, I am glad that there is still the child in me, who has its weakness for the sweets of human approbation. I must not feel myself too far above my critics. I don’t want my seat on the daïs; let me sit on the same bench with my own audience and try to listen as they do. I am quite willing to know the healthy feeling of disappointment when they don’t approve of my things; and when I say “I don’t care!” let nobody believe me.
 
 A great proportion of our humankind is inarticulate. I find I have quite a number of friends among them, and that I need not put any bounds to my estimation of their partiality towards my writings; so that though they do not confirm, neither do they contradict.
 
@@ -656,7 +656,7 @@ Through the summer of 1915 the Poet's plans were maturing for a visit to the Far
 
 These thoughts were brooding in his mind during the year 1915; therefore it became clear to him that a visit to the Far East, in order to win the friendship and co-operation of the leading thinkers of China and Japan, would be necessary if the cycle of his work at Santiniketan was to be completed. He had very nearly made up his mind to start in August, and had actually taken his passage on a Japanese steamer, when a series of circumstances intervened which made the journey impossible.
 
-After these plans for a voyage to the Far East had been entirely abandoned, a sudden crisis arose in India itself with regard to a humanitarian struggle against the indentured system of Indian labour in the colonies. My friend W. W. Pearson and I had fully investigated and condemned this system in Natal, and we were therefore more immediately in touch with the direct problem than other people. The immoral and servile conditions of indentured Indian labour had to be thoroughly exposed. For this reason, after the tour to the Far East had been abandoned, we received the Poet's cordial consent, when we proposed to go out together to Fiji and carry through an independent inquiry into the indenture system of Indian labour in that colony. He felt very keenly indeed that this new journey of ours would be in keeping with his own ideals of universal brotherhood and fellowship, and he gave us his blessing on our departure. Two texts from the Upanishad were his own gift to me when we bade him farewell.
+After these plans for a voyage to the Far East had been entirely abandoned, a sudden crisis arose in India itself with regard to a humanitarian struggle against the indentured system of Indian labour in the colonies. My friend W. W. Pearson and I had fully investigated and condemned this system in Natal, and we were therefore more immediately in touch with the direct problem than other people. The immoral and servile conditions of indentured Indian labour had to be thoroughly exposed. For this reason, after the tour to the Far East had been abandoned, we received the Poet’s cordial consent, when we proposed to go out together to Fiji and carry through an independent inquiry into the indenture system of Indian labour in that colony. He felt very keenly indeed that this new journey of ours would be in keeping with his own ideals of universal brotherhood and fellowship, and he gave us his blessing on our departure. Two texts from the Upanishad were his own gift to me when we bade him farewell.
 
 They may be translated as follows:—
 
@@ -674,13 +674,13 @@ Just now I am in Santiniketan. It still has the holiday atmosphere; for only a f
 
 As for myself, I have the call of the open road, though most of the roads are closed. I am in a nomadic mood, but it is becoming painful to me for want of freedom. I am carrying, as it were, my tents on my back, instead of living in them.
 
-Possibly my life is on the eve of another bursting of its pods and scattering of its seeds; there is that continual urgency in my blood, the purpose of which is hidden. The conclusion is being forced upon me that poets should never bind themselves to any particular work; for they are the instruments of the world's moods. And after the years of building up all kinds of benevolent schemes, my life is emerging once again upon the open heath of irresponsibility, where the sun rises and sets, where there are wild flowers, but no committee meetings.
+Possibly my life is on the eve of another bursting of its pods and scattering of its seeds; there is that continual urgency in my blood, the purpose of which is hidden. The conclusion is being forced upon me that poets should never bind themselves to any particular work; for they are the instruments of the world’s moods. And after the years of building up all kinds of benevolent schemes, my life is emerging once again upon the open heath of irresponsibility, where the sun rises and sets, where there are wild flowers, but no committee meetings.
 
 ### Letter 29
 
 <span class="small-caps">Calcutta</span>, *July 7th*, 1915
 
-Haven't I confessed elsewhere that renunciation is not for me, and that my freedom is to be moving from bondage to bondage? My mind must realize itself anew. Once I give form to my thought, I must free myself from it. For the time being, it seems to me that I want absolute freedom to create new forms for new ideas. I am sure physical death has the same meaning for us—the creative impulse of our soul must have new forms for its realization. Death can continue to dwell in the same sepulchre, but life must unceasingly outgrow its dwelling-place; otherwise the form gets the upper hand and becomes a prison. Man is immortal; therefore he must die endlessly. For life is a creative idea; it can only find itself in changing forms.
+Haven’t I confessed elsewhere that renunciation is not for me, and that my freedom is to be moving from bondage to bondage? My mind must realize itself anew. Once I give form to my thought, I must free myself from it. For the time being, it seems to me that I want absolute freedom to create new forms for new ideas. I am sure physical death has the same meaning for us—the creative impulse of our soul must have new forms for its realization. Death can continue to dwell in the same sepulchre, but life must unceasingly outgrow its dwelling-place; otherwise the form gets the upper hand and becomes a prison. Man is immortal; therefore he must die endlessly. For life is a creative idea; it can only find itself in changing forms.
 
 Forms are stupid dumb things, that struggle to stand still, until at last they break into pieces.
 
@@ -700,7 +700,7 @@ It is easy for me to understand the stress of pain that you are feeling now abou
 
 In India, when the upper classes ruled over the lower, they forged their own chains. Europe is closely following Brahmin India, when she looks upon Asia and Africa as her legitimate fields for exploitation. The problem would be simpler if she could altogether denude other continents of their population; but so long as there are alien races, it will be difficult for Europe to realize her moral responsibility with regard to them. The gravest danger is when Europe deceives herself into thinking that she is helping the cause of humanity by helping herself; that men are essentially different, and what is good for her people is not good for others who are inferior. Thus Europe, gradually and imperceptibly, is losing faith in her own ideals and weakening her own moral supports.
 
-But I must not go on weaving truisms; and on our own side I must equally acknowledge this truth, that weakness is heinous because it is a menace to the strong and the surest cause of downfall for others than those who own it. It is a moral duty for every race to cultivate strength, so as to be able to help the world's balance of power to remain even. We are doing England the greatest disservice possible by making it easy for her to despise us and yet to rule; to feel very little sympathy for us and yet to judge us.
+But I must not go on weaving truisms; and on our own side I must equally acknowledge this truth, that weakness is heinous because it is a menace to the strong and the surest cause of downfall for others than those who own it. It is a moral duty for every race to cultivate strength, so as to be able to help the world’s balance of power to remain even. We are doing England the greatest disservice possible by making it easy for her to despise us and yet to rule; to feel very little sympathy for us and yet to judge us.
 
 Will Europe never understand the genesis of the present war, and realize that the true cause lies in her own growing scepticism towards her own ideals—those ideals that have helped her to be great? She seems to have exhausted the oil that once lighted her lamp. Now she is feeling a distrust against the oil itself, as if it were not at all necessary for her light.
 
@@ -718,7 +718,7 @@ I am busy floating my dreams, as the children do their paper boats, on this wide
 
 After long years I have come among my tenants; and I feel, and they also, that my presence was needed. It was a great event of my life when I first dwelt among my own people here, for thus I came into contact with the reality of life. For in them you feel the barest touch of humanity. Your attention is not diverted, and then you truly know that Man is very much to man. One is apt to forget them, just as one does not think of the earth on which one walks.
 
-But these men compose the great mass of life, which sustains all civilizations and bears their burdens. They are content barely to live, so that others may prove that man's life is a great deal more than mere existence. They keep steady the level of the minimum, which is enormous quantitatively, so that the maximum may be unhampered by its own development. Thousands of acres of land are tilled, so that a University can be maintained upon one acre. Yet these men are insulted merely because while they are so absolutely necessary, it is their necessity to live that drives them to this position. They are in their place because they cannot help it.
+But these men compose the great mass of life, which sustains all civilizations and bears their burdens. They are content barely to live, so that others may prove that man’s life is a great deal more than mere existence. They keep steady the level of the minimum, which is enormous quantitatively, so that the maximum may be unhampered by its own development. Thousands of acres of land are tilled, so that a University can be maintained upon one acre. Yet these men are insulted merely because while they are so absolutely necessary, it is their necessity to live that drives them to this position. They are in their place because they cannot help it.
 
 We all hope that here, at this very point, Science in the end will help man. She will make the necessities of life easily accessible to every man, so that humanity will be freed from the tyranny of matter which now humiliates her. This struggling mass of men is great in its pathos, in its latency of infinite power. It is beautiful where it is simple and spontaneous; sublime where it is large, deep and enduring. I must confess that I have been neglecting these people, while I was away from them in Santiniketan; and I am glad that I am now with them once more, so that I may be more actively mindful of them. I am afraid my life at the Asram was at last making me into a teacher, which was unsatisfactory for me, because unnatural. But one has to be a helper to be a real man; for then you share your life with your fellow-beings and not merely your ideas.
 
@@ -762,7 +762,7 @@ I am going on with the rehearsal, and rather like it. For it gives me opportunit
 
 ## CHAPTER IV
 
-<span class="small-caps">After</span> our return from Fiji, at the end of January 1916, the longings of the Poet to go out to the Far East became insistent. He took W. W. Pearson, Mukul Dey the artist and myself with him on this voyage. We sailed from Calcutta on the *Tosa Maru.* In the Bay of Bengal our vessel passed through a terrible cyclone and had great difficulty in weathering the storm. Our stay in China was very short, because the people of Japan were impatiently waiting for the Poet's arrival in their own country. They received him with enthusiasm at first, as one who had brought honour to Asia.
+<span class="small-caps">After</span> our return from Fiji, at the end of January 1916, the longings of the Poet to go out to the Far East became insistent. He took W. W. Pearson, Mukul Dey the artist and myself with him on this voyage. We sailed from Calcutta on the *Tosa Maru.* In the Bay of Bengal our vessel passed through a terrible cyclone and had great difficulty in weathering the storm. Our stay in China was very short, because the people of Japan were impatiently waiting for the Poet’s arrival in their own country. They received him with enthusiasm at first, as one who had brought honour to Asia.
 
 But when he spoke out strongly against the militant imperialism which he saw on every side in Japan and set forward in contrast his own ideal picture of the true meeting of East and West, with its vista of world brotherhood, the hint went abroad that such “pacifist” teaching was a danger in war-time, and that the Indian Poet represented a defeated nation. Therefore, almost as rapidly as the enthusiasm had arisen, it subsided. In the end, he was almost isolated, and the object for which he had come to the Far East remained unfulfilled. It was at this time that he wrote his poem called *The Song of the Defeated,* which begins:—
 
@@ -770,7 +770,7 @@ But when he spoke out strongly against the militant imperialism which he saw on 
 >     to sing the song of defeat.  
 > For that is the bride whom He woos in secret.
 
-These summer months in Japan, at a time when the fever of militarism was at its height, were filled with disappointment. The mental suffering which had appeared at the beginning of the war returned. The Poet's whole inner nature was in revolt against the violently aggressive spirit of the age. All this is brought out in his book called *Nationalism*, the first chapters of which were written in Japan at a white heat. These lectures, delivered in Japan, were reprinted in Europe. They were translated into French in Switzerland by Romain Rolland towards the end of the year 1916. It needs to be added that at a later visit to Japan, in 1924, these earlier impressions, formed in war-time, were considerably modified. He found then in Japan, as also in China, those who were eager to appreciate his universal message.
+These summer months in Japan, at a time when the fever of militarism was at its height, were filled with disappointment. The mental suffering which had appeared at the beginning of the war returned. The Poet’s whole inner nature was in revolt against the violently aggressive spirit of the age. All this is brought out in his book called *Nationalism*, the first chapters of which were written in Japan at a white heat. These lectures, delivered in Japan, were reprinted in Europe. They were translated into French in Switzerland by Romain Rolland towards the end of the year 1916. It needs to be added that at a later visit to Japan, in 1924, these earlier impressions, formed in war-time, were considerably modified. He found then in Japan, as also in China, those who were eager to appreciate his universal message.
 
 The Poet went from Japan to America, accompanied by W. W. Pearson and Mukul Dey, while I returned to the Asram. His stay in America was crowded with engagements. He made new friends and received great kindness at their hands. In many ways he was satisfied with his visit, and felt that it had been a success. But he fell ill there, and after a short time came back home by way of the Pacific, only staying between steamers in Japan and China.
 
@@ -839,7 +839,7 @@ You know the English translation of my poem about “taking truth simply.” Las
 > watch your shadow lengthened before you?  
 > Must you take pleasure in finding fault with your  
 > destiny and thus tease your soul to death?  
-> Then for mercy's sake be quick and have done with it;  
+> Then for mercy’s sake be quick and have done with it;  
 > for if, with the evening stars, you must light your  
 > lamp, my heart, take truth simply.
 
@@ -899,17 +899,17 @@ We can only love that which is profoundly real to us. The larger number of men h
 
 Generally speaking, women fall into the first category and men into the second. In India this fact has been recognized. Therefore our teachers have pointed out two different paths for the two different sexes.
 
-It has been said that women can attain their emancipation by sublimating their personal relationships into the realm of the ideal. If, in spite of all obvious contradictions, a woman can realize in her husband something which transcends his personal limitations, then through her devotion to him she touches the Infinite and thus is freed from the bondage of self. Through the luminous intensity of her love, her husband and her child reveal to her the ultimate Truth which is divine. For biological reasons, men's natures have had comparative freedom from the attachment to persons, and therefore it has become easier for them to find direct access to those ideas, lying behind the screen of things, which they have ever been pursuing in all their knowledge and creative activities. Once you become conscious of the idea, as the inner spirit of reality, the joy becomes so unbounded that your self becomes obliterated, and you can easily lay aside all that you have for its sake.
+It has been said that women can attain their emancipation by sublimating their personal relationships into the realm of the ideal. If, in spite of all obvious contradictions, a woman can realize in her husband something which transcends his personal limitations, then through her devotion to him she touches the Infinite and thus is freed from the bondage of self. Through the luminous intensity of her love, her husband and her child reveal to her the ultimate Truth which is divine. For biological reasons, men’s natures have had comparative freedom from the attachment to persons, and therefore it has become easier for them to find direct access to those ideas, lying behind the screen of things, which they have ever been pursuing in all their knowledge and creative activities. Once you become conscious of the idea, as the inner spirit of reality, the joy becomes so unbounded that your self becomes obliterated, and you can easily lay aside all that you have for its sake.
 
 But we must keep in mind that love of persons and love of ideas can both be terribly egoistic, and therefore may lead to bondage instead of setting us free.
 
-It is only constant sacrifice in service which can loosen the shackles. We must not merely enjoy our love (whether personal or ideal) by contemplating its beauty and truth, but rather make it fruitful by giving expression to it in our life's work. Our life is the material whereby we have to build the image of the ideal of Truth that we have in our mind. But life, like all other materials, contains an obstinate antagonism to the idea to which it must give shape. Only through the active process of creation can such antagonism be discovered at every step and chiselled away at every stroke.
+It is only constant sacrifice in service which can loosen the shackles. We must not merely enjoy our love (whether personal or ideal) by contemplating its beauty and truth, but rather make it fruitful by giving expression to it in our life’s work. Our life is the material whereby we have to build the image of the ideal of Truth that we have in our mind. But life, like all other materials, contains an obstinate antagonism to the idea to which it must give shape. Only through the active process of creation can such antagonism be discovered at every step and chiselled away at every stroke.
 
-Look at the aboriginal Santal women around our Asram. In them the ideal of physical life finds perfect development only because they are ever active in giving it expression in work. Their figures and their movements attain their beautiful harmony because they are always being tuned by life's activities. The one thing which I am never tired of admiring is the vigorous cleanliness of their limbs, which never get soiled even by the constant contact with dirt. Our ladies, with their soaps and scents, only give an artificial polish to the superficial body; but the cleanliness which is induced by the body's own current of movement, coming from the completeness of physical health, can never be theirs.
+Look at the aboriginal Santal women around our Asram. In them the ideal of physical life finds perfect development only because they are ever active in giving it expression in work. Their figures and their movements attain their beautiful harmony because they are always being tuned by life’s activities. The one thing which I am never tired of admiring is the vigorous cleanliness of their limbs, which never get soiled even by the constant contact with dirt. Our ladies, with their soaps and scents, only give an artificial polish to the superficial body; but the cleanliness which is induced by the body’s own current of movement, coming from the completeness of physical health, can never be theirs.
 
 The same happens with regard to our spiritual body. It is not by meticulous care in avoiding all contaminations that we can keep our spirit clean and give it grace, but by urging it to give vigorous expression to its inner life in the very midst of all the dust and heat.
 
-But I must stop to find out if I have given in what I have written any answer to the original question you have put to me. It may be that I have not; for it is difficult to know exactly what you want of me. You have spoken of impersonal love and impersonal work, and you ask me which I consider to be the greater. To me, they appear as one, like the sun and the light; for love's expression is in work. Where love has no work, there is a dead world.
+But I must stop to find out if I have given in what I have written any answer to the original question you have put to me. It may be that I have not; for it is difficult to know exactly what you want of me. You have spoken of impersonal love and impersonal work, and you ask me which I consider to be the greater. To me, they appear as one, like the sun and the light; for love’s expression is in work. Where love has no work, there is a dead world.
 
 ### Letter 44: W. W. Pearson
 
@@ -931,7 +931,7 @@ Yesterday I had a letter from the University of Sydney asking me if it was true 
 
 The barrier of Self is *maya.* When it is dispelled, then we in our suffering have tasted the draught of sorrow that wells up from the heart of creation, flowing out to be merged and transformed into the sea of endless joy.
 
-When we do not see ourselves in the Infinite, when we imagine our sorrow to be our very own, then life becomes untrue and its burden becomes heavy. I understand more and more the truth of Buddha's teaching, that the root of all our miseries is this self-consciousness. We have to realize the consciousness of the All before we can solve the mystery of pain and be free.
+When we do not see ourselves in the Infinite, when we imagine our sorrow to be our very own, then life becomes untrue and its burden becomes heavy. I understand more and more the truth of Buddha’s teaching, that the root of all our miseries is this self-consciousness. We have to realize the consciousness of the All before we can solve the mystery of pain and be free.
 
 Our emancipation lies through the path of suffering. We must unlock the gate of joy by the key of pain. Our heart is like a fountain. So long as it is driven through the narrow channel of self it is full of fear and doubt and sorrow; for then it is dark and does not know its end. But when it comes out into the open, on the bosom of the All, then it glistens in the light and sings in the joy of freedom.
 
@@ -982,9 +982,9 @@ To-day is Monday, and next Sunday morning our steamer will reach Marseilles. But
 
 <span class="small-caps">London</span>, *June 17th*, 1920
 
-Time is scarce, and sugar, and butter, and a quiet place where I can gather thoughts and recognize myself. Do not expect long letters from me, or indeed anything else. The fury of social engagements is on me. It is a thing on which one might compose an Ode like that on the West Wind. I am willing to try, if only it would allow me some time to do it. The poet Hafiz was willing to exchange the wealth of Samarkand and Bokhara for a mole on the cheek of his beloved. I am willing to give the whole of London away for my corner in Santiniketan. But London is not mine to dispose of; neither was the wealth of Samarkand and Bokhara the Persian poet's. So our extravagance does not cost us anything, nor does it bring us any help.
+Time is scarce, and sugar, and butter, and a quiet place where I can gather thoughts and recognize myself. Do not expect long letters from me, or indeed anything else. The fury of social engagements is on me. It is a thing on which one might compose an Ode like that on the West Wind. I am willing to try, if only it would allow me some time to do it. The poet Hafiz was willing to exchange the wealth of Samarkand and Bokhara for a mole on the cheek of his beloved. I am willing to give the whole of London away for my corner in Santiniketan. But London is not mine to dispose of; neither was the wealth of Samarkand and Bokhara the Persian poet’s. So our extravagance does not cost us anything, nor does it bring us any help.
 
-I am going to Oxford to-morrow. Then I shall be knocking about in different places. Just at this moment I am starting for a tea-party given in my honour, from which I cannot absent myself on any pretext, unless I can manage to be run over by a motor-car in the London streets. It is a matter of eternal wonder to me that this does not happen to me four times a day. You won't believe in my scarcity of time if I go on to the end of the note-paper. So I hastily bid you farewell.
+I am going to Oxford to-morrow. Then I shall be knocking about in different places. Just at this moment I am starting for a tea-party given in my honour, from which I cannot absent myself on any pretext, unless I can manage to be run over by a motor-car in the London streets. It is a matter of eternal wonder to me that this does not happen to me four times a day. You won’t believe in my scarcity of time if I go on to the end of the note-paper. So I hastily bid you farewell.
 
 ### Letter 48
 
@@ -1020,7 +1020,7 @@ The unashamed condonation of brutality expressed in their speeches and echoed in
 
 Yet the poison has gone further than we expected, and it has attacked the vital organs of the British nation. I feel that our appeal to their higher nature will meet with less and less response every day. I only hope that our countrymen will not lose heart at this, but employ all their energies in the service of their country with a spirit of indomitable courage and determination.
 
-The late events have conclusively proved that our true salvation lies in our own hands; that a nation's greatness can never find its foundation in half-hearted concessions of contemptuous niggardliness.
+The late events have conclusively proved that our true salvation lies in our own hands; that a nation’s greatness can never find its foundation in half-hearted concessions of contemptuous niggardliness.
 
 It is the sign of a feeble character to seek for a short-cut to fulfilment through the favour of those whose interest lies in keeping it barred—the one path to fulfilment is the difficult path of suffering and self-sacrifice. All great boons come to us through the power of the immortal spirit we have within us, and that spirit only proves itself by its defiance of danger and loss.
 
@@ -1028,7 +1028,7 @@ It is the sign of a feeble character to seek for a short-cut to fulfilment throu
 
 <span class="small-caps">London</span>, *August* 1*st*, 1920
 
-We live on the topmost floor of this house far away from the surging life of the town. Only the crest of the swell of the London street-noise reaches me, gently undulating like those clustering tree-tops of Kensington Gardens that I watch from my window. The long and persistent spell of bad weather seems to have exhausted its spite, and the mellow light of the morning sun from behind the fleecy clouds is greeting me like the smile of a child whose eyes are still heavy with sleep. It is nearly seven o'clock, and every one of our party, including Pearson, is fast asleep within shut doors and behind drawn blinds. To-day is our last day in London, and I am not sorry to leave it. I wish it were the day for sailing home, but that day looks hazily distant and my heart aches.
+We live on the topmost floor of this house far away from the surging life of the town. Only the crest of the swell of the London street-noise reaches me, gently undulating like those clustering tree-tops of Kensington Gardens that I watch from my window. The long and persistent spell of bad weather seems to have exhausted its spite, and the mellow light of the morning sun from behind the fleecy clouds is greeting me like the smile of a child whose eyes are still heavy with sleep. It is nearly seven o’clock, and every one of our party, including Pearson, is fast asleep within shut doors and behind drawn blinds. To-day is our last day in London, and I am not sorry to leave it. I wish it were the day for sailing home, but that day looks hazily distant and my heart aches.
 
 ### Letter 52
 
@@ -1052,7 +1052,7 @@ I have come to Paris, not to stay here, but to decide where to go. The sun is sh
 
 We are in a delightful country, in a delightful place in France, meeting with people who are so human.
 
-I feel clearly that the ultimate reality for man's life is his life in the world of ideas, where he is emancipated from the gravitational pull of the dust and he realizes that he is spirit. We, in India, live in a narrow cage of petty interests; we do not believe that we have wings, for we have lost our sky; we chatter and hop and peck at one another within the small range of our obstructed opportunities. It is difficult to achieve greatness of mind and character where our responsibility is diminutive and fragmentary, where our whole life occupies and affects an extremely limited area.
+I feel clearly that the ultimate reality for man’s life is his life in the world of ideas, where he is emancipated from the gravitational pull of the dust and he realizes that he is spirit. We, in India, live in a narrow cage of petty interests; we do not believe that we have wings, for we have lost our sky; we chatter and hop and peck at one another within the small range of our obstructed opportunities. It is difficult to achieve greatness of mind and character where our responsibility is diminutive and fragmentary, where our whole life occupies and affects an extremely limited area.
 
 And yet through the cracks and chinks of our walls we must send out our starved branches to the sunlight and air, and the roots of our life must pierce the upper strata of our soil of desert sands till they reach down to the spring of water which is exhaustless. Our most difficult problem is how to gain our freedom of soul in spite of the cramped condition of our outward circumstances; how to ignore the perpetual insult of our destiny, so as to be able to uphold the dignity of man.
 
@@ -1092,7 +1092,7 @@ I had invitations from Germany and decided to go. But travelling from one countr
 
 A short time ago I was taken to Rheims and other devastated regions of France in a motor-car. It was a most saddening sight. It will take a tremendous effort and also an immense lapse of time to make this a thing of the past. When the spiritual ideal is lost, when the human relationship is completely broken up, then individuals freed from the creative bond of wholeness find a fearful joy in destruction.
 
-In such catastrophes, one can realize what a stupendous force of annihilation is not only kept in check in our society, but made into multitudinous manifestations of beauty and fruitfulness. Then we know that evils are like meteors, stray fragments, wreckage of a broken-up wholeness, which need the attraction of a great planet of life's ideal to be assimilated into the peace of creation.
+In such catastrophes, one can realize what a stupendous force of annihilation is not only kept in check in our society, but made into multitudinous manifestations of beauty and fruitfulness. Then we know that evils are like meteors, stray fragments, wreckage of a broken-up wholeness, which need the attraction of a great planet of life’s ideal to be assimilated into the peace of creation.
 
 Only spiritual ideals have that great power of attraction that can transmute these rebellious fractions into a perfect roundness. The evil forces are literally outlaws. They only need the control and cadence of creative laws to change them into good. Our Shiva[^fn-p0100-1] is the Lord of terrible spirits, who are spirits of death; and he is also Shivam, the Good. True goodness lies not in the negation of badness, but in the mastery of it. It is the miracle that turns the tumult of chaos into the dance of beauty. True education is that power of miracle, that ideal of creation. Punishments and disciplines imposed from outside are negative. The Teacher is Shiva. He has the divine power of destroying the destructiveness; of sucking out the poison. If France had the Shiva in her heart, she could transform evil into good, she could forgive. And that forgiveness could prove her own immortality, and truly save her from the hurt which was inflicted upon her.
 
@@ -1100,7 +1100,7 @@ This is difficult; but it is the one way of salvation. Only the creative ideal c
 
 In the heart of death, life has its ceaseless play of joy.
 
-Do we not know this in our individual life? Have we our own right to exist in this wonderful world? Would we not burn it, destroy it? Has not God's creative power given us our place in His universe? Must we forget that, when we judge and deal with our own fellow-beings?
+Do we not know this in our individual life? Have we our own right to exist in this wonderful world? Would we not burn it, destroy it? Has not God’s creative power given us our place in His universe? Must we forget that, when we judge and deal with our own fellow-beings?
 
 ### Letter 58
 
@@ -1139,9 +1139,9 @@ I know that my countrymen will clamour to borrow from this capital entrusted to 
 
 ## CHAPTER VI
 
-<span class="small-caps">The</span> journey undertaken to America, described in the letters contained in this chapter, was directly for the purpose of obtaining sympathy and support for the Poet's Visva-bharati ideal. His earlier visits to America in 1913 and 1916 had given him the hope that the young 'heart of the New World would respond to him more definitely than the peoples of Europe, who were still involved in their national prejudices and their narrow provincial boundaries.
+<span class="small-caps">The</span> journey undertaken to America, described in the letters contained in this chapter, was directly for the purpose of obtaining sympathy and support for the Poet’s Visva-bharati ideal. His earlier visits to America in 1913 and 1916 had given him the hope that the young ‘heart of the New World would respond to him more definitely than the peoples of Europe, who were still involved in their national prejudices and their narrow provincial boundaries.
 
-Since the Poet's conception of Visva-bharati lies in the background in all the letters which he wrote to me from America, it may be well as an introduction to this chapter to give his own explanation of his purpose, as he presented it during his lecture tours in India before he started for the West. The following passages from these lectures appear to me to explain the Poet best:—
+Since the Poet’s conception of Visva-bharati lies in the background in all the letters which he wrote to me from America, it may be well as an introduction to this chapter to give his own explanation of his purpose, as he presented it during his lecture tours in India before he started for the West. The following passages from these lectures appear to me to explain the Poet best:—
 
 > The age has come when all artificial fences are breaking down. Only that will survive which is basically consistent with the universal; while that which seeks safety in the out-of-the-way hole of the special will perish. The nursery of the infant should be secluded, its cradle safe. But the same seclusion, if continued after the infant has grown up, makes it weak in mind and body.
 
@@ -1151,7 +1151,7 @@ So we must prepare the grand field for the co-ordination of all the cultures of 
 
 But before we in India are in a position to stand a comparison with the other cultures of the world, or truly to co-operate with them, we must base our structure on a synthesis of all the different cultures we have. When taking our stand at such a centre we turn towards the West, our gaze shall no longer be timid and dazed; our heads shall remain erect, safe from insult. For then we shall be able to take our own views of truth from the standpoint of our own vantage-ground, thus opening out a new vista of thought before a grateful world.
 
-All great countries have their vital centres for intellectual life, where a high standard of learning is maintained, where the minds of the people are naturally attracted to find their genial atmosphere, to prove their worth, to contribute their share to the country's culture, and thus to kindle on some common altar of the land a great sacrificial fire of intellect which may radiate the sacred light in all directions.
+All great countries have their vital centres for intellectual life, where a high standard of learning is maintained, where the minds of the people are naturally attracted to find their genial atmosphere, to prove their worth, to contribute their share to the country’s culture, and thus to kindle on some common altar of the land a great sacrificial fire of intellect which may radiate the sacred light in all directions.
 
 Athens was such a centre in Greece, Rome in Italy, and Paris is such to-day in France. Benares has been, and still continues to be, the centre of our Sanskrit culture. But Sanskrit learning does not exhaust all the elements of culture that exist in the present-day India. . . . That is why the inner spirit of India is calling to us to establish in this land great centres, where all her intellectual forces will gather for the purpose of creation, and all her resources of knowledge and thought, Eastern and Western, will unite in perfect harmony. She is seeking for the glorious opportunity to know her own mind and give her mind to the world, to help it in its progress; when she will be released from the chaos of scattered powers and the inertness of borrowed acquisitions.
 
@@ -1183,7 +1183,7 @@ We must clearly realize this fact, that the name of Santiniketan has a meaning f
 
 <span class="small-caps">New York</span>, *November 25th*, 1920
 
-A friend of mine, who is actively interested in my cause, is a Quaker, and he takes me every Sunday morning to the Quakers' meetings. There, in the silence of meditation, I am able to find the eternal perspective of truth, where the vision of outward success dwindles away to its infinitesimal minuteness. What is needed of me is sacrifice. Our payment is for success, but our sacrifice is for truth. If the spirit of sacrifice is pure in quality, then its reward will be more than can be counted and proved, and let my gift to my country and to the world be a life of sacrifice.
+A friend of mine, who is actively interested in my cause, is a Quaker, and he takes me every Sunday morning to the Quakers’ meetings. There, in the silence of meditation, I am able to find the eternal perspective of truth, where the vision of outward success dwindles away to its infinitesimal minuteness. What is needed of me is sacrifice. Our payment is for success, but our sacrifice is for truth. If the spirit of sacrifice is pure in quality, then its reward will be more than can be counted and proved, and let my gift to my country and to the world be a life of sacrifice.
 
 But my earnest request to you is to keep your mind high above politics. The problem of this new age is to help to build the world anew. Let us accept this great task. Santiniketan is to make accommodation for the workers from all parts of the world. All other things can wait. We must make room for Man, the guest of this age, and let not the Nation obstruct his path. I am afraid lest the cry of our own sufferings and humiliations should drown the announcement of His coming. For His sake we shall set aside our grievances and shall say: “Whatever may happen to us, let His cause triumph; for the future is His.”
 
@@ -1191,7 +1191,7 @@ But my earnest request to you is to keep your mind high above politics. The prob
 
 <span class="small-caps">New York</span>, *November 30th*, 1920
 
-I am often reminded of my *Gitanjali* poem in which the woman tells how she found God's sword when she had been seeking for a petal from God's flower-garden. All through my life I have been seeking for such a petal, and I stand puzzled at the sight of the gift waiting for me. This gift has not been my choice, but my God has chosen for me this gift. And now I say to myself that we prove our worthiness for God's gift of responsibility by acceptance of it and not by success or anything else.
+I am often reminded of my *Gitanjali* poem in which the woman tells how she found God’s sword when she had been seeking for a petal from God’s flower-garden. All through my life I have been seeking for such a petal, and I stand puzzled at the sight of the gift waiting for me. This gift has not been my choice, but my God has chosen for me this gift. And now I say to myself that we prove our worthiness for God’s gift of responsibility by acceptance of it and not by success or anything else.
 
 The past has been for men, the future is for Man. These *men* are still fighting for the possession of the world: the din and the clash are deafening; the air is obscured with the dust rising from the trampled earth. Standing in the heart of this struggle, we have to build a seat for the one God revealed to all human races. We may be mocked and pushed away by the crowd, but the fact will remain and invisibly grow into truth that we have believed.
 
@@ -1219,7 +1219,7 @@ Then your figure at once came to my mind. The milk has been sent to me through y
 
 The mischief is that ambition does not fully believe in love. It believes in power. It leaves the limpid and singing water of everlasting life for the wine of success. Every day I seem to be growing afraid of the very vision of this success. It had been said in the Upanishad, “Happiness is in greatness.” Ambition points out bigness and calls it greatness, and our track is hopelessly lost. When I look at the picture of Buddha, I cry for the great peace of inner fulfilment. My longing grows painfully intense as my mind becomes distracted at the stupendous unmeaningness of monstrosity in things around me. Every morning I sit by my window and say to myself: “I must not bow my head to this ugly idol worshipped by the West with daily human sacrifice.” I remember that morning at Shileida when the Vaishnava woman came to me and said: “When are you coming down from your threestoried building to meet your love under the shade of the trees ?”
 
-Just now, I am on the top storey of the skyscraper to which the tallest of trees dare not send its whisper; but love silently comes to me saying: “When are you coming down to meet me on the green grass under the rustling leaves, where you have the freedom of the sky and of sunlight and the tender touch of life's simplicity?” I try to say something about money, but it sounds so ludicrous and yet so tragic, that my words grow ashamed of themselves and they stop.
+Just now, I am on the top storey of the skyscraper to which the tallest of trees dare not send its whisper; but love silently comes to me saying: “When are you coming down to meet me on the green grass under the rustling leaves, where you have the freedom of the sky and of sunlight and the tender touch of life’s simplicity?” I try to say something about money, but it sounds so ludicrous and yet so tragic, that my words grow ashamed of themselves and they stop.
 
 ### Letter 67: Rabindranath Tagore → C. F. Andrews
 
@@ -1247,11 +1247,11 @@ In every age and in every country facts are given to us in order that we may pro
 
 Formalism in religion is like nationalism in politics: it breeds sectarian arrogance, mutual misunderstanding and a spirit of persecution. Our Indian mediæval saints, through their light of love and inner perception of truth, could realize the spiritual unity of man. For them, the innumerable barriers of formalism had no existence. Therefore the mutually antagonistic creeds of Hindus and Muhammadans, irreconcilable as they seemed, did not baffle them. Our faith in truth has its trial in the apparent difficulty of its realization.
 
-The most important of all facts in the present age is that the East and West have met. So long as it remains a mere fact, it will give rise to interminable conflicts; it will even hurt man's soul. It is the mission of all men of faith to raise this fact into truth. The worldly-wise will shake their heads and say it is not possible—that there is a radical difference between the East and the West and that only physical power will have its sway in their relationship.
+The most important of all facts in the present age is that the East and West have met. So long as it remains a mere fact, it will give rise to interminable conflicts; it will even hurt man’s soul. It is the mission of all men of faith to raise this fact into truth. The worldly-wise will shake their heads and say it is not possible—that there is a radical difference between the East and the West and that only physical power will have its sway in their relationship.
 
 But physical power is not creative. Whatever laws and organizations it may produce, it will never satisfy spiritual humanity. Ram Mohun Roy was the first great man in our age who had the profound faith and large vision to feel in his heart the unity of soul between the East and West. I follow him, though he is practically rejected by my countrymen.
 
-I only wish you had been with me in Europe! You would know at once what was the purpose of the modern age; what is the cry of man, which the politicians never hear. There were politicians in the courts of the Moghul Emperors. They have left nothing behind them but ruins. But Kabir and Nanak! They have bequeathed to us their imperishable faith in the unity of man through God's love.
+I only wish you had been with me in Europe! You would know at once what was the purpose of the modern age; what is the cry of man, which the politicians never hear. There were politicians in the courts of the Moghul Emperors. They have left nothing behind them but ruins. But Kabir and Nanak! They have bequeathed to us their imperishable faith in the unity of man through God’s love.
 
 ### Letter 69: Rabindranath Tagore → C. F. Andrews
 
@@ -1259,7 +1259,7 @@ I only wish you had been with me in Europe! You would know at once what was the 
 
 All about me is a desert of crowds, a monotony of multitude. Man is drowned in his own deluge of desultoriness. It is an unceasing struggle in me to have to pass through this—especially when I carry in myself such a heavy load of helplessness. Every moment I am made conscious of it, and I am tired. When we have the banner of an idea to carry against obstacles of indifference, the burden of our personal self should be extremely light. But I am so awkwardly cumbersome with my ineptitude.
 
-I remember, when I was young, how a blind old beggar used to come to our door every morning led by a boy. It was a tragic sight; the blindness of the old man robbed the boy of his freedom. The boy looked so wistful and eager for release. Our incapacity is a fetter with which we tie others to our limitations. Consciousness of this, every day adds to my feeling of weariness. But this depression of spirit is likely to do me a service. It has led me to the brink of a discovery that a great measure of one's impotence is *maya.*
+I remember, when I was young, how a blind old beggar used to come to our door every morning led by a boy. It was a tragic sight; the blindness of the old man robbed the boy of his freedom. The boy looked so wistful and eager for release. Our incapacity is a fetter with which we tie others to our limitations. Consciousness of this, every day adds to my feeling of weariness. But this depression of spirit is likely to do me a service. It has led me to the brink of a discovery that a great measure of one’s impotence is *maya.*
 
 Latterly I have been constantly giving myself a shaking, trying to arouse myself from this stupor of self-delusion. During the greater part of my life my mind has been made accustomed to travel the inner paths of dreams, till it has lost all confidence in its power to thread its way through the zigzags of the outer world. In fact, its attention has never been trained to accept the miscellaneous responsibilities of the clamorous surface life of society. Therefore the West is not my world.
 
@@ -1281,7 +1281,7 @@ I have often felt the desire that you were with me in my adventure. And yet I am
 
 To-day is Christmas Day. We are about forty-five guests gathered in this inn from different parts of the United States. It is a beautiful house, nestling in the heart of a wooded hill, with an invitation floating in the air of a brook broadening into a lake in the valley. It is a glorious morning, full of peace and sunlight, of the silence of the leafless forest untouched by bird songs or humming of bees.
 
-But where is the spirit of Christmas in human hearts? The men and women are feeding themselves with extra dishes and laughing extra loud. But there is not the least touch of the eternal in the heart of their merriment, no luminous serenity of joy, no depth of devotion. How immensely different from the religious festivals of our country! These Western people have made their money but killed their poetry of life. Here life is like a river, that has heaped up gravel and sand and choked the perennial current of water that flows from an eternal source on the snowy height of an ancient hill. I have learnt since I came here to prize more than ever the infinite worth of the frugal life and simple faith. These Western people believe in their wealth, which 'can only multiply itself and attain nothing.
+But where is the spirit of Christmas in human hearts? The men and women are feeding themselves with extra dishes and laughing extra loud. But there is not the least touch of the eternal in the heart of their merriment, no luminous serenity of joy, no depth of devotion. How immensely different from the religious festivals of our country! These Western people have made their money but killed their poetry of life. Here life is like a river, that has heaped up gravel and sand and choked the perennial current of water that flows from an eternal source on the snowy height of an ancient hill. I have learnt since I came here to prize more than ever the infinite worth of the frugal life and simple faith. These Western people believe in their wealth, which ‘can only multiply itself and attain nothing.
 
 How to convince them of the utter vanity of their pursuits! They do not have the time to realize that they are not happy. They try to smother their leisure with rubbish of dissipation, lest they discover that they are the unhappiest of mortals. They deceive their souls with counterfeits, and then, in order to hide that fact from themselves, they artificially keep up the value of those false coins by an unceasing series of self-deceptions.
 
@@ -1293,7 +1293,7 @@ My heart feels like a wild-duck from the Himalayan lake lost in the endless dese
 
 There are a large number of ideas about which we do not even know that they are inaccessible to us, only because we have grown too familiar with their names.
 
-Such is our idea of God. We do not have to realize it in order to be made aware of it. This is why it requires a great deal of spiritual sensitiveness to be able to feel the life-throb of God's reality behind the vulgar callosity of words. Things that are small naturally come to their limits for us, when they are familiar. But the truth which is great should reveal its infinity all the more vastly when it is near to us. Unfortunately, words that represent truth have not the same immensity of life as truth itself. Therefore the words (and with them our attention and interest) become inert by constant handling, obscuring our faith underneath them without our being conscious of that tragic fact.
+Such is our idea of God. We do not have to realize it in order to be made aware of it. This is why it requires a great deal of spiritual sensitiveness to be able to feel the life-throb of God’s reality behind the vulgar callosity of words. Things that are small naturally come to their limits for us, when they are familiar. But the truth which is great should reveal its infinity all the more vastly when it is near to us. Unfortunately, words that represent truth have not the same immensity of life as truth itself. Therefore the words (and with them our attention and interest) become inert by constant handling, obscuring our faith underneath them without our being conscious of that tragic fact.
 
 This is the reason why men who are obviously religious are frequently more irreligious, in reality, than those who openly ignore religion. Preachers and ministers of religion have made it their business to deal with God at every moment. They cannot afford to wait until they come in touch with Him. They dare not acknowledge the fact that they have not done so. Therefore they have to strain their minds into a constant attitude of God-Knowingness. They have to delude themselves, in order to fulfil the expectations of others, or what they consider to be their duty.
 
@@ -1301,7 +1301,7 @@ And yet the consciousness of God, like that of all other ideas, comes to us only
 
 You may wonder, in your mind, as to the reason of my bringing up this topic in my present letter. It is in connection with the same endless conflict within me between the poet and the preacher, one of whom depends for his mission upon inspiration and the other upon conscious endeavour. Straining of consciousness leads to insensitiveness, of which I am more afraid than anything else. The preacher is the professional dealer in particular ideas. His customers come at all hours of the day and put questions to him. The answers, which he gets into the habit of producing, gradually lose their living quality, and his faith in his ideas runs the risk of being smothered under the deadness of his words. I believe that such a tragedy is more common than people suspect, especially with those who are good and therefore are ever ready to sign their cheque of benefit for others without waiting to see if the cash has had time to accumulate in the bank.
 
-This makes me think that it is safe to be nothing better than a mere poet. For poets have to be true to their best moments and not to other peoples' requirements.
+This makes me think that it is safe to be nothing better than a mere poet. For poets have to be true to their best moments and not to other peoples’ requirements.
 
 ### Letter 73: Rabindranath Tagore → C. F. Andrews
 
@@ -1313,9 +1313,9 @@ When I watched, from over the wall of the terrace of the inner apartments of our
 
 Swadeshi, Swarajism, ordinarily produce intense excitement in the minds of my countrymen, because they carry in them some fervour of passion generated by the exclusiveness of their range. It cannot be said that I am untouched by this heat and movement. But somehow, by my temperament as a poet, I am incapable of accepting these objects as final. They claim from us a great deal more than is their due. After a certain point is reached, I find myself obliged to separate myself from my own people, with whom I have been working, and my soul cries out: “The complete man must never be sacrificed to the patriotic man, or even to the merely moral man.”
 
-To me humanity is rich and large and many-sided. Therefore I feel deeply hurt when I find that, for some material gain, man's personality is mutilated in the Western world and he is reduced to a machine.
+To me humanity is rich and large and many-sided. Therefore I feel deeply hurt when I find that, for some material gain, man’s personality is mutilated in the Western world and he is reduced to a machine.
 
-The same process of repression and curtailment of humanity is often advocated in our country under the name of patriotism. Such deliberate impoverishment of our nature seems to me a crime. It is a cultivation of callousness, which is a form of sacrilege. For God's purpose is to lead man into perfection of growth, which is the attainment of a unity comprehending an immense manifoldness. But when I find man, for some purpose of his own, imposing upon his society a mutilation of mind, a niggardliness of culture, a puritanism which is spiritual penury, it makes me inexpressibly sad.
+The same process of repression and curtailment of humanity is often advocated in our country under the name of patriotism. Such deliberate impoverishment of our nature seems to me a crime. It is a cultivation of callousness, which is a form of sacrilege. For God’s purpose is to lead man into perfection of growth, which is the attainment of a unity comprehending an immense manifoldness. But when I find man, for some purpose of his own, imposing upon his society a mutilation of mind, a niggardliness of culture, a puritanism which is spiritual penury, it makes me inexpressibly sad.
 
 I have been reading a book by a Frenchman on Japan. The sensitiveness to the ideal of beauty, which has been made universal in Japan, is not only the source of her strength, but of her heroic spirit of renunciation. For true renunciation blossoms on the vigorous soil of beauty and joy—the soil which supplies positive food to our souls.
 
@@ -1341,7 +1341,7 @@ What has made us love Santiniketan so deeply is the ideal of perfection, which w
 
 After a break of three weeks and a sultriness of weary waiting, your letters have come in a downpour; and I cannot possibly tell you how refreshing they are! I seem to be travelling across a desert, and your letters are like weekly provisions dropped by some air-service from cloud-land. They are expected; and yet they have the element of surprise. I hungrily attack them and fall upon extra portions supplied from your letters written to others.
 
-Your letters are delightful, because you have your interest in details that are generally overlooked. The world is made beautiful by the unimportant things. They furnish this great world-picture with all its modulations of shades and tints. The important things are like the sunshine. They come from a great source. But the unimportant compose the atmosphere of our life. They scatter the sun's rays, break the atmosphere into colours, and coax it into tenderness.
+Your letters are delightful, because you have your interest in details that are generally overlooked. The world is made beautiful by the unimportant things. They furnish this great world-picture with all its modulations of shades and tints. The important things are like the sunshine. They come from a great source. But the unimportant compose the atmosphere of our life. They scatter the sun’s rays, break the atmosphere into colours, and coax it into tenderness.
 
 You have asked for my permission to abolish the matriculation class from our school. Let it go. I have no tenderness for it. In our classical literature it was the strict rule to give all dramas a happy ending. Our matriculation class has ever been the fifth act in our Asram, ending in a tragedy. Let us drop the scene, before that disaster gathers its forces!
 
@@ -1367,7 +1367,7 @@ I am enclosing with this a translation, which runs thus:—
 > Thine eyes its stars, thy voice its music.
 >
 > The gate-door creaks in the wind.  
-> The time is for leave-taking at the day's end.  
+> The time is for leave-taking at the day’s end.  
 > Come woman, bring thy tears!  
 > Let thy tremulous touch call out its last lyric  
 > From the moment of parting.  
@@ -1408,15 +1408,15 @@ Oh! but how sweet is our *Sal* avenue, the breath of
 Rabindranath Tagore  
 *From the dry point by Mukul Dey*
 
-autumn in our *Shiuli* groves, the rainy evening resonant with music in Dinu's absurd little room!
+autumn in our *Shiuli* groves, the rainy evening resonant with music in Dinu’s absurd little room!
 
 > And I shall have some peace there, for peace comes  
 > dropping slow,  
 > Dropping from the veils of the morning to where the  
 > cricket sings;  
-> There midnight's all a glimmer and noon a purple  
+> There midnight’s all a glimmer and noon a purple  
 > glow,  
-> And evening full of the linnet's wings.
+> And evening full of the linnet’s wings.
 
 ### Notes
 
@@ -1464,9 +1464,9 @@ Yet, since coming to Texas, I have felt as it were a sudden coming of Spring int
 
 We have engaged our passage in a Dutch steamer, which will sail from New York on the 19th of March. My days in this country have not given me much pleasure—the simple course would have been for me to go straight back home.
 
-Why did I not do so? No fool can say why he has been foolish. I have often dreamed of the time when my wayward youth took me to the loneliness of the sandbanks of the Padma, wandering in the neighbourhood of the wild-ducks under the gaze of the evening star. Certainly, that was not the life of the sane, but it fitted me like a fool's cap lined with dreams.
+Why did I not do so? No fool can say why he has been foolish. I have often dreamed of the time when my wayward youth took me to the loneliness of the sandbanks of the Padma, wandering in the neighbourhood of the wild-ducks under the gaze of the evening star. Certainly, that was not the life of the sane, but it fitted me like a fool’s cap lined with dreams.
 
-The fool who is content to do nothing whatever is at any rate free from care; but the one who tries in vain to change the face of the world knows no peace. I long to go back to my ducks, and yet I madly whirl round these manufacturing towns like a breath of the wild south breeze stirring the leaves of the documents of an attorney's office. Does it not know that these leaves do not shelter the flowers that wait for its whisper of love? Why should I be anything else but a poet? Was I not born a music-maker?
+The fool who is content to do nothing whatever is at any rate free from care; but the one who tries in vain to change the face of the world knows no peace. I long to go back to my ducks, and yet I madly whirl round these manufacturing towns like a breath of the wild south breeze stirring the leaves of the documents of an attorney’s office. Does it not know that these leaves do not shelter the flowers that wait for its whisper of love? Why should I be anything else but a poet? Was I not born a music-maker?
 
 ### Letter 80
 
@@ -1532,13 +1532,13 @@ You know that I do not believe in the material civilization of the West, just as
 
 <span class="small-caps">New York</span>, *March 13th*, 1921
 
-Things that are stationary have no responsibility and need no law. For death, even the tombstone is a useless luxury. But for a world, which is an ever-moving multitude advancing towards an idea, all its laws must have one principle of harmony. This is the law of creation. Man became great when he found out this law for himself, the law of co-operation. It helped him to move together, to utilize the rhythm and impetus of the world march. He at once felt that this moving together was not mechanical, not an external regulation for the sake of some convenience. It was what the metre is in poetry—not a mere system of enclosure for keeping ideas from running away in disorder, but for vitalizing them, making them indivisible in a unity of creation. So far this idea of co-operation has developed itself into individual communities, within the boundaries of which peace has been maintained and varied wealth of life produced. But outside these boundaries the law of co-operation has not been realized. Consequently the great world of man is suffering from ceaseless discordance. We are beginning to discover that our problem is world-wide, and no one people of the earth can work out its salvation by detaching itself from others. Either we shall be saved together or drawn together into destruction. This truth has ever been recognized by all the great personalities of the world. They had in themselves the perfect consciousness of the undivided spirit of man. Their teachings were against tribal exclusiveness, and thus we find that Buddha's India transcended geographical India and Christ's religion broke through the bonds of Judaism.
+Things that are stationary have no responsibility and need no law. For death, even the tombstone is a useless luxury. But for a world, which is an ever-moving multitude advancing towards an idea, all its laws must have one principle of harmony. This is the law of creation. Man became great when he found out this law for himself, the law of co-operation. It helped him to move together, to utilize the rhythm and impetus of the world march. He at once felt that this moving together was not mechanical, not an external regulation for the sake of some convenience. It was what the metre is in poetry—not a mere system of enclosure for keeping ideas from running away in disorder, but for vitalizing them, making them indivisible in a unity of creation. So far this idea of co-operation has developed itself into individual communities, within the boundaries of which peace has been maintained and varied wealth of life produced. But outside these boundaries the law of co-operation has not been realized. Consequently the great world of man is suffering from ceaseless discordance. We are beginning to discover that our problem is world-wide, and no one people of the earth can work out its salvation by detaching itself from others. Either we shall be saved together or drawn together into destruction. This truth has ever been recognized by all the great personalities of the world. They had in themselves the perfect consciousness of the undivided spirit of man. Their teachings were against tribal exclusiveness, and thus we find that Buddha’s India transcended geographical India and Christ’s religion broke through the bonds of Judaism.
 
-To-day, at this critical moment of the world's history, cannot India rise above her limitations and offer the great ideal to the world that will work towards harmony and co-operation between the different peoples of the earth? Men of feeble faith will say that India requires to be strong and rich before she can raise her voice for the sake of the whole world. But I refuse to believe it. That the measure of man's greatness is in his material resources is a gigantic illusion casting its shadow over the present-day world—it is an insult to man. It lies in the power of the materially weak to save the world from this illusion; and India, in spite of her penury and humiliation, can afford to come to the rescue of humanity.
+To-day, at this critical moment of the world’s history, cannot India rise above her limitations and offer the great ideal to the world that will work towards harmony and co-operation between the different peoples of the earth? Men of feeble faith will say that India requires to be strong and rich before she can raise her voice for the sake of the whole world. But I refuse to believe it. That the measure of man’s greatness is in his material resources is a gigantic illusion casting its shadow over the present-day world—it is an insult to man. It lies in the power of the materially weak to save the world from this illusion; and India, in spite of her penury and humiliation, can afford to come to the rescue of humanity.
 
 The freedom of unrestrained egoism in the individual is licence and not true freedom. For his truth is in that which is universal in him. Individual human races also attain true freedom when they have the freedom of perfect revelation of Man and not that of their aggressive racial egoism. The idea of freedom which prevails in modern civilization is superficial and materialistic. Our revolution in India will be a true one when its forces are directed against this crude idea of liberty.
 
-The sunlight of love has the freedom that ripens the wisdom of immortal life; but passion's fire can only forge fetters for ourselves. The Spiritual Man has been struggling for its emergence into perfection, and every true cry of freedom is for this emancipation. Erecting barricades of fierce separateness, in the name of national necessity, is offering hindrance to it. Therefore in the long run it is building a prison for the nation itself. For the only path of deliverance for nations is in the ideal humanity.
+The sunlight of love has the freedom that ripens the wisdom of immortal life; but passion’s fire can only forge fetters for ourselves. The Spiritual Man has been struggling for its emergence into perfection, and every true cry of freedom is for this emancipation. Erecting barricades of fierce separateness, in the name of national necessity, is offering hindrance to it. Therefore in the long run it is building a prison for the nation itself. For the only path of deliverance for nations is in the ideal humanity.
 
 Creation is an endless activity of God’s freedom; it is an end in itself. Freedom is true when it is a revelation of truth. Man’s freedom is for the revelation of the truth of Man, which is struggling to express itself. We have not yet fully realized it. But those people who have faith in its greatness, who acknowledge its sovereignty, and have the instinctive urging in the heart to break down obstructions, are paving the way for its coming.
 
@@ -1552,7 +1552,7 @@ The other day I was invited to the house of a distinguished art-critic of Americ
 
 Whatever we understand and enjoy in human products instantly becomes ours, wherever they might have their origin. I am proud of my humanity, when I can acknowledge the poets and artists of other countries as my own. Let me feel with unalloyed gladness that all the great glories of man are mine. Therefore it hurts me deeply when the cry of rejection rings loud against the West in my country with the clamour that Western education can only injure us.
 
-It cannot be true. What has caused the mischief is the fact' that for a long time we have been out of touch with our own culture and therefore Western culture has not found its true perspective in our life. Very often its perspective is wrong, giving our mental eye a squint. When we have intellectual capital of our own, the commerce of thought with the outer world becomes natural and fully profitable. But to say that such commerce is inherently wrong is to encourage the worst form of provincialism, productive of nothing but intellectual indigence.
+It cannot be true. What has caused the mischief is the fact’ that for a long time we have been out of touch with our own culture and therefore Western culture has not found its true perspective in our life. Very often its perspective is wrong, giving our mental eye a squint. When we have intellectual capital of our own, the commerce of thought with the outer world becomes natural and fully profitable. But to say that such commerce is inherently wrong is to encourage the worst form of provincialism, productive of nothing but intellectual indigence.
 
 The West has misunderstood the East. This is at the root of the disharmony that prevails between them. But will it mend matters if the East in her turn tries to misunderstand the West? The present age has been powerfully possessed by the West; it has only become possible because to her is given some great mission for man. We, from the East, have come to her to learn whatever she has to teach us; for by doing so we hasten the fulfilment of this age. We know that the East also has her lessons to give, and she has her own responsibility of not allowing her light to be extinguished. The time will come when the West will find leisure to realize that she has a home of hers in the East where her food is and her rest.
 
@@ -1560,7 +1560,7 @@ The West has misunderstood the East. This is at the root of the disharmony that 
 
 <span class="small-caps">New York</span>, *March 18th*, 1921
 
-I wish that I could be released from this mission. For such missions are like a mist that envelops our soul —they seem to shut us off from the direct touch of God's world. And yet I have such an immense hunger for this touch. The springtime has come—the sky is overflowing with sunshine. I long to be one with the birds and trees and the green earth. The call comes to me from the air to sing, but, wretched creature that I am, I lecture—and by doing it I ostracize myself from this great world of songs to which I was born. Manu, the Indian lawgiver, enjoins us not to cross the sea. But I have done so; I have sailed away from my native universe—from the birthplace of those morning jasmines, from the lotus lake of Saraswati, which greeted me when I was a child even as the finger-touch of my own mother. Now, when occasionally I come back to them, I am made to feel that I have lost my caste; and though they call me by my name and speak to me, they keep themselves apart.
+I wish that I could be released from this mission. For such missions are like a mist that envelops our soul —they seem to shut us off from the direct touch of God’s world. And yet I have such an immense hunger for this touch. The springtime has come—the sky is overflowing with sunshine. I long to be one with the birds and trees and the green earth. The call comes to me from the air to sing, but, wretched creature that I am, I lecture—and by doing it I ostracize myself from this great world of songs to which I was born. Manu, the Indian lawgiver, enjoins us not to cross the sea. But I have done so; I have sailed away from my native universe—from the birthplace of those morning jasmines, from the lotus lake of Saraswati, which greeted me when I was a child even as the finger-touch of my own mother. Now, when occasionally I come back to them, I am made to feel that I have lost my caste; and though they call me by my name and speak to me, they keep themselves apart.
 
 I know that my own river Padma, who has so often answered to my music with an amused gleam of tender tolerance in her face, will separate herself from me behind an invisible veil when I come to her. She will say to me in a sad voice: “Thou hast crossed the sea!”
 
@@ -1614,7 +1614,7 @@ I have not yet attained that spiritual altitude from which I can say, with perfe
 
 I remember your wondering why Christ gave no expression to His patriotism, which was so intense in the Jewish people. It was because the great truth of man, which He realized, through His love of God, would only be cramped and crushed within that enclosure. I have a great deal of the patriot and politician in me, and therefore I am frightened of them; and I have an inner struggle against submitting myself to their sway.
 
-But I must not be misunderstood. There is such a thing as a moral standard of judgement. When India suffers from injustice, it is right that we should stand against it; and the responsibility is ours to right the wrong, not as Indians, but as human beings. There your position is higher than most of our countrymen's. You have accepted the cause of India for the sake of humanity. But I know that most of our people will accept your help as a matter of course and yet reject your lesson. You are fighting against that patriotism whereby the West has humiliated the East—the patriotism which is national egoism. This is a comparatively later growth in European history and a far greater cause of misery and injustice in the human world than the bloodthirsty ferocity, the nomadic savagery, in the primitive history of man. The Pathans came to India, and the Moghuls, and they perpetrated misdeeds in their heedlessness; but because they had no taint of patriotism they did not attack India at the very root of her life, keeping themselves superciliously aloof. Gradually they were growing one with us; and just as the Normans and Saxons combined into one people, our Muhammadan invaders would ultimately have lost their line of separateness and contributed to the richness and strength of Indian civilization.
+But I must not be misunderstood. There is such a thing as a moral standard of judgement. When India suffers from injustice, it is right that we should stand against it; and the responsibility is ours to right the wrong, not as Indians, but as human beings. There your position is higher than most of our countrymen’s. You have accepted the cause of India for the sake of humanity. But I know that most of our people will accept your help as a matter of course and yet reject your lesson. You are fighting against that patriotism whereby the West has humiliated the East—the patriotism which is national egoism. This is a comparatively later growth in European history and a far greater cause of misery and injustice in the human world than the bloodthirsty ferocity, the nomadic savagery, in the primitive history of man. The Pathans came to India, and the Moghuls, and they perpetrated misdeeds in their heedlessness; but because they had no taint of patriotism they did not attack India at the very root of her life, keeping themselves superciliously aloof. Gradually they were growing one with us; and just as the Normans and Saxons combined into one people, our Muhammadan invaders would ultimately have lost their line of separateness and contributed to the richness and strength of Indian civilization.
 
 We must remember that Hinduism is not the original Aryanism; in fact, a greater portion of it is non-Aryan. Another great mixture had been awaiting us, the mixture with the Muhammadans. I know that there were difficulties in its way. But the greatest of all difficulties was lacking—the idolatry of Geography. Just see what hideous crimes are being committed by British patriotism in Ireland! It is a python which refuses to disgorge this living creature which struggles to live its separate life. For patriotism is proud of its bulk, and in order to hold in a bond of unity the units that have their own distinct individualities it is ever ready to use means that are inhuman. Our own patriots would do just the same thing, if the occasion arose. When a minority of our population claimed its right of inter-caste marriage, the majority cruelly refused to allow it that freedom. It would not acknowledge a difference which was natural and real, but was willing to perpetrate a moral torture far more reprehensible than a physical one. Why? Because power lies in number and in extension. Power, whether in the patriotic or in any other form, is no lover of freedom. It talks of unity, but forgets that true unity is that of freedom. Uniformity is unity of bondage.
 
@@ -1662,12 +1662,12 @@ Every moment the dignity of man is outraged by making him helplessly tumble abou
 
 When Gods try to become funny in their sublime manner of perpetrating jokes we mortal creatures find ourselves at a terrible disadvantage; for their huge laughter, carried by the millions of roaring waves in flashing foam, keeps its divine dignity unimpaired, while we, on our side, find our self-respect knocked to pieces. I am the only individual in this steamer who is vying with the Gods by fashioning my misery into laughing words and refusing to be the mere passive instrument of an elemental foolery. A laughter which is tyranny has to be answered by another laughter of rebellion. And this letter of mine carries the laughter of defiance. I had no other object in sitting down to write this morning; I had nothing particular to say to you, and to try to think when the ship is rolling in such an insane manner is like trying to carry a full vessel of water while one is drunk; the greater part of the contents is spilt. And yet I must write this letter, merely to show that, though at the present moment I cannot stand erect on my legs, I can write. This is to assert, in the face of the ironical clapping of hands of the mighty Atlantic, that my mind not only can stand up straight in its world of language, but can run, and even dance. This is my triumph.
 
-To-day is Tuesday; on the morning of Thursday we are expected to reach Plymouth. Your letters have helped me more than anything else during these extremely trying months of my exile—they have been like food and water to a soldier who is dragging his wounded and weary limbs, counting every step, across a difficult and doubtful road back to his camp-fire. However, I am coming to my journey's end and intensely hoping to see you when I reach home. What I have suffered God only knows.—I am longing for rest.
+To-day is Tuesday; on the morning of Thursday we are expected to reach Plymouth. Your letters have helped me more than anything else during these extremely trying months of my exile—they have been like food and water to a soldier who is dragging his wounded and weary limbs, counting every step, across a difficult and doubtful road back to his camp-fire. However, I am coming to my journey’s end and intensely hoping to see you when I reach home. What I have suffered God only knows.—I am longing for rest.
 
 ### Notes
 
 [^fn-p0132-1]: (1) *Amrita* is the divine nectar which gives immortal life.
-[^fn-p0132-2]: (2) The Poet's cottage at Santiniketan.
+[^fn-p0132-2]: (2) The Poet’s cottage at Santiniketan.
 [^fn-p0135-1]: (1) Referring to the boycott of schools and colleges by thousands of students.
 [^fn-p0136-1]: (1) The godlike element in man
 [^fn-p0139-1]: (1) The Poet’s hall of music in Calcutta.
@@ -1678,17 +1678,17 @@ To-day is Tuesday; on the morning of Thursday we are expected to reach Plymouth.
 
 ## CHAPTER VIII
 
-<span class="small-caps">The</span> few days spent in England on the Poet's return from America were on the whole happier and brighter than those of the previous year when the Dyer Debate in the House of Lords had poisoned the air. But he did not stay long enough to meet all those who were eagerly waiting his arrival. He had received invitations from every part of the Continent, and his time was short; for he had determined to get back to India at the earliest possible moment. In the letters from the Continent which follow in this chapter only a very slight portion of what actually happened is told. Many of his letters to me, at his own special request, have not been published; for in his self-diffidence he was almost ashamed, afterwards, to allow any record of the scenes of enthusiasm that greeted him everywhere to appear in print. Very rarely in history has a poet received such a welcome.
+<span class="small-caps">The</span> few days spent in England on the Poet’s return from America were on the whole happier and brighter than those of the previous year when the Dyer Debate in the House of Lords had poisoned the air. But he did not stay long enough to meet all those who were eagerly waiting his arrival. He had received invitations from every part of the Continent, and his time was short; for he had determined to get back to India at the earliest possible moment. In the letters from the Continent which follow in this chapter only a very slight portion of what actually happened is told. Many of his letters to me, at his own special request, have not been published; for in his self-diffidence he was almost ashamed, afterwards, to allow any record of the scenes of enthusiasm that greeted him everywhere to appear in print. Very rarely in history has a poet received such a welcome.
 
 What touched him most deeply was the spiritual longing that was behind it all—the earnest hope, especially in the regions of Europe recently devastated by the war, that some light might come from the East to illumine the darkness. The ideal of Visva-bharati, which had become somewhat vague and nebulous before, now took on a more definite concrete shape. At the same time, he could not help but feel sadly that the cries of non-co-operation, which were so strident in India, would lead to his rejection by his own countrymen on his return.
 
-Such a rejection did not take place, because in the heart of the national movement, under the leadership of Mahatma Gandhi, there was a common centre in the universal principle of Ahimsa, or Non-violence, which Mahatma Gandhi professed. No one admired more than the Poet Mahatma Gandhi's spiritual appeal against brute force and his passionate devotion to the service of the poor.
+Such a rejection did not take place, because in the heart of the national movement, under the leadership of Mahatma Gandhi, there was a common centre in the universal principle of Ahimsa, or Non-violence, which Mahatma Gandhi professed. No one admired more than the Poet Mahatma Gandhi’s spiritual appeal against brute force and his passionate devotion to the service of the poor.
 
 ### Letter 91
 
 <span class="small-caps">London</span>, *April* 10*th*, 1921
 
-I am glad to be in England again. One of the first men whom I happened to meet here was H. W. Nevinson; I felt that man's soul was alive in this country, which had produced such a man as that! A land should be judged by its best products, and I have no hesitation in saying that the best Englishmen are the best specimens of humanity in the world. With all our grievances against the English nation, I cannot help loving your country, which has given me some of my dearest friends. I am intensely glad of this fact, for it is hateful to hate. Just as a general tries, for his tactics, to attract a whole army of men into a *cul-de-sac*, in order to demolish them, our feeling of anger generalizes the whole people of a country, in order mentally to give them a crushing blow on a tremendously big scale. Things that are happening in Ireland are ugly. The political lies that are accompanying them are stupendous and in retaliation our anger seeks a victim adequately big; and we readily incriminate the whole people of England, though we know that a great number of Englishmen feel shame and sorrow for these brutalities quite as keenly as any disinterested outsiders.
+I am glad to be in England again. One of the first men whom I happened to meet here was H. W. Nevinson; I felt that man’s soul was alive in this country, which had produced such a man as that! A land should be judged by its best products, and I have no hesitation in saying that the best Englishmen are the best specimens of humanity in the world. With all our grievances against the English nation, I cannot help loving your country, which has given me some of my dearest friends. I am intensely glad of this fact, for it is hateful to hate. Just as a general tries, for his tactics, to attract a whole army of men into a *cul-de-sac*, in order to demolish them, our feeling of anger generalizes the whole people of a country, in order mentally to give them a crushing blow on a tremendously big scale. Things that are happening in Ireland are ugly. The political lies that are accompanying them are stupendous and in retaliation our anger seeks a victim adequately big; and we readily incriminate the whole people of England, though we know that a great number of Englishmen feel shame and sorrow for these brutalities quite as keenly as any disinterested outsiders.
 
 The fact that such a great proportion of people here—whose interest in keeping Ireland tied to the British Empire is so vital—can feel so keenly the tyranny inflicted on the Irish people, proves the inherent love of justice that thrives in the heart of this country in spite of all aberrations. The saving of a people depends upon the noble personalities holding up the moral tradition high above the floods of iniquity that occasionally deluge the land.
 
@@ -1770,20 +1770,20 @@ I am writing this from Strasbourg, where I am going to read my lecture at the Un
 
 I miss you very much at this moment; for I feel certain it would overwhelm you with happiness could you be with me now, realizing the great outburst of love for me in the continental countries of Europe which I have visited. I have never asked for it, or striven for it, and I never can believe that I have deserved it. However, if it be more than is due to me, I am in no way responsible for this mistake. For I could have remained perfectly happy in my obscurity to the end of my days, on the banks of the Ganges, with the wild-ducks as my only neighbours on the desolate sand islands.
 
-“I have only sown my dreams in the air,” for the greater part of my life, and I never turned back to see if they bore any harvest. But the harvest now surprises me, almost obstructs my path, and I cannot make up my mind to claim it for my own. All the same, it is a great good fortune to be accepted by one's fellow-beings from across the distance of geography, history and language; and through this fact we realize how truly One is the mind of Man, and what aberrations are the conflicts of hatred and the competitions of self-interest.
+“I have only sown my dreams in the air,” for the greater part of my life, and I never turned back to see if they bore any harvest. But the harvest now surprises me, almost obstructs my path, and I cannot make up my mind to claim it for my own. All the same, it is a great good fortune to be accepted by one’s fellow-beings from across the distance of geography, history and language; and through this fact we realize how truly One is the mind of Man, and what aberrations are the conflicts of hatred and the competitions of self-interest.
 
 We are going to Switzerland to-morrow, and our next destination will be Germany. I am to spend my birthday this year in Zürich. I have had my second birth in the West, and there is rejoicing at the event. But by nature all men are *dwija* or twice-born—first they are born to their home, and then, for their fulfilment, they have to be born to the larger world. Do you not feel yourself that you have had your second birth among us? And with this second birth you have found your true place in the heart of humanity.
 
 It is a beautiful town, this Strasbourg, and to-day the morning light is beautiful. The sunshine has mingled with my blood and tinged my thoughts with its gold, and I feel ready to sing:—
 
-> " Brothers, let us squander this morning with futile  
-> songs."
+> “ Brothers, let us squander this morning with futile  
+> songs.”
 
 This is a delightful room where I am sitting now, with its windows looking over the fringe of the Black Forest. Our hostess is a charming lady, with a fascinating little baby, whose plump fingers love to explore the mystery of my eye-glasses.
 
-We have a number of Indian students in this place, among whom is Lala Harkishen Lal's son, who asks me to send you his respectful regards. He is a fine young man, frank and cheerful, loved by his teachers.
+We have a number of Indian students in this place, among whom is Lala Harkishen Lal’s son, who asks me to send you his respectful regards. He is a fine young man, frank and cheerful, loved by his teachers.
 
-We have missed this week's letters, which are now evidently lost beyond recovery. It is difficult for me to forgive the Mediterranean for doing me this disservice! The present week's mail is due, and if Thos. Cook & Son are prompt about it we shall find our letters to-day!
+We have missed this week’s letters, which are now evidently lost beyond recovery. It is difficult for me to forgive the Mediterranean for doing me this disservice! The present week’s mail is due, and if Thos. Cook & Son are prompt about it we shall find our letters to-day!
 
 ### Letter 96
 
@@ -1813,7 +1813,7 @@ And therefore I embrace you, take my inspiration from your love and send you my 
 
 I have just received a birthday greeting from Germany through a committee consisting of men like Eucken, Harnack, Hauptmann and others, and with it a most generous gift, consisting of at least four hundred copies of valuable German books. It has deeply touched my heart, and I feel certain that it will find response in the hearts of my countrymen.
 
-To-morrow I have my invitation at Zürich, and on the 13th of this month I leave Switzerland for Germany. Haven't I said to you, in some letter of mine, that my life has followed the course of my celestial namesake, the Sun, and that the last part of my hours is claimed by the West? How genuine has been the claim I never realized before I had visited the continent of Europe. I feel deeply thankful for this privilege, not only because it is sweet to realize appreciation from one's fellow-beings, but because it has helped me to feel how near we are to the people who in all appearances are so different from ourselves.
+To-morrow I have my invitation at Zürich, and on the 13th of this month I leave Switzerland for Germany. Haven’t I said to you, in some letter of mine, that my life has followed the course of my celestial namesake, the Sun, and that the last part of my hours is claimed by the West? How genuine has been the claim I never realized before I had visited the continent of Europe. I feel deeply thankful for this privilege, not only because it is sweet to realize appreciation from one’s fellow-beings, but because it has helped me to feel how near we are to the people who in all appearances are so different from ourselves.
 
 Such an opportunity has become rare to us in India because we have been segregated from the rest of the world. This has acted upon the minds of our people in two contrary ways. It has generated that provincialism of vision in us which either leads to an immoderate boastfulness, urging us to assert that India is unique in every way—absolutely different from other countries—or to a self-depreciation which has the sombre attitude of suicide. If we can come into real touch with the West through the disinterested medium of intellectual co-operation, we shall gain a true perspective of the human world, realize our own position in it, and have faith in the possibility of widening and deepening our connection with it. We ought to know that a perfect isolation of life and culture is not a thing of which any race can be proud. The dark stars are isolated, but stars that are luminous belong to the eternal chorus of lights.
 
@@ -1821,7 +1821,7 @@ Greece was not shut up in the solitude of her culture, nor was India, when she w
 
 So long as our intellectual attainments were solely dependent on an alien giver, we have been accepting and not acquiring. Therefore these attainments have mostly been barren of production, as I have discussed in my pamphlet on Education. But it would be wrong to blame the Western culture itself for such futility. The blame lies in our not using our own receptacle for this culture. Intellectual parasitism causes degeneracy in the intellectual organs of the mind. It is not the food, but the parasitism, that has to be avoided.
 
-At the same time, I strongly protest against Mahatma Gandhi's depreciation of such great personalities of modern India as Ram Mohun Roy in his zeal for declaiming against our modern education.[^fn-p0173-1] Every Indian ought to be proud of the fact that, in spite of immense disadvantages, India still has been able to produce greatness of personality in her children, such as we find in Ram Mohun Roy. Mahatmaji has quoted the instances of Nanak, Kabir and other saints of mediæval India. They were great because in their life and teaching they made organic union of the Hindu and Muhammadan cultures—and such realization of the spiritual unity through all differences of appearance is truly Indian.
+At the same time, I strongly protest against Mahatma Gandhi’s depreciation of such great personalities of modern India as Ram Mohun Roy in his zeal for declaiming against our modern education.[^fn-p0173-1] Every Indian ought to be proud of the fact that, in spite of immense disadvantages, India still has been able to produce greatness of personality in her children, such as we find in Ram Mohun Roy. Mahatmaji has quoted the instances of Nanak, Kabir and other saints of mediæval India. They were great because in their life and teaching they made organic union of the Hindu and Muhammadan cultures—and such realization of the spiritual unity through all differences of appearance is truly Indian.
 
 In the modern age, Ram Mohun Roy had that comprehensiveness of mind to be able to realize the fundamental unity of spirit in the Hindu, Muhammadan and Christian cultures. Therefore he represented India in the fullness of truth; and this truth is based, not upon rejection, but on perfect comprehension. Ram Mohun Roy could be perfectly natural in his acceptance of the West, only because his education had been perfectly Eastern—he had the full inheritance of the Indian wisdom. He was never a schoolboy of the West, and therefore he had the dignity to be a friend of the West. If he is not understood by modern India, this only shows that the pure light of her own truth has been obscured for the moment by the storm-clouds of passion.
 
@@ -1863,7 +1863,7 @@ But our fathers had a clearer consciousness of a truth of freedom, which was nev
 
 <span class="small-caps">Stockholm</span>, *May 27th*, 1921
 
-I have been following the track of spring from Switzerland to Denmark, and from Denmark to Sweden, watching everywhere flowers breaking out in a frenzy of colours. And it seems to me like the earth's shouting of victory, and flinging up its coloured cap to the sky. My path in the West also has had the same exuberant outburst of welcome.
+I have been following the track of spring from Switzerland to Denmark, and from Denmark to Sweden, watching everywhere flowers breaking out in a frenzy of colours. And it seems to me like the earth’s shouting of victory, and flinging up its coloured cap to the sky. My path in the West also has had the same exuberant outburst of welcome.
 
 At first I felt the impulse to describe it to you in detail; for I was sure it would give you great delight. But now I shrink from doing it. For somehow it does not cause exultation in my own mind, but makes me sad. It would be absurd for me to claim what has been offered to me as fully mine. The fact is, there is a rising tide of heart in the West rushing towards the shores of the East, following some mysterious law of attraction. The unbounded pride of the European peoples has suddenly found a check, and their mind appears to be receding from the channel it had cut for itself.
 
@@ -1903,7 +1903,7 @@ I saw *Post Office* acted in a Berlin theatre. The girl who took the part of Ama
 
 I remember, at the time when I wrote it, my own feeling which inspired me to write it. Amal represents the man whose soul has received the call of the open road—he seeks freedom from the comfortable enclosure of habits sanctioned by the prudent and from walls of rigid opinion built for him by the respectable. But Madhab, the worldly-wise, considers his restlessness to be the sign of a fatal malady; and his adviser, the physician, the custodian of conventional platitudes—with his quotations from prescribed text-books full of maxims—gravely nods his head and says that freedom is unsafe and every care should be taken to keep the sick man within walls. And so the precaution is taken.
 
-But there is the post office in front of his window, and Amal waits for the king's letter to come to him direct from the king, bringing to him the message of emancipation. At last the closed gate is opened by the king's own physician, and that which is “death” to the world of hoarded wealth and certified creeds brings him awakening in the world of spiritual freedom.
+But there is the post office in front of his window, and Amal waits for the king’s letter to come to him direct from the king, bringing to him the message of emancipation. At last the closed gate is opened by the king’s own physician, and that which is “death” to the world of hoarded wealth and certified creeds brings him awakening in the world of spiritual freedom.
 
 The only thing that accompanies him in his awakenment is the flower of love given to him by Sudha.
 
@@ -1911,11 +1911,9 @@ I know the value of this love, and therefore my petition, to the Queen was:
 
 “Let me be the gardener of thy flower garden”—the gardener, whose only reward is daily to offer his garlands to the Queen.
 
-Do you think that *Post Office* has some meaning at this time for my country in this respect, that her freedom must come direct from the King's Messenger, and not from the British Parliament; and that when her soul awakes nothing will be able to keep her within walls? Has she received her letter yet from the King?
+Do you think that *Post Office* has some meaning at this time for my country in this respect, that her freedom must come direct from the King’s Messenger, and not from the British Parliament; and that when her soul awakes nothing will be able to keep her within walls? Has she received her letter yet from the King?
 
 Ask Dinu what is the original of the following translation:—
-
-### Letter 103
 
 My *Vina* breaks out in strange disquiet measure,  
 My heart to-day is tremulous with the heart-throbs of  
@@ -1934,11 +1932,11 @@ And the wind breaks its fetters, distraught with the
 
 To-day is the 5th of June. Our steamer sails on the 3rd of July.
 
-### Letter 104
+### Letter 103
 
 <span class="small-caps">Darmstadt</span>, *June* 10*th*, 1921
 
-In Darmstadt they have a gathering of people from all parts of Germany to meet me. We have our meeting in the Grand Duke of Hesse's garden, where my audience will bring before me their questions. I give them monologues in answer, and Count Keyserling translates them into German for those who cannot follow my English.
+In Darmstadt they have a gathering of people from all parts of Germany to meet me. We have our meeting in the Grand Duke of Hesse’s garden, where my audience will bring before me their questions. I give them monologues in answer, and Count Keyserling translates them into German for those who cannot follow my English.
 
 Yesterday I reached this place, and in the afternoon we had our first meeting.
 
@@ -1952,7 +1950,7 @@ These three subjects took up fully three hours. It is delightful to feel the ear
 
 Therefore our English educationalists do not inspire our minds. We do not realize that ideas are necessary in order to enable us to live a true life. We do not possess a genuine enthusiasm, which is the gift of the soul. Our principal object and occupation are going to be the dissipations of politics, whose goal is success, whose path is the zigzag of compromise—that politics which in every country has lowered the standard of morality, has given rise to a perpetual contest of lies and deceptions, cruelties and hypocrisies, and has increased inordinately national habits of vulgar vainglory.
 
-### Letter 105
+### Letter 104
 
 <span class="small-caps">s.s.</span> “<span class="small-caps">Morea</span>,” *July 5th*, 1921
 
@@ -1964,9 +1962,9 @@ I have observed, on board a steamer, how men and women easily give way to their 
 
 For the same reason, when I used to have my dwelling on the bosom of the great river Padma, I was nothing more than a lyrical poet. But since I have taken my shelter at Santiniketan I have developed all the symptoms of growing into a schoolmaster, and there is grave danger of my ending my career as a veritable prophet! Already everybody has begun asking me for “Messages”; and the day may come when I shall be afraid to disappoint them. For when prophets do appear unexpectedly to fulfil their mission, they are stoned to death; and when those whom men warmly expect to be prophets fail to act their part to the end, they are laughed to extinction. The former have their compensation; for they fulfil their purpose, even through their martyrdom. But for the latter, their tragic end is utter wastefulness; it satisfies neither man nor Gods.
 
-Who is there to save a poet from disaster? Can anybody give me back my good-for-nothingness? Can anyone restore to me the provision with which I began life's journey to the realm of inutility? One day I shall have to fight my way out of my own reputation; for the call of my Padma river still comes to me through this huge and growing barrier. It says to me: “Poet, where are you ?” And all my heart and soul try to seek out that poet. It has become difficult to find him. For the great multitude of men have heaped honours on him, and he cannot be extricated from under them. I must stop here—for the ship's engine is throbbing in a measure which is not that of my pen.
+Who is there to save a poet from disaster? Can anybody give me back my good-for-nothingness? Can anyone restore to me the provision with which I began life’s journey to the realm of inutility? One day I shall have to fight my way out of my own reputation; for the call of my Padma river still comes to me through this huge and growing barrier. It says to me: “Poet, where are you ?” And all my heart and soul try to seek out that poet. It has become difficult to find him. For the great multitude of men have heaped honours on him, and he cannot be extricated from under them. I must stop here—for the ship’s engine is throbbing in a measure which is not that of my pen.
 
-### Letter 106
+### Letter 105
 
 <span class="small-caps">s.s. “Morea,”</span> *July 6th,* 1921
 
@@ -1974,13 +1972,13 @@ I suppose you have read in the newspapers that in Europe I met with an enthusias
 
 Any expression of feeling by a great multitude of men must have in it a large measure of unreality. It cannot help exaggerating itself simply because of the cumulative effect of emotion upon the crowd-mind. It is like a sound in a hall, which is echoed back from innumerable corners. An immense amount of it is only contagion—it is irrational, and every member of the crowd has the freedom to draw upon his own imagination for building up his opinion. Their idea of me cannot be the real me. I am sorry for it and for myself. It makes me feel a longing to take shelter in my former obscurity. It is hateful to have to live in a world made up of other people's illusions. I have seen people press round me to touch the hem of my robe, to kiss it in reverence—it saddens my heart. How am I to convince these people that I am of them and not above them, and that there are many among them who are worthy of reverence from me ?
 
-And yet I know for certain that there is not a single individual in their midst who is a poet as I am. But reverence of this kind is not for a poet. The poet is for conducting ceremonial in the festival of life; and for his reward he is to have his open invitation to all feasts wherever he is appreciated. If he is successful, he is appointed to the perpetual comradeship of Man—not as a guide, but as a companion. But if, by some mad freak of fate, I am set upon an altar, I shall be deprived of my own true seat—which by right is mine and not another's.
+And yet I know for certain that there is not a single individual in their midst who is a poet as I am. But reverence of this kind is not for a poet. The poet is for conducting ceremonial in the festival of life; and for his reward he is to have his open invitation to all feasts wherever he is appreciated. If he is successful, he is appointed to the perpetual comradeship of Man—not as a guide, but as a companion. But if, by some mad freak of fate, I am set upon an altar, I shall be deprived of my own true seat—which by right is mine and not another’s.
 
 It is far better for a poet to miss his reward in this life rather than to have a false reward, or to have his reward in an excessive measure. The man who constantly receives honour from admiring crowds has the grave danger of developing a habit of mental parasitism upon such honour. He consciously, or unconsciously, grows to have a kind of craving for it, and feels injured when his allowance is curtailed or withdrawn.
 
 I become frightened of such a possibility in me, for it is vulgar. Unfortunately, when a person has some mission of doing some kind of public good, his popularity becomes the best asset for him. His own people most readily follow him, when other people have the same readiness—and this makes it a matter of temptation for such an individual. A large number of his followers will consider themselves as deceived by him when the fickle flow of popularity changes its course.
 
-### Letter 107
+### Letter 106
 
 <span class="small-caps">s.s.</span> “<span class="small-caps">Morea</span>,” *July 7th*, 1921
 
@@ -1996,7 +1994,7 @@ I know that the idea which I have in mind requires the elimination of all passio
 
 During the last fourteen months of my campaign for an International University, I have said to myself over and over again: “Never let your pride be hurt at any prospect of failure; for failure can never affect truth. Strenuously keep all your attention on being true.” My weakness creeps in where I love. When those whom I love feel exultant at the expectation of success, it urges me to procure this toy for them.
 
-### Letter 108
+### Letter 107
 
 <span class="small-caps">s.s.</span> “<span class="small-caps">Morea</span>,” *July 8th*, 1921
 
@@ -2010,7 +2008,7 @@ You remember how Chitra, in my play of that name, became jealous of the physical
 
 Unfortunately facts are cited to show that all over the world the prudent and the wise are in the habit of making a pact with Mephistopheles to build roads to reach their God. Only they do not know that God has *not* been reached—and that success and God are not the same thing. When I think of all this, I feel a longing for the simplicity of poverty, which, like the covering of certain fruits, conceals and protects the richness and freshness of the deeper ideal. All the same, as I have said, the pursuit of success must not be abandoned for mere want of energy and spirit. Let it represent our sacrifice for the truth, and not for itself.
 
-### Letter 109
+### Letter 108
 
 s.s. “<span class="small-caps">Morea</span>,” *July 9th*, 1921
 
@@ -2026,7 +2024,7 @@ However, my point is that, as an idealist, it is immensely difficult for me to n
 
 I deeply regret that you could not accompany me in my last tour in Europe, though I understand the reasons that prevented you. If you had been with me, you would have been able fully to realize the great truth of the mission we have undertaken. To the majority of my countrymen the course of experience through which I passed will ever remain vague; and my appeal to them to view the history of our own country in the large background of humanity is not likely to carry any force. For my work I shall ever depend upon your comradeship, and therefore I feel sad that the reality of the ideal which has possessed me has missed its one signal chance of coming close to your heart. The perspective against which you have been recently setting up your scheme of life has been vastly different from mine. You have taken up responsibilities that may have to follow their own channels away from those that I shall have to choose; and the loneliness of my task, which has been my fatality in my past life, will follow me to the end of my days. But I must not complain. I shall follow the call of my providence, and I know that to respond to it in my own manner is fulfilment in itself, whatever may be its results.
 
-### Letter 110
+### Letter 109
 
 <span class="small-caps">s.s.</span> “<span class="small-caps">Morea</span>,” *July 12th*, 1921
 
@@ -2040,7 +2038,7 @@ The moment that we take part in the building up of civilization we are instantly
 
 But I am certain that we have every claim to this confidence, and that we must do everything to realize it. We do not want bragging; we need for ourselves the dignity of the man who knows that he has some purpose to fulfil for all people and for all time. This has made me bold to invite students and scholars from different parts of the world to an Indian University to meet there our students and scholars in a spirit of collaboration. I wonder if this idea of mine will find any response in the hearts of my countrymen of the present day.
 
-### Letter 111
+### Letter 110
 
 <span class="small-caps">s.s.</span> “M<span class="small-caps">orea</span>,” *July* 13*th*, 1921
 
@@ -2054,7 +2052,7 @@ The India about which I had been dreaming belongs to the world. The India that I
 
 Months ago, while sitting each day at my window in a New York hotel, my heart had been aching morning after morning for the time of my return—the day that should bring me back to the arms of Mother India. But to-day my heart is sad—like this dark heaving sea, under the rainy sky. I have been wondering in my own mind, during the last few days, whether it was not my mission to remain in Europe at least another year, where I was asked to stay. But it is too late now. From this time forward I must make the effort to train my attitude of mind to a condition for which I am not ready.
 
-### Letter 112
+### Letter 111
 
 <span class="small-caps">s.s.</span> “<span class="small-caps">Morea</span>,” *July* 14*th*, 1921
 
@@ -2062,7 +2060,7 @@ There is an idealism which is a form of egotism egregiously self-assertive. The 
 
 I feel, at times, afraid lest such a tyranny of idealism should ever take possession of my own mind. For it would mean that my faith in truth had grown weaker than my faith in myself. Pride of self insidiously creeps into our schemes for ameliorating the conditions of our fellow human beings; and when failure occurs, we are hurt because the schemes are *our* schemes.
 
-Egotism of this kind is blindly oblivious of other people’s missions in life. It tries to impose one vast monotony of taste upon individuals who have temperament and capacities fit for other kinds of work. It is like the tyranny of conscription which compels teachers to dig and poets to kill their fellow-men. This, being against God's own purpose, is terribly wasteful. In fact, all tyrants in idealism try to usurp the rights of Providence for their own purpose.
+Egotism of this kind is blindly oblivious of other people’s missions in life. It tries to impose one vast monotony of taste upon individuals who have temperament and capacities fit for other kinds of work. It is like the tyranny of conscription which compels teachers to dig and poets to kill their fellow-men. This, being against God’s own purpose, is terribly wasteful. In fact, all tyrants in idealism try to usurp the rights of Providence for their own purpose.
 
 The gloom of sadness which has been brooding over my mind for the last few days must be the shadow of my own egotism, whose flame of hope is dimmed by a fear. For some months I had been feeling sure that everybody would think my thoughts and carry on my work. But this confidence in me and in my plan has suddenly found a check and I am apprehensive.
 
@@ -2070,7 +2068,7 @@ No, this is wrong for me, and it is also a source of wrong for others. Let me be
 
 Henceforth I shall have the chance of talking with you face to face. Yet distance has its own significance, and letters have their power of speech which tongues do not possess. And therefore, when we meet, some part of our thoughts will remain unuttered for the want of a great space and silence between us.
 
-### Letter 113
+### Letter 112
 
 <span class="small-caps">s.s.</span> “<span class="small-caps">Morea</span>,” *July 15th*, 1921
 
@@ -2090,9 +2088,9 @@ I suppose that the first few weeks I was lazy and depended upon Pearson to suppl
 
 T<span class="small-caps">he</span> following letter was sent to the Editor of the *Manchester Guardian*, Mr. C. P. Scott, by Rabindranath Tagore, with reference to his friend W. W. Pearson, and was published on November 27, 1923:—
 
-### Letter 114: Rabindranath Tagore → C. P. Scott
+### Letter 113: Rabindranath Tagore → C. P. Scott
 
-The news has reached us of W. W. Pearson's death through an accident which happened while he was travelling in Italy on the eve of his departure for India. He is not known to the wide public, but we feel sure that his loss is not merely a loss to the individuals who came into intimate touch with him. We seldom met with anyone whose love of humanity was so concretely real, whose ideal of service so assimilated to his personality, as it had been with him. The gift of friendliness, which he was ever ready to bestow upon the obscure, upon those who had nothing to attract the attention of their neighbours, was spontaneous in its generosity, completely free from all tinge of conscious or unconscious egotism, enjoying the luxury of the satisfied pride of goodness. The constant help which he rendered to those who were in need of it could have no reward in public recognition; it was as simple and silent as the daily fulfilling of his own personal requirements. His patriotism was for the world of man; he intimately suffered for all injustice or cruelty inflicted upon any people in any part of the earth, and in his chivalrous attempt to befriend them he bravely courted punishment from his own countrymen. He had accepted Santiniketan Asram for his home, where he felt he could realize his desire to serve the cause of humanity and express his love for India, which was deeply genuine in his nature, all his aspirations of life centring in her.
+The news has reached us of W. W. Pearson’s death through an accident which happened while he was travelling in Italy on the eve of his departure for India. He is not known to the wide public, but we feel sure that his loss is not merely a loss to the individuals who came into intimate touch with him. We seldom met with anyone whose love of humanity was so concretely real, whose ideal of service so assimilated to his personality, as it had been with him. The gift of friendliness, which he was ever ready to bestow upon the obscure, upon those who had nothing to attract the attention of their neighbours, was spontaneous in its generosity, completely free from all tinge of conscious or unconscious egotism, enjoying the luxury of the satisfied pride of goodness. The constant help which he rendered to those who were in need of it could have no reward in public recognition; it was as simple and silent as the daily fulfilling of his own personal requirements. His patriotism was for the world of man; he intimately suffered for all injustice or cruelty inflicted upon any people in any part of the earth, and in his chivalrous attempt to befriend them he bravely courted punishment from his own countrymen. He had accepted Santiniketan Asram for his home, where he felt he could realize his desire to serve the cause of humanity and express his love for India, which was deeply genuine in his nature, all his aspirations of life centring in her.
 
 I know he has numerous friends in this country and outside India who admire the noble unselfishness of heart which he possessed, and who mourn his loss. I feel sure they will appreciate our idea of setting up some permanent memorial in his name in our Asram, which was so dear to him. He had a great desire to see the hospital in connection with our institution rebuilt and equipped in an adequate manner, for which he was working and contributing money whenever possible. I believe if we can carry out this wish of his and construct a hospital building, and a special ward for children attached to it, this will be the best form of perpetuating his memory, reminding us of his sympathy for those who suffer.
 
@@ -2100,7 +2098,7 @@ I know he has numerous friends in this country and outside India who admire the 
 
 <span class="small-caps">The</span> following letter from the Poet to his friend W. W. Pearson was found among his papers and was too late for insertion in the last chapter of this volume. I have therefore included it as an appendix.
 
-### Letter 115: Rabindranath Tagore → W. W. Pearson
+### Letter 114: Rabindranath Tagore → W. W. Pearson
 
 <span class="small-caps">Santiniketan</span>, *July 4th*, 1923
 
@@ -2108,7 +2106,7 @@ I have just got your letter in which you ask me to give you my opinion concernin
 
 As an abstract idea, I have nothing to say against it; for it is like the Caste System, perfect when ideally represented. Men can be classified according to their inherent differences in temperament. If all the natural Brahmins came together in order to carry on the special work which was only for them to perform, then through their mutual encouragement and co-operation an immensely potent force could be generated for the good of mankind. But directly a group is formed, its own group-personality almost invariably gives rise to an egoism which judges its own value by its external success and its physical duration. The Sect struggles for bigness and self-preservation even at the cost of truth. The growing consciousness of its own distinction and importance develops into a pride which—like the pride of wealth and office—becomes a temptation.
 
-It is extremely difficult to become truly a Christian in conduct and life; but by following the easy path of belonging to a Christian Sect one seems to acquire the merit of being a Christian and also to have the right to despise even one's betters who by chance or by choice do not profess Christianity.
+It is extremely difficult to become truly a Christian in conduct and life; but by following the easy path of belonging to a Christian Sect one seems to acquire the merit of being a Christian and also to have the right to despise even one’s betters who by chance or by choice do not profess Christianity.
 
 This has proved to be true of all religions which crystallize themselves into sectarianism. Religious communities are more often formed and established upon custom and the herd instinct than upon Truth. The children born to a Christian family are included in the religious community, not because they have shown in any way their fitness to belong to it, but because of the accident of birth. They do not have the time or the opportunity to discover their own individual inclination towards the religion they profess. They are persistently hypnotized into the belief that they are “Christians.” For this reason we often witness the scene of men preaching Christianity as missionaries—or even as bishops—to their un-Christian fellow-beings, whom they might have killed as soldiers, or held down for ever under their heels as diplomats, had they followed their own true vocations.
 
@@ -2318,13 +2316,13 @@ Visva-bharati, 35, 82, 98, etc.
   
 Zürich, 160, 163
 
-Publisher's device: knight on horseback slaying a dragon within an ornamental border lettered GEORGE ALLEN & UNWIN LIMITED · PUBLISHERS · LONDON · RUSKIN HOUSE
+Publisher’s device: knight on horseback slaying a dragon within an ornamental border lettered GEORGE ALLEN & UNWIN LIMITED · PUBLISHERS · LONDON · RUSKIN HOUSE
 
 ## Publisher's Advertisements
 
 GEORGE ALLEN & UNWIN LTD.  
 <span class="small-caps">London</span>: 40 <span class="small-caps">Museum Street, W.C.1</span>  
-<span class="small-caps">Cape Town</span>: 73 <span class="small-caps">St. George's Street</span>  
+<span class="small-caps">Cape Town</span>: 73 <span class="small-caps">St. George’s Street</span>  
 <span class="small-caps">Sydney, N.S.W.</span>: <span class="small-caps">Wynyard Square</span>  
 <span class="small-caps">Wellington, N.Z.</span>: 4 <span class="small-caps">Willis Street</span>
 

@@ -185,27 +185,27 @@
   {
    "format": "epub",
    "file": "rammohun-roy-letters-and-petitions.epub",
-   "bytes": 126908,
-   "sha256": "61886bc8603ffde2779fae0c9f62282ed97117cd27491b2fe1c62c4c57716f15"
+   "bytes": 126893,
+   "sha256": "056633c39fd5fb8341192fc4cdd7864e910078d65760830cea495cd4740cdd48"
   },
   {
    "format": "markdown",
    "file": "rammohun-roy-letters-and-petitions.md",
-   "bytes": 173826,
-   "sha256": "5347cab9903bf189e20c1b0724ee2496bb02432e1bc98ff64714459e623d189f"
+   "bytes": 173869,
+   "sha256": "e63454fe361e55ccaced61f16cdfc1c083ed380050b9199229db1231e0a4436e"
   },
   {
    "format": "tei",
    "file": "rammohun-roy-letters-and-petitions.tei.xml",
-   "bytes": 191492,
-   "sha256": "0840ec8d3042a96eae0794d23b61fc95398571f597f7f933884ee7981cbae7ca"
+   "bytes": 191535,
+   "sha256": "5323051c76a100fcd5bd42a7a35ea22235246d7d894f648e854fffaa0d860321"
   }
  ],
  "scan_base": "https://archive.org/download/lifelettersofraj00coll/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-v1",
-  "compiled_at": "2026-11-28T16:31:02Z",
-  "source_ast_sha256": "29638c7e47730b4ff0cb208a45933c5a6d97eb93302721ac5f68dc0afd50e532",
+  "compiled_at": "2026-12-02T06:52:08Z",
+  "source_ast_sha256": "385c60bbc4f6f76e8f06559704abe70a6c4e7f88b6d9f4b34c845005de12c038",
   "hugo_renderer_version": "1.0.0"
  }
 }

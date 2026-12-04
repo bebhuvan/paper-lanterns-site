@@ -22,14 +22,14 @@
  "language": "en",
  "text_direction": "ltr",
  "counts": {
-  "letters": 78,
+  "letters": 76,
   "notes": 625,
   "pages": 412,
   "dated_letters": 73
  },
  "provenance_tier": "community",
  "quality": {
-  "score": 81.5,
+  "score": 87.5,
   "out_of": 100.0,
   "pillars": [
    {
@@ -44,7 +44,7 @@
    },
    {
     "key": "notes",
-    "score": 11.5,
+    "score": 17.5,
     "out_of": 20.0
    },
    {
@@ -58,16 +58,16 @@
     "out_of": 10.0
    }
   ],
-  "flagged": 34,
+  "flagged": 12,
   "blockers": 0
  },
  "proof": {
   "total_pages": 412,
   "p1_proofed": 0,
   "verified": 0,
-  "machine_reread": 285
+  "machine_reread": 286
  },
- "page_kinds": "ffffffffffffffffffffffffffffffffffffffffffffffffLLLLLLLLLLLLLLLLLLLLLLLLnLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnLLLLLLnnnnLLLLnnLLLnnnnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnnnnnnnnnnnLLLLLLLLnnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnLLLLLLLLLLLLLLLLLLLLLnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaiiiiiiiiiiiiiiiiiiiiiiii",
+ "page_kinds": "ffffffffffffffffffffffffffffffffffffffffffffffffLLLLLLLLLLLLLLLLLLLLLLLLnLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnLLLLLLnnnnLLLLnnLLLnnnnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnnnnnnnLLLLLLLLnnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnLLLLLLLLLLLLLLnnLLLLLnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaiiiiiiiiiiiiiiiiiiiiiiii",
  "page_runs": [
   [
    "f",
@@ -131,11 +131,11 @@
   ],
   [
    "L",
-   27
+   31
   ],
   [
    "n",
-   15
+   11
   ],
   [
    "L",
@@ -155,7 +155,15 @@
   ],
   [
    "L",
-   21
+   14
+  ],
+  [
+   "n",
+   2
+  ],
+  [
+   "L",
+   5
   ],
   [
    "n",
@@ -197,7 +205,7 @@
    "label": "NOTES.",
    "kind": "appendix",
    "start": 343,
-   "end": 389
+   "end": 388
   },
   {
    "label": "INDEX",
@@ -227,7 +235,7 @@
   ]
  ],
  "periods": [],
- "unperiodised_count": 78,
+ "unperiodised_count": 76,
  "frontispiece": {},
  "title_page": {
   "page": 9,
@@ -237,27 +245,27 @@
   {
    "format": "epub",
    "file": "eic-letters-received-vol-3-1615.epub",
-   "bytes": 449762,
-   "sha256": "328f2c90b4738715e0edf08ca317f4d3fc51f3a85d9abda30ce1095b0d4952d9"
+   "bytes": 450255,
+   "sha256": "67767d0e70b7d65423d1520df877c43a95b519d4a342d8e49bd7029d778bb006"
   },
   {
    "format": "markdown",
    "file": "eic-letters-received-vol-3-1615.md",
-   "bytes": 897784,
-   "sha256": "1360123ae9107693e1c7c701257cc62776a783531e1442a8ce16f3eda618abc3"
+   "bytes": 901675,
+   "sha256": "fc28a0071ad408e06d1dd6bbca0d50fe5d3bfb15577f52b44c81418db9a9238a"
   },
   {
    "format": "tei",
    "file": "eic-letters-received-vol-3-1615.tei.xml",
-   "bytes": 1090356,
-   "sha256": "3af1d1557a73493b9634a88ea815f7e8ee911d953bd91d11e8112a05538ee3c1"
+   "bytes": 1094114,
+   "sha256": "f5b129894c2eab9d4ebb02b9fc4bc377556805c572ef1441afc88005acfbb294"
   }
  ],
  "scan_base": "https://archive.org/download/lettersreceivedb03east/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:29:52Z",
-  "source_ast_sha256": "cec039ab6236251cb6ffab4bf215bcfef87aacae2538c477f15619a111b33bf9",
+  "compiled_at": "2026-12-01T14:55:34Z",
+  "source_ast_sha256": "942a8d6eafded99f9cd6ce31bc6665247e698a68ee21d91fff13945c2339674f",
   "hugo_renderer_version": "1.0.0"
  }
 }

@@ -27,7 +27,7 @@
   "pages": 390,
   "dated_letters": 213
  },
- "provenance_tier": "community",
+ "provenance_tier": "machine_checked",
  "quality": {
   "score": 100.0,
   "out_of": 100.0,
@@ -58,7 +58,7 @@
     "out_of": 10.0
    }
   ],
-  "flagged": 3,
+  "flagged": 0,
   "blockers": 0
  },
  "proof": {
@@ -473,27 +473,27 @@
   {
    "format": "epub",
    "file": "michelangelo-letters-1913.epub",
-   "bytes": 287747,
-   "sha256": "9e3a913e220e3d8196d7e34896d55044607700f1fc28a9745eabbb0b48679ee8"
+   "bytes": 287631,
+   "sha256": "c7e1ba8459475841c516c314f45877f1b33f4e1b1449d40449f3e361acc6b196"
   },
   {
    "format": "markdown",
    "file": "michelangelo-letters-1913.md",
-   "bytes": 544900,
-   "sha256": "42a00a4994ee615567395791f9f2ceeffc4bfc491d916de418c44e92c74b6f0e"
+   "bytes": 544891,
+   "sha256": "a9859b5fb79cf0da4d38c4f397d38380b39c15a6692405178d2457ddeb974237"
   },
   {
    "format": "tei",
    "file": "michelangelo-letters-1913.tei.xml",
-   "bytes": 712300,
-   "sha256": "857f462f69ff833b102cd83d9f6fd8d133ad804bbfb30549079af5f4cd529f03"
+   "bytes": 712264,
+   "sha256": "75551d9336f36712dd6af962c11f01dfcb0c8293885276678f445e00ed6afb96"
   }
  ],
  "scan_base": "https://archive.org/download/michelangeloreco00mich_0/page/",
  "provenance": {
   "active_run_id": "canonical-hydrogen-batch-v1",
-  "compiled_at": "2026-11-28T16:30:46Z",
-  "source_ast_sha256": "90c4c98d67f6591ad9dca8193710e6ec3de9c11223b6866bc83eab54d0a3466d",
+  "compiled_at": "2026-12-02T06:54:26Z",
+  "source_ast_sha256": "70bc70ae81d6d5f75703ee1acd4e4574bb15c98d4ae958f895ae27a55752ba5c",
   "hugo_renderer_version": "1.0.0"
  }
 }

@@ -3,6 +3,11 @@
 <main id="main">
 <section class="wrap page-title" aria-labelledby="title">
 <h1 id="title">{{ .Title }}</h1>
+{{- if in (slice "essay" "lecture" "speech") .Params.form }}
+<aside class="archive-notice" aria-label="Archive notice">
+<p><strong>Archive — not under active development.</strong> Paper Lanterns now focuses on digitizing complete volumes of public-domain <a class="u" href="{{ "/collections/" | relURL }}">letters</a> and <a class="u" href="{{ "/diaries/" | relURL }}">historical diaries</a>. These earlier {{ pluralize .Params.form }} remain preserved here for reading.</p>
+</aside>
+{{- end }}
 <p>{{ .Params.intro }}{{ if eq .Params.form "letter" }} <a class="u" href="{{ "/collections/" | relURL }}">See the collections</a>.{{ end }}</p>
 </section>
 <section class="wrap contents-plain" aria-label="{{ .Title }}, oldest first">

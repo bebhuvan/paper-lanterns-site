@@ -67,7 +67,7 @@
   "verified": 0,
   "machine_reread": 3
  },
- "page_kinds": "fffffffffffffffffffffffffffffffffffff.LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnLLLLLLLLLLnLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLLLiiiiiiiiiiii",
+ "page_kinds": "fffffffffffffffffffffffffffffffffffff.LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnLLLLLLLLLLnLLLLLLLLLLLLnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnLLLLLLLLnLiiiiiiiiiiii",
  "page_runs": [
   [
    "f",
@@ -79,15 +79,7 @@
   ],
   [
    "L",
-   74
-  ],
-  [
-   "n",
-   3
-  ],
-  [
-   "L",
-   31
+   108
   ],
   [
    "n",
@@ -111,15 +103,7 @@
   ],
   [
    "L",
-   82
-  ],
-  [
-   "n",
-   3
-  ],
-  [
-   "L",
-   51
+   136
   ],
   [
    "n",
@@ -127,7 +111,15 @@
   ],
   [
    "L",
-   10
+   8
+  ],
+  [
+   "n",
+   1
+  ],
+  [
+   "L",
+   1
   ],
   [
    "i",
@@ -351,27 +343,27 @@
   {
    "format": "epub",
    "file": "voltaire-in-his-letters-1919.epub",
-   "bytes": 232863,
-   "sha256": "8c01217f205da59df49a33f27ff41da792b9ee9db25043a85b1eaab3d1df1d44"
+   "bytes": 232500,
+   "sha256": "37c52f1e4379bf51abacd24352817a35303dd9fc89c4ced70946db40187d8474"
   },
   {
    "format": "markdown",
    "file": "voltaire-in-his-letters-1919.md",
-   "bytes": 367579,
-   "sha256": "e715a8b5867aa7d4c9d5049778cd51a752585f4e7ae3273a597c8198ae181979"
+   "bytes": 368818,
+   "sha256": "2ea9fb982699505815f20ed3e699178ed6ca7fee46823cbb0b7d1011f5c6a8ee"
   },
   {
    "format": "tei",
    "file": "voltaire-in-his-letters-1919.tei.xml",
-   "bytes": 451869,
-   "sha256": "cbf5aa883a9269c4e86d854cc16035c75c62843460ec5337383ed45cd442d790"
+   "bytes": 452782,
+   "sha256": "b014b0bf61d55447c768c450c384547b32232b9fe644740a8b0bd0f8616f791f"
   }
  ],
  "scan_base": "https://archive.org/download/voltaireinhislet00voltrich/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:32:05Z",
-  "source_ast_sha256": "270b21d5231dc392a6bc4a9664de8c81ac2e8f48694906ebd6192b8c7c37f8dc",
+  "compiled_at": "2026-12-01T08:29:08Z",
+  "source_ast_sha256": "5c9ce3dff32622303896adc1b8cd4bfe8fc2852f1b1286551e6665b9e1fe6e5c",
   "hugo_renderer_version": "1.0.0"
  }
 }

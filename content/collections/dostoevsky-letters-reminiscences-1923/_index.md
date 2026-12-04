@@ -23,7 +23,7 @@
  "language": "en",
  "text_direction": "ltr",
  "counts": {
-  "letters": 31,
+  "letters": 30,
   "notes": 30,
   "pages": 310,
   "dated_letters": 30
@@ -68,7 +68,7 @@
   "verified": 0,
   "machine_reread": 23
  },
- "page_kinds": "fffffffffffffff.nnnnLLLLLLLLL.nnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.nnnnnnnnnnnnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL.nnnnLLLLLLLLLLLLLLLLLLLLLLLLL.iiiiiiiiiiiiiiiiiiiiiiiiiiii",
+ "page_kinds": "fffffffffffffff.nnnnLLLLLLLLL.nnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn.nnnnnnnnnnnnnnnnnLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL.nnnnLLLLLLLLLLLLLLLLLLLLLLLLL.iiiiiiiiiiiiiiiiiiiiiiiiiiii",
  "page_runs": [
   [
    "f",
@@ -108,11 +108,11 @@
   ],
   [
    "n",
-   15
+   17
   ],
   [
    "L",
-   66
+   64
   ],
   [
    ".",
@@ -210,7 +210,7 @@
   ]
  ],
  "periods": [],
- "unperiodised_count": 31,
+ "unperiodised_count": 30,
  "frontispiece": {
   "page": 10,
   "leaf": 9,
@@ -224,27 +224,27 @@
   {
    "format": "epub",
    "file": "dostoevsky-letters-reminiscences-1923.epub",
-   "bytes": 216704,
-   "sha256": "93ded607e2c44da9b8573623ceea13d5948d79cfb1befd81f7fa5e668271c60e"
+   "bytes": 216635,
+   "sha256": "9e454cff258b2eda74092fe44bfe3af30a2febcbcf1fe3f6281d678a295e759e"
   },
   {
    "format": "markdown",
    "file": "dostoevsky-letters-reminiscences-1923.md",
-   "bytes": 363495,
-   "sha256": "a68c5e3061a7fd02f02a759b74ac51a4cc31799e25640b1c99cea80f12aa61fb"
+   "bytes": 364713,
+   "sha256": "eea80195f41dcf54b00c812d424eda865db9253857c8d8de46fc7e19a52dd9c6"
   },
   {
    "format": "tei",
    "file": "dostoevsky-letters-reminiscences-1923.tei.xml",
-   "bytes": 413305,
-   "sha256": "7b68b000e450a8812370efa60efc7b850d5df61830858faee4c715351e411ece"
+   "bytes": 414385,
+   "sha256": "04a5274d309257c0d287996385933fc75f89fc06e75c81db85efeea8d9c66b74"
   }
  ],
  "scan_base": "https://archive.org/download/bwb_P8-ADV-479/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:29:39Z",
-  "source_ast_sha256": "7fbad0da1e8ac2f64385b04f386d31799264c2e1f65b7a71c45bf7c9821f81f4",
+  "compiled_at": "2026-12-01T11:07:46Z",
+  "source_ast_sha256": "a0d120601597e54b49a2d55b44d893300b9ba6c40930928c18b0c38f4f8ac7e8",
   "hugo_renderer_version": "1.0.0"
  }
 }

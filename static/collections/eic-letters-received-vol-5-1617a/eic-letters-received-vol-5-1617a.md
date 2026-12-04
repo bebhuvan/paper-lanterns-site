@@ -403,7 +403,7 @@ I received a box by the Advice with a certain root in it which came from Cape Bo
 
 Also may it please your Worships that the junk Sea Adventure arrived here at Firando from Syam the 22nd of July last, full laden with sapon and deerskins for your Worships' account, viz. :
 
-| Ta. | ma. | co. |  |
+|  | Ta. | ma. | co. |
 | --- | --- | --- | --- |
 | In sapon or red wood, 2370 piculls, and 30 more left behind, which cost with charges as per invoice in Japon money . . . | 1772 | 8 | 6 |
 | More, 3700 deerskins, cost as per invoice . | 0351 | 8 | 4 |
@@ -761,7 +761,7 @@ Your Worships' humbly at command,
 
 Ric. Cocks.
 
-| Ta | m. | con |  |
+|  | Ta | m. | con |
 | --- | --- | --- | --- |
 | Cargazon goods to Bantam amounts unto . . . . . . . . | 11,172 | 6 | 6½ |
 | Laid out for trimming and setting out junk this year . . . . . | 01,540 | 7 | 4½ |
@@ -3274,7 +3274,7 @@ George Pley.
 [^fn-p0068-2]: (2) For this word see the *Oxford English Dictionary*, where it is queried as possibly a translation of the French *oreillettes*, 'wires about a woman's head.' The above example is much earlier than those quoted in the Dictionary.
 [^fn-p0069-1]: (1) No 424 adds here: 'and a piece of scarlet cloth is much esteemed. But I am afeard to write of overmuch till we have entrance. Yet such things are necessary to make our entrance, which our China friends tell me I need not stand in doubt of. But if these things be sent hither, it is good your Worships give order they may not be opened at no place till they come into Japon; for nothing hath spoiled our looking-glasses, cony-skins, table-books and such matters but opening in the way.'
 [^fn-p0069-2]: (2) 'But they must be drilled with great holes, that a big string (as the cord of a purse) may pass through them' (No. 424).
-[^fn-p0069-3]: (3) <mark>Ma</mark>cao
+[^fn-p0069-3]: (3) Macao
 [^fn-p0069-4]: (4) 'Canton' (No. 424).
 [^fn-p0070-1]: (1) See p. 15.
 [^fn-p0070-2]: (2) The territories of Adil Khán, as the Portuguese termed the sovereign of the Adil Sháhi dynasty of Bíjapúr. Possibly there is also some confusion with the Deccan country.
@@ -4202,8 +4202,6 @@ Nathaniel Courthopp.
 
 * * *
 
-*[Illustration, p. 353]*
-
 ### Notes
 
 [^fn-p0361-1]: (1) From Brit. Mus. *Addl. MS.* 6115, f. 173. A second copy is in Pepwell's letter-book (I.O. *Marine Records, Miscellaneous*, vol. ii., p. 29).
@@ -4327,6 +4325,8 @@ Nathaniel Courthopp.
 [^fn-p0396-1]: (1) On April 17 Spurway and Hinchley, with four more Englishmen and fourteen natives, embarked in a native boat in the hope of making their way to Bantam. They were chased by the Dutch, and were obliged to take refuge at Boeton; but with the help of the King of that place they made their escape and reached Macassar in safety on May 7 (see p. 226) Embarking there on board the *Attendant*, they sailed for Bantam, where they arrived on June 3, and delivered their papers (including the above letter) to George Ball, the English Agent
 
 ## Index
+
+*[Illustration, p. 353]*
 
 ### INDEX
 

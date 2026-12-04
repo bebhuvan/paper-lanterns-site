@@ -3,13 +3,32 @@
        anthology credited to editors. Picture: one lantern per decade of dated letters, longer where more survive. */ -}}
 {{- $p := . -}}
 {{- $tr := partial "book-traits.html" $p -}}
-{{- $era := $tr.era -}}{{- $form := $tr.form -}}{{- $writers := $tr.writers -}}{{- $credit := $tr.credit -}}{{- $span := $tr.span -}}
+{{- $era := $tr.era -}}{{- $form := $tr.form -}}{{- $writers := $tr.writers -}}{{- $credit := $tr.credit -}}{{- $span := $tr.span -}}{{- $isDiary := $tr.is_diary -}}
 {{- $letters := where $p.RegularPages "Params.layout" "letter" -}}
 {{- $voice := "" -}}
 {{- range $letters.ByWeight }}{{ if and (not $voice) .Params.salutation (le (len .Params.salutation) 60) }}{{ $voice = .Params.salutation }}{{ end }}{{ end -}}
 <a class="cover-card" href="{{ $p.RelPermalink }}">
-<span class="cover era-{{ $era }} form-{{ $form }}" role="img" aria-label="Cover: {{ $p.Title }}, {{ $credit }}">
-<span class="top"><span class="series">{{ humanize $p.Params.collection }}</span><span class="span">{{ $span }}</span></span>
+<span class="cover era-{{ $era }} form-{{ $form }}{{ if $isDiary }} is-diary{{ end }}" role="img" aria-label="Cover: {{ $p.Title }}, {{ $credit }}">
+<span class="top"><span class="series">{{ if $isDiary }}Diary &amp; Journal{{ else }}{{ humanize $p.Params.collection }}{{ end }}</span><span class="span">{{ $span }}</span></span>
+{{- if $isDiary -}}
+{{- /* Diary cover motif: ruled archival ledger lines with glowing entry-density ticks by year. */ -}}
+<svg class="cover-diary-ledger" viewBox="0 0 200 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+<line class="rule-line" x1="12" y1="22" x2="188" y2="22"/>
+<line class="rule-line" x1="12" y1="38" x2="188" y2="38"/>
+<line class="rule-line" x1="12" y1="54" x2="188" y2="54"/>
+<line class="rule-line" x1="12" y1="70" x2="188" y2="70"/>
+<line class="base-line" x1="10" y1="82" x2="190" y2="82"/>
+<circle class="rivet" cx="10" cy="82" r="1.4"/><circle class="rivet" cx="190" cy="82" r="1.4"/>
+{{- $bw := math.Min 7.5 (div 110.0 (math.Max (len $tr.year_bars) 1)) -}}
+{{- range $tr.year_bars }}
+{{- $by := sub 81.5 .h -}}
+<g class="bar{{ if .lit }} lit{{ end }}">
+<rect class="bar-fill" x="{{ sub .x (div $bw 2.0) }}" y="{{ $by }}" width="{{ $bw }}" height="{{ .h }}" rx="1.2"/>
+<circle class="bar-dot" cx="{{ .x }}" cy="{{ sub $by 3.5 }}" r="1.5"/>
+</g>
+{{- end }}
+</svg>
+{{- else -}}
 {{- /* Paper lanterns rather than dots: each glows by how many letters its decade holds; the busiest burns lamp-red. */ -}}
 {{- $nmax := 1 -}}{{- range $tr.lanterns }}{{ if gt .n $nmax }}{{ $nmax = .n }}{{ end }}{{ end -}}
 {{- /* Lanterns shrink when many decades share the string, so neighbours never melt into one blur. */ -}}
@@ -33,6 +52,7 @@
 </g>
 {{- end }}
 </svg>
+{{- end -}}
 {{- if eq $form "writer" }}
 <span class="hero">{{ index $writers 0 }}</span>
 <span class="rule" aria-hidden="true"><span class="a"></span></span>
@@ -45,7 +65,10 @@
 <span class="rule" aria-hidden="true"><span class="a"></span></span>
 <span class="sub">{{ $credit }}</span>
 {{- end }}
-<span class="foot"><span>{{ lang.FormatNumber 0 (int $p.Params.counts.letters) }} {{ cond (eq (int $p.Params.counts.letters) 1) "letter" "letters" }}</span><span>{{ $p.Params.year }}</span></span>
+{{- $cnt := int $p.Params.counts.letters -}}
+{{- $unitLbl := cond $isDiary (cond (eq $cnt 1) "entry" "entries") (cond (eq $cnt 1) "letter" "letters") -}}
+<span class="foot"><span>{{ lang.FormatNumber 0 $cnt }} {{ $unitLbl }}</span><span>{{ $p.Params.year }}</span></span>
+{{- if $isDiary }}<span class="diary-ribbon" aria-hidden="true"></span>{{ end }}
 </span>
 <span class="printed">{{ $p.Params.imprint }}</span>
 <span class="t">{{ $p.Title }}</span>

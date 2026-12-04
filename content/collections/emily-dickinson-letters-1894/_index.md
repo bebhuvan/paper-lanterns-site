@@ -123,7 +123,7 @@
    "label": "Frontmatter",
    "kind": "frontmatter",
    "start": 1,
-   "end": 19
+   "end": 18
   },
   {
    "label": "CHAPTER I. To Mrs A. P. Strong",
@@ -293,27 +293,27 @@
   {
    "format": "epub",
    "file": "emily-dickinson-letters-1894.epub",
-   "bytes": 196799,
-   "sha256": "83145c474f752fb49a35092dd5b78b23b6f9484f2fbda973527aa849be751163"
+   "bytes": 196807,
+   "sha256": "23c0f0e523d10e7f1c2ab9b75a8bb03d42667bf52769d57f0aaa67f8e04036be"
   },
   {
    "format": "markdown",
    "file": "emily-dickinson-letters-1894.md",
-   "bytes": 315423,
-   "sha256": "dab71f0d50f021aed94668dd5080e2f032f715c98c7d6cf5201406f2260273b7"
+   "bytes": 316728,
+   "sha256": "9d6c80043127bf35e7357b759b91e1269b086a941b7bc1a48dfb568436e95cde"
   },
   {
    "format": "tei",
    "file": "emily-dickinson-letters-1894.tei.xml",
-   "bytes": 414738,
-   "sha256": "dd7066cfd49a28f7b7ce1a6328b75379a247b2831f061c1bf41774913c323d33"
+   "bytes": 415926,
+   "sha256": "ddbf276c33aa3ae36401ad2aa9939b84e3f907fe0aac239a8172169d17333f94"
   }
  ],
  "scan_base": "https://archive.org/download/lettersofemilydi00dick/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-11-28T16:30:05Z",
-  "source_ast_sha256": "22eb0f5d8e3052d869ec842d3bae1ec12235aea8e8872694797a107a1babe8d6",
+  "compiled_at": "2026-12-01T10:26:14Z",
+  "source_ast_sha256": "4969865625743852d7142e4267372ff8d636e22ace756f3a780ede22e62f926e",
   "hugo_renderer_version": "1.0.0"
  }
 }
