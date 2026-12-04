@@ -8,20 +8,22 @@
 <section class="wrap pitch" aria-labelledby="pitch">
 <h2 class="kicker">{{ .Params.kicker }}</h2>
 {{- /* Distinct printed salutations from dated letters, 24 of them spread evenly across the library's timeline.
-       A salutation is short and ends in punctuation; anything else in that field is a pipeline misreading, so it is left out. */ -}}
+       A salutation is short and ends in punctuation; anything else in that field is a pipeline misreading, so it is left out.
+       Over 40 characters it is usually a full address ("Captain …, commanding …"), and set wholly in capitals it shouts:
+       both are left off the wall, which still draws from about a hundred greetings (D38). */ -}}
 {{- /* At most two greetings from any one book, so a large correspondence cannot fill the wall (D38). */ -}}
 {{- $seen := slice -}}{{- $pool := slice -}}{{- $perBook := newScratch -}}
 {{- range sort (where $letters "Params.letter_date.iso" "!=" "") "Params.letter_date.iso" -}}
 {{- $s := .Params.salutation -}}
 {{- $bid := .Params.book_id | default .Parent.RelPermalink -}}
 {{- $had := $perBook.Get $bid | default 0 -}}
-{{- if and $s (lt $had 2) (le (len $s) 80) (in (slice "," "!" ":" ";" "." "—" "–" "-") (substr $s -1)) (not (in $seen $s)) }}{{ $seen = $seen | append $s }}{{ $pool = $pool | append . }}{{ $perBook.Set $bid (add $had 1) }}{{ end -}}
+{{- if and $s (lt $had 2) (le (len $s) 40) (findRE `\p{Ll}` $s 1) (in (slice "," "!" ":" ";" "." "—" "–" "-") (substr $s -1)) (not (in $seen $s)) }}{{ $seen = $seen | append $s }}{{ $pool = $pool | append . }}{{ $perBook.Set $bid (add $had 1) }}{{ end -}}
 {{- end -}}
 {{- $want := math.Min 24 (len $pool) -}}
 <p class="salutations" data-salutations>
 {{- range $i := seq 0 (sub (int $want) 1) -}}
 {{- with index $pool (int (math.Floor (div (mul (float $i) (len $pool)) $want))) -}}
-<a href="{{ .RelPermalink }}" data-from="{{ .Params.sender }}" data-to="{{ .Params.recipient }}" data-date="{{ .Params.letter_date.display }}" data-book="{{ .Parent.Title }}">{{ .Params.salutation }}</a>{{ " " }}
+<a href="{{ .RelPermalink }}" data-from="{{ .Params.sender }}" data-to="{{ .Params.recipient }}" data-date="{{ .Params.letter_date.display }}" data-book="{{ .Parent.Title }}"><span class="g">{{ partial "greeting-case.html" .Params.salutation }}</span></a>{{ " " }}
 {{- end -}}
 {{- end -}}
 </p>

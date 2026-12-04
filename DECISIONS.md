@@ -604,6 +604,19 @@ how the site is built; say why if you overturn one.
   coloured mark on the page); hover highlighting of text blocks while reading (distracting; click only); spacing paragraphs by
   default (D30); a barcode of leaves (read as noise); red as the band colour (too loud beside the decade chart).
 
+## D39. Greetings wall shows greetings, not addresses (2026-12-04)
+
+- The home wall now takes only salutations of 40 characters or fewer that contain a lower-case letter. Longer ones
+  were nearly always full superscriptions ("Captain …, commanding U. S. Steamer …"), and all-capital ones shouted
+  over their neighbours. About 97 greetings across the library still qualify, so the wall keeps its 24.
+- Where a printer set the opening word or words in capitals ("RIGHT Worshipful,", "LOVING Friend …"), the wall shows
+  that run in ordinary case (`greeting-case.html`). This is display on the home page only: the letter page, every
+  download and the pipeline text keep the printed capitals, as AGENTS.md's fidelity rule requires.
+- The point between greetings now ends one greeting (joined by a no-break space) instead of opening the next, so a
+  wrapped line never begins with a stray dot; a closing dash ("Dear A., —") stays on its word's line.
+- Rejected: synthesized small capitals for the printed caps (Newsreader has no `smcp`, and faked small caps look
+  thin); dropping the capitalised greetings outright (they are some of the oldest in the library).
+
 ## Open questions for the owner
 
 1. **Curated letters' authenticity.** The old site's verification report covers 45 letters; 87 are live now. Should

@@ -1,0 +1,8 @@
+{{- /* Old printers set a letter's opening word or words in capitals ("RIGHT Worshipful,", "MR. STEWARD, I commend…").
+       On the home wall only, that opening run is shown in ordinary case so the greetings read as one voice; the letter
+       page itself keeps the printed capitals (D38). Arg: the salutation string. */ -}}
+{{- $lead := index (findRE `^\p{Lu}[\p{Lu}.'’]+(?:\s+\p{Lu}[\p{Lu}.'’]+)*` . 1) 0 | default "" -}}
+{{- $s := . -}}{{- if $lead }}{{ $s = printf "%s%s" (title (lower $lead)) (strings.TrimPrefix $lead .) }}{{ end -}}
+{{- /* A closing dash stays on its word's line instead of starting the next one alone. */ -}}
+{{- replaceRE `\s+([—–])$` "\u00a0$1" $s -}}
+{{- /**/ -}}

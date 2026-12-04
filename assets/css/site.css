@@ -124,7 +124,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
   outline-offset: 3px;
 }
 img { max-width: 100%; }
-h1, h2, h3 { font-weight: 400; margin: 0; }
+h1, h2, h3 { font-weight: 400; margin: 0; text-wrap: balance; }
 button { font: inherit; color: inherit; touch-action: manipulation; }
 .mono { font-family: var(--mono); font-size: 12px; letter-spacing: 0; }
 .muted { color: var(--ink-3); }
@@ -284,20 +284,25 @@ details.numbers th, details.numbers td { text-align: left; padding: 8px 14px 8px
    centuries come forward, each greeting parted from the next by a small lamp-coloured point. */
 .salutations { margin: 22px 0 0; max-width: 1180px; font-size: clamp(24px, 2.7vw + 11px, 42px); line-height: 1.38; letter-spacing: -0.012em; font-style: italic; font-weight: 340; text-wrap: pretty; }
 .salutations a { text-decoration: none; color: color-mix(in srgb, var(--ink-4) 80%, var(--paper)); transition: color .2s; }
-.salutations a + a::before { content: "·"; display: inline-block; margin: 0 0.42em 0 0.3em; font-style: normal; color: var(--lamp); opacity: 0.55; }
+/* The dot ends a greeting rather than opening the next, so a wrapped line never starts with one. */
+.salutations a::after { content: "\00a0·"; margin: 0 0.18em 0 0.14em; font-style: normal; color: var(--lamp); opacity: 0.55; }
+.salutations a:last-child::after { content: none; }
 .salutations a:nth-child(n+5) { color: var(--ink-4); }
 .salutations a:nth-child(n+9) { color: color-mix(in srgb, var(--ink-3) 70%, var(--ink-4)); }
 .salutations a:nth-child(n+13) { color: var(--ink-3); }
 .salutations a:nth-child(n+17) { color: color-mix(in srgb, var(--ink-2) 60%, var(--ink-3)); }
 .salutations a:nth-child(n+21) { color: var(--ink-2); }
 /* Twelve openings fill a phone screen; the rest appear on wider screens. */
-@media (max-width: 599px) { .salutations a:nth-child(n+13) { display: none; } }
-.salutations a:focus-visible, .salutations a.on, .salutations a:active {
-  color: var(--ink); font-style: italic; text-decoration: underline; text-decoration-color: var(--lamp);
+@media (max-width: 599px) { .salutations a:nth-child(n+13) { display: none; } .salutations a:nth-child(12)::after { content: none; } }
+.salutations a:focus-visible, .salutations a.on, .salutations a:active { color: var(--ink); }
+/* The underline sits on the words alone (.g), so it never runs under the dot. */
+.salutations a:focus-visible .g, .salutations a.on .g, .salutations a:active .g {
+  text-decoration: underline; text-decoration-color: var(--lamp);
   text-decoration-thickness: 2px; text-underline-offset: 0.18em;
 }
 @media (hover: hover) {
-  .salutations a:hover { color: var(--ink); font-style: italic; text-decoration: underline; text-decoration-color: var(--lamp); text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+  .salutations a:hover { color: var(--ink); }
+  .salutations a:hover .g { text-decoration: underline; text-decoration-color: var(--lamp); text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
 }
 .sal-note { margin: 16px 0 0; font-size: 16px; color: var(--ink-3); }
 .sal-detail { margin-top: 12px; min-height: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font-size: 17px; color: var(--ink-2); }
@@ -324,7 +329,7 @@ details.numbers th, details.numbers td { text-align: left; padding: 8px 14px 8px
 .ps-row { display: grid; grid-template-columns: 56px minmax(0, 1fr) 24px; align-items: baseline; gap: 0 4px; min-height: 44px; padding: 20px 0 18px; color: var(--ink); text-decoration: none; font-size: 18px; line-height: 1.5; }
 .ps-row + .ps-row { border-top: 1px solid var(--rule); }
 .ps-row .mark { font-style: italic; color: var(--lamp); }
-.ps-row .go { display: inline; margin-left: 0.4em; font-style: italic; color: var(--ink-3); text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
+.ps-row .go { display: inline; margin-left: 0.4em; white-space: nowrap; font-style: italic; color: var(--ink-3); text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
 .ps-row .arr { justify-self: end; font-size: 18px; color: var(--ink-3); }
 .ps-row:focus-visible { outline: 2px solid var(--lamp); outline-offset: 2px; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
@@ -333,7 +338,7 @@ details.numbers th, details.numbers td { text-align: left; padding: 8px 14px 8px
 }
 @media (hover: hover) { .ps-row:hover .go { color: var(--ink); text-decoration-color: var(--lamp); } }
 @media (min-width: 761px) {
-  .pitch { padding-top: 56px; padding-bottom: 120px; }
+  .pitch { padding-top: 56px; padding-bottom: 64px; }
   .pitch .kicker { font-size: 17px; }
   .sal-detail { margin-top: 28px; min-height: 56px; font-size: 18px; gap: 8px 16px; }
   .dear { --hang: calc(0.16em + 18px); margin-top: 56px; padding: 0; }
