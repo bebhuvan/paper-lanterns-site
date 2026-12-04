@@ -9,6 +9,7 @@
 {{- $proof := .Params.proof -}}
 {{- $humanPages := int (add $proof.p1_proofed $proof.verified) -}}
 {{- $tr := partial "book-traits.html" . -}}
+{{- $units := cond $tr.is_diary "entries" "letters" }}{{ $unit := cond $tr.is_diary "entry" "letter" -}}
 {{- $rs := partial "reading-status.html" . -}}
 {{- $names := dict "epub" "EPUB" "markdown" "Markdown" "tei" "TEI" -}}
 {{- $note := index (index site.Data "book-notes" | default dict) .Params.book_id | default dict -}}
@@ -17,26 +18,28 @@
 <section class="book-hero era-{{ $tr.era }}" aria-labelledby="title">
 <div class="wrap hero-grid">
 <div class="hero-text" data-pagefind-body>
-<span hidden data-pagefind-meta="where">A whole collection, {{ $c.letters }} letters</span>
+<span hidden data-pagefind-meta="where">A whole collection, {{ $c.letters }} {{ $units }}</span>
 <span hidden data-pagefind-filter="kind">Collections</span>
 <nav class="crumb" aria-label="Breadcrumb"><a href="{{ "/collections/" | relURL }}">Collections</a><span aria-hidden="true">  /  </span><span>{{ humanize .Params.collection }}</span></nav>
 <h1 id="title">{{ .Title }}</h1>
 <p class="credit">{{ .Params.subtitle }}{{ with .Params.imprint }}{{ if $p.Params.subtitle }} <span class="sep" aria-hidden="true">·</span> {{ end }}{{ . }}{{ end }}</p>
 <p class="about-book">{{ lang.FormatNumber 0 (int $c.letters) }} letters{{ with $tr.writers }} of {{ delimit . ", " " and " }}{{ end }}{{ with $tr.years }}, written {{ . }}{{ end }}{{ with $tr.translators }}, translated by {{ delimit . ", " " and " }}{{ end }}{{ with .Params.year }}, printed in {{ . }}{{ end }}. Read from the printed page by machine, keeping its spelling and punctuation{{ if $id }}, each letter set beside its scan{{ end }}.</p>
-<a class="rs-seal" href="#how-read" data-reading-score="{{ $rs.score }}">
-<span class="rs-score"><span class="rs-n">{{ $rs.score }}</span><span class="rs-of">/{{ $rs.out_of }}</span></span>
-<span class="rs-text"><span class="rs-k">Reading score</span><span class="rs-line">{{ $rs.short }}{{ if not $rs.certified }} Expect a few slips.{{ end }}</span><span class="rs-go">What this means<span aria-hidden="true"> ↓</span></span></span>
-</a>
+<a class="rs-seal{{ if $rs.certified }} is-proofed{{ end }}" href="#how-read" data-reading-score="{{ $rs.score }}"><span class="rs-ring" aria-hidden="true"><span class="rs-n">{{ $rs.score }}</span></span><span class="rs-txt"><span class="rs-line">{{ $rs.short }}</span><span class="rs-sc">Reading score {{ $rs.score }} of {{ $rs.out_of }} from the machine checks <span class="rs-go">What this means <span aria-hidden="true">→</span></span></span></span></a>
 <div class="actions">
-{{- with index $letters 0 }}<a class="btn solid" href="{{ .RelPermalink }}"><span>Read the first letter</span><span aria-hidden="true">→</span></a>{{ end }}
-<a class="btn" href="#contents"><span>Browse all {{ lang.FormatNumber 0 (int $c.letters) }} letters</span><span aria-hidden="true">↓</span></a>
+{{- with index $letters 0 }}<a class="btn solid" href="{{ .RelPermalink }}"><span>Read the first {{ $unit }}</span><span aria-hidden="true">→</span></a>{{ end }}
+<a class="btn" href="#contents"><span>Browse all {{ lang.FormatNumber 0 (int $c.letters) }} {{ $units }}</span><span aria-hidden="true">↓</span></a>
 </div>
-<p class="act-files"><span class="muted">Download</span>{{ range .Params.downloads }}{{ $b := float .bytes }}<a href="{{ $p.RelPermalink }}{{ .file }}" download>{{ index $names .format }}<span class="sz">{{ if ge $b 1048576 }}{{ printf "%.1f MB" (div $b 1048576) }}{{ else }}{{ printf "%.0f KB" (div $b 1024) }}{{ end }}</span></a>{{ end }}{{- with $id }}<span class="sep" aria-hidden="true">·</span><a href="https://archive.org/details/{{ . }}">Original scan<span aria-hidden="true"> ↗</span></a>{{ end -}}</p>
+{{- $for := dict "epub" "for e-readers" "markdown" "plain text" "tei" "for scholars" }}
+<div class="hero-take">
+<p class="take-h">Take the book with you, free</p>
+<ul class="take-files">{{ range .Params.downloads }}{{ $b := float .bytes }}<li><a href="{{ $p.RelPermalink }}{{ .file }}" download><span class="tf-name">{{ index $names .format }}<svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span><span class="tf-what">{{ index $for .format }} · {{ if ge $b 1048576 }}{{ printf "%.1f MB" (div $b 1048576) }}{{ else }}{{ printf "%.0f KB" (div $b 1024) }}{{ end }}</span></a></li>{{ end }}
+{{- with $id }}<li><a href="https://archive.org/details/{{ . }}"><span class="tf-name">The scan<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16L16 8M9 8h7v7"/></svg></span><span class="tf-what">at the Internet Archive</span></a></li>{{ end }}</ul>
+</div>
 </div>
 {{- with $tr.lanterns }}
 <figure class="hero-lanterns">
-{{ partial "lantern-string.html" (dict "lanterns" . "class" "lanterns" "label" (printf "The letters by decade, %s: one lantern per decade, longer where more letters survive." $tr.span)) }}
-<figcaption><span class="span">{{ $tr.span }}</span><span>One lantern for each decade, longer where more letters survive.</span></figcaption>
+{{ partial "lantern-string.html" (dict "lanterns" . "class" "lanterns" "unit" $unit "label" (printf "The %s by decade, %s: one lantern per decade, lower and brighter where more survive." $units $tr.span)) }}
+<figcaption><span class="span">{{ $tr.span }}</span><span>One lantern for each decade, lower and brighter where more {{ $units }} survive.</span></figcaption>
 </figure>
 {{- end }}
 </div>
@@ -45,10 +48,10 @@
 {{- with index $letters 0 }}
 <section class="wrap showcase" aria-labelledby="first-h">
 <a class="first-letter" href="{{ .RelPermalink }}">
-<span class="fl-kick" id="first-h">The first letter in the book</span>
+<span class="fl-kick" id="first-h">The book begins</span>
 <span class="fl-open">{{ .Description }}</span>
-<span class="fl-meta"><span>{{ .Params.heading }}</span>{{ with .Params.letter_date.short }}<span class="mono">{{ . }}</span>{{ end }}{{ with .Params.place }}<span>{{ . }}</span>{{ end }}</span>
-<span class="fl-go">Read it<span aria-hidden="true"> →</span></span>
+<span class="fl-meta">{{ if not $tr.is_diary }}{{ $f := .Params.sender_full | default .Params.sender }}{{ if or $f .Params.recipient }}<span class="fl-who">{{ $f }}{{ with .Params.recipient }}{{ if $f }} to {{ else }}To {{ end }}{{ . }}{{ end }}</span>{{ end }}{{ end }}{{ with .Params.letter_date.display }}<span class="fl-date">{{ . }}</span>{{ end }}{{ with .Params.place }}<span class="fl-place">{{ . }}</span>{{ end }}</span>
+<span class="fl-go">Begin reading<span aria-hidden="true">&nbsp;→</span></span>
 </a>
 </section>
 {{- end }}
@@ -56,7 +59,7 @@
 <section id="contents" class="contents" aria-labelledby="toc">
 <div class="wrap">
 <div class="sec-head">
-<h2 id="toc">The letters</h2>
+<h2 id="toc">The {{ $units }}</h2>
 <label class="find js-only flexy">Find<input type="search" placeholder="A word, a name, a year" data-find-input aria-describedby="find-status"></label>
 </div>
 {{- /* Groups: the writer's life periods when the book has them, otherwise decades; undated letters last. */ -}}
@@ -95,7 +98,7 @@
 <section id="g-{{ .id }}" aria-label="{{ .label }}" data-find-group data-group>
 <div class="group-head">
 <h3>{{ .label }}</h3>
-<span>{{ len .rows }} {{ cond (eq (len .rows) 1) "letter" "letters" }}</span>
+<span>{{ len .rows }} {{ cond (eq (len .rows) 1) $unit $units }}</span>
 </div>
 <ol class="rows">{{ range .rows }}{{ partial "letter-row.html" . }}{{ end }}</ol>
 </section>
@@ -142,7 +145,7 @@
 </div>
 
 <dl class="figures">
-<div><dt>Letters</dt><dd>{{ lang.FormatNumber 0 (int $c.letters) }}</dd></div>
+<div><dt>{{ cond $tr.is_diary "Entries" "Letters" }}</dt><dd>{{ lang.FormatNumber 0 (int $c.letters) }}</dd></div>
 <div><dt>Notes</dt><dd>{{ lang.FormatNumber 0 (int $c.notes) }}</dd></div>
 <div><dt>Pages</dt><dd>{{ $c.pages }}</dd></div>
 <div><dt>Proofread by people</dt><dd>{{ printf "%.0f" (mul (div (float $humanPages) $proof.total_pages) 100) }}%</dd></div>
@@ -164,7 +167,7 @@
 {{- end }}
 
 {{- $extLinks := $note.links | default slice -}}
-{{- $relBooks := $note.related | default slice -}}
+{{- $relBooks := slice -}}{{- range $note.related | default slice }}{{ with site.GetPage (printf "/collections/%s" .) }}{{ $relBooks = $relBooks | append . }}{{ end }}{{ end -}}
 {{- if or $id (gt (len $extLinks) 0) (gt (len $relBooks) 0) }}
 <div class="ed-block" id="further">
 <h3>Reference and related editions</h3>
@@ -176,8 +179,8 @@
 {{- end }}
 {{- if gt (len $relBooks) 0 }}
 <p class="ed-note">Related collections on Paper Lanterns:</p>
-<ul class="ref-links" aria-label="Related collections on Paper Lanterns">
-{{- range $relBooks }}{{ with site.GetPage (printf "/collections/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}{{ with .Params.year }} ({{ int . }}){{ end }}</a></li>{{ end }}{{ end }}
+<ul class="ref-links internal" aria-label="Related collections on Paper Lanterns">
+{{- range $relBooks }}<li><a href="{{ .RelPermalink }}">{{ .Title }}{{ with .Params.year }} ({{ int . }}){{ end }}</a></li>{{ end }}
 </ul>
 {{- end }}
 </div>
@@ -193,13 +196,8 @@
 
 <div class="ed-block">
 <h3 id="pages">The book, page by page</h3>
-<p class="ed-note">All {{ $c.pages }} leaves of the scan, in order: tall marks carry letters, middling ones the editor’s words between them, short ones the front matter, appendices and index.</p>
-<div class="chart-box" tabindex="0" role="region" aria-label="Page strip, scrolls sideways">
-{{ partial "page-strip.html" (dict "kinds" .Params.page_kinds "h" 96 "label" (printf "The %d leaves of the book, marked by what is printed on them." (int $c.pages))) }}
-</div>
-<ol class="parts">
-{{- range .Params.parts }}<li><span class="key k-{{ cond (eq .kind "epistolary_part") "L" (cond (eq .kind "chapter") "n" "o") }}" aria-hidden="true"></span><span class="pt">{{ .label }}</span><span class="pp">{{ if eq .start .end }}p. {{ .start }}{{ else }}pp. {{ .start }}–{{ .end }}{{ end }}</span></li>{{ end }}
-</ol>
+<p class="ed-note">All {{ $c.pages }} leaves of the scan, front to back, and what is printed on them.</p>
+{{ partial "page-band.html" (dict "kinds" .Params.page_kinds "parts" .Params.parts "unit" $unit "units" $units) }}
 </div>
 
 <div class="ed-block" id="take">

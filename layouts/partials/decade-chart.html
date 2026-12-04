@@ -1,5 +1,6 @@
 {{- /* Every dated letter in the library, by decade, drawn as lanterns on a string. Args: letters. */ -}}
 {{- $counts := dict -}}
+{{- $quote := dict -}}
 {{- $booksByDec := dict -}}
 {{- $orderByDec := dict -}}
 {{- range $l := .letters -}}
@@ -7,6 +8,10 @@
 {{- $y := partial "iso-year.html" . -}}
 {{- $k := string (int (mul (math.Floor (div (float $y) 10.0)) 10)) -}}
 {{- $counts = merge $counts (dict $k (add (index $counts $k | default 0) 1)) -}}
+{{- /* One opening line to give each decade a voice: the first letter of it with a sentence of reasonable length. */ -}}
+{{- if and (not (index $quote $k)) $l.Params.incipit (ge (len $l.Params.incipit) 50) -}}
+{{- $quote = merge $quote (dict $k $l) -}}
+{{- end -}}
 {{- $bMap := index $booksByDec $k | default dict -}}
 {{- $bid := $l.Params.book_id -}}
 {{- if not (index $bMap $bid) -}}
@@ -56,7 +61,7 @@
 {{- end -}}
 {{- $step := div 920.0 (math.Max $slot 1) -}}
 {{- $maxDrop := add 14 (mul (math.Sqrt $maxN) 9.4) -}}
-{{- $axisY := add $maxDrop 58 -}}
+{{- $axisY := add $maxDrop 74 -}}
 {{- $H := add $axisY 34 -}}
 <section class="wash" aria-labelledby="longline">
 <div class="wrap decades">
@@ -66,6 +71,7 @@
 </div>
 <div class="chart-box decade-box" tabindex="0" role="region" aria-label="Decade chart, scrolls sideways on small screens">
 <svg class="decade-chart" viewBox="0 0 1000 {{ $H }}" role="group" aria-label="Letters by decade, {{ partial "decade-label.html" $first }} to {{ partial "decade-label.html" $last }}" data-decades>
+<defs><filter id="dc-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5"/></filter></defs>
 {{- /* The string, broken at each folded silence. */ -}}
 {{- $x0 := 0.0 -}}
 {{- range $breaks -}}
@@ -85,9 +91,17 @@
 {{- $hw := math.Max 14 (math.Min 40 $step) -}}
 <rect class="hit" x="{{ sub $x (div $hw 2) }}" y="12" width="{{ $hw }}" height="{{ add $drop 40 }}"/>
 <line class="drop" x1="{{ $x }}" y1="12" x2="{{ $x }}" y2="{{ add 12 $drop }}"/>
-<circle class="halo" cx="{{ $x }}" cy="{{ add 18 $drop }}" r="13"/>
-<circle class="bulb" cx="{{ $x }}" cy="{{ add 18 $drop }}" r="{{ cond (eq . $busiest) 7.5 4.5 }}"/>
-<text class="cnt" x="{{ $x }}" y="{{ add 44 $drop }}" text-anchor="middle">{{ $n }}</text>
+{{- $cy := add 25 $drop -}}
+{{- $glow := add 0.22 (mul 0.78 (math.Sqrt (div (float $n) $maxN))) -}}
+<circle class="halo" cx="{{ $x }}" cy="{{ $cy }}" r="18" filter="url(#dc-glow)"/>
+<g transform="translate({{ $x }} {{ $cy }}) scale(1.6)">
+<rect class="cap" x="-3" y="-8.2" width="6" height="1.6" rx="0.5"/>
+<ellipse class="bulb" rx="6" ry="7" fill-opacity="{{ $glow }}"/>
+<ellipse class="rib" rx="2.6" ry="7"/>
+<rect class="cap" x="-3" y="6.6" width="6" height="1.6" rx="0.5"/>
+<line class="tassel" x1="0" y1="8.2" x2="0" y2="12"/>
+</g>
+<text class="cnt" x="{{ $x }}" y="{{ add $cy 40 }}" text-anchor="middle">{{ $n }}</text>
 </g>
 {{- end -}}
 <line class="axis" x1="0" y1="{{ $axisY }}" x2="1000" y2="{{ $axisY }}"/>
@@ -113,7 +127,8 @@
 {{- $rank := 1 -}}
 {{- range $keys }}{{ if gt (index $counts (string .)) $n }}{{ $rank = add $rank 1 }}{{ end }}{{ end -}}
 <tr data-decade="{{ $d }}" data-label="{{ $dLabel }}" data-count="{{ $n }}" data-share="{{ printf "%.4f" (div (float $n) $maxN) }}" data-rank="{{ if eq $rank 1 }}The busiest decade in the library{{ else }}Number {{ $rank }} of {{ len $keys }} decades by letters{{ end }}">
-<td>{{ $dLabel }}</td><td>{{ $n }}</td><td>{{ $rank }}</td>
+{{- $q := index $quote (string $d) -}}
+<td>{{ $dLabel }}{{ with $q }}<span hidden data-q-text="{{ .Params.incipit | truncate 160 }}" data-q-who="{{ if eq .Params.genre "diary" }}{{ with index .Parent.Params.authors 0 }}{{ . }}’s diary, {{ end }}{{ .Params.letter_date.display }}{{ else }}{{ partial "unit-name.html" . }}{{ with .Params.letter_date.display }}, {{ . }}{{ end }}{{ end }}" data-q-href="{{ .RelPermalink }}"></span>{{ end }}</td><td>{{ $n }}</td><td>{{ $rank }}</td>
 <td>{{ partial "decade-books.html" (dict "items" (index $itemsByDec (string $d))) }}</td>
 </tr>
 {{- end -}}
@@ -129,6 +144,9 @@
 <div class="rank" data-f="rank">The busiest decade in the library</div>
 </div>
 <div class="right">
+{{- with index $quote (string $busiest) }}
+<a class="dq" data-f="q" href="{{ .RelPermalink }}"><span class="dq-k">A letter from these years</span><span class="dq-t" data-f="qtext">{{ .Params.incipit | truncate 160 }}</span><span class="dq-w" data-f="qwho">{{ if eq .Params.genre "diary" }}{{ with index .Parent.Params.authors 0 }}{{ . }}’s diary, {{ end }}{{ .Params.letter_date.display }}{{ else }}{{ partial "unit-name.html" . }}{{ with .Params.letter_date.display }}, {{ . }}{{ end }}{{ end }}</span></a>
+{{- end }}
 <div class="muted">Writing in these years</div>
 <ul data-f="books">{{ partial "decade-books.html" (dict "items" (index $itemsByDec (string $busiest)) "li" true) }}</ul>
 {{- with site.GetPage (printf "/explore/%ds" (int $busiest)) }}

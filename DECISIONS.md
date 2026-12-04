@@ -570,6 +570,40 @@ how the site is built; say why if you overturn one.
 - **Rejected:** scan plates again (D19's reasons stand); an envelope or postage-stamp motif (a gimmick that would
   say the same thing on every cover).
 
+## D38. Reading page, book page and site-wide refinement pass (2026-12-04)
+
+- **Decision:** a design-only pass across the site, led by the owner's annotated review.
+  - *Reading page.* A letter's head is set like a printed heading (number and period above; sender, then recipient
+    in italic; date and place), and a diary entry's head is its date with the writer beneath. The scan panel now
+    shows every printed page a letter spans, with a pager, follows the reading position, and washes out the other
+    letters that share a page. Reading settings gain line spacing, indented or spaced paragraphs, ragged or justified
+    text, a Paper (sepia) page and a switch for printed page numbers, all applied before first paint and restored
+    by one "Restore the standard setting". Paragraphs stay indented by default (D30 stands). The letters rail is a
+    thread with year markers; the record below a letter is a ruled list (written, printed in, in the book, how it
+    was read, the whole book, cite) with a small locator instead of a page barcode.
+  - *Book page.* A reading seal (score in a thin lamp ring, two quiet lines, no box), the first letter as an epigraph, decades as small
+    paper lanterns, downloads as a "take the book with you" row, and "The book, page by page" as one band of merged
+    runs plus a contents list in which each part shows where it sits. Year by year uses soft warm tiles, dashed
+    place edges and a lamp-warm wash for the hard years; reference links are a ruled list; life dates are italic.
+  - *Elsewhere.* Greetings wall in warm italic with lamp points between greetings; the P.S. lines are typeset
+    postscripts under a hairline instead of a washed box; cover captions reduced to the
+    book's title and credit; the decade chart hangs real lanterns and its writer list runs in two columns beside a
+    sticky decade; collection shelves are modest ruled rows; footer is an even four-column close with a sign-off;
+    prose headings are italic instead of synthesized small caps (Newsreader has no `smcp`); search has a ruled
+    writing line and filters by kind of page.
+  - *Ground.* The page is white (#fff) with warm near-black ink, and the washed bands are a barely-tinted
+    neutral (#f7f6f3), replacing the beige paper the owner felt was a cliché; the sepia "Paper" page remains
+    in the reading settings. The record below a letter shows a thumbnail of its first printed page, and gives
+    the letter's place as "the 2nd of 78 letters in the book, numbered 426 by its editor" (it had shown the
+    editor's number against the count). The greetings wall takes at most two greetings from any one book, and
+    each decade on the decade chart shows one opening line from those years.
+- **Why:** the owner found the reading page, the book page and much of the chrome "clumsy", "unfinished" or
+  cartoonish, and asked for a calm, well proportioned, refined whole. Letters starting mid-page showed only one scan
+  page, which hid most of the letter's source.
+- **Rejected:** icons for the footer's links (words are clearer and a brand logo for GitHub would be the only
+  coloured mark on the page); hover highlighting of text blocks while reading (distracting; click only); spacing paragraphs by
+  default (D30); a barcode of leaves (read as noise); red as the band colour (too loud beside the decade chart).
+
 ## Open questions for the owner
 
 1. **Curated letters' authenticity.** The old site's verification report covers 45 letters; 87 are live now. Should

@@ -1,0 +1,14 @@
+{{- /* What to call a letter or diary entry in lists and links: the day, for a diary entry; who wrote to whom, for a
+     letter; the book's own heading when neither is known. Returns a plain string. */ -}}
+{{- $p := . -}}
+{{- $from := $p.Params.sender_full | default $p.Params.sender -}}
+{{- $to := $p.Params.recipient_full | default $p.Params.recipient -}}
+{{- $name := $p.Params.heading | default $p.Title -}}
+{{- if eq $p.Params.genre "diary" -}}
+{{- with $p.Params.letter_date.display }}{{ $name = . }}{{ end -}}
+{{- else if and $from $to -}}
+{{- $name = printf "%s to %s" $from $to -}}
+{{- else if $to -}}
+{{- $name = printf "To %s" $to -}}
+{{- end -}}
+{{- return $name -}}

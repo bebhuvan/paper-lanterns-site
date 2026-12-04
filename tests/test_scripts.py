@@ -92,6 +92,12 @@ class CheckSiteTests(unittest.TestCase):
         for needle in ("duplicate id 'top'", "exactly one <h1>", "does not match", "has no alt"):
             self.assertIn(needle, found)
 
+    def test_svg_blur_filter_may_self_close_but_html_may_not(self) -> None:
+        ok = GOOD.replace("</body>", '<svg><defs><filter id="g"><feGaussianBlur stdDeviation="2"/></filter></defs></svg></body>')
+        self.assertEqual(self.problems(ok), [])
+        bad = GOOD.replace("</body>", "<div/></body>")
+        self.assertTrue(any("<div/> self-closed" in p for p in self.problems(bad)))
+
     def test_catches_template_errors_printed_into_a_page(self) -> None:
         found = self.problems(GOOD.replace("</body>", "<p>%!s(<nil>)</p></body>"))
         self.assertTrue(any("printed an error instead of text" in p for p in found), found)

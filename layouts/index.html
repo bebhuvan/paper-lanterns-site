@@ -9,16 +9,19 @@
 <h2 class="kicker">{{ .Params.kicker }}</h2>
 {{- /* Distinct printed salutations from dated letters, 24 of them spread evenly across the library's timeline.
        A salutation is short and ends in punctuation; anything else in that field is a pipeline misreading, so it is left out. */ -}}
-{{- $seen := slice -}}{{- $pool := slice -}}
+{{- /* At most two greetings from any one book, so a large correspondence cannot fill the wall (D38). */ -}}
+{{- $seen := slice -}}{{- $pool := slice -}}{{- $perBook := newScratch -}}
 {{- range sort (where $letters "Params.letter_date.iso" "!=" "") "Params.letter_date.iso" -}}
 {{- $s := .Params.salutation -}}
-{{- if and $s (le (len $s) 80) (in (slice "," "!" ":" ";" "." "—" "–" "-") (substr $s -1)) (not (in $seen $s)) }}{{ $seen = $seen | append $s }}{{ $pool = $pool | append . }}{{ end -}}
+{{- $bid := .Params.book_id | default .Parent.RelPermalink -}}
+{{- $had := $perBook.Get $bid | default 0 -}}
+{{- if and $s (lt $had 2) (le (len $s) 80) (in (slice "," "!" ":" ";" "." "—" "–" "-") (substr $s -1)) (not (in $seen $s)) }}{{ $seen = $seen | append $s }}{{ $pool = $pool | append . }}{{ $perBook.Set $bid (add $had 1) }}{{ end -}}
 {{- end -}}
 {{- $want := math.Min 24 (len $pool) -}}
 <p class="salutations" data-salutations>
 {{- range $i := seq 0 (sub (int $want) 1) -}}
 {{- with index $pool (int (math.Floor (div (mul (float $i) (len $pool)) $want))) -}}
-<a href="{{ .RelPermalink }}" data-from="{{ .Params.sender }}" data-to="{{ .Params.recipient }}" data-date="{{ .Params.letter_date.short }}" data-book="{{ .Parent.Title }}">{{ .Params.salutation }}</a>{{ " " }}
+<a href="{{ .RelPermalink }}" data-from="{{ .Params.sender }}" data-to="{{ .Params.recipient }}" data-date="{{ .Params.letter_date.display }}" data-book="{{ .Parent.Title }}">{{ .Params.salutation }}</a>{{ " " }}
 {{- end -}}
 {{- end -}}
 </p>

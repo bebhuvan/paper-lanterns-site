@@ -1,9 +1,12 @@
-{{- /* One letter in a book's contents, set like the head of a small letter: date and place, the opening words,
-       then the printed number and recipient. */ -}}
-<li data-find><a class="lrow" href="{{ .RelPermalink }}">
-{{- if or .Params.letter_date.short .Params.place }}
-<span class="lr-head">{{ with .Params.letter_date.short }}<span class="mono">{{ . }}</span>{{ end }}{{ with .Params.place }}<span class="lr-place">{{ . }}</span>{{ end }}</span>
-{{- end }}
+{{- /* One letter (or diary entry) in a book's contents, set as a calendar of letters (D38): the date and place in the
+       left column; the recipient, then the opening words; the book's own number at the right. */ -}}
+{{- $diary := eq .Params.genre "diary" -}}
+<li data-find><a class="lrow{{ if $diary }} is-entry{{ end }}" href="{{ .RelPermalink }}">
+<span class="lr-when">{{ with .Params.letter_date.display }}<span class="lr-date">{{ . }}</span>{{ else }}<span class="lr-date undated">Undated</span>{{ end }}{{ with .Params.place }}<span class="lr-place">{{ . }}</span>{{ end }}</span>
+<span class="lr-main">
+{{- if and (not $diary) .Params.recipient }}<span class="lr-to">To {{ .Params.recipient }}</span>{{ end }}
 <span class="lr-open">{{ .Params.incipit }}</span>
-<span class="lr-foot"><span class="lr-num">{{ .Params.number | default (printf "%d" (int .Params.sequence)) }}</span>{{ with .Params.recipient }}<span>To {{ . }}</span>{{ end }}</span>
+</span>
+{{- with .Params.number }}<span class="lr-num">{{ strings.TrimRight "." . }}</span>{{ end }}
 </a></li>
+{{- /**/ -}}

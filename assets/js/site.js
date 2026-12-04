@@ -12,23 +12,27 @@
   function save(key, value) {
     try { window.localStorage.setItem("pl:" + key, value); } catch (err) { /* private mode: keep the choice for this page only */ }
   }
-  // The page colour is decided by theme.js before the first paint; size and width are applied here.
-  var PREFS = { size: ["0", "1", "2", "3"], width: ["0", "1", "2"], theme: ["day", "night", "auto"] };
+  // theme.js applies every stored choice before the first paint; here the buttons are kept in step with them.
+  var PREFS = { size: ["0", "1", "2", "3"], width: ["0", "1", "2"], leading: ["0", "1", "2"], paras: ["0", "1"], justify: ["0", "1"], folios: ["0", "1"], theme: ["day", "sepia", "night", "auto"] };
+  var STANDARD = { size: "1", width: "1", leading: "1", paras: "0", justify: "0", folios: "1" };
+  function markPref(name, value) {
+    document.querySelectorAll('[data-pref="' + name + '"]').forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-value") === value ? "true" : "false");
+    });
+    document.querySelectorAll('[data-pref-switch="' + name + '"]').forEach(function (b) {
+      b.setAttribute("aria-checked", value === "1" ? "true" : "false");
+    });
+  }
   function applyPref(name, value) {
-    if (PREFS[name].indexOf(value) === -1) { return; }
+    if (!PREFS[name] || PREFS[name].indexOf(value) === -1) { return; }
     if (name === "theme") {
       if (window.plSetTheme) { window.plSetTheme(value); }
     } else {
       root.setAttribute("data-" + name, value);
     }
-    document.querySelectorAll('[data-pref="' + name + '"]').forEach(function (b) {
-      b.setAttribute("aria-pressed", b.getAttribute("data-value") === value ? "true" : "false");
-    });
+    markPref(name, value);
   }
-  ["size", "width"].forEach(function (name) {
-    var stored = load(name);
-    if (stored !== null) { applyPref(name, stored); }
-  });
+  Object.keys(STANDARD).forEach(function (name) { markPref(name, root.getAttribute("data-" + name) || STANDARD[name]); });
   function markTheme() {
     var pref = root.getAttribute("data-theme-pref") || "auto";
     all('[data-pref="theme"]').forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-value") === pref ? "true" : "false"); });
@@ -60,20 +64,9 @@
     if (detail) {
       var show = function (a) {
         all("[data-salutations] a").forEach(function (x) { x.classList.toggle("on", x === a); });
-        detail.replaceChildren(
-          el("span", "", a.dataset.from),
-          (function () {
-            var g = el("span", "glyph");
-            g.setAttribute("aria-hidden", "true");
-            g.append(el("span", "a"), el("span", "l"), el("span", "b"));
-            var wrap = el("span", "pair");
-            wrap.append(g);
-            return wrap;
-          })(),
-          el("span", "", a.dataset.to),
-          el("span", "mono", a.dataset.date),
-          el("span", "book", a.dataset.book)
-        );
+        var who = el("span", "sd-who", a.dataset.from);
+        if (a.dataset.to) { who.append(el("span", "sd-to", " to "), document.createTextNode(a.dataset.to)); }
+        detail.replaceChildren(who, el("span", "sd-date", a.dataset.date), el("span", "book", a.dataset.book));
       };
       all("[data-salutations] a").forEach(function (a) {
         a.addEventListener("mouseenter", function () { show(a); });
@@ -94,7 +87,6 @@
         var on = x === g;
         x.classList.toggle("on", on);
         x.setAttribute("aria-pressed", on ? "true" : "false");
-        x.querySelector(".bulb").setAttribute("r", on ? "7.5" : "4.5");
       });
       var n = Number(row.dataset.count);
       var dNum = Number(decade);
@@ -110,6 +102,16 @@
         return li;
       });
       field("books").replaceChildren.apply(field("books"), items);
+      var q = row.querySelector("[data-q-text]");
+      var qa = field("q");
+      if (qa) {
+        qa.hidden = !q;
+        if (q) {
+          qa.setAttribute("href", q.dataset.qHref);
+          field("qtext").textContent = q.dataset.qText;
+          field("qwho").textContent = q.dataset.qWho;
+        }
+      }
       var link = field("link");
       if (link) {
         link.setAttribute("href", "/explore/" + decade + "s/");
@@ -171,13 +173,58 @@
     var phone = window.matchMedia("(max-width: 900px)");
     var panel = document.getElementById("panel");
 
+    // A letter printed across several pages: beside the text the scan shows one page at a time, following the
+    // reader down the letter; the pager steps through them by hand. In the Scan view every page is shown.
+    var figs = all("[data-scan] figure");
+    var pos = document.querySelector("[data-scan-pos]");
+    var steps = all("[data-scan-step]");
+    var showPage = function (page) {
+      var at = 0;
+      figs.forEach(function (f, i) {
+        var on = f.getAttribute("data-page") === String(page);
+        f.classList.toggle("current", on);
+        if (on) { at = i; }
+      });
+      if (pos) { pos.textContent = String(at + 1); }
+      // Fetch the next page now, so it is ready when the reader gets there.
+      [figs[at + 1], figs[at + 2]].forEach(function (f) {
+        var img = f && f.querySelector("img");
+        if (img && !img.complete) { img.loading = "eager"; (new Image()).src = img.currentSrc || img.src; }
+      });
+      steps.forEach(function (b) {
+        var to = at + Number(b.getAttribute("data-scan-step"));
+        b.disabled = to < 0 || to >= figs.length;
+      });
+    };
+    steps.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var at = figs.findIndex(function (f) { return f.classList.contains("current"); });
+        var next = figs[at + Number(b.getAttribute("data-scan-step"))];
+        if (next) { showPage(next.getAttribute("data-page")); }
+      });
+    });
+    if (figs.length > 1) {
+      showPage(figs[0].getAttribute("data-page"));
+      if ("IntersectionObserver" in window) {
+        var readPage = null;
+        var follow = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (!e.isIntersecting) { return; }
+            var page = e.target.getAttribute("data-page");
+            if (page && page !== readPage) { readPage = page; showPage(page); }
+          });
+        }, { rootMargin: "-30% 0px -65% 0px" });
+        all("[data-letter-text] .blk").forEach(function (b) { follow.observe(b); });
+      }
+    }
+
     // Light a passage on its scan using the block's bbox (0..1000 on both axes of the page image).
     var light = function (blk, scroll) {
       var page = blk.getAttribute("data-page");
       var box = (blk.getAttribute("data-bbox") || "").split(" ").map(Number);
       all("[data-letter-text] .blk.lit").forEach(function (b) { b.classList.remove("lit"); });
       blk.classList.add("lit");
-      all("[data-scan] figure").forEach(function (f) { f.classList.toggle("current", f.getAttribute("data-page") === page); });
+      showPage(page);
       var fig = document.getElementById("scan-p" + page);
       if (!fig || box.length !== 4) { return; }
       var pad = 6;
@@ -321,6 +368,23 @@
         if (name === "theme") { markTheme(); } else { save(name, value); }
       });
     });
+    all("[data-pref-switch]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var name = b.getAttribute("data-pref-switch");
+        var value = b.getAttribute("aria-checked") === "true" ? "0" : "1";
+        applyPref(name, value);
+        save(name, value);
+      });
+    });
+    all("[data-prefs-reset]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        Object.keys(STANDARD).forEach(function (name) {
+          applyPref(name, STANDARD[name]);
+          root.removeAttribute("data-" + name);
+          try { window.localStorage.removeItem("pl:" + name); } catch (err) { /* nothing stored */ }
+        });
+      });
+    });
 
     var setFocus = function (on) {
       root.classList.toggle("focus", on);
@@ -372,6 +436,7 @@
     var status = document.querySelector("[data-search-status]");
     var list = document.querySelector("[data-search-results]");
     var pagefind = null;
+    var kind = "";
     var current = [];
     var shown = 0;
     var excerptNodes = function (html) {
@@ -416,7 +481,8 @@
       if (!q) { list.replaceChildren(); status.textContent = ""; return; }
       status.textContent = "Searching…";
       var load = pagefind ? Promise.resolve(pagefind) : import("/pagefind/pagefind.js").then(function (m) { pagefind = m; return m; });
-      load.then(function (pf) { return pf.debouncedSearch(q); }).then(function (search) {
+      var opts = kind ? { filters: { kind: { any: kind.split("|") } } } : {};
+      load.then(function (pf) { return pf.debouncedSearch(q, opts); }).then(function (search) {
         if (!search) { return; }
         current = search.results;
         shown = 0;
@@ -426,6 +492,13 @@
       }).catch(function () { status.textContent = "Search could not load. Please reload the page."; });
     };
     form.addEventListener("submit", function (e) { e.preventDefault(); run(input.value); });
+    document.querySelectorAll("[data-kind]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        kind = b.dataset.kind;
+        document.querySelectorAll("[data-kind]").forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+        run(input.value);
+      });
+    });
     input.addEventListener("input", function () { run(input.value); });
     var initial = new URLSearchParams(location.search).get("q");
     if (initial) { input.value = initial; run(initial); }

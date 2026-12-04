@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ partial "header.html" . }}
 <main id="main" class="wrap curated">
-<article class="letter curated-text">
+<article class="letter curated-text prose-page">
 <h1>{{ .Title }}</h1>
 {{ with .Params.kicker }}<p class="lede">{{ . }}</p>{{ end }}
 {{- if .Params.show_figures }}

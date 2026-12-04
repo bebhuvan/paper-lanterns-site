@@ -1,0 +1,57 @@
+{{- /* Reading settings (D34, D38): a sheet on phones, a small panel under the toolbar on computers. Every choice is a
+     data-* attribute on <html>, set by theme.js before the first paint and kept in this browser only.
+     Arg: unit ("letter" or "entry"). */ -}}
+{{- $unit := .unit | default "letter" -}}
+<div class="prefs-sheet" id="prefs" role="dialog" aria-label="Reading settings" tabindex="-1" hidden data-prefs>
+<div class="sheet-head"><span class="sheet-t">Reading</span><button type="button" class="sheet-x" data-prefs-close aria-label="Close reading settings"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+
+<div role="group" aria-label="Text size" class="pref">
+<div class="lbl">Text size</div>
+<div class="opts g4">{{ range $i, $l := slice "Small text" "Standard text" "Large text" "Largest text" }}<button type="button" class="aa{{ $i }}" aria-label="{{ $l }}" aria-pressed="{{ cond (eq $i 1) "true" "false" }}" data-pref="size" data-value="{{ $i }}">Aa</button>{{ end }}</div>
+</div>
+
+<div class="pref-pair">
+<div role="group" aria-label="Line spacing" class="pref">
+<div class="lbl">Line spacing</div>
+<div class="opts g3">{{ range $i, $l := slice "Close line spacing" "Standard line spacing" "Open line spacing" }}<button type="button" aria-label="{{ $l }}" aria-pressed="{{ cond (eq $i 1) "true" "false" }}" data-pref="leading" data-value="{{ $i }}"><span class="ico lead l{{ $i }}" aria-hidden="true"><span></span><span></span><span></span></span></button>{{ end }}</div>
+</div>
+<div role="group" aria-label="Line width" class="pref width-group">
+<div class="lbl">Line width</div>
+<div class="opts g3">{{ range $i, $l := slice "Narrow lines" "Standard lines" "Wide lines" }}<button type="button" aria-label="{{ $l }}" aria-pressed="{{ cond (eq $i 1) "true" "false" }}" data-pref="width" data-value="{{ $i }}"><span class="ico lines w{{ $i }}" aria-hidden="true"><span></span><span></span><span></span></span></button>{{ end }}</div>
+</div>
+</div>
+
+<div class="pref-pair">
+<div role="group" aria-label="Paragraphs" class="pref">
+<div class="lbl">Paragraphs</div>
+<div class="opts g2">
+<button type="button" aria-pressed="true" data-pref="paras" data-value="0" title="Indented, as printed"><span class="ico para ind" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="ot">Indented</span></button>
+<button type="button" aria-pressed="false" data-pref="paras" data-value="1" title="Spaced apart"><span class="ico para gap" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="ot">Spaced</span></button>
+</div>
+</div>
+<div role="group" aria-label="Text alignment" class="pref">
+<div class="lbl">Alignment</div>
+<div class="opts g2">
+<button type="button" aria-pressed="true" data-pref="justify" data-value="0"><span class="ico align rag" aria-hidden="true"><span></span><span></span><span></span></span><span class="ot">Ragged</span></button>
+<button type="button" aria-pressed="false" data-pref="justify" data-value="1"><span class="ico align just" aria-hidden="true"><span></span><span></span><span></span></span><span class="ot">Justified</span></button>
+</div>
+</div>
+</div>
+
+<div role="group" aria-label="Page colour" class="pref">
+<div class="lbl">Page</div>
+<div class="opts g4 theme">
+<button type="button" aria-pressed="false" data-pref="theme" data-value="day"><span class="swatch" aria-hidden="true"></span>Light</button>
+<button type="button" aria-pressed="false" data-pref="theme" data-value="sepia"><span class="swatch sepia" aria-hidden="true"></span>Paper</button>
+<button type="button" aria-pressed="false" data-pref="theme" data-value="night"><span class="swatch night" aria-hidden="true"></span>Dark</button>
+<button type="button" aria-pressed="true" data-pref="theme" data-value="auto"><span class="swatch auto" aria-hidden="true"></span>Device</button>
+</div>
+</div>
+
+<div class="pref-rows">
+<button type="button" class="switch-row" role="switch" aria-checked="true" data-pref-switch="folios"><span><span class="ft">Printed page numbers</span><span class="fs">Mark where each printed page begins.</span></span><span class="switch" aria-hidden="true"></span></button>
+<button type="button" class="focus-row" data-focus aria-pressed="false"><span class="dot" aria-hidden="true"></span><span><span class="ft">Focus</span><span class="fs">Only the {{ $unit }}: no scan, no panels, no footer.</span></span></button>
+</div>
+<button type="button" class="prefs-reset" data-prefs-reset>Restore the standard setting</button>
+</div>
+{{- /**/ -}}

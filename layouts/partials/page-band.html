@@ -1,0 +1,36 @@
+{{- /* The book's leaves as one band (D38): consecutive leaves of the same kind merged into a single block, so the
+       band reads as the shape of the book, not a barcode; then the parts, each with a small locator in that band.
+       Args: kinds (page_kinds string), parts, unit, units. */ -}}
+{{- $kinds := split .kinds "" -}}
+{{- $n := len $kinds -}}
+{{- $runs := slice -}}{{- $cur := "" -}}{{- $start := 0 -}}
+{{- range $i, $k := $kinds -}}
+  {{- $c := cond (eq $k "L") "L" (cond (eq $k "n") "n" "o") -}}
+  {{- if ne $c $cur -}}
+    {{- if $cur }}{{ $runs = $runs | append (dict "c" $cur "x" $start "w" (sub $i $start)) }}{{ end -}}
+    {{- $cur = $c }}{{ $start = $i -}}
+  {{- end -}}
+{{- end -}}
+{{- if $cur }}{{ $runs = $runs | append (dict "c" $cur "x" $start "w" (sub $n $start)) }}{{ end -}}
+<div class="leafband">
+<svg viewBox="0 0 {{ $n }} 1" preserveAspectRatio="none" role="img" aria-label="The {{ $n }} leaves of the book, from front to back, shaded by what is printed on them.">
+{{- range $runs }}<rect class="{{ .c }}" x="{{ .x }}" y="0" width="{{ .w }}" height="1"/>{{ end -}}
+</svg>
+<div class="band-ends" aria-hidden="true"><span>first leaf</span><span>leaf {{ $n }}</span></div>
+<ul class="band-key">
+<li><span class="sw L" aria-hidden="true"></span>The {{ .units }}</li>
+<li><span class="sw n" aria-hidden="true"></span>The editor’s words between them</li>
+<li><span class="sw o" aria-hidden="true"></span>Front matter, appendices and index</li>
+</ul>
+</div>
+{{- with .parts }}
+<ol class="parts">
+{{- range $i, $pt := . }}
+{{- $L := eq .kind "epistolary_part" -}}
+<li{{ if $L }} class="is-L"{{ end }}><span class="pn">{{ add $i 1 }}</span><span class="pt">{{ .label }}</span>
+<svg class="loc" viewBox="0 0 {{ $n }} 1" preserveAspectRatio="none" aria-hidden="true"><rect class="track" x="0" y="0" width="{{ $n }}" height="1"/><rect class="seg" x="{{ sub .start 1 }}" y="0" width="{{ math.Max 1 (add (sub .end .start) 1) }}" height="1"/></svg>
+<span class="pp">{{ if eq .start .end }}p. {{ .start }}{{ else }}pp. {{ .start }}–{{ .end }}{{ end }}</span></li>
+{{- end }}
+</ol>
+{{- end }}
+{{- /**/ -}}

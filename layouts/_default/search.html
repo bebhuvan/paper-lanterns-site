@@ -8,6 +8,13 @@
 <input id="q" type="search" name="q" autocomplete="off" spellcheck="false" placeholder="A word, a name, a place" data-search-input>
 <button type="submit" class="btn solid">Search</button>
 </form>
+<div class="search-kinds js-only flexy" role="group" aria-label="Show only">
+<button type="button" aria-pressed="true" data-kind="">Everything</button>
+<button type="button" aria-pressed="false" data-kind="Letters in the collections">Letters</button>
+<button type="button" aria-pressed="false" data-kind="Diary entries">Diary entries</button>
+<button type="button" aria-pressed="false" data-kind="Letters chosen by hand|Essays chosen by hand|Lectures chosen by hand|Speeches chosen by hand">Chosen by hand</button>
+<button type="button" aria-pressed="false" data-kind="Collections">Whole books</button>
+</div>
 <p class="search-status" aria-live="polite" data-search-status></p>
 <ol class="results" data-search-results></ol>
 <noscript><p class="hint">Search runs in your browser and needs JavaScript. Without it, browse the <a href="{{ "/collections/" | relURL }}">collections</a> or the <a href="{{ "/letters/" | relURL }}">letters chosen by hand</a>.</p></noscript>

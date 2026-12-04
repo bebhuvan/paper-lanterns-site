@@ -7,19 +7,23 @@
 {{- range $i, $l := $letters }}{{ if eq $l.RelPermalink $p.RelPermalink }}{{ $idx = $i }}{{ end }}{{ end -}}
 {{- $prev := false -}}{{- if gt $idx 0 }}{{ $prev = index $letters (sub $idx 1) }}{{ end -}}
 {{- $next := false -}}{{- if lt $idx (sub (len $letters) 1) }}{{ $next = index $letters (add $idx 1) }}{{ end -}}
-{{- $from := int (math.Max 0 (sub $idx 3)) -}}
-{{- $nearby := first 7 (after $from $letters) -}}
+{{- $from := int (math.Max 0 (sub $idx 4)) -}}
+{{- $nearby := first 9 (after $from $letters) -}}
 {{- $folios := cond (eq .Params.start_folio .Params.end_folio) (printf "p. %s" .Params.start_folio) (printf "pp. %s–%s" .Params.start_folio .Params.end_folio) -}}
 {{- if not .Params.start_folio }}{{ $folios = printf "scan leaf %d" (int .Params.start_page) }}{{ end -}}
 {{- $label := .Params.number | default (printf "%d" (int .Params.sequence)) -}}
 {{- $rs := partial "reading-status.html" $book -}}
 {{- $pos := add $idx 1 -}}
+{{- /* Diary entries share this page with letters; only the words for the unit change. */ -}}
+{{- $diary := eq .Params.genre "diary" -}}
+{{- $Unit := cond $diary "Entry" "Letter" }}{{ $unit := cond $diary "entry" "letter" -}}
+{{- $Units := cond $diary "Entries" "Letters" }}{{ $units := cond $diary "entries" "letters" -}}
 <header class="letter-bar">
 <div class="wrap">
 <a class="logo" href="{{ "/" | relURL }}" aria-label="Paper Lanterns, home">{{ partial "logo.html" (dict "w" 36 "sw" 1.3) }}<span class="word">Paper Lanterns</span></a>
-<nav class="crumb" aria-label="Breadcrumb"><a href="{{ $book.RelPermalink }}">{{ $book.Title }}</a><span class="of"><span class="long">Letter </span>{{ $pos }} of {{ len $letters }}</span></nav>
+<nav class="crumb" aria-label="Breadcrumb"><a href="{{ $book.RelPermalink }}">{{ $book.Title }}</a><span class="of"><span class="long">{{ $Unit }} </span>{{ $pos }} of {{ len $letters }}</span></nav>
 <div class="tools">
-<button type="button" class="tbtn panel-btn js-only flexy" aria-expanded="false" aria-controls="panel" data-panel-toggle><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.2"/><circle cx="4.5" cy="12" r="1.2"/><circle cx="4.5" cy="18" r="1.2"/></svg><span>Letters</span></button>
+<button type="button" class="tbtn panel-btn js-only flexy" aria-expanded="false" aria-controls="panel" data-panel-toggle><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.2"/><circle cx="4.5" cy="12" r="1.2"/><circle cx="4.5" cy="18" r="1.2"/></svg><span>{{ $Units }}</span></button>
 {{- if $id }}
 <div class="view-seg js-only flexy" role="group" aria-label="What to show">
 <button type="button" aria-pressed="false" data-view="text">Text</button>
@@ -34,26 +38,7 @@
 </div>
 </header>
 
-<div class="prefs-sheet" id="prefs" role="dialog" aria-label="Reading settings" tabindex="-1" hidden data-prefs>
-<div class="sheet-head"><span class="sheet-t">Reading</span><button type="button" class="sheet-x" data-prefs-close aria-label="Close reading settings"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-<div role="group" aria-label="Text size" class="pref">
-<div class="lbl">Text size</div>
-<div class="opts g4">{{ range $i, $l := slice "Small text" "Standard text" "Large text" "Largest text" }}<button type="button" class="aa{{ $i }}" aria-label="{{ $l }}" aria-pressed="{{ cond (eq $i 1) "true" "false" }}" data-pref="size" data-value="{{ $i }}">Aa</button>{{ end }}</div>
-</div>
-<div role="group" aria-label="Line width" class="pref width-group">
-<div class="lbl">Line width</div>
-<div class="opts g3">{{ range $i, $l := slice "Narrow lines" "Standard lines" "Wide lines" }}<button type="button" aria-label="{{ $l }}" aria-pressed="{{ cond (eq $i 1) "true" "false" }}" data-pref="width" data-value="{{ $i }}"><span class="lines w{{ $i }}" aria-hidden="true"><span></span><span></span><span></span></span></button>{{ end }}</div>
-</div>
-<div role="group" aria-label="Page colour" class="pref">
-<div class="lbl">Page</div>
-<div class="opts g3 theme">
-<button type="button" aria-pressed="false" data-pref="theme" data-value="day"><span class="swatch" aria-hidden="true"></span>Light</button>
-<button type="button" aria-pressed="false" data-pref="theme" data-value="night"><span class="swatch night" aria-hidden="true"></span>Dark</button>
-<button type="button" aria-pressed="true" data-pref="theme" data-value="auto"><span class="swatch auto" aria-hidden="true"></span>Device</button>
-</div>
-</div>
-<button type="button" class="focus-row" data-focus aria-pressed="false"><span class="dot" aria-hidden="true"></span><span><span class="ft">Focus</span><span class="fs">Only the letter: no scan, no panels, no footer.</span></span></button>
-</div>
+{{ partial "reading-prefs.html" (dict "unit" $unit) }}
 <div class="sheet-scrim" data-sheet-scrim hidden></div>
 
 <div class="reader">
@@ -89,25 +74,32 @@
 {{- end -}}
 {{- end -}}
 {{- $sub := slice -}}{{ with $span }}{{ $sub = $sub | append . }}{{ end }}{{ with $p.Params.period }}{{ $sub = $sub | append . }}{{ end }}
-<div class="sheet-head"><span class="sheet-t" id="panel-h">Letters nearby</span><button type="button" class="sheet-x" data-panel-toggle aria-controls="panel" aria-label="Close the list of letters"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div class="sheet-head"><span class="sheet-t" id="panel-h">{{ $Units }} nearby</span><button type="button" class="sheet-x" data-panel-toggle aria-controls="panel" aria-label="Close the list of {{ $units }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 {{- with $sub }}
 <p class="rail-pos">{{ delimit . " · " }}</p>
 {{- end }}
 {{- $x := 0.0 }}{{ if gt (len $letters) 1 }}{{ $x = div (mul 1000.0 $idx) (sub (len $letters) 1) }}{{ end }}
 <svg class="rail-line" viewBox="0 0 1000 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="track" x="0" y="5.5" width="1000" height="1"/><rect class="done" x="0" y="5.5" width="{{ $x }}" height="1"/></svg>
 </div>
-<nav aria-label="Letters nearby">
+<nav aria-label="{{ $Units }} nearby">
 <ol class="thread">
+{{- $lastY := "" }}{{ $lastTo := "" -}}
 {{- range $nearby }}
+{{- /* A year hangs on the thread wherever the year changes, so each entry's date can leave it out. */ -}}
+{{- $yr := "" }}{{ with .Params.letter_date.iso }}{{ $yr = partial "astro-year.html" (partial "iso-year.html" .) }}{{ end -}}
+{{- if and $yr (ne $yr $lastY) }}<li class="yr" aria-hidden="true"><span>{{ $yr }}</span></li>{{ $lastY = $yr }}{{ end -}}
 {{- $sal := index (split .Title "—") 0 -}}
 {{- /* Old printings set a letter's first word in small capitals and the transcription keeps them as capitals; show them as small capitals again, each word keeping its full-size first letter. The text is escaped before the span is added. The letters themselves stay as transcribed; only how they are drawn changes. */ -}}
 {{- $caps := index (findRE `^(?:[A-Z][A-Z'’]+\b[ ,]*)+` $sal 1) 0 | default "" -}}
-<li><a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $p.RelPermalink }} aria-current="page"{{ end }}><span class="bead" aria-hidden="true"></span><span class="sal">{{ with $caps }}{{ replaceRE `([A-Z])([A-Z]+)` `$1<span class="sc">$2</span>` (htmlEscape .) | safeHTML }}{{ strings.TrimPrefix . $sal }}{{ else }}{{ $sal }}{{ end }}</span>
-<span class="who"><span class="d">{{ .Params.letter_date.display | default "undated" }}</span>{{ with .Params.recipient }}<span class="sep" aria-hidden="true"> · </span><span class="to">to {{ . }}</span>{{ end }}</span></a></li>
+{{- $d := .Params.letter_date.display | default "Undated" }}{{ with $yr }}{{ $d = strings.TrimSpace (strings.TrimSuffix . $d) }}{{ end -}}
+<li><a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $p.RelPermalink }} aria-current="page"{{ end }}><span class="bead" aria-hidden="true"></span>{{ with $d }}<span class="d">{{ . }}</span>{{ end }}<span class="sal">{{ with $caps }}{{ replaceRE `([A-Z])([A-Z]+)` `$1<span class="sc">$2</span>` (htmlEscape .) | safeHTML }}{{ strings.TrimPrefix . $sal }}{{ else }}{{ $sal }}{{ end }}</span>
+{{- /* The recipient only where it changes, so a run of letters to one person reads cleanly. */ -}}
+{{- with .Params.recipient }}{{ if ne . $lastTo }}<span class="to">to {{ . }}</span>{{ end }}{{ end }}{{ $lastTo = .Params.recipient | default "" }}</a></li>
+
 {{- end }}
 </ol>
 </nav>
-<a class="all" href="{{ $book.RelPermalink }}#contents">All {{ len $letters }} letters<span aria-hidden="true">&nbsp;→</span></a>
+<a class="all" href="{{ $book.RelPermalink }}#contents">All {{ len $letters }} {{ $units }}<span aria-hidden="true">&nbsp;→</span></a>
 </aside>
 
 <main id="main" class="reading" data-view="both" data-reading>
@@ -115,18 +107,31 @@
 <article class="letter" lang="{{ $book.Params.language | default "en" }}" data-pagefind-body>
 <span hidden data-pagefind-meta="title">{{ .Params.page_title }}</span>
 <span hidden data-pagefind-meta="where">{{ $book.Title }}</span>
-<span hidden data-pagefind-filter="kind">Letters in the collections</span>
-{{- /* The book's own heading opens the letter text; repeat it here only when the text has none. */ -}}
-{{- if not (where .Params.blocks "type" "letter_header") }}<p class="kicker-heading">{{ .Params.heading }}</p>{{ end }}
-<div class="pair" data-pagefind-ignore><span>{{ .Params.sender }}</span><span class="to"><span class="glyph" aria-hidden="true"><span class="a"></span><span class="l"></span><span class="b"></span></span><span>{{ .Params.recipient }}</span></span></div>
-<h1>{{ .Title }}</h1>
-<div class="meta" data-pagefind-ignore>{{ with .Params.letter_date.short }}<time class="mono"{{ with $.Params.letter_date.iso }} datetime="{{ . }}"{{ end }}>{{ . }}</time>{{ end }}{{ with .Params.place }}<span>{{ . }}</span>{{ end }}<span>Printed {{ $folios }}</span></div>
+<span hidden data-pagefind-filter="kind">{{ cond $diary "Diary entries" "Letters in the collections" }}</span>
+{{- /* The title says who wrote to whom (or, for a diary, the day); the letter's own words follow it unrepeated.
+     Kicker: the unit's number in the book and the book's period name. */ -}}
+{{- $from := .Params.sender_full | default .Params.sender -}}
+{{- $to := .Params.recipient_full | default .Params.recipient -}}
+{{- $date := .Params.letter_date.display -}}
+<header class="l-head" data-pagefind-ignore>
+<p class="l-kicker"><span class="l-num">{{ $Unit }} {{ strings.TrimRight "." $label }}</span>{{ with .Params.period }}<span class="l-period">{{ . }}</span>{{ end }}</p>
+{{- if $diary }}
+<h1 class="l-title">{{ with $date }}<time{{ with $.Params.letter_date.iso }} datetime="{{ . }}"{{ end }}>{{ . }}</time>{{ else }}{{ $p.Title }}{{ end }}</h1>
+{{- with $from }}<p class="l-by">{{ . }}{{ with $p.Params.place }}<span class="l-place">{{ . }}</span>{{ end }}</p>{{ end }}
+{{- else if or $from $to }}
+<h1 class="l-title">{{ with $from }}<span class="l-from">{{ . }}</span>{{ end }}{{ with $to }} <span class="l-to">to {{ . }}</span>{{ end }}</h1>
+{{- if or $date $p.Params.place }}<p class="l-date">{{ with $date }}<time{{ with $p.Params.letter_date.iso }} datetime="{{ . }}"{{ end }}>{{ . }}</time>{{ end }}{{ with $p.Params.place }}<span class="l-place">{{ . }}</span>{{ end }}</p>{{ end }}
+{{- else }}
+<h1 class="l-title">{{ .Title }}</h1>
+{{- with $date }}<p class="l-date"><time{{ with $p.Params.letter_date.iso }} datetime="{{ . }}"{{ end }}>{{ . }}</time></p>{{ end }}
+{{- end }}
+</header>
 <div class="text" data-letter-text>
 {{- $last := int .Params.start_page -}}
 {{- $inTable := false -}}
 {{- range .Params.blocks -}}
 {{- $pg := int .page -}}
-{{- if ne $pg $last -}}{{- if $inTable }}</tbody></table></div>{{ $inTable = false }}{{ end -}}<span class="pb">[p. {{ .folio | default (printf "leaf %d" $pg) }}]</span>{{ $last = $pg }}{{ end -}}
+{{- if ne $pg $last -}}{{- if $inTable }}</tbody></table></div>{{ $inTable = false }}{{ end -}}<span class="pb" data-pagefind-ignore>p.&#8239;{{ .folio | default (printf "leaf %d" $pg) }}</span>{{ $last = $pg }}{{ end -}}
 {{- if eq .type "table_row" -}}
 {{- if not $inTable }}<div class="table-wrap"><table class="letter-table"><tbody>{{ $inTable = true }}{{ end -}}
 {{- $role := .table_role | default "body" -}}
@@ -170,13 +175,34 @@
 
 <div class="scan" data-scan>
 <button type="button" class="btn back js-only flexy" data-back-to-text>← Back to the text</button>
-{{- range $i, $pg := .Params.pages }}
-<figure id="scan-p{{ int .page }}" data-page="{{ int .page }}"{{ if eq $i 0 }} class="current"{{ end }}>
-<div class="frame">
-{{ partial "scan-img.html" (dict "id" $id "leaf" .leaf "alt" (printf "Scan leaf %d of the %d edition (printed page %s), showing letter %s." (int .page) (int $book.Params.year) (.folio | default "unnumbered") $label) "lazy" (gt $i 0)) }}
-<svg class="lights" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="light" x="0" y="0" width="0" height="0"/><rect class="light-bar" x="0" y="0" width="0" height="0"/></svg>
+{{- $np := len .Params.pages -}}
+{{- if gt $np 1 }}
+<div class="scan-pager js-only flexy" data-scan-pager>
+<button type="button" class="sp-btn" data-scan-step="-1" aria-label="Previous printed page"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+<span class="sp-pos" aria-live="polite"><span data-scan-pos>1</span> of {{ $np }} pages</span>
+<button type="button" class="sp-btn" data-scan-step="1" aria-label="Next printed page"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
 </div>
-<figcaption><span>Printed page {{ .folio | default "unnumbered" }} · scan leaf {{ int .page }} of {{ $book.Params.counts.pages }}</span><a href="https://archive.org/details/{{ $id }}/page/n{{ int .leaf }}/mode/1up">Open the full scan</a></figcaption>
+{{- end }}
+{{- range $i, $pg := .Params.pages }}
+{{- /* Where this letter's own text lies on the page (bbox units are 0..1000 of the page image), so the rest of the
+     page (the end of the letter before, the start of the next) can be quietly washed back. */ -}}
+{{- $n := int .page -}}
+{{- $y0 := 1000.0 }}{{ $y1 := 0.0 }}{{ $x0 := 1000.0 -}}
+{{- range $p.Params.blocks }}{{ if and (eq (int .page) $n) (eq (len .bbox) 4) }}
+{{- $y0 = math.Min $y0 (index .bbox 1) }}{{ $y1 = math.Max $y1 (index .bbox 3) }}{{ $x0 = math.Min $x0 (index .bbox 0) -}}
+{{- end }}{{ end -}}
+{{- /* Footnotes carry a page but no box; they are printed at the foot, so the letter's extent runs down to it. */ -}}
+{{- range $p.Params.footnotes }}{{ if eq (int .page) $n }}{{ $y1 = math.Max $y1 965.0 }}{{ end }}{{ end -}}
+{{- $mark :=and (lt $y0 $y1) (or (gt $y0 160.0) (lt $y1 860.0)) -}}
+{{- $top := math.Max 0 (sub $y0 10) }}{{ $bot := math.Min 1000 (add $y1 10) -}}
+<figure id="scan-p{{ $n }}" data-page="{{ $n }}" data-index="{{ add $i 1 }}"{{ if eq $i 0 }} class="current"{{ end }}>
+<div class="frame">
+{{ partial "scan-img.html" (dict "id" $id "leaf" .leaf "alt" (printf "Scan leaf %d of the %d edition (printed page %s), showing %s %s." $n (int $book.Params.year) (.folio | default "unnumbered") $unit $label) "lazy" (gt $i 0)) }}
+<svg class="lights" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+{{- if $mark }}<rect class="wash" x="0" y="0" width="1000" height="{{ $top }}"/><rect class="wash" x="0" y="{{ $bot }}" width="1000" height="{{ sub 1000 $bot }}"/><rect class="extent" x="{{ math.Max 4 (sub $x0 26) }}" y="{{ $top }}" width="2.5" height="{{ sub $bot $top }}"/>{{ end -}}
+<rect class="light" x="0" y="0" width="0" height="0"/><rect class="light-bar" x="0" y="0" width="0" height="0"/></svg>
+</div>
+<figcaption><span>Printed page {{ .folio | default "unnumbered" }}{{ if gt $np 1 }} <span class="fc-of">· {{ add $i 1 }} of {{ $np }}</span>{{ end }}</span><a href="https://archive.org/details/{{ $id }}/page/n{{ int .leaf }}/mode/1up">Open the full scan<span aria-hidden="true">&nbsp;↗</span></a></figcaption>
 </figure>
 {{- end }}
 </div>
@@ -186,62 +212,55 @@
 <div class="after">
 <div class="mark" aria-hidden="true">{{ partial "logo.html" (dict "w" 48 "sw" 1) }}</div>
 {{- if or $prev $next }}
-<nav class="neighbours" aria-label="Earlier and later letters">
+<nav class="neighbours" aria-label="Earlier and later {{ $units }}">
 {{- with $prev }}
 <a href="{{ .RelPermalink }}">
-<span class="top"><span>← Earlier letter</span>{{ with .Params.letter_date.short }}<span class="mono">{{ . }}</span>{{ end }}</span>
-<span class="tt">{{ .Params.heading }}</span>
-<span class="q">“{{ .Title }}”</span>
+<span class="top"><span>← Earlier {{ $unit }}</span>{{ if not $diary }}{{ with .Params.letter_date.display }}<span class="nd">{{ . }}</span>{{ end }}{{ end }}</span>
+<span class="tt">{{ .Title }}</span>
+{{- if not $diary }}<span class="q">{{ partial "unit-name.html" . }}</span>{{ end }}
 </a>
 {{- end }}
 {{- with $next }}
 {{- $gap := 0 -}}
 {{- if and $p.Params.letter_date.iso .Params.letter_date.iso }}{{ $gap = int (math.Floor (sub (partial "year-frac.html" .Params.letter_date.iso) (partial "year-frac.html" $p.Params.letter_date.iso))) }}{{ end }}
 <a href="{{ .RelPermalink }}">
-<span class="top"><span>Later letter →</span>{{ with .Params.letter_date.short }}<span class="mono">{{ . }}</span>{{ end }}{{ if ge $gap 2 }}<span>{{ $gap }} years later</span>{{ end }}</span>
-<span class="tt">{{ .Params.heading }}</span>
-<span class="q">“{{ .Title }}”</span>
+<span class="top"><span>Later {{ $unit }} →</span>{{ if not $diary }}{{ with .Params.letter_date.display }}<span class="nd">{{ . }}</span>{{ end }}{{ end }}{{ if ge $gap 2 }}<span>{{ $gap }} years later</span>{{ end }}</span>
+<span class="tt">{{ .Title }}</span>
+{{- if not $diary }}<span class="q">{{ partial "unit-name.html" . }}</span>{{ end }}
 </a>
 {{- end }}
 </nav>
 {{- end }}
 
 <section class="about" aria-labelledby="about-h">
-<div class="head">
-<h2 id="about-h">About this letter</h2>
-<span>Letter {{ $label }} of {{ len $letters }} · printed {{ $folios }} · scan leaf {{ .Params.start_page }} of {{ $book.Params.counts.pages }}</span>
-</div>
-{{- $here := slice -}}
-{{- range .Params.pages }}{{ $here = $here | append (int .page) }}{{ end -}}
-{{ partial "page-strip.html" (dict "kinds" $book.Params.page_kinds "here" $here "h" 48 "label" (printf "Where this letter sits in the book: scan leaves %d to %d of %d." (int .Params.start_page) (int .Params.end_page) (int $book.Params.counts.pages))) }}
-<p class="legend">Where it sits in the book: black are letters, grey the editor’s narrative, pale the front matter, appendices and index.</p>
-<div class="grid">
-<dl>
+<h2 id="about-h">About this {{ $unit }}</h2>
+<dl class="record">
 {{- $sName := .Params.sender_full | default .Params.sender -}}
 {{- $rName := .Params.recipient_full | default .Params.recipient -}}
 {{- $sSlug := partial "person-slug.html" $sName -}}
 {{- $rSlug := partial "person-slug.html" $rName -}}
 {{- $decPage := false -}}{{- if .Params.letter_date.iso }}{{ $decPage = site.GetPage (printf "/explore/%ds" (int (partial "letter-decade.html" .))) }}{{ end -}}
 {{- if or $sName $rName .Params.letter_date.display .Params.place }}
-<div><dt>Letter</dt><dd>
+<div><dt>{{ cond $diary "Kept by" "Written" }}</dt><dd>
 {{- if $sName }}{{ if $sSlug }}<a class="u" href="{{ printf "/people/%s/" $sSlug | relURL }}">{{ $sName }}</a>{{ else }}{{ $sName }}{{ end }}{{ end -}}
 {{- if $rName }}{{ if $sName }} to {{ else }}To {{ end }}{{ if $rSlug }}<a class="u" href="{{ printf "/people/%s/" $rSlug | relURL }}">{{ $rName }}</a>{{ else }}{{ $rName }}{{ end }}{{ end -}}
 {{- with .Params.letter_date.display }}{{ if or $sName $rName }}, {{ end }}{{ if $decPage }}<a class="u" href="{{ $decPage.RelPermalink }}"><time datetime="{{ $.Params.letter_date.iso }}">{{ . }}</time></a>{{ else }}<time datetime="{{ $.Params.letter_date.iso }}">{{ . }}</time>{{ end }}{{ end -}}
 {{- with .Params.place }}{{ if or $sName $rName $.Params.letter_date.display }} · {{ end }}{{ . }}{{ end }}.
 </dd></div>
 {{- end }}
-<div><dt>Source</dt><dd><a class="u" href="{{ $book.RelPermalink }}"><i>{{ $book.Title }}</i></a>{{ with $book.Params.subtitle }}, {{ lower (substr . 0 1) }}{{ substr . 1 }}{{ end }}, {{ $book.Params.year }}, {{ $folios }}.{{ if $id }}{{ with index .Params.pages 0 }} <a class="u" href="https://archive.org/details/{{ $id }}/page/n{{ int .leaf }}/mode/1up">Original scan on the Internet Archive ↗</a> (hosted freely by the Archive).{{ end }}{{ end }}</dd></div>
+<div><dt>Printed in</dt><dd class="printed-in"><span class="pi-text"><a class="u" href="{{ $book.RelPermalink }}"><i>{{ $book.Title }}</i></a>{{ with $book.Params.subtitle }}, {{ lower (substr . 0 1) }}{{ substr . 1 }}{{ end }}, {{ $book.Params.year }}, {{ $folios }}.{{ if $id }}{{ with index .Params.pages 0 }} <a class="u" href="https://archive.org/details/{{ $id }}/page/n{{ int .leaf }}/mode/1up">The original scan</a> is kept freely by the Internet Archive.{{ end }}{{ end }}</span>{{ if $id }}{{ with index .Params.pages 0 }}<a class="pi-thumb" href="https://archive.org/details/{{ $id }}/page/n{{ int .leaf }}/mode/1up" tabindex="-1" aria-hidden="true">{{ partial "scan-img.html" (dict "id" $id "leaf" .leaf "alt" "" "lazy" true "sizes" "96px") }}</a>{{ end }}{{ end }}</dd></div>
+{{- $pct := 0.0 }}{{ if gt (len $letters) 1 }}{{ $pct = div (mul 100.0 $idx) (sub (len $letters) 1) }}{{ end -}}
+<div><dt>In the book</dt><dd class="place-in"><span>The {{ add $idx 1 }}{{ partial "ordinal.html" (add $idx 1) }} of {{ len $letters }} {{ $units }} in the book{{ if ne (strings.TrimRight "." $label) (string (add $idx 1)) }}, numbered {{ strings.TrimRight "." $label }} by its editor{{ end }}, printed on {{ cond (eq .Params.start_folio .Params.end_folio) "page" "pages" }} {{ replace (replace $folios "pp. " "") "p. " "" }}.</span><svg class="progress" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="track" x="0" y="2.5" width="100" height="1"/><rect class="done" x="0" y="2.5" width="{{ $pct }}" height="1"/><rect class="here" x="{{ math.Max 0 (sub $pct 0.8) }}" y="0" width="1.6" height="6"/></svg></dd></div>
 <div><dt>How it was read</dt><dd>{{ $rs.line }} The book’s reading score is {{ $rs.score }} out of {{ $rs.out_of }}. <a class="u" href="{{ $book.RelPermalink }}#how-read">How this text was read</a></dd></div>
-<div><dt>Take the whole book with you</dt><dd class="chips">{{ range $book.Params.downloads }}<a href="{{ $book.RelPermalink }}{{ .file }}" download>{{ index (dict "epub" "EPUB" "markdown" "Markdown" "tei" "TEI") .format }}</a>{{ end }}</dd></div>
-</dl>
+<div><dt>The whole book</dt><dd class="chips">{{ range $i, $d := $book.Params.downloads }}{{ if $i }}<span class="sep" aria-hidden="true">·</span>{{ end }}<a class="u" href="{{ $book.RelPermalink }}{{ .file }}" download>{{ index (dict "epub" "EPUB" "markdown" "Markdown" "tei" "TEI") .format }}</a>{{ end }}<span class="chips-note">free to download and keep</span></dd></div>
+<div class="cite-row"><dt>Cite this {{ $unit }}</dt><dd>
 {{- $subtitle := "" }}{{ with $book.Params.subtitle }}{{ $subtitle = printf ", %s%s" (lower (substr . 0 1)) (substr . 1) }}{{ end }}
 {{- $pages := replace (replace $folios "pp. " "") "p. " "" }}
 <div class="cite" data-cite>
 <div class="bar">
-<span class="h">Cite this letter</span>
 <span class="ctl">
 <span class="seg js-only flexy" role="group" aria-label="Citation format"><button type="button" aria-pressed="true" data-fmt="text">Citation</button><button type="button" aria-pressed="false" data-fmt="bibtex">BibTeX</button><button type="button" aria-pressed="false" data-fmt="link">Link</button></span>
-<button type="button" class="btn solid js-only flexy" data-copy><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="12" height="12"/><path d="M16 8V4H4v12h4"/></svg><span data-copy-label>Copy</span></button>
+<button type="button" class="copy js-only flexy" data-copy><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="1.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg><span data-copy-label>Copy</span></button>
 </span>
 </div>
 <p class="fmt current" data-fmt-panel="text"><span class="k">Citation</span>{{ .Params.page_title }}, “{{ .Params.heading }}”. In <i>{{ $book.Title }}</i>{{ $subtitle }}{{ with $book.Params.imprint }} ({{ . }}){{ end }}, {{ $folios }}. Paper Lanterns edition, {{ .Permalink }}.</p>
@@ -256,19 +275,20 @@
   url       = { {{- .Permalink -}} }
 }</pre>
 <p class="fmt" data-fmt-panel="link"><span class="k">Link</span>{{ .Permalink }}</p>
-<div class="tip">The link is permanent and will always lead to this letter.</div>
+<div class="tip">The link is permanent and will always lead to this {{ $unit }}.</div>
 {{ partial "coins.html" . }}
 </div>
-</div>
+</dd></div>
+</dl>
 </section>
 </div>
 </main>
 </div>
 <nav class="mobile-bar" aria-label="Reading controls">
-<button type="button" data-panel-toggle aria-controls="panel" aria-expanded="false">Letters</button>
+<button type="button" data-panel-toggle aria-controls="panel" aria-expanded="false">{{ $Units }}</button>
 {{ if $id }}<button type="button" data-view-toggle aria-pressed="false"><span data-view-toggle-label>Scan</span></button>{{ else }}<a href="{{ $book.RelPermalink }}">The book</a>{{ end }}
 <button type="button" data-prefs-open aria-controls="prefs" aria-expanded="false" aria-label="Reading settings"><span aria-hidden="true">Aa</span></button>
-{{ with $next }}<a href="{{ .RelPermalink }}">Next →</a>{{ else }}<a href="{{ $book.RelPermalink }}#contents">All letters</a>{{ end }}
+{{ with $next }}<a href="{{ .RelPermalink }}">Next →</a>{{ else }}<a href="{{ $book.RelPermalink }}#contents">All {{ $units }}</a>{{ end }}
 </nav>
 {{ partial "footer.html" . }}
 {{ end }}
