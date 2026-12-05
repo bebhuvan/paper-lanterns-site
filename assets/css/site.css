@@ -389,12 +389,12 @@ details.numbers th, details.numbers td { text-align: left; padding: 8px 14px 8px
   border: 1px solid var(--c-acc); box-shadow: inset 0 0 0 3px var(--c-bg), inset 0 0 0 4px var(--c-acc);
 }
 /* Colour still follows the era of the letters, now as deep book-cloth. */
-.cover.era-early { --c-bg: #4a3521; --c-acc: #d8bb86; }
-.cover.era-c17 { --c-bg: #5a2420; --c-acc: #e3b897; }
-.cover.era-c18 { --c-bg: #2f3c29; --c-acc: #cdc392; }
-.cover.era-c19a { --c-bg: #1f2e4b; --c-acc: #b6c5e2; }
-.cover.era-c19b { --c-bg: #3a2c4f; --c-acc: #ccbde2; }
-.cover.era-c20 { --c-bg: #183c39; --c-acc: #a6d0c6; }
+:is(.cover, .spine).era-early { --c-bg: #4a3521; --c-acc: #d8bb86; }
+:is(.cover, .spine).era-c17 { --c-bg: #5a2420; --c-acc: #e3b897; }
+:is(.cover, .spine).era-c18 { --c-bg: #2f3c29; --c-acc: #cdc392; }
+:is(.cover, .spine).era-c19a { --c-bg: #1f2e4b; --c-acc: #b6c5e2; }
+:is(.cover, .spine).era-c19b { --c-bg: #3a2c4f; --c-acc: #ccbde2; }
+:is(.cover, .spine).era-c20 { --c-bg: #183c39; --c-acc: #a6d0c6; }
 .cover > :not(.cover-lanterns) { position: relative; z-index: 1; flex-shrink: 0; }
 .cover .top { display: flex; flex-direction: column; align-items: center; gap: 0.5cqw; text-align: center; color: var(--c-acc); }
 .cover .top .series { font-size: max(9px, 4.9cqw); line-height: 1.25; font-style: italic; text-wrap: balance; }
@@ -426,22 +426,37 @@ details.numbers th, details.numbers td { text-align: left; padding: 8px 14px 8px
 /* Under each cover only the book's own title and its credit, like a spine label: the cover already carries the
    writer, the years and the count (D38). */
 .cover-card .cc-cap { display: flex; flex-direction: column; gap: 5px; padding-top: 4px; }
-.cover-card .t { font-size: 16px; line-height: 1.34; font-style: italic; letter-spacing: 0; color: var(--ink); text-wrap: balance; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 1px; text-underline-offset: 0.22em; transition: text-decoration-color .2s; }
-.cover-card .who { font-size: 13.5px; line-height: 1.42; color: var(--ink-3); text-wrap: pretty; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
-@media (hover: hover) { .cover-card:hover .t { text-decoration-color: var(--lamp); } }
+/* The caption is the title alone, upright and at most two lines (D40): the cover already names the writer and the
+   edition, so a third line of edition notes only made the shelf ragged. */
+.cover-card .t { font-size: 15.5px; line-height: 1.4; font-style: normal; letter-spacing: 0; color: var(--ink-2); text-wrap: balance; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 1px; text-underline-offset: 0.22em; transition: text-decoration-color .2s; }
+@media (hover: hover) { .cover-card:hover .t { color: var(--ink); text-decoration-color: var(--lamp); } }
 /* The last place on the shelf: the edges of the remaining books, then the way to all of them. */
-.all-card { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; aspect-ratio: 5 / 7; padding: 20px; border-radius: 3px; background: var(--wash); box-shadow: inset 0 0 0 1px var(--rule); transition: background .2s; }
-.all-card::before { content: ""; position: absolute; top: 20px; left: 20px; right: 20px; height: 38%; background: repeating-linear-gradient(90deg, var(--rule-2) 0 1px, transparent 1px 9px); opacity: 0.9; }
+/* The way to every volume as a small shelf (D40): one spine per collection in its cover's colour, taller where it
+   holds more, diaries in leather with a ribbon end. */
+.all-card { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; aspect-ratio: 5 / 7; padding: 20px; border-radius: 3px; background: var(--wash); box-shadow: inset 0 0 0 1px var(--rule); transition: background .2s; }
+.all-card .shelf-row { flex: 1; display: flex; align-items: flex-end; justify-content: center; gap: 2px; margin-bottom: 20px; padding: 0 4px; border-bottom: 2px solid color-mix(in srgb, var(--ink) 70%, var(--wash)); }
+.all-card .spine { position: relative; flex: 1 1 0; min-width: 0; max-width: 16px; height: 40%; border-radius: 1.5px 1.5px 0 0; background: linear-gradient(90deg, rgba(255, 255, 255, 0.10), transparent 30%, rgba(0, 0, 0, 0.18)), var(--c-bg, #2d2d31); box-shadow: inset 0 0 0 0.5px rgba(0, 0, 0, 0.25); transition: transform .25s ease; }
+.all-card .spine::before { content: ""; position: absolute; left: 22%; right: 22%; top: 12%; height: 1px; background: var(--c-acc, #cbc4b4); opacity: 0.6; }
+.all-card .spine.is-diary::after { content: ""; position: absolute; left: 50%; top: -5px; width: 3px; height: 8px; margin-left: -1.5px; border-radius: 0 0 1px 1px; background: var(--lamp); }
+.all-card .spine.h0 { height: 40%; }
+.all-card .spine.h1 { height: 45%; }
+.all-card .spine.h2 { height: 50%; }
+.all-card .spine.h3 { height: 55%; }
+.all-card .spine.h4 { height: 60%; }
+.all-card .spine.h5 { height: 65%; }
+.all-card .spine.h6 { height: 70%; }
+.all-card .spine.h7 { height: 75%; }
+.all-card .spine.h8 { height: 80%; }
+.all-card .spine.h9 { height: 85%; }
 .all-card .big { font-size: clamp(22px, 2.2vw + 8px, 32px); line-height: 1.08; letter-spacing: -0.018em; }
 .all-card .small { font-size: 15px; font-style: italic; color: var(--ink-3); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .all-card:hover .spine:nth-child(3n+1) { transform: translateY(-4px); } }
 @media (hover: hover) { .all-card:hover { background: color-mix(in srgb, var(--wash) 70%, var(--rule)); } .all-card:hover .small { color: var(--lamp); } }
 @media (min-width: 761px) {
   .covers { margin-top: 72px; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 60px 32px; }
   .cover-card { gap: 16px; }
-  .cover-card .t { font-size: 16.5px; }
-  .cover-card .who { font-size: 14px; }
+  .cover-card .t { font-size: 16px; }
   .all-card { padding: 26px; }
-  .all-card::before { top: 26px; left: 26px; right: 26px; }
 }
 @media (min-width: 1100px) { .covers { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 56px 40px; } }
 
@@ -453,20 +468,24 @@ details.numbers th, details.numbers td { text-align: left; padding: 8px 14px 8px
 .decade-chart .fold { font-family: var(--serif); font-size: 15px; fill: var(--ink-4); }
 .decade-chart .fold-range { font-family: var(--serif); font-size: 13px; font-style: italic; fill: var(--ink-4); }
 .decade-chart .drop { stroke: var(--ink-3); stroke-width: 0.8; transition: stroke 0.2s; }
-.decade-chart .cap { fill: var(--ink-2); }
-.decade-chart .bulb { fill: var(--lamp); stroke: color-mix(in srgb, var(--lamp) 70%, var(--ink)); stroke-width: 0.4; transition: fill-opacity 0.2s; }
-.decade-chart .rib { fill: none; stroke: var(--ink); stroke-width: 0.4; opacity: 0.28; }
-.decade-chart .tassel { stroke: var(--lamp); stroke-width: 0.9; opacity: 0.7; }
-.decade-chart .halo { fill: var(--lamp); fill-opacity: 0; transition: fill-opacity 0.25s; }
+/* Lanterns of warm paper, as on the covers (D40); only the chosen decade burns lamp-red. */
+.decade-chart { --lan: #e3a24a; }
+html[data-theme="night"] .decade-chart { --lan: #f0bc68; }
+.decade-chart .cap { fill: color-mix(in srgb, var(--ink-2) 80%, var(--lan)); }
+.decade-chart .bulb { fill: var(--lan); stroke: color-mix(in srgb, var(--lan) 55%, var(--ink)); stroke-width: 0.45; transition: fill 0.2s, fill-opacity 0.2s, stroke 0.2s; }
+.decade-chart .rib { fill: none; stroke: color-mix(in srgb, var(--lan) 40%, var(--ink)); stroke-width: 0.4; opacity: 0.45; }
+.decade-chart .tassel { stroke: color-mix(in srgb, var(--lan) 60%, var(--ink)); stroke-width: 0.9; opacity: 0.8; }
+.decade-chart .halo { fill: var(--lan); transition: fill 0.25s, fill-opacity 0.25s; }
 .decade-chart .cnt { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--lamp); opacity: 0; transition: opacity 0.2s; }
 .decade-chart .axis { stroke: var(--rule-2); stroke-width: 1; }
 .decade-chart .tick { font-family: var(--serif); font-size: 16px; font-style: italic; fill: var(--ink-3); font-variant-numeric: oldstyle-nums; }
 .decade-chart .lantern { cursor: pointer; }
 .decade-chart .lantern .hit { fill: transparent; }
-@media (hover: hover) { .decade-chart .lantern:hover .drop { stroke: var(--lamp); } .decade-chart .lantern:hover .halo { fill-opacity: 0.22; } }
+@media (hover: hover) { .decade-chart .lantern:hover .drop { stroke: var(--lamp); } .decade-chart .lantern:hover .halo { fill-opacity: 0.5; } .decade-chart .lantern:hover .bulb { fill-opacity: 1; } }
 .decade-chart .lantern.on .drop { stroke: var(--lamp); }
-.decade-chart .lantern.on .bulb { fill-opacity: 1; }
-.decade-chart .lantern.on .halo { fill-opacity: 0.5; }
+.decade-chart .lantern.on .bulb { fill: var(--lamp); fill-opacity: 1; stroke: color-mix(in srgb, var(--lamp) 70%, var(--ink)); }
+.decade-chart .lantern.on .tassel { stroke: var(--lamp); }
+.decade-chart .lantern.on .halo { fill: var(--lamp); fill-opacity: 0.45; }
 .decade-chart .lantern.on .cnt { opacity: 1; }
 .decade-chart .lantern:focus, .decade-chart .lantern:focus-visible { outline: none; }
 .decade-chart .lantern:focus-visible .bulb { stroke-width: 2; stroke: var(--ink); }
@@ -1096,22 +1115,23 @@ main.search-page > * { max-width: 880px; }
 
 /* A book's letters as a calendar of correspondence (D38): date and place on the left, then to whom, then the
    letter's own opening words; the printed number quietly at the right. */
-.rows .lrow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 16px; padding: 20px 0 22px; font-family: var(--text-serif); }
-.lr-when { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: 15px; color: var(--ink-2); }
+.rows .lrow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 16px; padding: 18px 0 20px; font-family: var(--text-serif); }
+.lr-when { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font-size: 15px; color: var(--ink-2); font-variant-numeric: oldstyle-nums; }
 .lr-date.undated { font-style: italic; color: var(--ink-3); }
 .lr-place { font-style: italic; color: var(--ink-3); }
 .lr-date + .lr-place::before { content: "·"; margin-right: 10px; font-style: normal; color: var(--ink-4); }
 .lr-main { grid-column: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .lr-to { font-size: 20px; font-weight: 400; line-height: 1.3; color: var(--ink); }
-.lr-open { font-size: 17px; line-height: 1.5; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-wrap: pretty; }
+.lr-open { font-size: 16.5px; line-height: 1.5; color: var(--ink-3); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-wrap: pretty; }
 .lrow.is-entry .lr-open { font-size: 19px; color: var(--ink); }
-.lr-num { grid-column: 2; grid-row: 2; align-self: start; padding-top: 4px; font-size: 14px; letter-spacing: 0.04em; color: var(--ink-4); }
+.lr-num { grid-column: 2; grid-row: 2; align-self: start; padding-top: 5px; font-size: 13px; letter-spacing: 0.08em; color: var(--ink-4); }
 @media (hover: hover) {
   .rows .lrow .lr-to, .rows .lrow .lr-open { transition: color 0.15s; }
   .rows .lrow:hover .lr-to, .rows .lrow.is-entry:hover .lr-open { color: var(--lamp); }
 }
 @media (min-width: 761px) {
-  .rows .lrow { grid-template-columns: 168px minmax(0, 1fr) 64px; column-gap: 32px; padding: 22px 0 24px; }
+  .rows .lrow { grid-template-columns: 168px minmax(0, 1fr) 64px; column-gap: 32px; padding: 19px 0 21px; }
+  .lr-open { max-width: 64ch; }
   .lr-when { grid-column: 1; grid-row: 1; flex-direction: column; gap: 2px; padding-top: 3px; }
   .lr-date + .lr-place::before { content: none; }
   .lr-main { grid-column: 2; grid-row: 1; }
@@ -1222,18 +1242,9 @@ html[data-theme="night"] .book-hero.era-c20 { --c-bg: #172423; --c-ink: #d9e8e5;
 .hero-text .credit .sep { opacity: 0.6; }
 .hero-text .about-book { margin-top: 18px; color: var(--c-ink, var(--ink)); }
 .book-hero .btn:not(.solid) { background: transparent; border-color: var(--c-ink, var(--ink)); color: var(--c-ink, var(--ink)); }
-.hero-lanterns { margin: 8px auto 0; width: 100%; max-width: 460px; text-align: center; }
-.hero-lanterns .lanterns { margin: 0 auto !important; }
-.hero-lanterns figcaption { justify-content: center; }
-/* The book's decades as paper lanterns on a string (D38): lower and warmer where more letters survive. */
-.hero-lanterns .lanterns { display: block; width: 100%; max-width: 540px; height: auto; margin: 0; overflow: visible; font-family: var(--text-serif); }
-.hero-lanterns .lanterns .string, .hero-lanterns .lanterns .drop, .hero-lanterns .lanterns .tassel { stroke: var(--c-ink, var(--ink)); stroke-width: 0.45; fill: none; opacity: 0.6; }
-.hero-lanterns .lanterns .halo { fill: var(--lamp); }
-.hero-lanterns .lanterns .body { fill: var(--lamp); stroke: var(--c-ink, var(--ink)); stroke-width: 0.35; stroke-opacity: 0.5; }
-.hero-lanterns .lanterns .rib { fill: none; stroke: var(--c-ink, var(--ink)); stroke-width: 0.3; opacity: 0.35; }
-.hero-lanterns .lanterns .cap { fill: var(--c-ink, var(--ink)); opacity: 0.75; }
-.hero-lanterns .lanterns .dec { font-size: 4.6px; font-style: italic; fill: var(--c-acc, var(--ink-3)); }
-.hero-lanterns .lanterns .lit .dec { fill: var(--c-ink, var(--ink)); font-style: normal; }
+/* The book's own cover in its title band (D40), lifted off the page by a soft shadow; container units size its type. */
+.hero-cover { container-type: inline-size; width: min(62%, 260px); margin: 4px auto 0; }
+.hero-cover .cover { box-shadow: 0 1px 1px rgba(0, 0, 0, 0.12), 0 14px 28px -12px rgba(0, 0, 0, 0.45), 0 40px 60px -30px rgba(0, 0, 0, 0.35); }
 /* Downloads as a small row of the book's own forms, each saying what it is for. */
 .hero-take { grid-column: 1 / -1; margin-top: 22px; }
 .take-h { margin: 0 0 6px; font-size: 15px; font-style: italic; color: var(--c-acc, var(--ink-3)); }
@@ -1251,12 +1262,9 @@ html[data-theme="night"] .book-hero.era-c20 { --c-bg: #172423; --c-ink: #d9e8e5;
   .take-files a { padding: 10px 22px 4px 18px; }
   .take-files li:first-child a { padding-left: 0; }
 }
-.hero-lanterns figcaption { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14px; font-style: italic; color: var(--c-acc, var(--ink-3)); }
-.hero-lanterns .span { font-style: normal; font-variant-numeric: oldstyle-nums; color: var(--c-ink, var(--ink)); }
 @media (min-width: 901px) {
-  .hero-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 64px; align-items: end; padding-top: 24px; padding-bottom: 64px; }
-  .hero-lanterns { margin: 0; max-width: none; padding-bottom: 12px; text-align: left; }
-  .hero-lanterns figcaption { justify-content: flex-start; }
+  .hero-grid { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 72px; align-items: start; padding-top: 24px; padding-bottom: 64px; }
+  .hero-cover { width: min(100%, 340px); margin: 44px 0 0 auto; }
 }
 
 /* Letters: tabs that stay in reach while you scroll a long book. */
@@ -1506,11 +1514,11 @@ html[data-theme="night"] .book-hero.era-c20 { --c-bg: #172423; --c-ink: #d9e8e5;
     linear-gradient(to bottom, rgba(255, 255, 255, 0.04), rgba(0, 0, 0, 0.28));
   background-size: auto, auto, 5px 5px, 7px 7px, auto;
 }
-.cover.is-diary.era-early, .cover.is-diary.era-c17 { --c-bg: #45261d; }
-.cover.is-diary.era-c18 { --c-bg: #2f3324; }
-.cover.is-diary.era-c19a { --c-bg: #3a2a1f; }
-.cover.is-diary.era-c19b { --c-bg: #4a2722; }
-.cover.is-diary.era-c20 { --c-bg: #263a33; }
+:is(.cover, .spine).is-diary.era-early, :is(.cover, .spine).is-diary.era-c17 { --c-bg: #45261d; }
+:is(.cover, .spine).is-diary.era-c18 { --c-bg: #2f3324; }
+:is(.cover, .spine).is-diary.era-c19a { --c-bg: #3a2a1f; }
+:is(.cover, .spine).is-diary.era-c19b { --c-bg: #4a2722; }
+:is(.cover, .spine).is-diary.era-c20 { --c-bg: #263a33; }
 /* The stitched edge. */
 .cover.is-diary::after { inset: 4% 4% 4% 6%; border: 1px dashed var(--c-acc); box-shadow: none; opacity: 0.38; border-radius: 2px 6px 6px 2px; }
 .cover.is-diary > * { position: relative; z-index: 1; }

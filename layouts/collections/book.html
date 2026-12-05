@@ -23,7 +23,7 @@
 <nav class="crumb" aria-label="Breadcrumb"><a href="{{ "/collections/" | relURL }}">Collections</a><span aria-hidden="true">  /  </span><span>{{ humanize .Params.collection }}</span></nav>
 <h1 id="title">{{ .Title }}</h1>
 <p class="credit">{{ .Params.subtitle }}{{ with .Params.imprint }}{{ if $p.Params.subtitle }} <span class="sep" aria-hidden="true">·</span> {{ end }}{{ . }}{{ end }}</p>
-<p class="about-book">{{ lang.FormatNumber 0 (int $c.letters) }} letters{{ with $tr.writers }} of {{ delimit . ", " " and " }}{{ end }}{{ with $tr.years }}, written {{ . }}{{ end }}{{ with $tr.translators }}, translated by {{ delimit . ", " " and " }}{{ end }}{{ with .Params.year }}, printed in {{ . }}{{ end }}. Read from the printed page by machine, keeping its spelling and punctuation{{ if $id }}, each letter set beside its scan{{ end }}.</p>
+<p class="about-book">{{ lang.FormatNumber 0 (int $c.letters) }} {{ cond $tr.is_diary "diary entries" "letters" }}{{ with $tr.writers }} {{ cond $tr.is_diary "by" "of" }} {{ delimit . ", " " and " }}{{ end }}{{ with $tr.years }}, written {{ . }}{{ end }}{{ with $tr.translators }}, translated by {{ delimit . ", " " and " }}{{ end }}{{ with .Params.year }}, printed in {{ . }}{{ end }}. Read from the printed page by machine, keeping its spelling and punctuation{{ if $id }}, each {{ $unit }} set beside its scan{{ end }}.</p>
 <a class="rs-seal{{ if $rs.certified }} is-proofed{{ end }}" href="#how-read" data-reading-score="{{ $rs.score }}"><span class="rs-ring" aria-hidden="true"><span class="rs-n">{{ $rs.score }}</span></span><span class="rs-txt"><span class="rs-line">{{ $rs.short }}</span><span class="rs-sc">Reading score {{ $rs.score }} of {{ $rs.out_of }} from the machine checks <span class="rs-go">What this means <span aria-hidden="true">→</span></span></span></span></a>
 <div class="actions">
 {{- with index $letters 0 }}<a class="btn solid" href="{{ .RelPermalink }}"><span>Read the first {{ $unit }}</span><span aria-hidden="true">→</span></a>{{ end }}
@@ -36,12 +36,8 @@
 {{- with $id }}<li><a href="https://archive.org/details/{{ . }}"><span class="tf-name">The scan<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16L16 8M9 8h7v7"/></svg></span><span class="tf-what">at the Internet Archive</span></a></li>{{ end }}</ul>
 </div>
 </div>
-{{- with $tr.lanterns }}
-<figure class="hero-lanterns">
-{{ partial "lantern-string.html" (dict "lanterns" . "class" "lanterns" "unit" $unit "label" (printf "The %s by decade, %s: one lantern per decade, lower and brighter where more survive." $units $tr.span)) }}
-<figcaption><span class="span">{{ $tr.span }}</span><span>One lantern for each decade, lower and brighter where more {{ $units }} survive.</span></figcaption>
-</figure>
-{{- end }}
+{{- /* The book's own cover beside its title (D40): the same object the shelves show, now at full size. */}}
+<figure class="hero-cover" aria-hidden="true">{{ partial "cover-art.html" . }}</figure>
 </div>
 </section>
 
@@ -69,7 +65,8 @@
 {{- if gt .count 0 -}}
 {{- $sy := partial "astro-year.html" (partial "iso-year.html" .start) -}}
 {{- $ey := partial "astro-year.html" (partial "iso-year.html" .end) -}}
-{{- $gLabel := cond (in .label "–") .label (printf "%s, %s–%s" .label $sy $ey) -}}
+{{- $yrs := cond (eq $sy $ey) $sy (printf "%s–%s" $sy $ey) -}}
+{{- $gLabel := cond (in .label "–") .label (printf "%s, %s" .label $yrs) -}}
 {{- $groups = $groups | append (dict "id" (urlize .label) "label" $gLabel "short" .label "rows" (where $letters "Params.period" .label)) -}}
 {{- end -}}
 {{- end -}}

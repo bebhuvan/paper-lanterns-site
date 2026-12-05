@@ -1,0 +1,65 @@
+{{- /* The cover itself, without link or caption: used by cover.html and the book page's title band.
+       A typographic cover drawn only from edition data (DECISIONS.md D20; its look is D37, diaries D38).
+       Colour: the era of the letters (weighted middle year). Layout: one writer, two correspondents, or an
+       anthology credited to editors. Picture: one lantern per decade of dated letters, longer where more survive. */ -}}
+{{- $p := . -}}
+{{- $tr := partialCached "book-traits.html" $p $p.RelPermalink -}}
+{{- $era := $tr.era -}}{{- $form := $tr.form -}}{{- $writers := $tr.writers -}}{{- $credit := $tr.credit -}}{{- $span := $tr.span -}}{{- $isDiary := $tr.is_diary -}}
+<span class="cover era-{{ $era }} form-{{ $form }}{{ if $isDiary }} is-diary{{ end }}" role="img" aria-label="Cover: {{ $p.Title }}, {{ $credit }}">
+{{- if $isDiary }}
+{{- /* A diary is a different object from a book of letters (D38): a soft pocket journal with a stitched edge, an
+       elastic band and a ribbon, its name on a cream paper label, and no chart at all. */ -}}
+<span class="j-band" aria-hidden="true"></span>
+<span class="plate">
+<span class="series">Diary &amp; Journal</span>
+<span class="hero">{{ if $writers }}{{ index $writers 0 }}{{ else }}{{ $p.Title }}{{ end }}</span>
+<span class="rule" aria-hidden="true"><span class="a"></span></span>
+<span class="sub">{{ if $writers }}{{ $p.Title }}{{ else }}{{ $credit }}{{ end }}</span>
+<span class="span">{{ $span }}</span>
+</span>
+{{- $cnt := int $p.Params.counts.letters }}
+<span class="foot"><span>{{ lang.FormatNumber 0 $cnt }} {{ cond (eq $cnt 1) "entry" "entries" }}</span><span>{{ $p.Params.year }}</span></span>
+{{- else }}
+<span class="top"><span class="series">{{ humanize $p.Params.collection }}</span><span class="span">{{ $span }}</span></span>
+{{- /* Paper lanterns rather than dots: each glows by how many letters its decade holds; the busiest burns lamp-red. */ -}}
+{{- $nmax := 1 -}}{{- range $tr.lanterns }}{{ if gt .n $nmax }}{{ $nmax = .n }}{{ end }}{{ end -}}
+{{- /* Lanterns shrink when many decades share the string, so neighbours never melt into one blur. */ -}}
+{{- $scale := math.Min 1.3 (div 184.0 (mul (math.Max (len $tr.lanterns) 1) 14.0)) -}}
+<svg class="cover-lanterns" viewBox="0 0 200 100" preserveAspectRatio="xMidYMin meet" aria-hidden="true">
+<path class="string" d="M2 10 Q100 30 198 10"/>
+<circle class="rivet" cx="2" cy="10" r="1.3"/><circle class="rivet" cx="198" cy="10" r="1.3"/>
+{{- range $tr.lanterns }}
+{{- $cy := add (add .y .drop) (mul 9 $scale) -}}
+{{- $glow := add 0.5 (mul 0.5 (math.Sqrt (div (float .n) $nmax))) -}}
+<g class="lamp{{ if .lit }} lit{{ end }}">
+<line class="drop" x1="{{ .x }}" y1="{{ .y }}" x2="{{ .x }}" y2="{{ sub $cy (mul 8.6 $scale) }}"/>
+<g transform="translate({{ .x }} {{ $cy }}) scale({{ $scale }})">
+<circle class="halo" r="13" fill-opacity="{{ mul $glow 0.42 }}"/>
+<rect class="cap" x="-3.2" y="-9" width="6.4" height="2" rx="0.5"/>
+<ellipse class="body" rx="6.2" ry="7.4" fill-opacity="{{ $glow }}"/>
+<path class="rib" d="M0 -7.4 V7.4 M-3.2 -6.5 Q-4.7 0 -3.2 6.5 M3.2 -6.5 Q4.7 0 3.2 6.5"/>
+<rect class="cap" x="-3.2" y="7" width="6.4" height="2" rx="0.5"/>
+<path class="tassel" d="M0 9 V13.5"/>
+</g>
+</g>
+{{- end }}
+</svg>
+{{- if eq $form "writer" }}
+<span class="hero">{{ index $writers 0 }}</span>
+<span class="rule" aria-hidden="true"><span class="a"></span></span>
+<span class="sub">{{ $p.Title }}</span>
+{{- else if eq $form "pair" }}
+<span class="hero pair"><span>{{ index $writers 0 }}</span><span class="pair-glyph" aria-hidden="true"><span class="l"></span><span class="a"></span><span class="l"></span></span><span>{{ index $writers 1 }}</span></span>
+<span class="sub">{{ $p.Title }}</span>
+{{- else }}
+<span class="hero title">{{ $p.Title }}</span>
+<span class="rule" aria-hidden="true"><span class="a"></span></span>
+<span class="sub">{{ $credit }}</span>
+{{- end }}
+{{- $cnt := int $p.Params.counts.letters -}}
+{{- $unitLbl := cond (eq $cnt 1) "letter" "letters" -}}
+<span class="foot"><span>{{ lang.FormatNumber 0 $cnt }} {{ $unitLbl }}</span><span>{{ $p.Params.year }}</span></span>
+{{- end }}
+{{- if $isDiary }}<span class="diary-ribbon" aria-hidden="true"></span>{{ end }}
+</span>
+{{- /**/ -}}

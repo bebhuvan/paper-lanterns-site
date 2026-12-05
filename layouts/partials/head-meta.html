@@ -27,7 +27,7 @@
 {{- else -}}
   {{- with .Params.page_title }}{{ $title = . }}{{ end -}}
 {{- end -}}
-{{- $full := cond .IsHome "Paper Lanterns — Public-Domain Historical Letters & Archival Editions" (printf "%s · %s" $title site.Title) -}}
+{{- $full := cond .IsHome "Paper Lanterns — Public-Domain Letters & Diaries, Read from the Printed Page" (printf "%s · %s" $title site.Title) -}}
 
 {{- $desc := .Description -}}
 {{- if eq (strings.Trim ($desc | default "") ". \t\n\r…—–-") "" }}{{ $desc = "" }}{{ end -}}

@@ -93,7 +93,7 @@
       var dLabel = row.dataset.label || (dNum < 0 ? (-dNum) + "s B.C." : (dNum < 1000 ? "AD " + dNum + "s" : decade + "s"));
       field("decade").textContent = dLabel;
       field("count").textContent = String(n);
-      field("unit").textContent = n === 1 ? "letter" : "letters";
+      field("unit").textContent = row.dataset.unit || (n === 1 ? "letter" : "letters");
       field("rank").textContent = row.dataset.rank;
       field("share").setAttribute("width", String(Math.max(1, Number(row.dataset.share) * 100)));
       var items = all("[data-writer]", row).map(function (s) {
@@ -115,7 +115,7 @@
       var link = field("link");
       if (link) {
         link.setAttribute("href", "/explore/" + decade + "s/");
-        field("linktext").textContent = "Read the letters of the " + dLabel;
+        field("linktext").textContent = "Read from the " + dLabel;
       }
     };
     all(".lantern", chart).forEach(function (g) {

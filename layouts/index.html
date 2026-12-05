@@ -3,21 +3,23 @@
 {{- $letters := partial "letters.html" . -}}
 {{- $books := partial "books.html" . -}}
 {{- $featured := site.GetPage .Params.featured_letter -}}
+{{- $entries := 0 -}}{{- range $books }}{{ if (partialCached "book-traits.html" . .RelPermalink).is_diary }}{{ $entries = add $entries (int .Params.counts.letters) }}{{ end }}{{ end -}}
 {{- if not $featured }}{{ errorf "home: featured_letter %q does not exist" .Params.featured_letter }}{{ end -}}
 <main id="main">
 <section class="wrap pitch" aria-labelledby="pitch">
 <h2 class="kicker">{{ .Params.kicker }}</h2>
 {{- /* Distinct printed salutations from dated letters, 24 of them spread evenly across the library's timeline.
        A salutation is short and ends in punctuation; anything else in that field is a pipeline misreading, so it is left out.
-       Over 40 characters it is usually a full address ("Captain …, commanding …"), and set wholly in capitals it shouts:
-       both are left off the wall, which still draws from about a hundred greetings (D38). */ -}}
+       Left off the wall too (D39): one over 40 characters, usually a full address ("Captain …, commanding …"); one set
+       wholly in capitals, which shouts; and one opening on a quotation mark, a letter quoted inside another. About a
+       hundred greetings still qualify. */ -}}
 {{- /* At most two greetings from any one book, so a large correspondence cannot fill the wall (D38). */ -}}
 {{- $seen := slice -}}{{- $pool := slice -}}{{- $perBook := newScratch -}}
 {{- range sort (where $letters "Params.letter_date.iso" "!=" "") "Params.letter_date.iso" -}}
 {{- $s := .Params.salutation -}}
 {{- $bid := .Params.book_id | default .Parent.RelPermalink -}}
 {{- $had := $perBook.Get $bid | default 0 -}}
-{{- if and $s (lt $had 2) (le (len $s) 40) (findRE `\p{Ll}` $s 1) (in (slice "," "!" ":" ";" "." "—" "–" "-") (substr $s -1)) (not (in $seen $s)) }}{{ $seen = $seen | append $s }}{{ $pool = $pool | append . }}{{ $perBook.Set $bid (add $had 1) }}{{ end -}}
+{{- if and $s (lt $had 2) (le (len $s) 40) (findRE `\p{Ll}` $s 1) (not (in (slice "\"" "“" "‘" "'") (substr $s 0 1))) (in (slice "," "!" ":" ";" "." "—" "–" "-") (substr $s -1)) (not (in $seen $s)) }}{{ $seen = $seen | append $s }}{{ $pool = $pool | append . }}{{ $perBook.Set $bid (add $had 1) }}{{ end -}}
 {{- end -}}
 {{- $want := math.Min 24 (len $pool) -}}
 <p class="salutations" data-salutations>
@@ -38,7 +40,7 @@
 {{- /* The postscripts are the page's two ways in, so each is one whole row to tap, lifted onto the grey wash. */}}
 <div class="ps">
 <a class="ps-row" href="{{ $featured.RelPermalink }}"><span class="mark">P.S.</span><span class="txt">{{ .Params.featured_text }}<span class="go">Read it</span></span><span class="arr" aria-hidden="true">→</span></a>
-<a class="ps-row" href="{{ "/collections/" | relURL }}"><span class="mark">P.P.S.</span><span class="txt">Whole books are here too: {{ len $books }} {{ cond (eq (len $books) 1) "collection" "collections" }} with {{ lang.FormatNumber 0 (len $letters) }} letters to read or take with you.<span class="go">Browse them</span></span><span class="arr" aria-hidden="true">→</span></a>
+<a class="ps-row" href="{{ "/collections/" | relURL }}"><span class="mark">P.P.S.</span><span class="txt">Whole books are here too: {{ len $books }} {{ cond (eq (len $books) 1) "collection" "collections" }}, with {{ lang.FormatNumber 0 (sub (len $letters) $entries) }} letters{{ with $entries }} and {{ lang.FormatNumber 0 . }} diary entries{{ end }} to read or take with you.<span class="go">Browse them</span></span><span class="arr" aria-hidden="true">→</span></a>
 </div>
 </div>
 </div>
@@ -50,9 +52,11 @@
 <p>{{ with site.GetPage "/collections" }}{{ .Params.intro }}{{ end }}</p>
 </div>
 <ol class="covers">
-{{- /* Seven volumes on the home page, the largest first; the rest are one click away. */ -}}
+{{- /* Seven volumes on the home page, the largest first; the rest are one click away, behind a shelf of up to 28
+       spines, the largest volumes in order of printing (D40). */ -}}
 {{ range first 7 (sort $books "Params.counts.letters" "desc") }}<li>{{ partial "cover.html" . }}</li>{{ end }}
-<li><a class="all-card" href="{{ "/collections/" | relURL }}"><span class="big">{{ if gt (len $books) 1 }}All {{ len $books }} collections{{ else }}Every collection{{ end }}</span><span class="small">See every volume →</span></a></li>
+{{- $maxL := 1 -}}{{- range $books }}{{ if gt (int .Params.counts.letters) $maxL }}{{ $maxL = int .Params.counts.letters }}{{ end }}{{ end }}
+<li><a class="all-card" href="{{ "/collections/" | relURL }}"><span class="shelf-row" aria-hidden="true">{{ range sort (first 28 (sort $books "Params.counts.letters" "desc")) "Params.year" }}{{ $tr := partialCached "book-traits.html" . .RelPermalink }}<span class="spine era-{{ $tr.era }} h{{ int (mul 9 (math.Sqrt (div (float .Params.counts.letters) $maxL))) }}{{ if $tr.is_diary }} is-diary{{ end }}"></span>{{ end }}</span><span class="big">{{ if gt (len $books) 1 }}All {{ len $books }} collections{{ else }}Every collection{{ end }}</span><span class="small">See every volume →</span></a></li>
 </ol>
 </section>
 

@@ -22,10 +22,12 @@
 {{- range $items -}}
 {{- $b := .book -}}
 {{- $n := int .n -}}
+{{- $isD := (partialCached "book-traits.html" $b $b.RelPermalink).is_diary -}}
+{{- $u := cond $isD (cond (eq $n 1) "entry" "entries") (cond (eq $n 1) "letter" "letters") -}}
 {{- $writer := index $b.Params.authors 0 | default $b.Params.author_or_editor -}}
 {{- if $.li -}}
-<li>{{ $writer }}<span class="sub">{{ $b.Title }} · {{ $n }} {{ cond (eq $n 1) "letter" "letters" }}</span></li>
+<li>{{ $writer }}<span class="sub">{{ $b.Title }} · {{ $n }} {{ $u }}</span></li>
 {{- else -}}
-<span data-writer="{{ $writer }}" data-sub="{{ $b.Title }} · {{ $n }} {{ cond (eq $n 1) "letter" "letters" }}">{{ $writer }} ({{ $n }})</span>
+<span data-writer="{{ $writer }}" data-sub="{{ $b.Title }} · {{ $n }} {{ $u }}">{{ $writer }} ({{ $n }})</span>
 {{- end -}}
 {{- end -}}

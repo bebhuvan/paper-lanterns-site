@@ -617,6 +617,30 @@ how the site is built; say why if you overturn one.
 - Rejected: synthesized small capitals for the printed caps (Newsreader has no `smcp`, and faked small caps look
   thin); dropping the capitalised greetings outright (they are some of the oldest in the library).
 
+## D40. Letters and diaries as one library; the cover in the title band (2026-12-05)
+
+- *Opening letter.* "Dear reader" now speaks for diaries as well as letters, in the owner's own reason for the
+  site: both were written for one reader or for none, so they show people unguarded. It says "I", not "we": the
+  library is one person's work. The home title, description, footer and menu line say "letters and diaries".
+- *Counts.* Diary entries are no longer called letters: the P.P.S. gives letters and diary entries separately, the
+  decade chart is "Letters and diaries, decade by decade" with each decade's own unit (letters, diary entries, or
+  both), its writers list says "entries" for a diary, and a diary's book page reads "N diary entries by …".
+- *Decade lanterns* are warm paper (amber) like the ones on the covers, each with a soft glow by its count; only
+  the chosen decade burns lamp-red. They are drawn a little larger.
+- *Book title band.* The book's own cover (`cover-art.html`, shared with the shelves) replaces the small string
+  of decade lanterns, which repeated the year-by-year chart lower on the page and left the band's right half empty.
+- *All collections.* The last tile on the home shelf is a small row of spines, one per collection (up to 28, the
+  largest, in order of printing), in each cover's colour and height by size, diaries with a red ribbon end.
+- *Contents lists* are a little tighter, with the opening words a step lighter than the recipient; a period
+  heading whose years are the same says "1849", not "1849–1849".
+- *Cover captions* are the title alone, upright, at most two balanced lines; the subtitle line (mostly edition notes
+  such as "Fourth Edition") is gone from the shelves and stays on the book page.
+- *Favicon.* The header mark stays as it is (barrel-shaped and ribbed lanterns were tried and read as jars). The
+  favicon is the same two lanterns recomposed to fill a square, about twice as large in a tab, with a light string on
+  dark browser themes; an apple-touch icon and 192/512 px manifest icons are added, and the manifest is now linked.
+- Rejected: keeping the hero lanterns beside the cover (two pictures compete); a stack-of-covers thumbnail for the
+  all-collections tile (too busy at that size); a redrawn header mark with caps, ribs and tassels (fussy at 44 px).
+
 ## Open questions for the owner
 
 1. **Curated letters' authenticity.** The old site's verification report covers 45 letters; 87 are live now. Should
