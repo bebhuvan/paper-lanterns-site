@@ -1,6 +1,6 @@
 +++
 title = "About Paper Lanterns"
-description = "Why Paper Lanterns exists, who makes it, how the letters are chosen and checked, and where they come from."
+description = "Why Paper Lanterns exists, who makes it, how the letters and diaries are chosen and checked, and where they come from."
 layout = "prose"
 show_figures = true
 kicker = "Preserving the intimate conversations and powerful orations that shaped our world"
@@ -8,7 +8,7 @@ kicker = "Preserving the intimate conversations and powerful orations that shape
 
 ## The collections
 
-Paper Lanterns now holds whole published volumes of letters as well as single letters chosen by hand. Each volume is read page by page from a scan of the printed book by a vision language model, keeping its spelling, punctuation and layout as printed, and every letter is set beside the page it came from so anyone can check the reading against the ink. Machine reading is good but never perfect, so each book shows a reading score and how many of its pages people have proofread; a book is called certified only when two different people have proofread every page against the scan. [How these letters are read](/reading/) explains what tends to go wrong and how you can help put it right. The site keeps no record of its readers: no cookies, no analytics, no third-party scripts. The scanned pages beside each letter load directly from the Internet Archive, so your browser asks archive.org for those images.
+Paper Lanterns now holds whole published volumes of letters and diaries as well as single letters chosen by hand. Each volume is read page by page from a scan of the printed book by a vision language model, keeping its spelling, punctuation and layout as printed, and every letter and diary entry is set beside the page it came from so anyone can check the reading against the ink. Machine reading is good but never perfect, so each book shows a reading score and how many of its pages people have proofread; a book is called certified only when two different people have proofread every page against the scan. [How these letters are read](/reading/) explains what tends to go wrong and how you can help put it right. The site keeps no record of its readers: no cookies, no analytics, no third-party scripts. The scanned pages beside each letter load directly from the Internet Archive, so your browser asks archive.org for those images.
 
 ## My Vision
 
@@ -32,15 +32,15 @@ After experiencing the painful lesson of removing fabricated content from this c
 
 - **Verified authenticity** — I can point to the exact historical source, whether it's Project Gutenberg, Wikisource, or documented archives. No exceptions.
 - **Transformative power** — Does this document change how we see the world, reveal profound human truth, or capture a pivotal moment in history?
-- **Timeless resonance** — Will someone reading this in 2050 find it as moving and relevant as we do today?
+- **Timeless resonance** — Will someone reading this in 2050 find it as moving and relevant as it is today?
 - **Literary beauty** — The language itself must sing. These aren't just historical documents—they're works of art.
 - **Public domain freedom** — Everything here belongs to humanity, free from copyright restrictions forever.
 
 I'd rather have 50 documents that genuinely matter than 500 that merely exist. Quality over quantity, always. Each piece here has earned its place by touching something universal in the human experience.
 
-## Our Sources
+## Sources
 
-Every document in this collection comes from verified public domain sources. We draw from the world's most trusted digital archives and libraries to ensure authenticity and accuracy:
+Every document in this collection comes from verified public domain sources. I draw from the world's most trusted digital archives and libraries to ensure authenticity and accuracy:
 
 - **[Wikisource](https://en.wikisource.org)** — The free library of public domain texts, carefully transcribed and verified by volunteers worldwide.
 - **[Project Gutenberg](https://www.gutenberg.org)** — The oldest digital library, with over 70,000 free eBooks from the public domain.
