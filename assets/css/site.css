@@ -466,7 +466,7 @@ details.numbers th, details.numbers td { text-align: left; padding: 8px 14px 8px
 .chart-box { scrollbar-width: thin; scrollbar-color: var(--rule-2) transparent; }
 .decade-chart .string { stroke: var(--ink-2); stroke-width: 1; fill: none; }
 .decade-chart .fold { font-family: var(--serif); font-size: 15px; fill: var(--ink-4); }
-.decade-chart .fold-range { font-family: var(--serif); font-size: 13px; font-style: italic; fill: var(--ink-4); }
+.decade-chart .fold-range { font-family: var(--serif); font-size: 13px; font-style: italic; fill: var(--ink-3); paint-order: stroke; stroke: var(--wash); stroke-width: 5px; stroke-linejoin: round; pointer-events: none; }
 .decade-chart .drop { stroke: var(--ink-3); stroke-width: 0.8; transition: stroke 0.2s; }
 /* Lanterns of warm paper, as on the covers (D40); only the chosen decade burns lamp-red. */
 .decade-chart { --lan: #e3a24a; }
