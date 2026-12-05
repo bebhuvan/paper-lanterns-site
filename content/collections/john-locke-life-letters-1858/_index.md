@@ -7,7 +7,8 @@
  "subtitle": "New Edition, with a General Index",
  "imprint": "London: Henry G. Bohn, York Street, Covent Garden, 1858",
  "authors": [
-  "Lord King"
+  "John Locke",
+  "Lord King (ed.)"
  ],
  "translators": [],
  "publisher": "Henry G. Bohn",
@@ -54,7 +55,7 @@
    "url": "https://archive.org/details/lifelettersofjo00king"
   }
  ],
- "author_or_editor": "Lord King",
+ "author_or_editor": "John Locke, Lord King (ed.)",
  "year": 1858,
  "archive_id": "lifelettersofjo00king",
  "language": "en",
@@ -1190,27 +1191,27 @@
   {
    "format": "epub",
    "file": "john-locke-life-letters-1858.epub",
-   "bytes": 570232,
-   "sha256": "51436de56933c1b199869fd5c9c13de90088c08bd151cb3ea3481a8f69456eb4"
+   "bytes": 574562,
+   "sha256": "a0ad491f220be83a3832e5298653302103db4e77df03c36609a81fe3a0e771ab"
   },
   {
    "format": "markdown",
    "file": "john-locke-life-letters-1858.md",
-   "bytes": 1221603,
-   "sha256": "b0fcc32e8839fed508845c51c33146cca19d7a2d04b3c3027a01ea91017d0fe8"
+   "bytes": 1221621,
+   "sha256": "d8cafe0925620297153c66717c6ac715e340006ee00822f10b563794551da475"
   },
   {
    "format": "tei",
    "file": "john-locke-life-letters-1858.tei.xml",
-   "bytes": 1373586,
-   "sha256": "3abb388eb8d1a6c3335981a8e2d3f37972fa0ce6b2db5f9e232b5108a5d7a651"
+   "bytes": 1373622,
+   "sha256": "40c3f342842cc57f02ba9ff2b516c277a53662c8083ed7b1afa35475da3c23f8"
   }
  ],
  "scan_base": "https://archive.org/download/lifelettersofjo00king/page/",
  "provenance": {
   "active_run_id": "canonical-sonnet55-batch-v1",
-  "compiled_at": "2026-12-04T19:11:21Z",
-  "source_ast_sha256": "5de49407b6d5d83c99bcdc25f39bab11c2cb6fb8f2c0ae16bed7e760ddcb44d7",
+  "compiled_at": "2026-12-05T08:16:16Z",
+  "source_ast_sha256": "6f5e4befbacf27521653d632ee615f49b946a0884a43586b53d337e85b939459",
   "hugo_renderer_version": "1.0.0"
  }
 }

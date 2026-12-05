@@ -1573,6 +1573,22 @@
  },
  {
   "also": [],
+  "credits": [
+   {
+    "book_id": "john-locke-life-letters-1858",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "john-locke-life-letters-1858": 61,
+   "literature-in-letters-1870": 1
+  },
+  "name": "John Locke",
+  "slug": "john-locke"
+ },
+ {
+  "also": [],
   "credits": [],
   "curated": [
    "/letters/keynes-macdonald-1931",
@@ -1868,7 +1884,7 @@
   "credits": [
    {
     "book_id": "john-locke-life-letters-1858",
-    "role": ""
+    "role": "ed."
    }
   ],
   "curated": [],

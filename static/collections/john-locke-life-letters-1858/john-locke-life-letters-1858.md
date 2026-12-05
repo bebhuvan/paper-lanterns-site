@@ -1,6 +1,6 @@
 # The Life and Letters of John Locke, with Extracts from His Journals and Common-Place Books
 
-- **Author / Editor**: Lord King
+- **Author / Editor**: John Locke, Lord King (ed.)
 - **Year**: 1858
 - **Letters & Entries**: 292
 - **Pages**: 526

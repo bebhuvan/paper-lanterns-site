@@ -20747,6 +20747,7 @@
 /people/john-adams/
 /people/john-hay/
 /people/john-keats/
+/people/john-locke/
 /people/john-maynard-keynes/
 /people/john-ruskin/
 /people/john-stuart-mill/
