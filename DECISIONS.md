@@ -637,7 +637,9 @@ how the site is built; say why if you overturn one.
   such as "Fourth Edition") is gone from the shelves and stays on the book page.
 - *Favicon.* The header mark stays as it is (barrel-shaped and ribbed lanterns were tried and read as jars). The
   favicon is the same two lanterns recomposed to fill a square, about twice as large in a tab, with a light string on
-  dark browser themes; an apple-touch icon and 192/512 px manifest icons are added, and the manifest is now linked.
+  dark browser themes; an apple-touch icon and 192/512 px manifest icons are added, and the manifest is now linked as
+  `/site.webmanifest`: `/manifest.json` stays a redirect to the home page for the old site's address, so linking it
+  served HTML to browsers. `check_site` now fails any icon or manifest in the page head that is missing or redirected.
 - Rejected: keeping the hero lanterns beside the cover (two pictures compete); a stack-of-covers thumbnail for the
   all-collections tile (too busy at that size); a redrawn header mark with caps, ribs and tassels (fussy at 44 px).
 

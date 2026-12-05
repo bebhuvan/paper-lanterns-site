@@ -102,6 +102,19 @@ class CheckSiteTests(unittest.TestCase):
         found = self.problems(GOOD.replace("</body>", "<p>%!s(<nil>)</p></body>"))
         self.assertTrue(any("printed an error instead of text" in p for p in found), found)
 
+    def test_linked_icons_and_manifest_must_be_files_no_redirect_captures(self) -> None:
+        head = '<link rel="icon" href="/favicon.svg"><link rel=manifest href=/manifest.json>'
+        with tempfile.TemporaryDirectory() as tmp:
+            public = write_site(Path(tmp), GOOD.replace("</head>", head + "</head>"))
+            (public / "favicon.svg").write_text("<svg/>", encoding="utf-8")
+            (public / "manifest.json").write_text("{}", encoding="utf-8")
+            self.assertEqual(check_site.check_head_assets(public), [])
+            (public / "_redirects").write_text("/old/ / 301\n/manifest.json / 301\n", encoding="utf-8")
+            found = check_site.check_head_assets(public)
+            self.assertTrue(any("manifest.json" in p and "redirect" in p for p in found), found)
+            (public / "favicon.svg").unlink()
+            self.assertTrue(any("favicon.svg" in p and "not in the build" in p for p in check_site.check_head_assets(public)))
+
     def feed_problems(self, item: str) -> list[str]:
         with tempfile.TemporaryDirectory() as tmp:
             public = write_site(Path(tmp), GOOD)

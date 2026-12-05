@@ -288,7 +288,34 @@ def check_site(public: Path, hugo_toml: Path) -> list[str]:
     problems.extend(check_headers(public, hugo_toml))
     problems.extend(check_feeds(public))
     problems.extend(check_discovery(public))
+    problems.extend(check_head_assets(public))
     return problems
+
+
+HEAD_ASSET = re.compile(r"""<link\b[^>]*\brel=["']?(?:icon|apple-touch-icon|manifest)["']?[^>]*>""", re.I)
+HREF = re.compile(r"""\bhref=(?:"([^"]*)"|'([^']*)'|([^\s>]+))""", re.I)
+
+
+def check_head_assets(public: Path) -> list[str]:
+    """Icons and the manifest every page links: each must be a file in the build that no _redirects rule captures."""
+    home = public / "index.html"
+    if not home.is_file():
+        return []
+    redirects = public / "_redirects"
+    sources = set()
+    if redirects.is_file():
+        sources = {line.split()[0] for line in redirects.read_text(encoding="utf-8").splitlines() if line.strip() and not line.startswith("#")}
+    errors: list[str] = []
+    for tag in HEAD_ASSET.findall(home.read_text(encoding="utf-8")):
+        m = HREF.search(tag)
+        href = next((g for g in m.groups() if g), "") if m else ""
+        if not href.startswith("/") or href.startswith("//"):
+            continue
+        if href in sources:
+            errors.append(f"index.html: {href} is linked in the page head but _redirects sends it elsewhere")
+        elif not (public / href.lstrip("/")).is_file():
+            errors.append(f"index.html: {href} is linked in the page head but is not in the build")
+    return errors
 
 
 def check_discovery(public: Path) -> list[str]:
