@@ -1973,6 +1973,57 @@
       "tagore-letters-to-a-friend-1928"
     ]
   },
+  "george-berkeley-life-letters-1871": {
+    "book": [
+      "Edited by Alexander Campbell Fraser, M.A., Professor of Logic and Metaphysics in the University of Edinburgh, as Volume IV of The Works of George Berkeley, D.D., Formerly Bishop of Cloyne, in four volumes (Oxford: At the Clarendon Press, 1871; series title page scan page 9, volume title page scan page 11), this volume combines Fraser's ten-chapter biographical Life and Letters of George Berkeley (1685–1753) and Account of his Philosophy (printed pp. 1–416, scan pages 27–442) with Berkeley's hitherto unpublished writings: the Commonplace Book of Occasional Metaphysical Thoughts (pp. 419–502, scan pages 445–528), Description of the Cave of Dunmore (pp. 503–511, scan pages 529–537), Journal of a Tour in Italy in 1717, 1718 (pp. 512–594, scan pages 538–620), Sermons and Skeletons of Sermons (pp. 595–649, scan pages 621–675), Primary Visitation Charge and Confirmation Charge at Cloyne (pp. 650–658, scan pages 676–684), General Index (pp. 659–672, scan pages 685–698), and tipped-in Errata and Addenda (scan page 699).",
+      "Digitized in full from the University of Illinois at Urbana-Champaign Library copy (Internet Archive worksofgeorgeber04berk_0; 500 PPI JP2 originals, all 706 scan pages), this edition preserves 1871 diplomatic orthography, Berkeley's eighteenth-century contractions ('wch', 'wt', '3d', 'shew', 'absurditys'), all nine outer-margin Commonplace Book sigla ('I.', 'M.', 'P.', 'E.', 'T.', 'S.', 'G.', 'Mo.', 'N.', scan page 445), polytonic Greek, Hebrew ('היה', scan page 447), Latin and Italian travel notes, and two-column apparatus footnotes verbatim."
+    ],
+    "links": [
+      {
+        "label": "The Works of George Berkeley, D.D., Vol. IV (1871) at Internet Archive",
+        "url": "https://archive.org/details/worksofgeorgeber04berk_0"
+      }
+    ],
+    "people": [
+      {
+        "name": "George Berkeley",
+        "bio": "Irish philosopher, Fellow of Trinity College Dublin, Dean of Derry, and Bishop of Cloyne; born 12 March 1685 near Kilkenny and died at Oxford in January 1753 (scan pages 9, 11, 23–24, 29, 378–380).",
+        "dates": "1685–1753",
+        "slug": "george-berkeley"
+      },
+      {
+        "name": "Dr. George Berkeley (the younger)",
+        "bio": "Son of Bishop George Berkeley; inherited the Berkeley Papers after his father's death in January 1753 and wrote to Bishop Thomas Secker from Oxford on 1 February 1753 (scan page 17; scan pages 379–380).",
+        "dates": "d. 1795"
+      },
+      {
+        "name": "Alexander Campbell Fraser",
+        "bio": "Professor of Logic and Metaphysics in the University of Edinburgh and editor of the 1871 Clarendon Press collected Works of George Berkeley, D.D., in four volumes (scan pages 9, 11).",
+        "slug": "alexander-campbell-fraser"
+      },
+      {
+        "name": "Thomas Prior",
+        "bio": "Lifelong friend, Dublin agent, and primary correspondent of George Berkeley, whose letters to Prior form the largest epistolary series in the volume (scan pages 15, 140)."
+      },
+      {
+        "name": "Joseph Stock (Bishop of Killala and Waterford)",
+        "bio": "Intimate friend of the Berkeley family and author of the 1776 Life of Berkeley, republished in 1780 and 1784 with extracts from Berkeley's letters to Prior and Gervais (scan page 13, footnote 1).",
+        "dates": "1741–1813"
+      },
+      {
+        "name": "Isaac Gervais",
+        "bio": "Dean of Tuam and regular Cloyne-era correspondent of Bishop Berkeley, introduced in November 1738 (scan page 13, footnote 1; scan page 285)."
+      },
+      {
+        "name": "Dr. Samuel Johnson",
+        "bio": "Episcopal missionary at Stratford, Connecticut, and later first President of King's College, New York (founded 1754), who corresponded with Berkeley during and after his Rhode Island residence (scan page 200; scan page 348, footnote 80)."
+      }
+    ],
+    "related": [
+      "john-locke-life-letters-1858",
+      "spinoza-correspondence-1891"
+    ]
+  },
   "gideon-welles-diary-vol1-1911": {
     "book": [
       "Published in October 1911 by Houghton Mifflin Company at the Riverside Press, Cambridge, Massachusetts (title page, leaf 9; copyright leaf 10), this first volume of the Diary of Gideon Welles preserves the private daily record kept by President Abraham Lincoln's Secretary of the Navy from the outbreak of the American Civil War in 1861 through March 30, 1864 (Chapters I–XVII, pp. 3–549, leaves 63–631). Edited and copyrighted by his son Edgar T. Welles (copyright leaf 10; Preface, pp. v–vi, leaves 11–12), the text was printed without mutilation or revision—retaining only indicated omissions of purely personal allusions—after eminent authorities advised against expurgation.",
@@ -2928,6 +2979,55 @@
       "emerson-furness-lifelong-friendship-1910"
     ]
   },
+  "john-locke-life-letters-1858": {
+    "book": [
+      "Compiled by Lord King (title page, scan page 9; original Preface dated Ockham, April 24th, 1829, scan pages 11–13) from the manuscripts, correspondence, journals, and common-place books preserved in John Locke's scrutoir and inherited by his near relation and sole executor Sir Peter King (Preface, scan page 11), this 1858 Bohn edition combines Locke's early biography and correspondence (pp. 1–46), extracts from his French travel journals (pp. 47–132), subsequent biography, Dutch exile, major correspondence with Newton, Shaftesbury, Somers, Peterborough, Tyrrell, and Peter King, and death (pp. 133–281), his Common-Place Book, Miscellaneous Papers, Defence of Nonconformity, and Abstract of the Essay on Human Understanding (pp. 282–399), an Appendix of letters from Thomas Burnett, David Thomas, and Philippus van Limborch (pp. 400–434), and Lord Chancellor Sir Peter King's shorthand memoranda on domestic and foreign affairs during 1725–1733 (pp. 435–490, scan pages 451–506).",
+      "Published in 1858 by Henry G. Bohn, York Street, Covent Garden, London, and printed by John Childs and Son (University of Toronto Library copy, 400 DPI originals, 526 pages: title page scan page 9, printer imprint scan page 10, Preface pp. iii–v scan pages 11–13, Contents pp. vi–viii scan pages 14–16, text pp. 1–490, and General Index pp. 491–503 scan pages 507–519), the edition preserves nineteenth-century diplomatic orthography, original double-dated Old/New Style headers (e.g., 'Feb. 7, 1690-1', scan page 233), Latin and French correspondence, Greek quotations, inline Hebrew ('אלהים', scan page 445), and contemporary footnotes verbatim. On physical leaf pp. 299–300 (scan pages 315–316), an original pressroom folded-corner double-impression from pp. 301 and 298 partially occludes the upper margins of 'Judging—Election—Resolution'; the overprint residue has been quarantined and physically occluded spans are transparently marked '[...]'."
+    ],
+    "links": [
+      {
+        "label": "The Life and Letters of John Locke (1858) at Internet Archive",
+        "url": "https://archive.org/details/lifelettersofjo00king"
+      }
+    ],
+    "people": [
+      {
+        "name": "John Locke",
+        "bio": "English philosopher born at Wrington, Somersetshire, in 1632 (scan page 17); author of the Essay concerning Human Understanding. His papers, correspondence, journals, and common-place books passed to his near relation and sole executor Sir Peter King (scan page 11).",
+        "dates": "1632–1704"
+      },
+      {
+        "name": "Lord King",
+        "bio": "Biographer and editor of this volume (title page, scan page 9; Preface dated Ockham, April 24th, 1829, scan pages 11–13), who compiled Locke's papers and correspondence alongside Le Clerc's 1716 'Bibliothèque Choisie' account (scan page 12).",
+        "slug": "lord-king"
+      },
+      {
+        "name": "Sir Peter King (1st Baron King)",
+        "bio": "Near relation and sole executor of John Locke (Preface, scan page 11); later Lord Chief Justice of the Common Pleas and Lord Chancellor from 1725 to 1733, whose shorthand 'Notes of Domestic and Foreign Affairs' appear at the end of the volume (scan page 451)."
+      },
+      {
+        "name": "Sir Isaac Newton",
+        "bio": "Natural philosopher and correspondent of Locke (1690–1703 letters on 1 John v. 7, 1st Tim. iii. 16, prophetic interpretation, and 1 Cor. vii. 14; Contents scan page 15, scan pages 233–245).",
+        "slug": "sir-isaac-newton"
+      },
+      {
+        "name": "Philippus van Limborch",
+        "bio": "Remonstrant theologian in Holland and frequent Latin correspondent of Locke (Appendix, scan pages 16, 420–450)."
+      },
+      {
+        "name": "Anthony Ashley Cooper, 1st Earl of Shaftesbury",
+        "bio": "Statesman (Lord Ashley, later 1st Earl of Shaftesbury) to whom Locke served as secretary and household physician/friend (Contents scan page 14; letters on scan pages 50–54, 153–154)."
+      },
+      {
+        "name": "Anthony Ashley Cooper, 3rd Earl of Shaftesbury",
+        "bio": "Styled Lord Ashley ('A. Ashley'), afterwards third Earl of Shaftesbury and author of the 'Characteristics' (Preface, scan page 13; letters to Locke of Aug. 1689 and Sept. 29, 1694, footnote on scan page 201)."
+      }
+    ],
+    "related": [
+      "george-berkeley-life-letters-1871",
+      "spinoza-correspondence-1891"
+    ]
+  },
   "joseph-conrad-life-letters-vol1-1927": {
     "book": [
       "Published in 1927 by Doubleday, Page & Co. in Garden City, New York (copyright 1926, 1927 by Doubleday, Page & Company), G. Jean-Aubry's Joseph Conrad: Life and Letters, Volume I combines a nine-chapter biographical narrative (1857–1904) incorporating early family letters from Apollo Korzeniowski and Thaddeus Bobrowski with the opening sequence of Conrad's literary correspondence (1895–1904), dedicated to Edward Garnett and Robert Cunninghame Graham.",
@@ -3819,6 +3919,56 @@
       "mill-letters-vol1-1910",
       "adams-jefferson-correspondence-1925",
       "faraday-schoenbein-1899"
+    ]
+  },
+  "montagu-letters-works-vol1-1861": {
+    "book": [
+      "This digital edition presents Volume I of the Third Edition of The Letters and Works of Lady Mary Wortley Montagu (London: Henry G. Bohn, 1861; scan page 7), edited by her great-grandson Lord Wharncliffe with additions, corrections from the original manuscripts, illustrative notes, and a new Memoir by W. Moy Thomas. As outlined in the Preface (scan page 9) and Contents (scan pages 15–23), this volume opens with Thomas's Memoir (printed pp. 1–48), Lady Louisa Stuart's Introductory Anecdotes (printed pp. 49–121; scan page 73), and three historical pieces—'The Death of Queen Anne' (p. 122), 'Account of the Court of George the First at his Accession' (pp. 123–134), and 'Mr. Wortley Montagu on the State of Affairs when the King entered' (pp. 135–141).",
+      "The epistolary corpus (printed pp. 142–514; scan pages 166–542) comprises Lady Mary's early letters to Mrs. Hewet, her correspondence with Miss Anne Wortley and Edward Wortley Montagu (1709–1715), the celebrated Turkish Embassy Letters (1716–1718) to the Countess of Mar, the Countess of Bristol, Mrs. Thistlethwayte, Sarah Chiswell, the Abbé Conti, and Alexander Pope, Pope's letters to Lady Mary (1716–1721), and her later letters to the Countess of Mar (1721–1727), closing with the printer colophon 'C. WHITING, BEAUFORT HOUSE, STRAND.' (scan page 542).",
+      "Digitized from the 400 PPI JP2 camera originals of Internet Archive lettersworksofla01inmont (546 scan pages), the edition preserves diplomatic orthography, French, Italian, Latin (e.g. scan page 422), Greek, and Ottoman/Turkish terms, redacted initials ('Mr. P——', 'Countess of —— [Mar]', 'Mrs. T***t'), and the editorial footnotes signed 'D.' (Dallaway), 'W.' (Wharncliffe), and 'T.' (W. Moy Thomas)."
+    ],
+    "links": [
+      {
+        "label": "The Letters and Works of Lady Mary Wortley Montagu, Vol. I (1861) at Internet Archive",
+        "url": "https://archive.org/details/lettersworksofla01inmont"
+      }
+    ],
+    "people": [
+      {
+        "name": "Lady Mary Wortley Montagu",
+        "bio": "English aristocrat, essayist, poet, and letter-writer (née Pierrepont), whose early correspondence, Turkish Embassy letters (1716–1718), and letters to her sister the Countess of Mar form the core of Vol. I (scan pages 7, 15–23, 166–542).",
+        "slug": "lady-mary-wortley-montagu"
+      },
+      {
+        "name": "Lord Wharncliffe",
+        "bio": "Great-grandson of Lady Mary Wortley Montagu and editor of the 1837 three-volume edition whose contents, illustrative notes ('—W.'), and arrangement form the basis of this 1861 edition (scan pages 7, 9, 542).",
+        "slug": "lord-wharncliffe"
+      },
+      {
+        "name": "W. Moy Thomas",
+        "bio": "Editor of the 1861 Third Edition, author of the new Memoir (printed pp. 1–48; scan page 25), collator of the Wortley manuscripts at Sandon (scan page 14) and the Sowden manuscript of the Turkish Letters (scan pages 11, 253), and contributor of textual notes signed '—T.' (scan pages 7, 9–14, 25, 253).",
+        "slug": "w-moy-thomas"
+      },
+      {
+        "name": "Lady Louisa Stuart",
+        "bio": "Granddaughter of Lady Mary Wortley Montagu whose 'Introductory Anecdotes' (published in 1837; printed pp. 49–121) open the preliminary historical matter following the Memoir (scan pages 9, 15, 73)."
+      },
+      {
+        "name": "Frances Pierrepont, Countess of Mar",
+        "bio": "Lady Mary's sister and principal correspondent in the Turkish Embassy series and in the final section of letters written between 1721 and 1727 (scan pages 18–23, 542)."
+      },
+      {
+        "name": "Edward Wortley Montagu",
+        "bio": "Husband of Lady Mary and British Ambassador to the Ottoman Porte, represented in this volume by his courtship correspondence (1710–1715) and his political tract on the accession of George I (scan pages 15–17, 165)."
+      },
+      {
+        "name": "Alexander Pope",
+        "bio": "Poet and correspondent of Lady Mary during the Embassy period (1716–1718), whose own letters to her (1716–1721) appear as a dedicated section (scan pages 21, 432)."
+      }
+    ],
+    "related": [
+      "voltaire-in-his-letters-1919",
+      "lespinasse-letters-1909"
     ]
   },
   "napoleon-corsican-diary-1910": {
@@ -5536,6 +5686,50 @@
       "sidonius-letters-vol1-1915",
       "augustine-letters-vol2-1875",
       "synesius-letters-1926"
+    ]
+  },
+  "spinoza-correspondence-1891": {
+    "book": [
+      "This edition isolates the abridged Correspondence of Benedict de Spinoza (Letters I–LXXV, 1661–1676) from Vol. II of R. H. M. Elwes's English translation of The Chief Works of Benedict de Spinoza (Bohn's Philosophical Library, revised edition, London: George Bell and Sons, 1891; scan pages 5, 7, 25–26, 299–446). The volume's earlier treatises—De Intellectus Emendatione and Ethica (pp. 1–271)—and the trailing publisher's catalogue ('Alphabetical List of Bohn's Libraries. April, 1893.', scan page 447) are excluded so the digital edition presents the complete Correspondence slice (printed pp. 273–420) together with its volume half-title, title page, Chiswick Press imprint (scan pages 8, 446), and Contents leaves (folios xxi–xxii, scan pages 25–26).",
+      "Digitized from the 400 PPI JP2 originals of Internet Archive chiefworksofbene02spin (153 extracted leaves covering scan pages 5, 7–8, 25–26, and 299–446), the text preserves Elwes's diplomatic typography verbatim: Van Vloten's cross-referenced letter numbers in parentheses, editorial summaries in italic square brackets, Latin and Greek quotations ('Nempe quia statuo...', scan page 318; Greek 'εὖ πράττειν.' in Letter XXIV, scan page 330), redacted correspondent initials ('* * * * *', '* * * *', 'I. B.', 'I. v. M.', 'I. I.'), and translator footnotes."
+    ],
+    "links": [
+      {
+        "label": "The Chief Works of Benedict de Spinoza, Vol. II (1891) at Internet Archive",
+        "url": "https://archive.org/details/chiefworksofbene02spin"
+      }
+    ],
+    "people": [
+      {
+        "name": "Benedict de Spinoza",
+        "bio": "Author of De Intellectus Emendatione, Ethica, and the Tractatus Theologico-Politicus, whose philosophical correspondence (1661–1676) forms the final section of Vol. II of Elwes's Chief Works (scan pages 7, 25–26, 299–446).",
+        "slug": "benedict-de-spinoza"
+      },
+      {
+        "name": "R. H. M. Elwes",
+        "bio": "English translator of The Chief Works of Benedict de Spinoza for Bohn's Philosophical Library (revised edition, London: George Bell and Sons, 1891), who supplied the English translation, bracketed letter summaries, and translator's notes (scan pages 5, 7, 301, 318).",
+        "slug": "r-h-m-elwes"
+      },
+      {
+        "name": "Henry Oldenburg",
+        "bio": "Spinoza's earliest and most frequent correspondent in this selection, writing from London on Robert Boyle, the Royal Society, and Spinoza's treatises (Letters I–XXV.A., 1661–1676; scan pages 25, 301–335)."
+      },
+      {
+        "name": "William de Blyenbergh",
+        "bio": "Correspondent of Spinoza in 1664–1665 on evil, sin, and divine providence (Letters XXXI–XXXVIII; scan pages 25, 353–377)."
+      },
+      {
+        "name": "Ehrenfried Walther von Tschirnhausen",
+        "bio": "Bohemian nobleman and Spinoza's anonymous correspondent ('* * * * *' / '* * * *') identified in Elwes's footnotes to Letters LXI, LXIII–LXIV, LXVI–LXVIII, and LXIX–LXXII (1674–1676) on freedom, method, the infinite, and the attributes of substance (scan pages 26, 415–436)."
+      },
+      {
+        "name": "Georg Hermann Schaller",
+        "bio": "Amsterdam intermediary and correspondent of Spinoza in Letters LXII, LXV, LXVIII.a, and LXVIII.b (1674–1675), who forwarded Tschirnhausen's inquiries and Leibnitz's request to see Spinoza's unpublished writings (scan pages 26, 415–418, 422–424, 428–432)."
+      }
+    ],
+    "related": [
+      "john-locke-life-letters-1858",
+      "george-berkeley-life-letters-1871"
     ]
   },
   "synesius-letters-1926": {

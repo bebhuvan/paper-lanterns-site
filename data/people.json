@@ -106,6 +106,19 @@
   "also": [],
   "credits": [
    {
+    "book_id": "george-berkeley-life-letters-1871",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Alexander Campbell Fraser",
+  "slug": "alexander-campbell-fraser"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "carlyle-welsh-love-letters-vol1-1909",
     "role": "ed."
    },
@@ -238,6 +251,21 @@
   "letters": {},
   "name": "Aurangzeb",
   "slug": "aurangzeb"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "spinoza-correspondence-1891",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "spinoza-correspondence-1891": 41
+  },
+  "name": "Benedict de Spinoza",
+  "slug": "benedict-de-spinoza"
  },
  {
   "also": [
@@ -902,6 +930,21 @@
   "letters": {},
   "name": "Georg W. A. Kahlbaum",
   "slug": "georg-w-a-kahlbaum"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "george-berkeley-life-letters-1871",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "george-berkeley-life-letters-1871": 24
+  },
+  "name": "George Berkeley",
+  "slug": "george-berkeley"
  },
  {
   "also": [],
@@ -1757,6 +1800,22 @@
  },
  {
   "also": [],
+  "credits": [
+   {
+    "book_id": "montagu-letters-works-vol1-1861",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "montagu-letters-works-vol1-1861": 168,
+   "selected-english-letters-1914": 1
+  },
+  "name": "Lady Mary Wortley Montagu",
+  "slug": "lady-mary-wortley-montagu"
+ },
+ {
+  "also": [],
   "credits": [],
   "curated": [
    "/letters/lajpat-rai-montagu-1917"
@@ -1803,6 +1862,32 @@
   "letters": {},
   "name": "Leonard Huxley",
   "slug": "leonard-huxley"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "john-locke-life-letters-1858",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Lord King",
+  "slug": "lord-king"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "montagu-letters-works-vol1-1861",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Lord Wharncliffe",
+  "slug": "lord-wharncliffe"
  },
  {
   "also": [],
@@ -2279,6 +2364,19 @@
   "also": [],
   "credits": [
    {
+    "book_id": "spinoza-correspondence-1891",
+    "role": "tr."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "R. H. M. Elwes",
+  "slug": "r-h-m-elwes"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "gandhi-famous-letters-1947",
     "role": "ed."
    }
@@ -2579,6 +2677,7 @@
   ],
   "curated": [],
   "letters": {
+   "john-locke-life-letters-1858": 12,
    "literature-in-letters-1870": 2
   },
   "name": "Sir Isaac Newton",
@@ -2867,6 +2966,19 @@
   "letters": {},
   "name": "W. M. L. Hutchinson",
   "slug": "w-m-l-hutchinson"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "montagu-letters-works-vol1-1861",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "W. Moy Thomas",
+  "slug": "w-moy-thomas"
  },
  {
   "also": [],
