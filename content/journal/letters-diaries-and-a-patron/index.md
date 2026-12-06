@@ -71,13 +71,11 @@ It's still very early days for [Diaries](/diaries/). We've just finished our fir
 - **William Allingham** — [*William Allingham: A Diary*](/collections/william-allingham-diary-1907/)
 - **Caroline Fox** — [*Memories of Old Friends: Extracts from the Journals and Letters of Caroline Fox*](/collections/caroline-fox-journals-1882/)
 
-Speaking of Thoreau, one of my favorite lines of his—which I first stumbled on in [*Autumn* on Wikisource](https://en.wikisource.org/wiki/Autumn_(1892)_Thoreau/Autumn)—goes like this:
+Speaking of Thoreau, one of my favorite lines of his—which I first stumbled on in [*Autumn* on Wikisource](https://en.wikisource.org/wiki/Autumn_(1892)_Thoreau/Autumn)—is already sitting right here in Volume III:
 
-> Ah, is it not a glorious time to light those inward fires?
+> Ah, but is not this a glorious time for your deep inward fires? And will not your green hickory and white oak burn clear in this frosty air?
 >
-> — Henry David Thoreau, [*Autumn* (from the *Journal*)](https://en.wikisource.org/wiki/Autumn_(1892)_Thoreau/Autumn)
-
-I checked, and that particular entry isn't in the first three volumes we've put up so far; it's from a later volume of his *Journal*. We'll get to it as we work our way through the rest of the set.
+> — Henry David Thoreau, [Journal, Vol. III, 13 November 1851](/collections/thoreau-journal-vol3-1906/47/)
 
 ## Thank you, Prayag
 
