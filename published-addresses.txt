@@ -20543,6 +20543,7 @@
 /garden/
 /garden/2025-08-15-tryst-with-destiny/
 /journal/
+/journal/letters-diaries-and-a-patron/
 /journal/letters-from-ancient-greece-and-rome/
 /journal/welcome-to-paper-lanterns/
 /lecture/bergson-creative-evolution-1907/

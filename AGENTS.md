@@ -1,6 +1,6 @@
 # AGENTS.md — Paper Lanterns Site (`paperlanterns.ink`)
 
-Read this file alongside [README.md](README.md) and [DECISIONS.md](DECISIONS.md) before modifying templates, styles, scripts, data files, or deployment config. Every invariant below is enforced mechanically by `./verify`.
+Read this file alongside [README.md](README.md), [DECISIONS.md](DECISIONS.md), and [JOURNAL_STYLE_GUIDE.md](JOURNAL_STYLE_GUIDE.md) (voice, anti-AI-tells, and cover art house style for `content/journal/`) before modifying templates, styles, scripts, data files, journal posts, or deployment config. Every invariant below is enforced mechanically by `./verify`.
 
 ---
 
