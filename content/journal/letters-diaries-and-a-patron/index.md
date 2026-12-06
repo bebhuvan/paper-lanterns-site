@@ -6,7 +6,7 @@ author: Bhuvan
 slug: letters-diaries-and-a-patron
 description: "An update on 44 new volumes added to Paper Lanterns, the start of our historical diaries project, and the 51 volumes funded by Prayag Verma."
 cover:
-  alt: "Minimalist fine-line ink etching of a tall arched wooden library bookcase filled with cloth-bound volumes beside a wooden step-stool, a pleated diamond paper lantern hanging from a wrought-iron wall bracket, and an open leather-bound diary on a foreground reading stand with a single vermilion-red ribbon bookmark."
+  alt: "19th-century velvety charcoal-soot mezzotint plate showing an asymmetric corner of a dark wooden library table with an open diary, a twine-tied letter, and two stacked leather volumes in soft bone-ivory light, balanced against expansive dark quiet space and a delicate pleated diamond paper lantern hanging in the upper right."
   credit: "Paper Lanterns"
   licence: "CC BY 4.0"
 ---

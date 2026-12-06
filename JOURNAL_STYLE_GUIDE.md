@@ -31,26 +31,33 @@ When Gemini (or any AI assistant) drafts a post from Bhuvan’s notes or voice d
 
 ---
 
-## 2. Journal Cover Image House Style
+## 2. Journal Cover Image Design Language: *The Paper Lanterns Mezzotint Plate*
 
-Every post in `content/journal/<slug>/` carries a `cover.jpg` (16:9 landscape, ~1408×768 or 1600×900, saved as optimized JPEG ~200–350 KB) with `cover.alt`, `cover.credit`, and `cover.licence` in front matter (enforced by Hugo build).
+Every post in `content/journal/<slug>/` carries a `cover.jpg` (16:9 landscape, ~1408×768 or 1600×900, optimized JPEG) with `cover.alt`, `cover.credit`, and `cover.licence` in front matter (enforced by Hugo build).
 
-### Visual Specification (Locked House Style)
-Reference covers:
-- `content/journal/welcome-to-paper-lanterns/cover.jpg`
-- `content/journal/letters-from-ancient-greece-and-rome/cover.jpg`
+### The House Aesthetic
+Paper Lanterns rejects polite white-background vector/ink sketches (the default indie-tech/Substack look) and rejects AI "dark-academia" fantasy orange-glow clichés. Our permanent Journal visual language is **the 19th-Century Mezzotint / Aquatint Plate**—inspired by J.M.W. Turner’s *Liber Studiorum*, British Museum copperplate chiaroscuro, and Vilhelm Hammershøi’s quiet interiors. It pairs naturally with Newsreader serif typography and works seamlessly across all three site themes (Light `#ffffff`, Sepia `#f4ecdb`, and Dark `#1c1a17`).
 
-Every cover must follow these six invariants—locking the **visual grammar** while **varying the scene, subject, and camera angle** on every post so no two covers ever look like clones of the same desk:
-1. **Medium:** Minimalist fine-line black pen-and-ink etching / editorial bookplate illustration with crisp parallel hatching and architectural linework. No watercolor wash, no grey shading fills, no photorealism, no heavy black solid blocks.
-2. **Background:** Pure solid white (`#FFFFFF`) with generous white margins framing a centered floating vignette (no outer border or box frame).
-3. **Signature Motif (Flexible Placement):** A **pleated diamond-shaped paper lantern** (with a tiny bottom tassel) woven naturally into the scene—hanging from a ceiling cord, a wrought-iron wall bracket, an archway, or a garden branch—never locked to one fixed composition.
-4. **Single Spot Color Rule:** Strictly monochrome black ink on pure white, with **exactly one small vermilion-red (`#C0392B`) accent** — e.g., a single wax seal, a silk ribbon bookmark, or a cord tie. Never add a second color.
-5. **Distinct Scene & Composition Per Post:** Never repeat the same 3/4 writing-desk-beside-a-window layout. Match the setting and framing to the post's subject:
-   - *Intro (`welcome-to-paper-lanterns`):* wooden writing desk beside a shuttered window, twine-tied letters, vermilion wax seal.
-   - *Ancient Greece & Rome (`letters-from-ancient-greece-and-rome`):* Ionic stone colonnade, papyrus scroll & wax tablet, vermilion wax seal.
-   - *Letters, Diaries, and a Patron (`letters-diaries-and-a-patron`):* tall arched library bookcase packed with bound volumes, wooden step-stool, lantern on a wrought-iron wall bracket, foreground reading stand with an open diary and a single vermilion ribbon bookmark.
-   - *Future posts:* vary freely—e.g., an overhead still life of open folios and letters, a veranda arch or coastal lighthouse, a library alcove chair, a music stand with manuscript pages, or a botanical press—always preserving the black ink etching, pure white ground, pleated paper lantern, and single vermilion accent.
-6. **Zero Text & Clean Accessibility:** No embedded title text or watermarks in the image. Always write a concrete, descriptive `cover.alt` in front matter.
+### Six Non-Negotiable Visual Invariants
+1. **Medium & Surface:** Velvety charcoal-soot mezzotint / aquatint printmaking texture with finely grained tonal transitions—like ink scraped back from a darkened copperplate. Never flat digital vectors, never thin CAD line-art, never glossy photorealism, never heavy woodgrain noise.
+2. **Palette (Restrained Monochrome + Warm Ivory):**
+   - **Ground / Shadow:** Velvety charcoal-soot black (`#141312` to `#1C1A17`—matching the site's Dark theme).
+   - **Highlights / Light:** Warm bone-ivory (`#E8DFCE` to `#EEE8DD`) with at most the faintest muted antique brass-ochre (`#B8925A`).
+   - **Strictly Forbidden:** Bright orange neon glow, digital radial airbrush halos, saturated colors, or multi-color palettes.
+3. **Asymmetric Composition & Silence (55–70% Negative Space):**
+   - Never center-align a symmetrical scene or place objects inside a fairy-tale archway.
+   - Use quiet, gallery-grade **asymmetric tension** (rule of thirds): let 55–70% of the wide 16:9 canvas remain expansive, velvety dark aquatint silence, anchoring the still-life subject in one corner/quadrant and balancing it with the lantern in the opposite upper quadrant.
+4. **The Signature Motif (Quiet Pleated Paper Lantern):**
+   - Every cover includes the delicate **pleated diamond paper lantern** suspended on an ultra-fine vertical thread, softly lit from within in muted warm bone-ivory. It acts as a quiet visual counterweight—never an oversized glowing orb dominating the center.
+5. **Distinct Still-Life Subject Per Post:**
+   - Vary the cropped historical still-life objects and camera angle on every post to reflect the topic while keeping the same copperplate voice:
+     - *Letters, Diaries, and a Patron (`letters-diaries-and-a-patron`):* lower-left cropped dark table with an open diary, twine-tied folded letter, and two stacked leather volumes; pleated lantern hanging in the upper right.
+     - *Future posts:* e.g., an unrolled papyrus scroll & carved stone fragment (classical), a brass inkpot & folded monsoon-era dispatch (Indian correspondence), a pressed botanical leaf & field notebook (naturalists), a fountain pen across a music manuscript (composers), or a lone ship's logbook & compass (voyages).
+6. **Zero Text & Clean Framing:** Full-bleed edge-to-edge velvety mezzotint plate (no inner white border, no box frame, no embedded typography or watermarks). Always write a concrete, descriptive `cover.alt` in front matter.
+
+### Prompt Blueprint for Future Agents
+When generating a new Journal cover, start from this structure and swap only the bracketed `[SUBJECT]`:
+> *Generate a 16:9 refined 19th-century British mezzotint / aquatint fine-press plate (inspired by J.M.W. Turner's Liber Studiorum and museum copperplate chiaroscuro) — strictly asymmetric, restrained, painterly-monochrome, with ZERO AI dark-academia clichés and ZERO bright orange glow. Ground: velvety charcoal-soot black mezzotint (#141312) with finely grained aquatint tonal transitions. Palette: almost monochrome warm bone-ivory (#E8DFCE) and the faintest muted antique brass-ochre (#B8925A). Composition (asymmetric intimate crop, 60% velvety dark negative space): in one lower quadrant, [SUBJECT — 2–3 concrete historical objects catching soft bone-ivory light]; in the opposite upper quadrant, the small, delicate silhouette of a pleated diamond paper lantern hanging high on a thin vertical thread, softly lit in muted warm ivory. Zero text, zero borders, zero centered archway, zero fantasy glow.*
 
 ---
 
