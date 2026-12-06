@@ -6,7 +6,7 @@ author: Bhuvan
 slug: letters-diaries-and-a-patron
 description: "An update on 44 new volumes added to Paper Lanterns, the start of our historical diaries project, and the 51 volumes funded by Prayag Verma."
 cover:
-  alt: "Minimalist fine-line ink etching of a wooden writing desk beside a tall library window beneath a hanging pleated diamond paper lantern, with an open bound diary and ribbon bookmark, twine-tied letters, stacked volumes, an inkwell with dip pen, and a folded envelope bearing a single vermilion wax seal."
+  alt: "Minimalist fine-line ink etching of a tall arched wooden library bookcase filled with cloth-bound volumes beside a wooden step-stool, a pleated diamond paper lantern hanging from a wrought-iron wall bracket, and an open leather-bound diary on a foreground reading stand with a single vermilion-red ribbon bookmark."
   credit: "Paper Lanterns"
   licence: "CC BY 4.0"
 ---
@@ -71,19 +71,21 @@ It's still very early days for [Diaries](/diaries/). We've just finished our fir
 - **William Allingham** — [*William Allingham: A Diary*](/collections/william-allingham-diary-1907/)
 - **Caroline Fox** — [*Memories of Old Friends: Extracts from the Journals and Letters of Caroline Fox*](/collections/caroline-fox-journals-1882/)
 
-Speaking of Thoreau, one of my favorite lines of his—which I first stumbled on over at Wikisource—goes like this:
+Speaking of Thoreau, one of my favorite lines of his—which I first stumbled on in [*Autumn* on Wikisource](https://en.wikisource.org/wiki/Autumn_(1892)_Thoreau/Autumn)—goes like this:
 
 > Ah, is it not a glorious time to light those inward fires?
 >
-> — Henry David Thoreau, *Journal*
+> — Henry David Thoreau, [*Autumn* (from the *Journal*)](https://en.wikisource.org/wiki/Autumn_(1892)_Thoreau/Autumn)
 
 I checked, and that particular entry isn't in the first three volumes we've put up so far; it's from a later volume of his *Journal*. We'll get to it as we work our way through the rest of the set.
 
 ## Thank you, Prayag
 
-None of this rapid expansion would have happened anywhere near this fast without my friend [Prayag Verma](https://x.com/prayagverma). Prayag generously sponsored API credits for a huge chunk of these letters and diaries—**51 volumes** in total (43 fully funded, 8 co-funded), covering **11,433 letters and diary entries**, which is more than half the entries on the entire site.
+None of this would have happened anywhere near this fast without my friend, the great and insanely awesome [Prayag Verma](https://x.com/prayagverma)—whose name I playfully mispronounce as *Parag-ji*. Prayag generously donated the API credits that funded **51 volumes** in total (43 fully funded, 8 co-funded), covering **11,433 letters and diary entries**—more than half the entries on the entire site.
 
-Every one of those volumes now sits together in [The Prayag Verma Collection](/prayag-verma-collection/): the ancient Greek and Roman letters, Locke, Spinoza, Berkeley, Hooker, Lyell, Blake, Goethe, Emma Darwin, and all ten of the inaugural diaries. Thank you, Prayag. Really appreciate it.
+Every one of those volumes now sits together in [The Prayag Verma Collection](/prayag-verma-collection/): the ancient Greek and Roman letters, Locke, Spinoza, Berkeley, Hooker, Lyell, Blake, Goethe, Emma Darwin, and all ten of the inaugural diaries.
+
+Parag-ji, you're a god amongst men, and you're now firmly in the pantheon of great patrons of culture. Your credits have helped preserve these collections of letters and diaries for posterity, and anyone who reads them owes a real debt of gratitude to you. Love you, you're awesome, thank you.
 
 ---
 

@@ -40,16 +40,16 @@ Reference covers:
 - `content/journal/welcome-to-paper-lanterns/cover.jpg`
 - `content/journal/letters-from-ancient-greece-and-rome/cover.jpg`
 
-Every cover must follow these six invariants:
+Every cover must follow these six invariants—locking the **visual grammar** while **varying the scene, subject, and camera angle** on every post so no two covers ever look like clones of the same desk:
 1. **Medium:** Minimalist fine-line black pen-and-ink etching / editorial bookplate illustration with crisp parallel hatching and architectural linework. No watercolor wash, no grey shading fills, no photorealism, no heavy black solid blocks.
 2. **Background:** Pure solid white (`#FFFFFF`) with generous white margins framing a centered floating vignette (no outer border or box frame).
-3. **Signature Motif (Always Present):** A **hanging pleated diamond-shaped paper lantern** suspended from a thin vertical cord (with a tiny bottom tassel) centered above a wooden writing desk/table, lit by subtle diagonal parallel light rays from an architectural opening on the left.
-4. **Single Spot Color Rule:** Strictly monochrome black ink on pure white, with **exactly one small vermilion-red (`#C0392B`) accent** — typically a **single wax seal** on an envelope, folded letter, or tied scroll on the desk. Never add a second color.
-5. **Themed Desk & Architecture:** Adapt the architectural element on the left and the objects on the desk to the post's subject while keeping the exact same 3/4 elevated perspective:
-   - *General / Intro:* wooden shuttered window, twine-tied letters, open sheet, inkwell + dip pen, sealed envelope.
-   - *Ancient Greece & Rome:* Ionic stone colonnade, hinged wax tablet & stylus, unrolled papyrus scroll, inkwell + reed pen, tied scroll with wax seal.
-   - *Letters & Diaries:* tall library window, open bound diary with ribbon bookmark, twine-tied letters & stacked volumes, inkwell + dip pen, sealed envelope.
-   - *Future themes (e.g., Indian correspondence, science, music):* swap the window arch (e.g., jharokha/veranda arch, observatory window) and desk objects (brass inkpot, botanical specimen, music manuscript) while preserving the lantern, desk angle, pure white ground, and single vermilion wax seal.
+3. **Signature Motif (Flexible Placement):** A **pleated diamond-shaped paper lantern** (with a tiny bottom tassel) woven naturally into the scene—hanging from a ceiling cord, a wrought-iron wall bracket, an archway, or a garden branch—never locked to one fixed composition.
+4. **Single Spot Color Rule:** Strictly monochrome black ink on pure white, with **exactly one small vermilion-red (`#C0392B`) accent** — e.g., a single wax seal, a silk ribbon bookmark, or a cord tie. Never add a second color.
+5. **Distinct Scene & Composition Per Post:** Never repeat the same 3/4 writing-desk-beside-a-window layout. Match the setting and framing to the post's subject:
+   - *Intro (`welcome-to-paper-lanterns`):* wooden writing desk beside a shuttered window, twine-tied letters, vermilion wax seal.
+   - *Ancient Greece & Rome (`letters-from-ancient-greece-and-rome`):* Ionic stone colonnade, papyrus scroll & wax tablet, vermilion wax seal.
+   - *Letters, Diaries, and a Patron (`letters-diaries-and-a-patron`):* tall arched library bookcase packed with bound volumes, wooden step-stool, lantern on a wrought-iron wall bracket, foreground reading stand with an open diary and a single vermilion ribbon bookmark.
+   - *Future posts:* vary freely—e.g., an overhead still life of open folios and letters, a veranda arch or coastal lighthouse, a library alcove chair, a music stand with manuscript pages, or a botanical press—always preserving the black ink etching, pure white ground, pleated paper lantern, and single vermilion accent.
 6. **Zero Text & Clean Accessibility:** No embedded title text or watermarks in the image. Always write a concrete, descriptive `cover.alt` in front matter.
 
 ---
