@@ -1034,6 +1034,83 @@
       "rc-dutt-open-letters-curzon-1900"
     ]
   },
+  "dickens-letters-vol1-1923": {
+    "book": [
+      "Compiled by Charles Dickens’s sister-in-law Georgina Hogarth and his eldest daughter Mamie Dickens to supplement John Forster’s biography, this first volume of the National Library Edition gathers 594 letters from 1833 to 1856—from the young parliamentary reporter launching The Pickwick Papers through A Christmas Carol, David Copperfield, Bleak House, and Little Dorrit.",
+      "Published in Boston by Charles E. Lauriat Co. in 1923 from the revised 1893 chronological text (which integrates the 1880–1882 three-volume Chapman and Hall series together with Dickens’s correspondence with Wilkie Collins), this edition preserves the original editorial bridges, footnotes, and Victorian typography verbatim."
+    ],
+    "links": [
+      {
+        "label": "Charles Dickens on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_Dickens"
+      },
+      {
+        "label": "Georgina Hogarth on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Georgina_Hogarth"
+      },
+      {
+        "label": "Mamie Dickens on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mary_Dickens"
+      }
+    ],
+    "people": [
+      {
+        "bio": "English novelist, journalist, and editor whose private letters bristle with theatrical energy, comic invention, editorial business, and candid observations of Victorian London, America, and Europe.",
+        "dates": "1812–1870",
+        "name": "Charles Dickens",
+        "slug": "charles-dickens"
+      },
+      {
+        "bio": "Dickens’s sister-in-law, housekeeper, and literary executrix who co-edited the family edition of his correspondence.",
+        "dates": "1827–1917",
+        "name": "Georgina Hogarth"
+      },
+      {
+        "bio": "Dickens’s eldest daughter, who collaborated with Georgina Hogarth to assemble and annotate her father’s letters.",
+        "dates": "1838–1896",
+        "name": "Mamie Dickens"
+      }
+    ],
+    "related": [
+      "dickens-letters-vol2-1923",
+      "carlyle-welsh-love-letters-vol1-1909",
+      "nineteenth-century-letters-1919"
+    ]
+  },
+  "dickens-letters-vol2-1923": {
+    "book": [
+      "Continuing the revised chronological correspondence from 1857 to Dickens’s sudden death at Gad’s Hill Place in June 1870, this second volume collects 399 letters covering All the Year Round, A Tale of Two Cities, Great Expectations, his gruelling public reading tours across Britain and America, and his close collaboration with Wilkie Collins.",
+      "Transcribed from the 1923 Charles E. Lauriat Co. National Library Edition, this volume retains Hogarth and Mamie Dickens’s editorial introductions, numbered footnotes, and the closing facsimiles of Dickens’s final letters written on the day before his death."
+    ],
+    "links": [
+      {
+        "label": "Charles Dickens on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles_Dickens"
+      },
+      {
+        "label": "Wilkie Collins on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wilkie_Collins"
+      }
+    ],
+    "people": [
+      {
+        "bio": "English novelist and public reader writing from Gad’s Hill, Paris, and the lecture circuit across Britain and the United States during the final fourteen years of his life.",
+        "dates": "1812–1870",
+        "name": "Charles Dickens",
+        "slug": "charles-dickens"
+      },
+      {
+        "bio": "English novelist and playwright, author of The Woman in White and The Moonstone, and Dickens’s closest late-career collaborator.",
+        "dates": "1824–1889",
+        "name": "Wilkie Collins"
+      }
+    ],
+    "related": [
+      "dickens-letters-vol1-1923",
+      "mark-twain-letters-vol1-1917",
+      "louisa-may-alcott-letters-journals-1889"
+    ]
+  },
   "dostoevsky-family-friends-1914": {
     "book": [
       "At the heart of this volume sits the letter Dostoevsky wrote to his brother Michael on the evening of 22 December 1849, hours after standing blindfolded in a white shroud on Semjonovsky Square waiting for a firing squad that never shot. Around it stretch forty years of correspondence: engineering school in Petersburg, four silent years in the convict barracks at Omsk, exile in Siberia, pawnshops in Baden-Baden, and the feverish writing of Crime and Punishment and The Brothers Karamazov.",
@@ -3477,6 +3554,40 @@
       "fifty-famous-letters-1930"
     ]
   },
+  "louisa-may-alcott-letters-journals-1889": {
+    "book": [
+      "Edited by Ednah Dow Cheney a year after Louisa May Alcott’s death, this 1889 volume weaves together Alcott’s childhood diaries, Civil War hospital sketches, European travel letters, and candid family correspondence from Concord and Boston—revealing the real household struggles, humour, and devotion that shaped Little Women.",
+      "Transcribed from the 1889 Roberts Brothers edition, this Paper Lanterns edition preserves both the letters and dated journal entries alongside Cheney’s biographical chapters and notes."
+    ],
+    "links": [
+      {
+        "label": "Louisa May Alcott on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Louisa_May_Alcott"
+      },
+      {
+        "label": "Ednah Dow Littlehale Cheney on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ednah_Dow_Littlehale_Cheney"
+      }
+    ],
+    "people": [
+      {
+        "bio": "American novelist, abolitionist, and Civil War nurse whose journals and family letters trace her path from Concord poverty to international fame with Little Women.",
+        "dates": "1832–1888",
+        "name": "Louisa May Alcott",
+        "slug": "louisa-may-alcott"
+      },
+      {
+        "bio": "Boston reformer, writer, and close friend of the Alcott family who edited and framed this 1889 memorial volume.",
+        "dates": "1824–1904",
+        "name": "Ednah Dow Cheney"
+      }
+    ],
+    "related": [
+      "emily-dickinson-letters-1894",
+      "emerson-journals-vol1-1909",
+      "thoreau-journal-vol1-1906"
+    ]
+  },
   "lyell-life-letters-vol1-1881": {
     "book": [
       "Volume I of Life, Letters and Journals of Sir Charles Lyell, Bart. (London: John Murray, 1881; edited by his sister-in-law, Katharine Murray Lyell) opens with Lyell's autobiographical sketch of his childhood at Kinnordy and Bartley Lodge (1797–1814) and follows his correspondence and journals from his Oxford undergraduate years in 1816 through 1836.",
@@ -3752,6 +3863,74 @@
       "lyell-life-letters-vol1-1881",
       "adams-jefferson-correspondence-1925",
       "faraday-schoenbein-1899"
+    ]
+  },
+  "mark-twain-letters-vol1-1917": {
+    "book": [
+      "Arranged with biographical commentary by Albert Bigelow Paine for Harper & Brothers in 1917, this first volume of Mark Twain’s Letters collects 243 letters from 1853 to 1885—following Samuel Langhorne Clemens from journeyman printer and Mississippi riverboat pilot to Nevada silver miner, lecturing humourist, and author of Tom Sawyer and Huckleberry Finn.",
+      "Rich with candid exchanges with William Dean Howells, his wife Olivia, and his family, this edition preserves Paine’s chapter introductions, footnotes, and Clemens’s unpolished vernacular punctuation verbatim."
+    ],
+    "links": [
+      {
+        "label": "Mark Twain on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Twain"
+      },
+      {
+        "label": "Albert Bigelow Paine on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Albert_Bigelow_Paine"
+      }
+    ],
+    "people": [
+      {
+        "bio": "American writer, humourist, and lecturer (Samuel Langhorne Clemens) whose correspondence moves effortlessly from frontier tall tales to sharp literary criticism and fierce domestic affection.",
+        "dates": "1835–1910",
+        "name": "Mark Twain",
+        "slug": "mark-twain"
+      },
+      {
+        "bio": "Mark Twain’s authorized biographer and literary executor, who selected and linked this two-volume 1917 collection.",
+        "dates": "1861–1937",
+        "name": "Albert Bigelow Paine"
+      }
+    ],
+    "related": [
+      "mark-twain-letters-vol2-1917",
+      "dickens-letters-vol1-1923",
+      "louisa-may-alcott-letters-journals-1889"
+    ]
+  },
+  "mark-twain-letters-vol2-1917": {
+    "book": [
+      "Covering the turbulent final quarter-century from 1886 to 1910, this second volume of Albert Bigelow Paine’s 1917 edition gathers 295 letters tracing the collapse of the Paige typesetter, Twain’s around-the-world debt-clearing lecture tour, his years in Vienna and Florence, and the sharp, elegiac wit of his late essays and bereavement.",
+      "Transcribed from the 1917 Harper & Brothers edition, this volume keeps Paine’s narrative bridges, footnotes, and Twain’s eccentric spellings and dashes intact."
+    ],
+    "links": [
+      {
+        "label": "Mark Twain on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mark_Twain"
+      },
+      {
+        "label": "William Dean Howells on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/William_Dean_Howells"
+      }
+    ],
+    "people": [
+      {
+        "bio": "American writer and satirist navigating bankruptcy, world travel, family loss, and late-life fame in letters to Howells, Henry Huttleston Rogers, and friends across Europe and America.",
+        "dates": "1835–1910",
+        "name": "Mark Twain",
+        "slug": "mark-twain"
+      },
+      {
+        "bio": "American novelist, critic, and editor of The Atlantic Monthly; Twain’s lifelong friend and chief literary correspondent.",
+        "dates": "1837–1920",
+        "name": "William Dean Howells"
+      }
+    ],
+    "related": [
+      "mark-twain-letters-vol1-1917",
+      "dickens-letters-vol2-1923",
+      "john-hay-life-letters-vol1-1915"
     ]
   },
   "mary-shelley-letters-1918": {
