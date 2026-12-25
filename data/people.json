@@ -289,6 +289,23 @@
  },
  {
   "also": [],
+  "credits": [
+   {
+    "book_id": "clara-schumann-letters-vol1-1913",
+    "role": "ed."
+   },
+   {
+    "book_id": "clara-schumann-letters-vol2-1913",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Berthold Litzmann",
+  "slug": "berthold-litzmann"
+ },
+ {
+  "also": [],
   "credits": [],
   "curated": [
    "/letters/bhagat-singh-bk-dutt-1930",
@@ -541,6 +558,26 @@
   "also": [],
   "credits": [
    {
+    "book_id": "clara-schumann-letters-vol1-1913",
+    "role": ""
+   },
+   {
+    "book_id": "clara-schumann-letters-vol2-1913",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "clara-schumann-letters-vol1-1913": 19,
+   "clara-schumann-letters-vol2-1913": 365
+  },
+  "name": "Clara Schumann",
+  "slug": "clara-schumann"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "selected-english-letters-1914",
     "role": "ed."
    }
@@ -709,6 +746,27 @@
   "also": [],
   "credits": [
    {
+    "book_id": "edward-lear-later-letters-1911",
+    "role": ""
+   },
+   {
+    "book_id": "edward-lear-letters-1909",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "edward-lear-later-letters-1911": 50,
+   "edward-lear-letters-1909": 16,
+   "nineteenth-century-letters-1919": 2
+  },
+  "name": "Edward Lear",
+  "slug": "edward-lear"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "brahms-herzogenberg-1909",
     "role": ""
    }
@@ -805,6 +863,23 @@
   "letters": {},
   "name": "F. A. Wright",
   "slug": "f-a-wright"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "harriet-granville-letters-vol1-1894",
+    "role": "ed."
+   },
+   {
+    "book_id": "harriet-granville-letters-vol2-1894",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "F. Leveson Gower",
+  "slug": "f-leveson-gower"
  },
  {
   "also": [],
@@ -1046,6 +1121,23 @@
   "also": [],
   "credits": [
    {
+    "book_id": "clara-schumann-letters-vol1-1913",
+    "role": "tr."
+   },
+   {
+    "book_id": "clara-schumann-letters-vol2-1913",
+    "role": "tr."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Grace E. Hadow",
+  "slug": "grace-e-hadow"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "sand-flaubert-letters-1922",
     "role": ""
    }
@@ -1144,6 +1236,26 @@
   "letters": {},
   "name": "Harihar Das",
   "slug": "harihar-das"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "harriet-granville-letters-vol1-1894",
+    "role": ""
+   },
+   {
+    "book_id": "harriet-granville-letters-vol2-1894",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "harriet-granville-letters-vol1-1894": 17,
+   "harriet-granville-letters-vol2-1894": 49
+  },
+  "name": "Harriet Countess Granville",
+  "slug": "harriet-countess-granville"
  },
  {
   "also": [],
@@ -1418,6 +1530,27 @@
   "also": [],
   "credits": [
    {
+    "book_id": "jane-welsh-carlyle-letters-vol1-1883",
+    "role": "ed."
+   },
+   {
+    "book_id": "jane-welsh-carlyle-letters-vol2-1883",
+    "role": "ed."
+   },
+   {
+    "book_id": "jane-welsh-carlyle-letters-vol3-1883",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "James Anthony Froude",
+  "slug": "james-anthony-froude"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "literature-in-letters-1870",
     "role": "ed."
    }
@@ -1476,6 +1609,33 @@
   "also": [],
   "credits": [
    {
+    "book_id": "jane-welsh-carlyle-letters-vol1-1883",
+    "role": ""
+   },
+   {
+    "book_id": "jane-welsh-carlyle-letters-vol2-1883",
+    "role": ""
+   },
+   {
+    "book_id": "jane-welsh-carlyle-letters-vol3-1883",
+    "role": ""
+   }
+  ],
+  "curated": [],
+  "letters": {
+   "jane-welsh-carlyle-letters-vol1-1883": 7,
+   "jane-welsh-carlyle-letters-vol2-1883": 29,
+   "jane-welsh-carlyle-letters-vol3-1883": 7,
+   "nineteenth-century-letters-1919": 2,
+   "selected-english-letters-1914": 1
+  },
+  "name": "Jane Welsh Carlyle",
+  "slug": "jane-welsh-carlyle"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
     "book_id": "nehru-father-daughter-letters-1929",
     "role": ""
    }
@@ -1529,7 +1689,8 @@
   ],
   "curated": [],
   "letters": {
-   "brahms-herzogenberg-1909": 110
+   "brahms-herzogenberg-1909": 110,
+   "clara-schumann-letters-vol2-1913": 15
   },
   "name": "Johannes Brahms",
   "slug": "johannes-brahms"
@@ -1852,6 +2013,23 @@
   },
   "name": "Lady Mary Wortley Montagu",
   "slug": "lady-mary-wortley-montagu"
+ },
+ {
+  "also": [],
+  "credits": [
+   {
+    "book_id": "edward-lear-later-letters-1911",
+    "role": "ed."
+   },
+   {
+    "book_id": "edward-lear-letters-1909",
+    "role": "ed."
+   }
+  ],
+  "curated": [],
+  "letters": {},
+  "name": "Lady Strachey",
+  "slug": "lady-strachey"
  },
  {
   "also": [],
@@ -2592,6 +2770,7 @@
   ],
   "curated": [],
   "letters": {
+   "clara-schumann-letters-vol1-1913": 36,
    "schumann-letters-1907": 68
   },
   "name": "Robert Schumann",
@@ -2864,6 +3043,18 @@
    },
    {
     "book_id": "carlyle-welsh-love-letters-vol2-1909",
+    "role": ""
+   },
+   {
+    "book_id": "jane-welsh-carlyle-letters-vol1-1883",
+    "role": ""
+   },
+   {
+    "book_id": "jane-welsh-carlyle-letters-vol2-1883",
+    "role": ""
+   },
+   {
+    "book_id": "jane-welsh-carlyle-letters-vol3-1883",
     "role": ""
    }
   ],

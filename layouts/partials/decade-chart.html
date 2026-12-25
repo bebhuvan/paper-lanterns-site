@@ -1,47 +1,51 @@
 {{- /* Every dated letter in the library, by decade, drawn as lanterns on a string. Args: letters. */ -}}
-{{- $counts := dict -}}
-{{- $quote := dict -}}
-{{- $booksByDec := dict -}}
-{{- $orderByDec := dict -}}
-{{- $diaryN := 0 -}}{{- $diaryByDec := dict -}}
+{{- $counts := newScratch -}}
+{{- $quote := newScratch -}}
+{{- $bookRef := newScratch -}}
+{{- $bookN := newScratch -}}
+{{- $orderByDec := newScratch -}}
+{{- $keys := slice -}}
+{{- $diaryN := 0 -}}{{- $diaryByDec := newScratch -}}
 {{- range $l := .letters -}}
 {{- with $l.Params.letter_date.iso -}}
 {{- $y := partial "iso-year.html" . -}}
 {{- $k := string (int (mul (math.Floor (div (float $y) 10.0)) 10)) -}}
-{{- $counts = merge $counts (dict $k (add (index $counts $k | default 0) 1)) -}}
-{{- if eq $l.Params.genre "diary" }}{{ $diaryN = add $diaryN 1 }}{{ $diaryByDec = merge $diaryByDec (dict $k (add (index $diaryByDec $k | default 0) 1)) }}{{ end -}}
+{{- $prevC := $counts.Get $k | default 0 -}}
+{{- if eq $prevC 0 }}{{ $keys = $keys | append (int $k) }}{{ end -}}
+{{- $counts.Set $k (add $prevC 1) -}}
+{{- if eq $l.Params.genre "diary" }}{{ $diaryN = add $diaryN 1 }}{{ $diaryByDec.Set $k (add ($diaryByDec.Get $k | default 0) 1) }}{{ end -}}
 {{- /* One opening line to give each decade a voice: the first letter of it with a sentence of reasonable length. */ -}}
-{{- if and (not (index $quote $k)) $l.Params.incipit (ge (len $l.Params.incipit) 50) -}}
-{{- $quote = merge $quote (dict $k $l) -}}
+{{- if and (not ($quote.Get $k)) $l.Params.incipit (ge (len $l.Params.incipit) 50) -}}
+{{- $quote.Set $k $l -}}
 {{- end -}}
-{{- $bMap := index $booksByDec $k | default dict -}}
 {{- $bid := $l.Params.book_id -}}
-{{- if not (index $bMap $bid) -}}
-{{- $ord := index $orderByDec $k | default slice -}}
-{{- $orderByDec = merge $orderByDec (dict $k ($ord | append $bid)) -}}
+{{- $bk := printf "%s|%s" $k $bid -}}
+{{- $prevBN := $bookN.Get $bk | default 0 -}}
+{{- if eq $prevBN 0 -}}
+{{- $ord := $orderByDec.Get $k | default slice -}}
+{{- $orderByDec.Set $k ($ord | append $bid) -}}
+{{- $bookRef.Set $bk $l.Parent -}}
 {{- end -}}
-{{- $prevEntry := index $bMap $bid | default (dict "book" $l.Parent "n" 0) -}}
-{{- $bMap = merge $bMap (dict $bid (dict "book" $l.Parent "n" (add (index $prevEntry "n") 1))) -}}
-{{- $booksByDec = merge $booksByDec (dict $k $bMap) -}}
+{{- $bookN.Set $bk (add $prevBN 1) -}}
 {{- end -}}
 {{- end -}}
-{{- $keys := slice -}}
-{{- range $k, $_ := $counts }}{{ $keys = $keys | append (int $k) }}{{ end -}}
 {{- $keys = sort $keys -}}
 {{- if $keys -}}
-{{- $itemsByDec := dict -}}
+{{- $itemsByDec := newScratch -}}
 {{- range $keys -}}
 {{- $k := string . -}}
-{{- $bMap := index $booksByDec $k | default dict -}}
 {{- $items := slice -}}
-{{- range (index $orderByDec $k | default slice) }}{{ $items = $items | append (index $bMap .) }}{{ end -}}
-{{- $itemsByDec = merge $itemsByDec (dict $k $items) -}}
+{{- range ($orderByDec.Get $k | default slice) -}}
+{{- $bk := printf "%s|%s" $k . -}}
+{{- $items = $items | append (dict "book" ($bookRef.Get $bk) "n" ($bookN.Get $bk)) -}}
+{{- end -}}
+{{- $itemsByDec.Set $k $items -}}
 {{- end -}}
 {{- $first := index $keys 0 -}}
 {{- $last := index $keys (sub (len $keys) 1) -}}
 {{- $total := 0 -}}{{- $maxN := 0 -}}{{- $busiest := $first -}}
 {{- range $keys -}}
-{{- $n := index $counts (string .) -}}
+{{- $n := $counts.Get (string .) -}}
 {{- $total = add $total $n -}}
 {{- if gt $n $maxN }}{{ $maxN = $n }}{{ $busiest = . }}{{ end -}}
 {{- end -}}
@@ -93,7 +97,7 @@
 {{- end -}}
 <line class="string" x1="{{ $x0 }}" y1="12" x2="1000" y2="12"/>
 {{- range $keys -}}
-{{- $n := index $counts (string .) -}}
+{{- $n := $counts.Get (string .) -}}
 {{- $x := add 40 (mul (index $pos (string .)) $step) -}}
 {{- $drop := add 14 (mul (math.Sqrt $n) 9.4) -}}
 <g class="lantern{{ if eq . $busiest }} on{{ end }}" data-decade="{{ . }}">
@@ -140,22 +144,22 @@
 {{- range $keys -}}
 {{- $d := . -}}
 {{- $dLabel := partial "decade-label.html" $d -}}
-{{- $n := index $counts (string $d) -}}
+{{- $n := $counts.Get (string $d) -}}
 {{- $rank := 1 -}}
-{{- range $keys }}{{ if gt (index $counts (string .)) $n }}{{ $rank = add $rank 1 }}{{ end }}{{ end -}}
-{{- $dn := index $diaryByDec (string $d) | default 0 -}}
+{{- range $keys }}{{ if gt ($counts.Get (string .)) $n }}{{ $rank = add $rank 1 }}{{ end }}{{ end -}}
+{{- $dn := $diaryByDec.Get (string $d) | default 0 -}}
 {{- $u := cond (eq $dn 0) (cond (eq $n 1) "letter" "letters") (cond (eq $dn $n) (cond (eq $n 1) "diary entry" "diary entries") "letters and entries") -}}
 <tr data-decade="{{ $d }}" data-unit="{{ $u }}" data-label="{{ $dLabel }}" data-count="{{ $n }}" data-share="{{ printf "%.4f" (div (float $n) $maxN) }}" data-rank="{{ if eq $rank 1 }}The busiest decade in the library{{ else }}Number {{ $rank }} of {{ len $keys }} decades{{ end }}">
-{{- $q := index $quote (string $d) -}}
+{{- $q := $quote.Get (string $d) -}}
 <td>{{ $dLabel }}{{ with $q }}<span hidden data-q-text="{{ .Params.incipit | truncate 160 }}" data-q-who="{{ if eq .Params.genre "diary" }}{{ with index .Parent.Params.authors 0 }}{{ . }}’s diary, {{ end }}{{ .Params.letter_date.display }}{{ else }}{{ partial "unit-name.html" . }}{{ with .Params.letter_date.display }}, {{ . }}{{ end }}{{ end }}" data-q-href="{{ .RelPermalink }}"></span>{{ end }}</td><td>{{ $n }}</td><td>{{ $rank }}</td>
-<td>{{ partial "decade-books.html" (dict "items" (index $itemsByDec (string $d))) }}</td>
+<td>{{ partial "decade-books.html" (dict "items" ($itemsByDec.Get (string $d))) }}</td>
 </tr>
 {{- end -}}
 </tbody>
 </table>
 </details>
-{{- $bn := index $counts (string $busiest) -}}
-{{- $bdn := index $diaryByDec (string $busiest) | default 0 -}}
+{{- $bn := $counts.Get (string $busiest) -}}
+{{- $bdn := $diaryByDec.Get (string $busiest) | default 0 -}}
 <div class="decade-detail" aria-live="polite" data-decade-detail>
 <div class="left">
 <div class="dec" data-f="decade">{{ partial "decade-label.html" $busiest }}</div>
@@ -164,11 +168,11 @@
 <div class="rank" data-f="rank">The busiest decade in the library</div>
 </div>
 <div class="right">
-{{- with index $quote (string $busiest) }}
+{{- with $quote.Get (string $busiest) }}
 <a class="dq" data-f="q" href="{{ .RelPermalink }}"><span class="dq-k">From these years</span><span class="dq-t" data-f="qtext">{{ .Params.incipit | truncate 160 }}</span><span class="dq-w" data-f="qwho">{{ if eq .Params.genre "diary" }}{{ with index .Parent.Params.authors 0 }}{{ . }}’s diary, {{ end }}{{ .Params.letter_date.display }}{{ else }}{{ partial "unit-name.html" . }}{{ with .Params.letter_date.display }}, {{ . }}{{ end }}{{ end }}</span></a>
 {{- end }}
 <div class="muted">Writing in these years</div>
-<ul data-f="books">{{ partial "decade-books.html" (dict "items" (index $itemsByDec (string $busiest)) "li" true) }}</ul>
+<ul data-f="books">{{ partial "decade-books.html" (dict "items" ($itemsByDec.Get (string $busiest)) "li" true) }}</ul>
 {{- with site.GetPage (printf "/explore/%ds" (int $busiest)) }}
 <a class="btn solid decade-go" data-f="link" href="{{ .RelPermalink }}"><span data-f="linktext">Read from the {{ .Params.label }}</span><span aria-hidden="true">→</span></a>
 {{- end }}

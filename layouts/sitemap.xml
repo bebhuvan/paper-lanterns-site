@@ -1,7 +1,7 @@
 {{- /* Ordered XML sitemap: hub pages and volumes first, truthful lastmod only, /search/ excluded. */ -}}
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{{- $seen := dict -}}
+{{- $seen := newScratch -}}
 {{- $tiers := slice
   (slice site.Home)
   (where .Data.Pages "Kind" "section")
@@ -13,8 +13,8 @@
 -}}
 {{- range $tiers }}
 {{- range . }}
-{{- if and .Permalink (not (index $seen .Permalink)) (ne .Params.layout "search") (not .Params.noindex) }}
-{{- $seen = merge $seen (dict .Permalink true) -}}
+{{- if and .Permalink (not ($seen.Get .Permalink)) (ne .Params.layout "search") (not .Params.noindex) }}
+{{- $seen.Set .Permalink true -}}
 {{- $lastmod := "" -}}
 {{- if eq .Params.layout "book" -}}
 {{- with .Params.provenance.compiled_at }}{{ $lastmod = . }}{{ end -}}

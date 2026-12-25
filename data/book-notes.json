@@ -962,6 +962,102 @@
       "cicero-letters-vol3-1900"
     ]
   },
+  "clara-schumann-letters-vol1-1913": {
+    "book": [
+      "Assembled from Clara Schumann’s diaries and letters by the German literary historian Berthold Litzmann, this first English volume covers 1827 to 1850—from Clara Wieck’s childhood prodigy tours and her long, difficult courtship with Robert Schumann against her father’s wishes through their marriage in Leipzig, their family life in Dresden, and the eve of their move to Düsseldorf.",
+      "Translated and abridged from the fourth German edition by Grace E. Hadow (with a preface by W. H. Hadow) and published by Macmillan & Co. in London and Breitkopf & Härtel in Leipzig in 1913, this edition transcribes the Internet Archive scan (claraschumannart01litz) and keeps Litzmann’s biographical bridges, diary extracts, and footnotes alongside the letters."
+    ],
+    "links": [
+      {
+        "label": "Clara Schumann on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Clara_Schumann"
+      },
+      {
+        "label": "Robert Schumann on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_Schumann"
+      },
+      {
+        "label": "Source scan on Internet Archive",
+        "url": "https://archive.org/details/claraschumannart01litz"
+      }
+    ],
+    "people": [
+      {
+        "bio": "German pianist, composer, and teacher whose diaries and letters trace both her concert career across Europe and her marriage to Robert Schumann.",
+        "dates": "1819–1896",
+        "name": "Clara Schumann",
+        "slug": "clara-schumann"
+      },
+      {
+        "bio": "German Romantic composer and critic whose letters and gift notes sit beside Clara’s diary entries through their courtship and first decade of marriage.",
+        "dates": "1810–1856",
+        "name": "Robert Schumann",
+        "slug": "robert-schumann"
+      },
+      {
+        "bio": "German literary historian who edited the multi-volume life of Clara Schumann from her surviving diaries and correspondence.",
+        "dates": "1857–1926",
+        "name": "Berthold Litzmann",
+        "slug": "berthold-litzmann"
+      },
+      {
+        "bio": "English scholar and educator who translated and abridged Litzmann’s fourth German edition into two English volumes with help from Eugenie Schumann.",
+        "dates": "1875–1940",
+        "name": "Grace E. Hadow",
+        "slug": "grace-e-hadow"
+      }
+    ],
+    "related": [
+      "clara-schumann-letters-vol2-1913",
+      "schumann-letters-1907",
+      "brahms-herzogenberg-1909"
+    ]
+  },
+  "clara-schumann-letters-vol2-1913": {
+    "book": [
+      "Covering 1850 to 1896, this second volume condenses Litzmann’s German Volumes II and III into English—following Clara Schumann through Robert’s final illness and death in 1856, her long friendship with Johannes Brahms, decades of concert touring across Germany and England to support her family, and her final years teaching in Frankfort.",
+      "Translated and abridged from the fourth German edition by Grace E. Hadow and issued by Macmillan & Co., London, and Breitkopf & Härtel, Leipzig, in 1913, the edition preserves 723 letter and diary units (claraschumannart02litz) verbatim."
+    ],
+    "links": [
+      {
+        "label": "Clara Schumann on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Clara_Schumann"
+      },
+      {
+        "label": "Johannes Brahms on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Johannes_Brahms"
+      },
+      {
+        "label": "Source scan on Internet Archive",
+        "url": "https://archive.org/details/claraschumannart02litz"
+      }
+    ],
+    "people": [
+      {
+        "bio": "German pianist, composer, and teacher whose diaries and letters record forty-six years of concert life, family duty, and musical friendship after 1850.",
+        "dates": "1819–1896",
+        "name": "Clara Schumann",
+        "slug": "clara-schumann"
+      },
+      {
+        "bio": "German literary historian who assembled Clara Schumann’s biography from her family papers and diaries.",
+        "dates": "1857–1926",
+        "name": "Berthold Litzmann",
+        "slug": "berthold-litzmann"
+      },
+      {
+        "bio": "English scholar who translated and abridged Litzmann’s edition from the fourth German printing.",
+        "dates": "1875–1940",
+        "name": "Grace E. Hadow",
+        "slug": "grace-e-hadow"
+      }
+    ],
+    "related": [
+      "clara-schumann-letters-vol1-1913",
+      "brahms-herzogenberg-1909",
+      "schumann-letters-1907"
+    ]
+  },
   "cortes-letters-vol1-1908": {
     "book": [
       "When Hernán Cortés sailed from Cuba in 1519 without his governor’s leave, his legal survival depended on convincing the nineteen-year-old Emperor Charles V that the prize justified the disobedience. His Cartas de relación—the first dispatches appear in this volume—combine field report, astonished inventory of Tenochtitlan’s markets and causeways, and cool political self-justification.",
@@ -1186,6 +1282,83 @@
     "related": [
       "dostoevsky-family-friends-1914",
       "tolstoy-essays-letters-1903"
+    ]
+  },
+  "edward-lear-later-letters-1911": {
+    "book": [
+      "Continuing Lady Strachey’s 1907 collection, this 1911 sequel gathers 175 letters and related pieces extending mostly from 1864 through Lear’s death in Sanremo in early 1888 (alongside a few earlier letters and a 1911 closing note from Nice)—charting his move to Villa Tennyson, his travels in India, his aging eyes and spirits, and his unfailing comic invention.",
+      "Published in London by T. Fisher Unwin, Adelphi Terrace, in 1911 with 83 illustrations, this Paper Lanterns edition comes from the University of Toronto copy on Internet Archive (laterlettersofed00learuoft) and keeps Lear’s eccentric spelling and wordplay intact."
+    ],
+    "links": [
+      {
+        "label": "Edward Lear on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Edward_Lear"
+      },
+      {
+        "label": "Source scan on Internet Archive",
+        "url": "https://archive.org/details/laterlettersofed00learuoft"
+      }
+    ],
+    "people": [
+      {
+        "bio": "English landscape painter and author of The Book of Nonsense, writing from Cannes, Sanremo, Egypt, and India through his final winter in 1888.",
+        "dates": "1812–1888",
+        "name": "Edward Lear",
+        "slug": "edward-lear"
+      },
+      {
+        "bio": "Editor of both Sutton Court volumes of Lear’s letters to Chichester Fortescue and Frances, Countess Waldegrave.",
+        "name": "Lady Strachey",
+        "slug": "lady-strachey"
+      }
+    ],
+    "related": [
+      "edward-lear-letters-1909",
+      "dickens-letters-vol2-1923",
+      "mark-twain-letters-vol1-1917"
+    ]
+  },
+  "edward-lear-letters-1909": {
+    "book": [
+      "Between the late 1840s and 1864, painter, traveller, and nonsense poet Edward Lear sent 119 brisk, illustrated, playfully misspelled letters to his closest friend Chichester Fortescue (later Lord Carlingford) and to Fortescue’s wife, Frances, Countess Waldegrave—writing from Rome, Corfu, Cairo, Albania, and London about landscape painting, Tennyson, politics, and daily loneliness.",
+      "Edited by Lady Strachey of Sutton Court from the family archive and published in London by T. Fisher Unwin (first edition November 1907; this fourth printing dated January 1909), this transcription preserves Lear’s phonetic jokes, marginalia, and editorial notes from the University of Toronto scan (lettersofedwardl00learuoft)."
+    ],
+    "links": [
+      {
+        "label": "Edward Lear on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Edward_Lear"
+      },
+      {
+        "label": "Chichester Fortescue, 1st Baron Carlingford on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chichester_Parkinson-Fortescue,_1st_Baron_Carlingford"
+      },
+      {
+        "label": "Source scan on Internet Archive",
+        "url": "https://archive.org/details/lettersofedwardl00learuoft"
+      }
+    ],
+    "people": [
+      {
+        "bio": "English landscape painter, illustrator, and author of The Book of Nonsense, whose letters mix phonetic comedy, travel sketches, and disarming candour.",
+        "dates": "1812–1888",
+        "name": "Edward Lear",
+        "slug": "edward-lear"
+      },
+      {
+        "bio": "Niece of Frances, Countess Waldegrave, and editor of the two Sutton Court volumes of Lear’s correspondence.",
+        "name": "Lady Strachey",
+        "slug": "lady-strachey"
+      },
+      {
+        "bio": "Liberal politician and Lear’s lifelong correspondent, later created Baron Carlingford.",
+        "dates": "1823–1898",
+        "name": "Chichester Fortescue (Lord Carlingford)"
+      }
+    ],
+    "related": [
+      "edward-lear-later-letters-1911",
+      "dickens-letters-vol1-1923",
+      "william-allingham-diary-1907"
     ]
   },
   "eic-letters-received-vol-1-1602-1613": {
@@ -2390,6 +2563,76 @@
       "fifty-famous-letters-1930"
     ]
   },
+  "harriet-granville-letters-vol1-1894": {
+    "book": [
+      "Harriet Cavendish, Countess Granville (1785–1862), wrote almost exclusively to her sister Lady Georgiana Morpeth (later Lady Carlisle), her brother the Duke of Devonshire, and close friends—producing some of the sharpest, funniest social and diplomatic letters of Regency and early Victorian Europe. Volume I gathers 430 letters from 1810 to 1827, spanning English country-house society, Brighton under George IV, and her husband’s early years as ambassador in Paris.",
+      "Edited by her son, the Hon. F. Leveson Gower, and published in a second edition by Longmans, Green, and Co. (London and New York, 1894), this edition preserves the original text and footnotes from Internet Archive (lettersofharriet0001gran)."
+    ],
+    "links": [
+      {
+        "label": "Harriet Leveson-Gower, Countess Granville on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harriet_Leveson-Gower,_Countess_Granville"
+      },
+      {
+        "label": "Source scan on Internet Archive",
+        "url": "https://archive.org/details/lettersofharriet0001gran"
+      }
+    ],
+    "people": [
+      {
+        "bio": "British noblewoman and ambassadress whose private family letters capture Regency London and diplomatic Paris with dry, unsparing wit.",
+        "dates": "1785–1862",
+        "name": "Harriet Countess Granville",
+        "slug": "harriet-countess-granville"
+      },
+      {
+        "bio": "Son of Countess Granville and Liberal MP who edited and introduced his mother’s two-volume correspondence in 1894.",
+        "dates": "1819–1907",
+        "name": "F. Leveson Gower",
+        "slug": "f-leveson-gower"
+      }
+    ],
+    "related": [
+      "harriet-granville-letters-vol2-1894",
+      "montagu-letters-works-vol1-1861",
+      "lespinasse-letters-1909"
+    ]
+  },
+  "harriet-granville-letters-vol2-1894": {
+    "book": [
+      "Volume II completes Countess Granville’s published correspondence from 1828 to December 1845 across 451 letters—chronicling life at the British Embassy in Paris under Charles X and Louis-Philippe, parliamentary crises back in England, royal visits, theatre, family illness, and quiet retirement after Lord Granville’s stroke.",
+      "Edited by her son, the Hon. F. Leveson Gower, for Longmans, Green, and Co. (London and New York, 1894) and transcribed verbatim from the University of Toronto copy on Internet Archive (lettersofharriet02granuoft)."
+    ],
+    "links": [
+      {
+        "label": "Harriet Leveson-Gower, Countess Granville on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harriet_Leveson-Gower,_Countess_Granville"
+      },
+      {
+        "label": "Source scan on Internet Archive",
+        "url": "https://archive.org/details/lettersofharriet02granuoft"
+      }
+    ],
+    "people": [
+      {
+        "bio": "British noblewoman and ambassadress writing from Paris and London across the July Monarchy and early Victorian years.",
+        "dates": "1785–1862",
+        "name": "Harriet Countess Granville",
+        "slug": "harriet-countess-granville"
+      },
+      {
+        "bio": "Son of Countess Granville who edited and annotated her letters for publication in 1894.",
+        "dates": "1819–1907",
+        "name": "F. Leveson Gower",
+        "slug": "f-leveson-gower"
+      }
+    ],
+    "related": [
+      "harriet-granville-letters-vol1-1894",
+      "montagu-letters-works-vol1-1861",
+      "jane-welsh-carlyle-letters-vol1-1883"
+    ]
+  },
   "hooker-life-letters-vol1-1918": {
     "book": [
       "Covering Sir Joseph Dalton Hooker's birth in 1817 through the early 1860s, Volume I of Leonard Huxley's two-volume biography (based on materials collected and arranged by Lady Hooker, Hyacinth Symonds) traces Hooker's youth in Glasgow under his father Sir William Jackson Hooker, his formative four-year Antarctic voyage as assistant surgeon and botanist aboard H.M.S. Erebus under Sir James Clark Ross (1839–1843), his Himalayan and Khasia botanical expeditions in India and Sikkim (1847–1851), his appointment as Assistant Director at Kew Gardens, and his intimate scientific alliance with Charles Darwin during the gestation and publication of On the Origin of Species.",
@@ -2824,6 +3067,133 @@
     "related": [
       "faraday-schoenbein-1899",
       "hooker-tour-1848"
+    ]
+  },
+  "jane-welsh-carlyle-letters-vol1-1883": {
+    "book": [
+      "After Jane Welsh Carlyle’s sudden death in 1866, Thomas Carlyle gathered her letters from Cheyne Row and annotated them in grief before entrusting the papers to James Anthony Froude. Volume I opens with the Carlyles’ arrival in Chelsea in June 1834 and runs through 1847—103 entries full of razor-sharp domestic comedy, literary visitors, illnesses, and unvarnished candour.",
+      "Published in London by Longmans, Green, and Co. in 1883, this edition transcribes the University of Toronto copy (lettersandmemori01carluoft) verbatim, preserving both Carlyle’s headnotes and Froude’s editorial apparatus."
+    ],
+    "links": [
+      {
+        "label": "Jane Welsh Carlyle on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jane_Welsh_Carlyle"
+      },
+      {
+        "label": "James Anthony Froude on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/James_Anthony_Froude"
+      },
+      {
+        "label": "Source scan on Internet Archive",
+        "url": "https://archive.org/details/lettersandmemori01carluoft"
+      }
+    ],
+    "people": [
+      {
+        "bio": "Scottish letter-writer whose Chelsea correspondence ranks among the sharpest, funniest personal writing of Victorian England.",
+        "dates": "1801–1866",
+        "name": "Jane Welsh Carlyle",
+        "slug": "jane-welsh-carlyle"
+      },
+      {
+        "bio": "Scottish essayist and historian who collected and annotated his wife’s letters after her death.",
+        "dates": "1795–1881",
+        "name": "Thomas Carlyle",
+        "slug": "thomas-carlyle"
+      },
+      {
+        "bio": "English historian and biographer appointed by Thomas Carlyle to edit these three memorial volumes.",
+        "dates": "1818–1894",
+        "name": "James Anthony Froude",
+        "slug": "james-anthony-froude"
+      }
+    ],
+    "related": [
+      "jane-welsh-carlyle-letters-vol2-1883",
+      "carlyle-welsh-love-letters-vol1-1909",
+      "dickens-letters-vol1-1923"
+    ]
+  },
+  "jane-welsh-carlyle-letters-vol2-1883": {
+    "book": [
+      "Volume II of Letters and Memorials of Jane Welsh Carlyle spans September 1847 to 1859 across 145 letters and journal extracts—including the long household siege of Carlyle’s Frederick the Great, visits to Scotland, and the 1855–1856 Chelsea journal.",
+      "Prepared for publication by Thomas Carlyle, edited by James Anthony Froude, and issued by Longmans, Green, and Co. in London in 1883 (Internet Archive lettersandmemori02carluoft), preserving the original spelling, punctuation, and editorial footnotes verbatim."
+    ],
+    "links": [
+      {
+        "label": "Jane Welsh Carlyle on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jane_Welsh_Carlyle"
+      },
+      {
+        "label": "Source scan on Internet Archive",
+        "url": "https://archive.org/details/lettersandmemori02carluoft"
+      }
+    ],
+    "people": [
+      {
+        "bio": "Scottish letter-writer documenting Chelsea life, Victorian London society, and her husband’s long literary labours from 1847 to 1859.",
+        "dates": "1801–1866",
+        "name": "Jane Welsh Carlyle",
+        "slug": "jane-welsh-carlyle"
+      },
+      {
+        "bio": "Scottish essayist and historian whose grieving annotations accompany his wife’s letters throughout the volume.",
+        "dates": "1795–1881",
+        "name": "Thomas Carlyle",
+        "slug": "thomas-carlyle"
+      },
+      {
+        "bio": "English historian who saw Carlyle’s prepared manuscript through the press in 1883.",
+        "dates": "1818–1894",
+        "name": "James Anthony Froude",
+        "slug": "james-anthony-froude"
+      }
+    ],
+    "related": [
+      "jane-welsh-carlyle-letters-vol1-1883",
+      "jane-welsh-carlyle-letters-vol3-1883",
+      "carlyle-welsh-love-letters-vol2-1909"
+    ]
+  },
+  "jane-welsh-carlyle-letters-vol3-1883": {
+    "book": [
+      "The concluding volume covers August 1859 to May 1866 across 130 letters—tracking Jane Welsh Carlyle’s declining health, fierce humour, Cheyne Row household diplomacy, and final months, closing with the letters written immediately after her sudden death in April 1866.",
+      "Prepared for publication by Thomas Carlyle, edited by James Anthony Froude, and published by Longmans, Green, and Co., London, in 1883 (Internet Archive lettersandmemori03carluoft)."
+    ],
+    "links": [
+      {
+        "label": "Jane Welsh Carlyle on Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jane_Welsh_Carlyle"
+      },
+      {
+        "label": "Source scan on Internet Archive",
+        "url": "https://archive.org/details/lettersandmemori03carluoft"
+      }
+    ],
+    "people": [
+      {
+        "bio": "Scottish letter-writer whose late Chelsea letters combine acute pain with undimmed comic sharpness.",
+        "dates": "1801–1866",
+        "name": "Jane Welsh Carlyle",
+        "slug": "jane-welsh-carlyle"
+      },
+      {
+        "bio": "Scottish essayist and historian who prepared and annotated his wife’s correspondence.",
+        "dates": "1795–1881",
+        "name": "Thomas Carlyle",
+        "slug": "thomas-carlyle"
+      },
+      {
+        "bio": "English historian and editor of the three-volume 1883 memorial edition.",
+        "dates": "1818–1894",
+        "name": "James Anthony Froude",
+        "slug": "james-anthony-froude"
+      }
+    ],
+    "related": [
+      "jane-welsh-carlyle-letters-vol2-1883",
+      "jane-welsh-carlyle-letters-vol1-1883",
+      "dickens-letters-vol2-1923"
     ]
   },
   "john-constable-letters-1845": {
