@@ -15,7 +15,7 @@ cover:
 
 Hello, readers. Merry Christmas.
 
-Since [the last update earlier this month](/journal/letters-diaries-and-a-patron/) (when Paper Lanterns stood at 118 volumes), **14 more editions** have gone up on the shelf—**4,380 letters and diary entries** in all. That brings the site to **132 volumes** and **24,234 letters and diary entries**, plus **87** [individually curated letters](/letters/).
+Since [the last update earlier this month](/journal/letters-diaries-and-a-patron/) (when Paper Lanterns stood at 118 volumes), **14 more editions** have gone up on the shelf—**4,380 letters and diary entries** in all, every single one digitized using the generous API credits donated by [Prayag Verma](https://x.com/prayagverma) and now added to [The Prayag Verma Collection](/prayag-verma-collection/) (now **65 volumes** and **15,813 letters and diary entries**). That brings the site to **132 volumes** and **24,234 letters and diary entries**, plus **87** [individually curated letters](/letters/).
 
 As always, a quick honest note before you dig in: vision-language model transcription leaves a low single-digit error rate here and there, and these books are far from finished proofing (you can see how the pipeline works on [How these letters are read](/reading/)). A few of the new volumes are cleaner than others right out of the gate, and I'll keep tightening them up over time.
 
