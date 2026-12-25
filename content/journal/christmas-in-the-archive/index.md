@@ -1,6 +1,6 @@
 ---
 title: "Christmas in the Archive"
-subtitle: "Fourteen new editions, 4,380 letters and diary entries, and a few real Christmas letters from Dickens, Alcott, Mark Twain, Clara Schumann, Edward Lear, and Jane Welsh Carlyle."
+subtitle: "Fourteen new editions, 4,380 letters and diary entries, and real Christmas letters and diary notes from across Paper Lanterns."
 date: 2026-12-25
 author: Bhuvan
 slug: christmas-in-the-archive
@@ -19,9 +19,9 @@ Since [the last update earlier this month](/journal/letters-diaries-and-a-patron
 
 As always, a quick honest note before you dig in: vision-language model transcription leaves a low single-digit error rate here and there, and these books are far from finished proofing (you can see how the pipeline works on [How these letters are read](/reading/)). A few of the new volumes are cleaner than others right out of the gate, and I'll keep tightening them up over time.
 
-Instead of just dumping a list of books on Christmas morning, I went digging through the newly added collections to see what these writers actually put on paper in late December. Turns out the archive has some wonderful stuff.
+Instead of just dumping a list of books on Christmas morning, I went digging through the newly added collections—and then through the rest of the shelf, including the [Diaries](/diaries/)—to see what these writers actually put on paper in late December. Turns out the archive has some wonderful stuff.
 
-## Six Christmases from the archive
+## Six Christmases from the new wave
 
 ### Louisa May Alcott gives her mother her first book (1854)
 
@@ -96,6 +96,64 @@ And then there is Jane Welsh Carlyle. On Christmas Day 1865, writing from 5 Chey
 > — Jane Welsh Carlyle, [letter to Mrs. Russell](/collections/jane-welsh-carlyle-letters-vol3-1883/113/), 25 December 1865
 
 Thomas Carlyle later wrote above that letter: *"Nothing nobler was ever done to me in my life than the unseen nobleness recorded in this letter."* (If you want more Cheyne Row domestic comedy, there's also [Christmas Day 1857](/collections/jane-welsh-carlyle-letters-vol2-1883/125/), when Thomas bursts out laughing at a Christmas goose carried in "like a strange new kind of baby," then runs off muttering about fifteen hours of proof sheets.)
+
+## And a few more from the rest of the shelf
+
+Once I started looking for late-December dates across the other 118 volumes already on Paper Lanterns, a whole second set of letters and diary entries jumped out—from Calcutta to New York to Civil War Washington.
+
+### Rabindranath Tagore in a New York inn (1920)
+
+Writing to C. F. Andrews from near New York on Christmas Day 1920, Rabindranath Tagore watched forty-five holiday guests from across the United States eat and laugh loudly in a quiet wooded inn, and felt miles away from it all:
+
+> To-day is Christmas Day. We are about forty-five guests gathered in this inn from different parts of the United States. It is a beautiful house, nestling in the heart of a wooded hill, with an invitation floating in the air of a brook broadening into a lake in the valley. It is a glorious morning, full of peace and sunlight, of the silence of the leafless forest untouched by bird songs or humming of bees.
+>
+> But where is the spirit of Christmas in human hearts? The men and women are feeding themselves with extra dishes and laughing extra loud.
+>
+> ...
+>
+> My heart feels like a wild-duck from the Himalayan lake lost in the endless desert of Sahara, where sands glitter with a fatal brilliance but the soul withers for want of the life-giving spring of water.
+>
+> — Rabindranath Tagore, [letter to C. F. Andrews](/collections/tagore-letters-to-a-friend-1928/71/), 25 December 1920
+
+### Toru Dutt in Calcutta (1876)
+
+Writing from 12, Manicktollah Street in Calcutta on Christmas Day 1876—just eight months before she died at twenty-one—Toru Dutt wrote to her English friend Mary Martin about her illness, her books, and missing winter snow:
+
+> I got your most welcome letter yesterday morning ; was it not a nice present for me on Christmas Eve ? I was so pleased with it. And, though this is Christmas Day, I must write to you.
+>
+> ... I again wish you a Merry Christmas and a Happy New Year, with many, many merry and happy returns of the same. I envy you your snowy Christmas and your cosy fires ! I was always fond of snow, do you not remember ?
+>
+> — Toru Dutt, [letter to Mary Martin](/collections/toru-dutt-life-letters-1921/53/), 25 December 1876
+
+### Emily Dickinson to a grieving friend (1881)
+
+In December 1881, writing to Mrs. Holland right after a bereavement, Emily Dickinson packed an entire philosophy of grief and kindness into a few lines:
+
+> Dare we wish the brave sister a sweet Christmas, who remembered us punctually in sorrow as in peace?
+>
+> The broken heart is broadest. Had it come all the way in your little hand, it could not have reached us perfecter, though had it, we should have clutched the hand and forgot the rest.
+>
+> — Emily Dickinson, [letter to Mrs. Holland](/collections/emily-dickinson-letters-1894/109/), Christmas 1881
+
+### Charles Lamb plays a prank on a friend in China (1815)
+
+If you need a laugh, Charles Lamb's Christmas Day 1815 letter to his friend Thomas Manning—who had been away in China so long that Lamb decided to pretend thirty years had passed—is hard to beat:
+
+> This is Christmas Day 1815 with us; what it may be with you I don’t know, the 12th of June next year perhaps; and if it should be the consecrated season with you, I don’t see how you can keep it. You have no turkeys; you would not desecrate the festival by offering up a withered Chinese Bantam, instead of the savoury grand Norfolcian holocaust, that smokes all around my nostrils at this moment from a thousand firesides.
+>
+> — Charles Lamb, [letter to Thomas Manning](/collections/nineteenth-century-letters-1919/66/), 25 December 1815
+
+He goes on to deadpan that St. Paul's is in ruins and that Coleridge has just died, "having lived just long enough to close the eyes of Wordsworth, who paid the debt to Nature but a week or two before."
+
+### From the diaries: Thoreau, Gideon Welles, and Napoleon
+
+A few December entries in the [Diaries](/diaries/) stop you in your tracks too. On Christmas Eve 1841, four years before building his cabin, Henry David Thoreau wrote down the seed of *Walden*:
+
+> Dec. 24. Friday. I want to go soon and live away by the pond, where I shall hear only the wind whispering among the reeds. It will be success if I shall have left myself behind. But my friends ask what I will do when I get there. Will it not be employment enough to watch the progress of the seasons?
+>
+> — Henry David Thoreau, [Journal, Vol. I](/collections/thoreau-journal-vol1-1906/352/), 24 December 1841
+
+On Christmas Day 1863, Lincoln's Secretary of the Navy, Gideon Welles, welcomed his son home from college at midnight, remembered his lost children—*"The glad faces and loving childish voices that cheered our household with “Merry Christmas” in years gone by are silent on earth forever"*—and then turned straight into wartime cabinet worries over Napoleon III ([Diary of Gideon Welles, Vol. I](/collections/gideon-welles-diary-vol1-1911/291/)). And for the least peaceful holiday entry on the entire site, there is Napoleon himself on [Christmas Eve 1800](/collections/napoleon-corsican-diary-1910/485/) (and [Christmas Day](/collections/napoleon-corsican-diary-1910/486/)), falling asleep in his carriage after Josephine dragged him out to the opera, only to wake up to an assassin's bomb exploding beside the coach.
 
 ## All 14 editions in this Christmas wave
 
